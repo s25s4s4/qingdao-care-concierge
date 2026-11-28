@@ -1,7 +1,37 @@
 {
-  "updated_at": "2026-11-28 20:45:45",
+  "updated_at": "2026-11-29 00:22:22",
   "total_tips": 20,
   "live_feed": [
+    {
+      "id": 17385,
+      "channel": "feedinco",
+      "time": "2026-11-28 23:05",
+      "code": "周日015",
+      "key": "20261129_周日015",
+      "league": "西甲",
+      "category": "赛前军情",
+      "is_tip": false,
+      "match": "拉科 VS 巴萨",
+      "chinese": "这场（拉科鲁尼亚）对（巴塞罗那），消息只点平局或客胜，我看（巴塞罗那）不败。主队主场能咬，实力差一截。伤停、轮换、资金异动都没提，别加戏。稳一手客队不败。",
+      "original": "FEEDINCO.com Tips for Sunday, 29 November 1X - Roma - Monza O1.5 - Feyenoord - Ajax X2 - RC Deportivo de A Coruna - Barcelona X2 - Vasteraas SK - Hammarby IF",
+      "translated": true,
+      "channel_weight": 0.7931
+    },
+    {
+      "id": 17074,
+      "channel": "FabrizioRomano",
+      "time": "2026-11-27 20:35",
+      "code": "周日015",
+      "key": "20261129_周日015",
+      "league": "西甲",
+      "category": "赛前军情",
+      "is_tip": false,
+      "match": "拉科 VS 巴萨",
+      "chinese": "各位老客，巴萨传回好信儿：罗德里伤愈复出，今天已跟队合练，本场大概率进名单。中场硬度拉满，阵容更齐整。盘口暂时没动静，等首发出来再下手，别毛躁。",
+      "original": "🚨 🔵 🔴 Rodri, back available and today in team training with Barcelona squad. 🔛 🎥",
+      "translated": true,
+      "channel_weight": 0.5
+    },
     {
       "id": 17349,
       "channel": "stavki",
@@ -243,21 +273,6 @@
       "channel_weight": 0.5
     },
     {
-      "id": 17151,
-      "channel": "calciomercato",
-      "time": "2026-11-28 02:15",
-      "code": "周六006",
-      "key": "20261128_周六006",
-      "league": "意甲",
-      "category": "赛前军情",
-      "is_tip": false,
-      "match": "弗洛西诺 VS 帕尔马",
-      "chinese": "周六006意甲弗洛西诺对帕尔马：主队锋线利好，一名前锋火线伤愈进名单，进攻端多一个后手；原文未提盘口异动和资金暗流，方向未明，临场盯首发。",
-      "original": "✔️ 🟡 Buone notizie in casa Frosinone : Antonio Raimondo torna tra i convocati per la partita contro il Parma , recupero record per l’attaccante. ⚽️",
-      "translated": true,
-      "channel_weight": 0.5
-    },
-    {
       "id": 17078,
       "channel": "football_injuries",
       "time": "2026-11-27 21:15",
@@ -269,21 +284,6 @@
       "match": "萨索洛 VS 那不勒斯",
       "chinese": "老客们注意！那不勒斯中场核心德布劳内肌肉疲劳，今天单独训练，恢复时间短又逢密集赛程，周日八成上不了。这对主帅阿莱格里是实打实的重创，客队中场创造力大打折扣。倾向进球数偏少，让球盘可多留意主队萨索洛这边。",
       "original": "🚨 Kevin De Bruyne рискует пропустить матч Napoli против Sassuolo . 🚑 По информации Sky, бельгийский полузащитник провёл сегодняшнюю тренировку индивидуально из-",
-      "translated": true,
-      "channel_weight": 0.5
-    },
-    {
-      "id": 17074,
-      "channel": "FabrizioRomano",
-      "time": "2026-11-27 20:35",
-      "code": "周日015",
-      "key": "20261129_周日015",
-      "league": "西甲",
-      "category": "赛前军情",
-      "is_tip": false,
-      "match": "拉科 VS 巴萨",
-      "chinese": "各位老客，巴萨传回好信儿：罗德里伤愈复出，今天已跟队合练，本场大概率进名单。中场硬度拉满，阵容更齐整。盘口暂时没动静，等首发出来再下手，别毛躁。",
-      "original": "🚨 🔵 🔴 Rodri, back available and today in team training with Barcelona squad. 🔛 🎥",
       "translated": true,
       "channel_weight": 0.5
     },
@@ -304,6 +304,21 @@
     }
   ],
   "archived": [
+    {
+      "id": 17151,
+      "channel": "calciomercato",
+      "time": "2026-11-28 02:15",
+      "code": "周六006",
+      "key": "20261128_周六006",
+      "league": "意甲",
+      "category": "赛前军情",
+      "is_tip": false,
+      "match": "弗洛西诺 VS 帕尔马",
+      "chinese": "周六006意甲弗洛西诺对帕尔马：主队锋线利好，一名前锋火线伤愈进名单，进攻端多一个后手；原文未提盘口异动和资金暗流，方向未明，临场盯首发。",
+      "original": "✔️ 🟡 Buone notizie in casa Frosinone : Antonio Raimondo torna tra i convocati per la partita contro il Parma , recupero record per l’attaccante. ⚽️",
+      "translated": true,
+      "channel_weight": 0.5
+    },
     {
       "id": 17220,
       "channel": "forepitch_tips",
@@ -3288,35 +3303,20 @@
       "original": "Trying super risky live fun bet for United match, super risky, small fun bet only will do Manchester United VS Aston Villa (EPL) (Live) HT under 3.5 goals Follo",
       "translated": true,
       "channel_weight": 0.5
-    },
-    {
-      "id": 11476,
-      "channel": "KTipsFootball",
-      "time": "2026-11-09 02:29",
-      "code": "周日030",
-      "key": "20261109_周日030",
-      "league": "西甲",
-      "category": "赛前军情",
-      "is_tip": false,
-      "match": "马竞 VS 巴萨",
-      "chinese": "弗雷德里克斯特 对阵 斯克布兰，半场已过0.5球，倾向大球；目前未有核心伤停或阵容变动；盘口已向大球倾斜，机构多开大球，外盘也看好过半。",
-      "original": "Trying one last live fun bet before Barcelona match later Fredrikstad VS SK Brann (Norwegian League) (Live) HT over 0.5 goals Follow at own risk and good luck 😬",
-      "translated": true,
-      "channel_weight": 0.5
     }
   ],
   "health": {
     "stale": false,
-    "last_updated": "2026-11-28 20:45:45",
-    "last_nonempty_at": "2026-11-28 20:45:45",
+    "last_updated": "2026-11-29 00:22:22",
+    "last_nonempty_at": "2026-11-29 00:22:22",
     "live_count": 20,
     "archived_count": 200,
-    "active_matches": 50,
+    "active_matches": 47,
     "llm_providers": [
       "local",
       "openrouter"
     ],
     "fuzzy_index": true,
-    "checked_at": "2026-11-28 20:45:45"
+    "checked_at": "2026-11-29 00:22:22"
   }
 }
