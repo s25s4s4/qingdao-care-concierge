@@ -1,7 +1,22 @@
 {
-  "updated_at": "2026-11-29 01:14:00",
-  "total_tips": 12,
+  "updated_at": "2026-11-29 02:42:40",
+  "total_tips": 13,
   "live_feed": [
+    {
+      "id": 17421,
+      "channel": "bad_man_betting_tips",
+      "time": "2026-11-29 00:46",
+      "code": "周六017",
+      "key": "20261129_周六017",
+      "league": "英超",
+      "category": "赛前军情",
+      "is_tip": false,
+      "match": "伊普斯 VS 维拉",
+      "chinese": "这条信息仅提供(伊普斯)对(维拉)的统计包及投注组合提示，未列出具体胜负、让球、大小球盘口，也未提及伤病或阵容变动，盘口异动与机构态度亦未披露",
+      "original": "📊 Ipswich vs Villa Stats Pack. On the verge of a Bet Builder winner in Leeds. I’ve got another Bet Builder for this one on my website. 💻 Load it: Enjoy the game",
+      "translated": true,
+      "channel_weight": 0.5
+    },
     {
       "id": 17273,
       "channel": "focuspredict",
@@ -3187,16 +3202,16 @@
   ],
   "health": {
     "stale": false,
-    "last_updated": "2026-11-29 01:14:00",
-    "last_nonempty_at": "2026-11-29 01:14:00",
-    "live_count": 12,
+    "last_updated": "2026-11-29 02:42:40",
+    "last_nonempty_at": "2026-11-29 02:42:40",
+    "live_count": 13,
     "archived_count": 200,
-    "active_matches": 40,
+    "active_matches": 39,
     "llm_providers": [
       "local",
       "openrouter"
     ],
     "fuzzy_index": true,
-    "checked_at": "2026-11-29 01:14:00"
+    "checked_at": "2026-11-29 02:42:40"
   }
 }
