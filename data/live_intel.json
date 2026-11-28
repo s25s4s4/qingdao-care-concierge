@@ -1,7 +1,22 @@
 {
-  "updated_at": "2026-11-28 19:12:45",
-  "total_tips": 19,
+  "updated_at": "2026-11-28 20:45:45",
+  "total_tips": 20,
   "live_feed": [
+    {
+      "id": 17349,
+      "channel": "stavki",
+      "time": "2026-11-28 20:19",
+      "code": "周日017",
+      "key": "20261130_周日017",
+      "league": "英超",
+      "category": "赛前军情",
+      "is_tip": false,
+      "match": "阿森纳 VS 曼城",
+      "chinese": "周日英国超级联赛焦点战，阿森纳（阿森纳）硬碰曼城（曼城）。方向没锁定，不轻下。伤停阵容没核，盘口先观望。老球探电话刚通，再给你喊结论。",
+      "original": "🔥 УВЕРЕННЫЕ ПРОГНОЗЫ НА ТОП МАТЧИ ВОСКРЕСЕНЬЯ ⚡️ 🇩🇪 Боруссия Дортмунд - Байер 🇩🇪 🏴󠁧󠁢󠁥󠁮󠁧󠁿 Арсенал - Манчестер Сити 🏴󠁧󠁢󠁥󠁮󠁧󠁿 🔜",
+      "translated": true,
+      "channel_weight": 0.5
+    },
     {
       "id": 17325,
       "channel": "football_injuries",
@@ -3292,9 +3307,9 @@
   ],
   "health": {
     "stale": false,
-    "last_updated": "2026-11-28 19:12:45",
-    "last_nonempty_at": "2026-11-28 19:12:45",
-    "live_count": 19,
+    "last_updated": "2026-11-28 20:45:45",
+    "last_nonempty_at": "2026-11-28 20:45:45",
+    "live_count": 20,
     "archived_count": 200,
     "active_matches": 50,
     "llm_providers": [
@@ -3302,6 +3317,6 @@
       "openrouter"
     ],
     "fuzzy_index": true,
-    "checked_at": "2026-11-28 19:12:45"
+    "checked_at": "2026-11-28 20:45:45"
   }
 }
