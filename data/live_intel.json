@@ -1,22 +1,7 @@
 {
-  "updated_at": "2026-11-29 02:42:40",
-  "total_tips": 13,
+  "updated_at": "2026-11-29 04:17:03",
+  "total_tips": 11,
   "live_feed": [
-    {
-      "id": 17421,
-      "channel": "bad_man_betting_tips",
-      "time": "2026-11-29 00:46",
-      "code": "周六017",
-      "key": "20261129_周六017",
-      "league": "英超",
-      "category": "赛前军情",
-      "is_tip": false,
-      "match": "伊普斯 VS 维拉",
-      "chinese": "这条信息仅提供(伊普斯)对(维拉)的统计包及投注组合提示，未列出具体胜负、让球、大小球盘口，也未提及伤病或阵容变动，盘口异动与机构态度亦未披露",
-      "original": "📊 Ipswich vs Villa Stats Pack. On the verge of a Bet Builder winner in Leeds. I’ve got another Bet Builder for this one on my website. 💻 Load it: Enjoy the game",
-      "translated": true,
-      "channel_weight": 0.5
-    },
     {
       "id": 17273,
       "channel": "focuspredict",
@@ -181,6 +166,23 @@
       "original": "🚨 Kevin De Bruyne рискует пропустить матч Napoli против Sassuolo . 🚑 По информации Sky, бельгийский полузащитник провёл сегодняшнюю тренировку индивидуально из-",
       "translated": true,
       "channel_weight": 0.5
+    }
+  ],
+  "archived": [
+    {
+      "id": 17421,
+      "channel": "bad_man_betting_tips",
+      "time": "2026-11-29 00:46",
+      "code": "周六017",
+      "key": "20261129_周六017",
+      "league": "英超",
+      "category": "赛前军情",
+      "is_tip": false,
+      "match": "伊普斯 VS 维拉",
+      "chinese": "这条信息仅提供(伊普斯)对(维拉)的统计包及投注组合提示，未列出具体胜负、让球、大小球盘口，也未提及伤病或阵容变动，盘口异动与机构态度亦未披露",
+      "original": "📊 Ipswich vs Villa Stats Pack. On the verge of a Bet Builder winner in Leeds. I’ve got another Bet Builder for this one on my website. 💻 Load it: Enjoy the game",
+      "translated": true,
+      "channel_weight": 0.5
     },
     {
       "id": 16983,
@@ -196,9 +198,7 @@
       "original": "🎰 WEEKEND ACCUMULATOR 1. 🇩🇪 Bundesliga VfB Stuttgart vs Eintracht Frankfurt · Sat 17:30 UTC 💡 BTTS: Yes @ 1.30 2. 🇪🇸 La Liga Real Madrid vs Alaves · Sat 20:00 U",
       "translated": true,
       "channel_weight": 0.5
-    }
-  ],
-  "archived": [
+    },
     {
       "id": 17371,
       "channel": "FabrizioRomano",
@@ -3168,50 +3168,20 @@
       "original": "🇬🇧 England vs Croatia 🇭🇷 In their first encounter, England left Croatia no chance, securing a crushing 7–0 victory! Now, the Checkered Ones head to Wembley look",
       "translated": true,
       "channel_weight": 0.5
-    },
-    {
-      "id": 12204,
-      "channel": "TipstrrTips",
-      "time": "2026-11-11 20:52",
-      "code": "周三005",
-      "key": "20261112_周三005",
-      "league": "英锦标赛",
-      "category": "赛前军情",
-      "is_tip": false,
-      "match": "谢周三 VS 阿克宁顿",
-      "chinese": "这场英锦标赛，谢周三对阿克宁顿，只认一条：至少一方零封，双方不都进球，赔二点六三，小球方向。伤停无料，阵容无变，盘口资金无异动。别追大球，稳守零封。",
-      "original": "Wednesday's free football tip comes from the EFL Trophy, where 0nlyBTT$ recommends the better-than-even-money value of Sheffield Wednesday's home clash against ",
-      "translated": true,
-      "channel_weight": 0.5
-    },
-    {
-      "id": 12141,
-      "channel": "sure2scoreprediction",
-      "time": "2026-11-11 15:49",
-      "code": "周三005",
-      "key": "20261112_周三005",
-      "league": "英锦标赛",
-      "category": "推单",
-      "is_tip": true,
-      "match": "谢周三 VS 阿克宁顿",
-      "chinese": "兄弟们听好了，英锦赛谢周三主场迎战阿克宁顿。外盘机构直接挂出“主胜平”防冷，指数锁定一二零左右，意思很明显——周三不败稳得很。伤停名单暂无核心缺阵，盘口没见大资金异动，按常规操作，主胜防平博胆，别想太复杂。",
-      "original": "FREE FOOTBALL TIPS ✅ ✅ ✅ 11/11/26 Persha Liga Ukraine FC Chernihiv vs Inhulets 🚀 🚀 🚀 Prediction: Over 1.5 Goals Odds .20 MOL Cup Czech Republic Artis Brno vs FC",
-      "translated": true,
-      "channel_weight": 0.5
     }
   ],
   "health": {
     "stale": false,
-    "last_updated": "2026-11-29 02:42:40",
-    "last_nonempty_at": "2026-11-29 02:42:40",
-    "live_count": 13,
+    "last_updated": "2026-11-29 04:17:03",
+    "last_nonempty_at": "2026-11-29 04:17:03",
+    "live_count": 11,
     "archived_count": 200,
-    "active_matches": 39,
+    "active_matches": 34,
     "llm_providers": [
       "local",
       "openrouter"
     ],
     "fuzzy_index": true,
-    "checked_at": "2026-11-29 02:42:40"
+    "checked_at": "2026-11-29 04:17:03"
   }
 }
