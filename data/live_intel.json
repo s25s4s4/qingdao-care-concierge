@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-11-30 00:11:29",
-  "total_tips": 16,
+  "updated_at": "2026-11-30 00:37:57",
+  "total_tips": 12,
   "live_feed": [
     {
       "id": 17763,
@@ -63,21 +63,6 @@
       "channel_weight": 0.5
     },
     {
-      "id": 17680,
-      "channel": "forepitch_tips",
-      "time": "2026-11-29 19:38",
-      "code": "周日013",
-      "key": "20261129_周日013",
-      "league": "英超",
-      "category": "赛前军情",
-      "is_tip": false,
-      "match": "水晶宫 VS 赫尔城",
-      "chinese": "主推小球，三球半以下，概率近七成。主胜四成八、平两成六、客胜两成五，主队不败压七成五。双方进球约六成，参考比分二比一，预期进球一七对一一。模型临场或有微调，稳着看，别上头。",
-      "original": "⚽ Premier League · 29 November, 14:05 UTC Crystal Palace — Hull City A confident lean, not a certainty. 🎯 Main pick: Under 3.5 goals · 69% Home 48% · Draw 26% ·",
-      "translated": true,
-      "channel_weight": 0.5
-    },
-    {
       "id": 17584,
       "channel": "victorspredict",
       "time": "2026-11-29 16:00",
@@ -134,51 +119,6 @@
       "match": "拉科 VS 巴萨",
       "chinese": "周日015 西甲 拉科主场迎战巴萨，机构铁定客胜方向，红蓝军团实力碾压，首发轮换幅度成关键，伤停暂无核心缺阵，盘口客让深水纹丝不动，守住客胜防平即可。",
       "original": "🚀 🚀 🚀 FREE FOOTBALL TIPS 🚀 🚀 🚀 📅 29/11/2026 ⚽ Eredivisie Netherlands 🏳️ NEC vs FC Twente ✅ Prediction: BTS/GG ⚽ La Liga Spain 🏳️ A Coruna vs Barcelona ✅ Predict",
-      "translated": true,
-      "channel_weight": 0.5
-    },
-    {
-      "id": 17681,
-      "channel": "forepitch_tips",
-      "time": "2026-11-29 19:38",
-      "code": "周日011",
-      "key": "20261129_周日011",
-      "league": "英超",
-      "category": "赛前军情",
-      "is_tip": false,
-      "match": "富勒姆 VS 伯恩茅斯",
-      "chinese": "老铁们听好：模型给富勒姆(主)战伯恩茅斯(客)定调——主打3.5球以下(近七成)，胜平负均匀偏客不败，波胆锁1:2，预期进球均1.4。伤停暂无内幕，盘口暂无异动，参考为主别上头。",
-      "original": "⚽ Premier League · 29 November, 14:05 UTC Fulham — AFC Bournemouth The model sees a clear edge. 🎯 Main pick: Under 3.5 goals · 69% Home 35% · Draw 29% · Away 36",
-      "translated": true,
-      "channel_weight": 0.5
-    },
-    {
-      "id": 17660,
-      "channel": "TipstrrTips",
-      "time": "2026-11-29 19:25",
-      "code": "周日011",
-      "key": "20261129_周日011",
-      "league": "英超",
-      "category": "推单",
-      "is_tip": true,
-      "match": "富勒姆 VS 伯恩茅斯",
-      "chinese": "周日英超，富勒姆主场迎战伯恩茅斯。我看客胜，伯恩茅斯正烫，外盘开2.50高水力挺客胜，资金跟进明显。伤停原文未提，不瞎编。重点防客队带分走人，主队只能防平。",
-      "original": "It would be a brave man who bets against red-hot Bournemouth right now, and The Cerces Service is happy to back the Cherries at well above even money to extend ",
-      "translated": true,
-      "channel_weight": 0.5
-    },
-    {
-      "id": 17565,
-      "channel": "matchplug",
-      "time": "2026-11-29 14:05",
-      "code": "周日011",
-      "key": "20261129_周日011",
-      "league": "英超",
-      "category": "赛前军情",
-      "is_tip": false,
-      "match": "富勒姆 VS 伯恩茅斯",
-      "chinese": "周日英超富勒姆对伯恩茅斯，外盘双方进球，水位1.62，进球数偏大。原文只给这个选项，没伤停也没盘口异动，我不瞎编，就看双方都有球。",
-      "original": "Fulham vs Bournemouth Premier League · 14:05 UTC Market: BTTS/GG Pick: GG Odds: 1.62",
       "translated": true,
       "channel_weight": 0.5
     },
@@ -244,6 +184,66 @@
     }
   ],
   "archived": [
+    {
+      "id": 17680,
+      "channel": "forepitch_tips",
+      "time": "2026-11-29 19:38",
+      "code": "周日013",
+      "key": "20261129_周日013",
+      "league": "英超",
+      "category": "赛前军情",
+      "is_tip": false,
+      "match": "水晶宫 VS 赫尔城",
+      "chinese": "主推小球，三球半以下，概率近七成。主胜四成八、平两成六、客胜两成五，主队不败压七成五。双方进球约六成，参考比分二比一，预期进球一七对一一。模型临场或有微调，稳着看，别上头。",
+      "original": "⚽ Premier League · 29 November, 14:05 UTC Crystal Palace — Hull City A confident lean, not a certainty. 🎯 Main pick: Under 3.5 goals · 69% Home 48% · Draw 26% ·",
+      "translated": true,
+      "channel_weight": 0.5
+    },
+    {
+      "id": 17681,
+      "channel": "forepitch_tips",
+      "time": "2026-11-29 19:38",
+      "code": "周日011",
+      "key": "20261129_周日011",
+      "league": "英超",
+      "category": "赛前军情",
+      "is_tip": false,
+      "match": "富勒姆 VS 伯恩茅斯",
+      "chinese": "老铁们听好：模型给富勒姆(主)战伯恩茅斯(客)定调——主打3.5球以下(近七成)，胜平负均匀偏客不败，波胆锁1:2，预期进球均1.4。伤停暂无内幕，盘口暂无异动，参考为主别上头。",
+      "original": "⚽ Premier League · 29 November, 14:05 UTC Fulham — AFC Bournemouth The model sees a clear edge. 🎯 Main pick: Under 3.5 goals · 69% Home 35% · Draw 29% · Away 36",
+      "translated": true,
+      "channel_weight": 0.5
+    },
+    {
+      "id": 17660,
+      "channel": "TipstrrTips",
+      "time": "2026-11-29 19:25",
+      "code": "周日011",
+      "key": "20261129_周日011",
+      "league": "英超",
+      "category": "推单",
+      "is_tip": true,
+      "match": "富勒姆 VS 伯恩茅斯",
+      "chinese": "周日英超，富勒姆主场迎战伯恩茅斯。我看客胜，伯恩茅斯正烫，外盘开2.50高水力挺客胜，资金跟进明显。伤停原文未提，不瞎编。重点防客队带分走人，主队只能防平。",
+      "original": "It would be a brave man who bets against red-hot Bournemouth right now, and The Cerces Service is happy to back the Cherries at well above even money to extend ",
+      "translated": true,
+      "channel_weight": 0.5
+    },
+    {
+      "id": 17565,
+      "channel": "matchplug",
+      "time": "2026-11-29 14:05",
+      "code": "周日011",
+      "key": "20261129_周日011",
+      "league": "英超",
+      "category": "赛前军情",
+      "is_tip": false,
+      "match": "富勒姆 VS 伯恩茅斯",
+      "chinese": "周日英超富勒姆对伯恩茅斯，外盘双方进球，水位1.62，进球数偏大。原文只给这个选项，没伤停也没盘口异动，我不瞎编，就看双方都有球。",
+      "original": "Fulham vs Bournemouth Premier League · 14:05 UTC Market: BTTS/GG Pick: GG Odds: 1.62",
+      "translated": true,
+      "channel_weight": 0.5
+    },
     {
       "id": 17078,
       "channel": "football_injuries",
@@ -3183,80 +3183,20 @@
       "original": "FREE FOOTBALL TIPS ✅ ✅ ✅ 20/11/26 Spain - La Liga Bilbao vs Espanyol 🚀 🚀 🚀 Prediction: Over 1.5 Goals Odds .27 Bundesliga Germany Bayern Munchen vs FC Koln 🚀 🚀 ",
       "translated": true,
       "channel_weight": 0.5
-    },
-    {
-      "id": 14643,
-      "channel": "olimpbet",
-      "time": "2026-11-20 15:00",
-      "code": "周五006",
-      "key": "20261121_周五006",
-      "league": "德甲",
-      "category": "赛前军情",
-      "is_tip": false,
-      "match": "拜仁 VS 科隆",
-      "chinese": "俄盘奥林匹克开大4.5@2.53高水，炒冷饭拜仁旧绩5-0屠科隆诱上，机构高水护盘意图明显，无伤停首发支撑，老彩民心知肚明：大球水位不退反升，单防3球走地补单。",
-      "original": "🤩 🤩 🤩 🤩 🤩 КОНЕЦ ГРУППОВОГО ЭТАПА НА ИТОГОВОМ И КАМБЭК КЛУБНОГО ФУТБОЛА 👉 Алькарас летит к третьей победе. Оформит сухарь за 1.6? 👉 Интрига в OLIMPBET-дерби — «С",
-      "translated": true,
-      "channel_weight": 0.5
-    },
-    {
-      "id": 14523,
-      "channel": "tribuna_football",
-      "time": "2026-11-19 23:39",
-      "code": "周五006",
-      "key": "20261121_周五006",
-      "league": "德甲",
-      "category": "赛前军情",
-      "is_tip": false,
-      "match": "拜仁 VS 科隆",
-      "chinese": "拜仁主场迎战科隆，孔帕尼伤愈归队有望首发。伤停方面，拜仁核心后卫恢复，预计首发齐整。盘口方面，拜仁让一球，主胜方向稳固，大小球倾向偏小。资金暗流方面，主胜盘水位略上浮，机构倾向偏向拜仁。孔帕尼担任中后卫，稳定后防。进球数倾向两数开门。机构方面，拜仁受青睐，盘口略调高主胜赔率。建议关注拜仁主胜盘，低注稳妥。周五006开赛03:30，别错过这场强强对话！",
-      "original": "Vincent Kompany is back in training with Bayern Munich after recovering from an illness that caused him to collapse at the training ground 🙌 Great news for Baye",
-      "translated": true,
-      "channel_weight": 0.5
-    },
-    {
-      "id": 14435,
-      "channel": "FabrizioRomano",
-      "time": "2026-11-19 15:48",
-      "code": "周五006",
-      "key": "20261121_周五006",
-      "league": "德甲",
-      "category": "赛前军情",
-      "is_tip": false,
-      "match": "拜仁 VS 科隆",
-      "chinese": "科隆来送死，康帕尼解禁回归指挥，主场气势拉满。机构初盘拜仁让两球高水，次盘退守一球半低水，典型防上护下诱上。老规矩，单挑拜仁让球胜，博胆稳防3-1、4-1。",
-      "original": "🚨 ❤️ 🤍 Vincent Kompany will be back on the bench this weekend, FC Bayern confirm.",
-      "translated": true,
-      "channel_weight": 0.5
-    },
-    {
-      "id": 14586,
-      "channel": "forepitch_tips",
-      "time": "2026-11-20 03:05",
-      "code": "周四002",
-      "key": "20261120_周四002",
-      "league": "巴甲",
-      "category": "推单·已开赛",
-      "is_tip": true,
-      "match": "圣保罗 VS 弗鲁米嫩",
-      "chinese": "模型方向：主队不败给到七成，主胜四成、平客各三成，看好圣保罗2比0。进球偏少，大2.5球只给四成半，弗鲁米嫩进球数不到1.5球概率近七成。预期进球1.3对1.1，主队略占优。开赛前盘口可能还有变动，盯紧点。",
-      "original": "⚽ Brasileirão Série A · 20 November, 00:30 UTC São Paulo — Fluminense An edge, but no guarantee. 🎯 Main pick: Fluminense under 1.5 goals · 69% Home 40% · Draw 3",
-      "translated": true,
-      "channel_weight": 0.5
     }
   ],
   "health": {
     "stale": false,
-    "last_updated": "2026-11-30 00:11:29",
-    "last_nonempty_at": "2026-11-30 00:11:29",
-    "live_count": 16,
+    "last_updated": "2026-11-30 00:37:57",
+    "last_nonempty_at": "2026-11-30 00:37:57",
+    "live_count": 12,
     "archived_count": 200,
-    "active_matches": 21,
+    "active_matches": 16,
     "llm_providers": [
       "local",
       "openrouter"
     ],
     "fuzzy_index": true,
-    "checked_at": "2026-11-30 00:11:29"
+    "checked_at": "2026-11-30 00:37:57"
   }
 }
