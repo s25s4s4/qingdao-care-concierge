@@ -1,7 +1,22 @@
 {
-  "updated_at": "2026-11-29 22:17:44",
+  "updated_at": "2026-11-29 23:44:49",
   "total_tips": 17,
   "live_feed": [
+    {
+      "id": 17680,
+      "channel": "forepitch_tips",
+      "time": "2026-11-29 19:38",
+      "code": "周日013",
+      "key": "20261129_周日013",
+      "league": "英超",
+      "category": "赛前军情",
+      "is_tip": false,
+      "match": "水晶宫 VS 赫尔城",
+      "chinese": "主推小球，三球半以下，概率近七成。主胜四成八、平两成六、客胜两成五，主队不败压七成五。双方进球约六成，参考比分二比一，预期进球一七对一一。模型临场或有微调，稳着看，别上头。",
+      "original": "⚽ Premier League · 29 November, 14:05 UTC Crystal Palace — Hull City A confident lean, not a certainty. 🎯 Main pick: Under 3.5 goals · 69% Home 48% · Draw 26% ·",
+      "translated": true,
+      "channel_weight": 0.5
+    },
     {
       "id": 17584,
       "channel": "victorspredict",
@@ -213,21 +228,6 @@
       "channel_weight": 0.5
     },
     {
-      "id": 17325,
-      "channel": "football_injuries",
-      "time": "2026-11-28 18:32",
-      "code": "周日008",
-      "key": "20261129_周日008",
-      "league": "西甲",
-      "category": "赛前军情",
-      "is_tip": false,
-      "match": "巴伦西亚 VS 奥萨苏纳",
-      "chinese": "巴伦西亚（巴伦西亚）这边，中场吉多·罗德里格斯右腿不适已缓，周六归队随大部队合练，本场可用。但主帅阿吉雷还得掂量他能否顶满全场，不敢冒险就换马约尔首发。盘口资金暂无异动。",
-      "original": "🟠 Valencia: Guido Rodríguez вернулся к тренировкам перед матчем с Osasuna. Аргентинский полузащитник досрочно завершил пятничную тренировку из-за дискомфорта в ",
-      "translated": true,
-      "channel_weight": 0.5
-    },
-    {
       "id": 17060,
       "channel": "calciomercato",
       "time": "2026-11-27 19:01",
@@ -259,6 +259,21 @@
     }
   ],
   "archived": [
+    {
+      "id": 17325,
+      "channel": "football_injuries",
+      "time": "2026-11-28 18:32",
+      "code": "周日008",
+      "key": "20261129_周日008",
+      "league": "西甲",
+      "category": "赛前军情",
+      "is_tip": false,
+      "match": "巴伦西亚 VS 奥萨苏纳",
+      "chinese": "巴伦西亚（巴伦西亚）这边，中场吉多·罗德里格斯右腿不适已缓，周六归队随大部队合练，本场可用。但主帅阿吉雷还得掂量他能否顶满全场，不敢冒险就换马约尔首发。盘口资金暂无异动。",
+      "original": "🟠 Valencia: Guido Rodríguez вернулся к тренировкам перед матчем с Osasuna. Аргентинский полузащитник досрочно завершил пятничную тренировку из-за дискомфорта в ",
+      "translated": true,
+      "channel_weight": 0.5
+    },
     {
       "id": 17672,
       "channel": "calciomercato",
@@ -3243,35 +3258,20 @@
       "original": "⚽ BET OF THE DAY 🇧🇷 Serie A 🆚 Vitoria vs RB Bragantino 🕐 Thu, 19 Nov · 22:30 UTC 💡 Asian Handicap: Away -0.25 📊 Odds: 1.57 ✅ Confidence: 64% 📌 Match Facts • Ser",
       "translated": true,
       "channel_weight": 0.5
-    },
-    {
-      "id": 14380,
-      "channel": "betiper_official",
-      "time": "2026-11-19 05:09",
-      "code": "周三003",
-      "key": "20261119_周三003",
-      "league": "巴甲",
-      "category": "推单·已开赛",
-      "is_tip": true,
-      "match": "科林蒂安 VS 博塔弗戈",
-      "chinese": "这场我看科林蒂安主胜，参考赔率一点八九。消息面很干净，没有伤停、轮换和资金异动，只有单一推荐，信息不多。别上头，轻仓跟一手，临场看水位再定。",
-      "original": "🌟 Betiper Elite Picks — Tomorrow's Top Tips (November 19, 2026) Handpicked from top tipsters by profit and recent form — up to 3 tips, one tipster each, quality",
-      "translated": true,
-      "channel_weight": 0.5
     }
   ],
   "health": {
     "stale": false,
-    "last_updated": "2026-11-29 22:17:44",
-    "last_nonempty_at": "2026-11-29 22:17:44",
+    "last_updated": "2026-11-29 23:44:49",
+    "last_nonempty_at": "2026-11-29 23:44:49",
     "live_count": 17,
     "archived_count": 200,
-    "active_matches": 23,
+    "active_matches": 22,
     "llm_providers": [
       "local",
       "openrouter"
     ],
     "fuzzy_index": true,
-    "checked_at": "2026-11-29 22:17:44"
+    "checked_at": "2026-11-29 23:44:49"
   }
 }
