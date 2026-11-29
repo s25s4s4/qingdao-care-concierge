@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-11-29 21:22:38",
-  "total_tips": 21,
+  "updated_at": "2026-11-29 22:17:44",
+  "total_tips": 17,
   "live_feed": [
     {
       "id": 17584,
@@ -108,51 +108,6 @@
       "channel_weight": 0.5
     },
     {
-      "id": 17672,
-      "channel": "calciomercato",
-      "time": "2026-11-29 19:32",
-      "code": "周日006",
-      "key": "20261129_周日006",
-      "league": "意甲",
-      "category": "赛前军情",
-      "is_tip": false,
-      "match": "乌迪内斯 VS 佛罗伦萨",
-      "chinese": "周日，意甲十三轮，是（乌迪内斯）对（佛罗伦萨",
-      "original": "🏆 SERIE A 🏆 13ª Giornata INIZIO GARA ⚪ Udinese - Fiorentina 🟣 ⚽️",
-      "translated": true,
-      "channel_weight": 0.5
-    },
-    {
-      "id": 17658,
-      "channel": "calciomercato",
-      "time": "2026-11-29 18:45",
-      "code": "周日006",
-      "key": "20261129_周日006",
-      "league": "意甲",
-      "category": "赛前军情",
-      "is_tip": false,
-      "match": "乌迪内斯 VS 佛罗伦萨",
-      "chinese": "乌迪内斯对佛罗伦萨只报了官方阵容标题，具体名单没放，伤停轮换暂无实料；盘口资金也没见异动，方向未明。老客先别急，等临场名单和盘口再定。",
-      "original": "📄 LE FORMAZIONI UFFICIALI DI ⚪ Udinese 🆚️ Fiorentina 🟣 🏆 Serie A 🕒 12:30 📺 DAZN 🏟 Bluenergy Stadium 👮‍♂️ Federico La Penna ⚽️",
-      "translated": true,
-      "channel_weight": 0.5
-    },
-    {
-      "id": 17564,
-      "channel": "betminesfootballpredictions",
-      "time": "2026-11-29 14:00",
-      "code": "周日006",
-      "key": "20261129_周日006",
-      "league": "意甲",
-      "category": "推单",
-      "is_tip": true,
-      "match": "乌迪内斯 VS 佛罗伦萨",
-      "chinese": "老客们，周日006乌迪内斯对佛罗伦萨，这场我看双方进球，主队有反击，客队也能破门。伤停和资金没明料，别追胜负深盘，重点盯进球数，临场水位再定，别上头。",
-      "original": "⚽ 🔥 SERIE A – THE REST OF TODAY’S PICKS! 🇮🇹 Here are our selections for the remaining matches, focusing on player markets and special bets! 🎯 ⚫ ⚪ UDINESE – FIOR",
-      "translated": true,
-      "channel_weight": 0.5
-    },
-    {
       "id": 17583,
       "channel": "victorspredict",
       "time": "2026-11-29 16:00",
@@ -243,21 +198,6 @@
       "channel_weight": 0.5
     },
     {
-      "id": 17582,
-      "channel": "olimpbet",
-      "time": "2026-11-29 15:05",
-      "code": "周日007",
-      "key": "20261129_周日007",
-      "league": "英超",
-      "category": "赛前军情",
-      "is_tip": false,
-      "match": "埃弗顿 VS 利物浦",
-      "chinese": "这场德比，（埃弗顿）对（利物浦），方向看客队。近三次碰面都是（利物浦）拿下，水位一点七九支持连胜。伤停和资金面没消息，不编，轻仓客胜。",
-      "original": "🤩 КАКОЙ ЖЕ МОЩНЫЙ ДЕНЬ! 👉 Мерсисайдское дерби непредсказуемо, но в трёх последних побеждал «Ливерпуль». 1.79 на продолжение серии 👉 У «Северстали» 4 победы в 5 ",
-      "translated": true,
-      "channel_weight": 0.5
-    },
-    {
       "id": 17566,
       "channel": "matchplug",
       "time": "2026-11-29 14:07",
@@ -319,6 +259,66 @@
     }
   ],
   "archived": [
+    {
+      "id": 17672,
+      "channel": "calciomercato",
+      "time": "2026-11-29 19:32",
+      "code": "周日006",
+      "key": "20261129_周日006",
+      "league": "意甲",
+      "category": "赛前军情",
+      "is_tip": false,
+      "match": "乌迪内斯 VS 佛罗伦萨",
+      "chinese": "周日，意甲十三轮，是（乌迪内斯）对（佛罗伦萨",
+      "original": "🏆 SERIE A 🏆 13ª Giornata INIZIO GARA ⚪ Udinese - Fiorentina 🟣 ⚽️",
+      "translated": true,
+      "channel_weight": 0.5
+    },
+    {
+      "id": 17658,
+      "channel": "calciomercato",
+      "time": "2026-11-29 18:45",
+      "code": "周日006",
+      "key": "20261129_周日006",
+      "league": "意甲",
+      "category": "赛前军情",
+      "is_tip": false,
+      "match": "乌迪内斯 VS 佛罗伦萨",
+      "chinese": "乌迪内斯对佛罗伦萨只报了官方阵容标题，具体名单没放，伤停轮换暂无实料；盘口资金也没见异动，方向未明。老客先别急，等临场名单和盘口再定。",
+      "original": "📄 LE FORMAZIONI UFFICIALI DI ⚪ Udinese 🆚️ Fiorentina 🟣 🏆 Serie A 🕒 12:30 📺 DAZN 🏟 Bluenergy Stadium 👮‍♂️ Federico La Penna ⚽️",
+      "translated": true,
+      "channel_weight": 0.5
+    },
+    {
+      "id": 17564,
+      "channel": "betminesfootballpredictions",
+      "time": "2026-11-29 14:00",
+      "code": "周日006",
+      "key": "20261129_周日006",
+      "league": "意甲",
+      "category": "推单",
+      "is_tip": true,
+      "match": "乌迪内斯 VS 佛罗伦萨",
+      "chinese": "老客们，周日006乌迪内斯对佛罗伦萨，这场我看双方进球，主队有反击，客队也能破门。伤停和资金没明料，别追胜负深盘，重点盯进球数，临场水位再定，别上头。",
+      "original": "⚽ 🔥 SERIE A – THE REST OF TODAY’S PICKS! 🇮🇹 Here are our selections for the remaining matches, focusing on player markets and special bets! 🎯 ⚫ ⚪ UDINESE – FIOR",
+      "translated": true,
+      "channel_weight": 0.5
+    },
+    {
+      "id": 17582,
+      "channel": "olimpbet",
+      "time": "2026-11-29 15:05",
+      "code": "周日007",
+      "key": "20261129_周日007",
+      "league": "英超",
+      "category": "赛前军情",
+      "is_tip": false,
+      "match": "埃弗顿 VS 利物浦",
+      "chinese": "这场德比，（埃弗顿）对（利物浦），方向看客队。近三次碰面都是（利物浦）拿下，水位一点七九支持连胜。伤停和资金面没消息，不编，轻仓客胜。",
+      "original": "🤩 КАКОЙ ЖЕ МОЩНЫЙ ДЕНЬ! 👉 Мерсисайдское дерби непредсказуемо, но в трёх последних побеждал «Ливерпуль». 1.79 на продолжение серии 👉 У «Северстали» 4 победы в 5 ",
+      "translated": true,
+      "channel_weight": 0.5
+    },
     {
       "id": 17074,
       "channel": "FabrizioRomano",
@@ -3258,80 +3258,20 @@
       "original": "🌟 Betiper Elite Picks — Tomorrow's Top Tips (November 19, 2026) Handpicked from top tipsters by profit and recent form — up to 3 tips, one tipster each, quality",
       "translated": true,
       "channel_weight": 0.5
-    },
-    {
-      "id": 14354,
-      "channel": "forepitch_tips",
-      "time": "2026-11-19 03:06",
-      "code": "周三003",
-      "key": "20261119_周三003",
-      "league": "巴甲",
-      "category": "赛前军情",
-      "is_tip": false,
-      "match": "科林蒂安 VS 博塔弗戈",
-      "chinese": "科林蒂安主场作战，模型算下来主胜五成二、平两成七、客胜才两成，主队不败奔八成去。主推博塔弗戈能进球，六成三。大2.5球不到五成，双方进球五成二，参考比分2比0，预期进球1.6比1.0，临场再看盘口动静。",
-      "original": "⚽ Brasileirão Série A · 19 November, 00:30 UTC Corinthians — Botafogo A thin edge — that happens too. 🎯 Main pick: Botafogo to score · 63% Home 52% · Draw 27% ·",
-      "translated": true,
-      "channel_weight": 0.5
-    },
-    {
-      "id": 14209,
-      "channel": "football_predictions_ai",
-      "time": "2026-11-18 17:00",
-      "code": "周三002",
-      "key": "20261119_周三002",
-      "league": "巴甲",
-      "category": "赛前军情",
-      "is_tip": false,
-      "match": "弗拉门戈 VS 巴竞技",
-      "chinese": "周三巴甲，弗拉门戈主场对巴竞技。听盘力挺主队，半全场主主，胜赔1.62。弗拉门戈七罚全中，但红牌多，后防纪律堪忧。机构态度偏主胜，建议重点关注主胜方向。",
-      "original": "🔥 HOT PICK 🇧🇷 Serie A 🆚 Flamengo vs Atletico Paranaense 🕐 Wed, 18 Nov · 23:30 UTC 💡 Half Time / Full Time: Home/Home 📊 Odds: 1.62 ✅ Confidence: 62% 📌 Match Fact",
-      "translated": true,
-      "channel_weight": 0.5
-    },
-    {
-      "id": 14208,
-      "channel": "football_predictions_ai",
-      "time": "2026-11-18 17:00",
-      "code": "周三002",
-      "key": "20261119_周三002",
-      "league": "巴甲",
-      "category": "赛前军情",
-      "is_tip": false,
-      "match": "弗拉门戈 VS 巴竞技",
-      "chinese": "周三002，弗拉门戈主场对巴竞技。外盘主胜1.62，机构看好半全场主胜主胜。弗拉门戈点球全进，但38场吃5红，后防不稳。主胜方向明，建议主胜单选，小防平。",
-      "original": "🔥 HOT PICK 🇧🇷 Serie A 🆚 Flamengo vs Atletico Paranaense 🕐 Wed, 18 Nov · 23:30 UTC 💡 Half Time / Full Time: Home/Home 📊 Odds: 1.62 ✅ Confidence: 62% 📌 Match Fact",
-      "translated": true,
-      "channel_weight": 0.5
-    },
-    {
-      "id": 14363,
-      "channel": "forepitch_tips",
-      "time": "2026-11-19 04:00",
-      "code": "周三001",
-      "key": "20261119_周三001",
-      "league": "巴甲",
-      "category": "赛前军情",
-      "is_tip": false,
-      "match": "科里蒂巴 VS 桑托斯",
-      "chinese": "模型死磕（桑托斯）不败配3.5小球，主3平3客4概率，首选小球次选让负，参考1:2，xG仅1.3-1.6，伤停无报、盘口未动，今晚就守这条小路。",
-      "original": "⚽ Brasileirão Série A · 18 November, 22:30 UTC Coritiba — Santos A confident lean, not a certainty. 🎯 Main pick: Under 3.5 goals · 67% Home 30% · Draw 29% · Awa",
-      "translated": true,
-      "channel_weight": 0.5
     }
   ],
   "health": {
     "stale": false,
-    "last_updated": "2026-11-29 21:22:38",
-    "last_nonempty_at": "2026-11-29 21:22:38",
-    "live_count": 21,
+    "last_updated": "2026-11-29 22:17:44",
+    "last_nonempty_at": "2026-11-29 22:17:44",
+    "live_count": 17,
     "archived_count": 200,
-    "active_matches": 26,
+    "active_matches": 23,
     "llm_providers": [
       "local",
       "openrouter"
     ],
     "fuzzy_index": true,
-    "checked_at": "2026-11-29 21:22:38"
+    "checked_at": "2026-11-29 22:17:44"
   }
 }
