@@ -1,7 +1,37 @@
 {
-  "updated_at": "2026-11-29 14:38:52",
-  "total_tips": 10,
+  "updated_at": "2026-11-29 15:38:45",
+  "total_tips": 12,
   "live_feed": [
+    {
+      "id": 17582,
+      "channel": "olimpbet",
+      "time": "2026-11-29 15:05",
+      "code": "周日007",
+      "key": "20261129_周日007",
+      "league": "英超",
+      "category": "赛前军情",
+      "is_tip": false,
+      "match": "埃弗顿 VS 利物浦",
+      "chinese": "这场德比，（埃弗顿）对（利物浦），方向看客队。近三次碰面都是（利物浦）拿下，水位一点七九支持连胜。伤停和资金面没消息，不编，轻仓客胜。",
+      "original": "🤩 КАКОЙ ЖЕ МОЩНЫЙ ДЕНЬ! 👉 Мерсисайдское дерби непредсказуемо, но в трёх последних побеждал «Ливерпуль». 1.79 на продолжение серии 👉 У «Северстали» 4 победы в 5 ",
+      "translated": true,
+      "channel_weight": 0.5
+    },
+    {
+      "id": 17565,
+      "channel": "matchplug",
+      "time": "2026-11-29 14:05",
+      "code": "周日011",
+      "key": "20261129_周日011",
+      "league": "英超",
+      "category": "赛前军情",
+      "is_tip": false,
+      "match": "富勒姆 VS 伯恩茅斯",
+      "chinese": "周日英超富勒姆对伯恩茅斯，外盘双方进球，水位1.62，进球数偏大。原文只给这个选项，没伤停也没盘口异动，我不瞎编，就看双方都有球。",
+      "original": "Fulham vs Bournemouth Premier League · 14:05 UTC Market: BTTS/GG Pick: GG Odds: 1.62",
+      "translated": true,
+      "channel_weight": 0.5
+    },
     {
       "id": 17566,
       "channel": "matchplug",
@@ -3157,16 +3187,16 @@
   ],
   "health": {
     "stale": false,
-    "last_updated": "2026-11-29 14:38:52",
-    "last_nonempty_at": "2026-11-29 14:38:52",
-    "live_count": 10,
+    "last_updated": "2026-11-29 15:38:45",
+    "last_nonempty_at": "2026-11-29 15:38:45",
+    "live_count": 12,
     "archived_count": 200,
-    "active_matches": 30,
+    "active_matches": 28,
     "llm_providers": [
       "local",
       "openrouter"
     ],
     "fuzzy_index": true,
-    "checked_at": "2026-11-29 14:38:52"
+    "checked_at": "2026-11-29 15:38:45"
   }
 }
