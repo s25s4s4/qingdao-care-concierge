@@ -1,7 +1,37 @@
 {
-  "updated_at": "2026-11-29 08:05:57",
-  "total_tips": 7,
+  "updated_at": "2026-11-29 09:35:44",
+  "total_tips": 8,
   "live_feed": [
+    {
+      "id": 17546,
+      "channel": "ibettingxx",
+      "time": "2026-11-29 09:12",
+      "code": "周日017",
+      "key": "20261130_周日017",
+      "league": "英超",
+      "category": "推单",
+      "is_tip": true,
+      "match": "阿森纳 VS 曼城",
+      "chinese": "周日017枪手主场，外盘双选1X开1.33，信心76%。曼城客战疲软，阿森纳主场硬气，首选主胜防平，不败方向稳胆。",
+      "original": "================================ 🎟 SINGLE TICKET | NOV 29, 2026 🎟 ================================ 🕟 Match Time: 16:30 GMT ⚽️ Premier League ⚽️ 🏟 Arsenal vs. Ma",
+      "translated": true,
+      "channel_weight": 0.5
+    },
+    {
+      "id": 17349,
+      "channel": "stavki",
+      "time": "2026-11-28 20:19",
+      "code": "周日017",
+      "key": "20261130_周日017",
+      "league": "英超",
+      "category": "赛前军情",
+      "is_tip": false,
+      "match": "阿森纳 VS 曼城",
+      "chinese": "周日英国超级联赛焦点战，阿森纳（阿森纳）硬碰曼城（曼城）。方向没锁定，不轻下。伤停阵容没核，盘口先观望。老球探电话刚通，再给你喊结论。",
+      "original": "🔥 УВЕРЕННЫЕ ПРОГНОЗЫ НА ТОП МАТЧИ ВОСКРЕСЕНЬЯ ⚡️ 🇩🇪 Боруссия Дортмунд - Байер 🇩🇪 🏴󠁧󠁢󠁥󠁮󠁧󠁿 Арсенал - Манчестер Сити 🏴󠁧󠁢󠁥󠁮󠁧󠁿 🔜",
+      "translated": true,
+      "channel_weight": 0.5
+    },
     {
       "id": 17496,
       "channel": "betiper_official",
@@ -44,21 +74,6 @@
       "match": "拉科 VS 巴萨",
       "chinese": "各位老客，巴萨传回好信儿：罗德里伤愈复出，今天已跟队合练，本场大概率进名单。中场硬度拉满，阵容更齐整。盘口暂时没动静，等首发出来再下手，别毛躁。",
       "original": "🚨 🔵 🔴 Rodri, back available and today in team training with Barcelona squad. 🔛 🎥",
-      "translated": true,
-      "channel_weight": 0.5
-    },
-    {
-      "id": 17349,
-      "channel": "stavki",
-      "time": "2026-11-28 20:19",
-      "code": "周日017",
-      "key": "20261130_周日017",
-      "league": "英超",
-      "category": "赛前军情",
-      "is_tip": false,
-      "match": "阿森纳 VS 曼城",
-      "chinese": "周日英国超级联赛焦点战，阿森纳（阿森纳）硬碰曼城（曼城）。方向没锁定，不轻下。伤停阵容没核，盘口先观望。老球探电话刚通，再给你喊结论。",
-      "original": "🔥 УВЕРЕННЫЕ ПРОГНОЗЫ НА ТОП МАТЧИ ВОСКРЕСЕНЬЯ ⚡️ 🇩🇪 Боруссия Дортмунд - Байер 🇩🇪 🏴󠁧󠁢󠁥󠁮󠁧󠁿 Арсенал - Манчестер Сити 🏴󠁧󠁢󠁥󠁮󠁧󠁿 🔜",
       "translated": true,
       "channel_weight": 0.5
     },
@@ -3112,9 +3127,9 @@
   ],
   "health": {
     "stale": false,
-    "last_updated": "2026-11-29 08:05:57",
-    "last_nonempty_at": "2026-11-29 08:05:57",
-    "live_count": 7,
+    "last_updated": "2026-11-29 09:35:44",
+    "last_nonempty_at": "2026-11-29 09:35:44",
+    "live_count": 8,
     "archived_count": 200,
     "active_matches": 30,
     "llm_providers": [
@@ -3122,6 +3137,6 @@
       "openrouter"
     ],
     "fuzzy_index": true,
-    "checked_at": "2026-11-29 08:05:57"
+    "checked_at": "2026-11-29 09:35:44"
   }
 }
