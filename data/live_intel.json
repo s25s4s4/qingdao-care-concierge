@@ -1,7 +1,22 @@
 {
-  "updated_at": "2026-11-29 06:48:04",
-  "total_tips": 6,
+  "updated_at": "2026-11-29 08:05:57",
+  "total_tips": 7,
   "live_feed": [
+    {
+      "id": 17496,
+      "channel": "betiper_official",
+      "time": "2026-11-29 05:13",
+      "code": "周日020",
+      "key": "20261130_周日020",
+      "league": "意甲",
+      "category": "推单",
+      "is_tip": true,
+      "match": "科莫 VS 尤文图斯",
+      "chinese": "外盘高收益推手Ben444看好大两球半，1.88水位偏浅防上限。尤文图斯锋线火力全开，科莫主场防守松动，机构未刻意阻大，资金流向支持打穿。伤停暂无核心变动，首发按常规轮换。方向：大2.5球。",
+      "original": "📊 Betiper Elite Picks — Recent Results: 🔹 Livyi Bereh vs Kolos Kovalivka (Draw) — ❌ Lost @ 3.26 🔹 Venezia vs Bologna (Bologna) — ❌ Lost @ 2.25 🔹 Heidenheim vs 1",
+      "translated": true,
+      "channel_weight": 0.5
+    },
     {
       "id": 17385,
       "channel": "feedinco",
@@ -3097,9 +3112,9 @@
   ],
   "health": {
     "stale": false,
-    "last_updated": "2026-11-29 06:48:04",
-    "last_nonempty_at": "2026-11-29 06:48:04",
-    "live_count": 6,
+    "last_updated": "2026-11-29 08:05:57",
+    "last_nonempty_at": "2026-11-29 08:05:57",
+    "live_count": 7,
     "archived_count": 200,
     "active_matches": 30,
     "llm_providers": [
@@ -3107,6 +3122,6 @@
       "openrouter"
     ],
     "fuzzy_index": true,
-    "checked_at": "2026-11-29 06:48:04"
+    "checked_at": "2026-11-29 08:05:57"
   }
 }
