@@ -1,7 +1,24 @@
 {
-  "updated_at": "2026-11-30 02:31:57",
-  "total_tips": 6,
+  "updated_at": "2026-11-30 06:01:33",
+  "total_tips": 1,
   "live_feed": [
+    {
+      "id": 17060,
+      "channel": "calciomercato",
+      "time": "2026-11-27 19:01",
+      "code": "周一001",
+      "key": "20261201_周一001",
+      "league": "意甲",
+      "category": "赛前军情",
+      "is_tip": false,
+      "match": "莱切 VS 亚特兰大",
+      "chinese": "周一001意甲，(莱切)主场迎战(亚特兰大)，客队近期在欧战中具备2球逆转能力，86分钟后频频建功，该队历史首次在欧战逆转2球，表现出强大韧性，盘口偏客。",
+      "original": "📊 ⚫ Atalanta da record: la Dea è la prima squadra italiana a ribaltare uno svantaggio di almeno 2 gol, nelle competizioni europee, segnando dal 86’ in poi. ⚽️",
+      "translated": true,
+      "channel_weight": 0.5
+    }
+  ],
+  "archived": [
     {
       "id": 17800,
       "channel": "forepitch_tips",
@@ -77,23 +94,6 @@
       "translated": true,
       "channel_weight": 0.5
     },
-    {
-      "id": 17060,
-      "channel": "calciomercato",
-      "time": "2026-11-27 19:01",
-      "code": "周一001",
-      "key": "20261201_周一001",
-      "league": "意甲",
-      "category": "赛前军情",
-      "is_tip": false,
-      "match": "莱切 VS 亚特兰大",
-      "chinese": "周一001意甲，(莱切)主场迎战(亚特兰大)，客队近期在欧战中具备2球逆转能力，86分钟后频频建功，该队历史首次在欧战逆转2球，表现出强大韧性，盘口偏客。",
-      "original": "📊 ⚫ Atalanta da record: la Dea è la prima squadra italiana a ribaltare uno svantaggio di almeno 2 gol, nelle competizioni europee, segnando dal 86’ in poi. ⚽️",
-      "translated": true,
-      "channel_weight": 0.5
-    }
-  ],
-  "archived": [
     {
       "id": 17759,
       "channel": "tribuna_football",
@@ -3018,95 +3018,20 @@
       "original": "🏴󠁧󠁢󠁥󠁮󠁧󠁿 PREMIER LEAGUE ACCA —————————————— [5-Fold] - - - - - - - 🏟 Man City v Fulham 📝 MAN CITY TO WIN 🏴󠁧󠁢󠁥󠁮󠁧󠁿 England Premier League ➕ 🏟 Aston Villa v Sunderl",
       "translated": true,
       "channel_weight": 0.5
-    },
-    {
-      "id": 15000,
-      "channel": "forepitch_tips",
-      "time": "2026-11-21 17:09",
-      "code": "周六005",
-      "key": "20261121_周六005",
-      "league": "英超",
-      "category": "赛前军情",
-      "is_tip": false,
-      "match": "曼城 VS 富勒姆",
-      "chinese": "蓝月亮主场迎战农场主。模型看好主胜，概率67%，平21%，客胜12%，最可能2比1，预期进球2.1比0.9。曼城近五轮只赢一场，富勒姆两胜两平。伤停、资金面没消息，别乱猜。",
-      "original": "⭐ Match of the day Manchester City — Fulham Premier League, 12:30 UTC Model: 1 67% · X 21% · 2 12% Most likely score: 2:1 Expected goals: 2.1–0.9 Form (last 5):",
-      "translated": true,
-      "channel_weight": 0.5
-    },
-    {
-      "id": 14829,
-      "channel": "forepitch_tips",
-      "time": "2026-11-21 01:36",
-      "code": "周五008",
-      "key": "20261121_周五008",
-      "league": "西甲",
-      "category": "推单·已开赛",
-      "is_tip": true,
-      "match": "毕尔巴鄂 VS 西班牙人",
-      "chinese": "模型死磕毕尔巴鄂（毕尔巴鄂）主场不败，主胜67%+首选小2.5球（70%），预测2:0零封西班牙人（西班牙人）。xG 1.8比0.7看透客队无力，临场水位护主可跟单，防平博胆。",
-      "original": "⚽ LaLiga · 20 November, 20:00 UTC Athletic Club — Espanyol The model sees a clear edge. 🎯 Main pick: Athletic Club under 2.5 goals · 70% Home 67% · Draw 22% · A",
-      "translated": true,
-      "channel_weight": 0.5
-    },
-    {
-      "id": 14803,
-      "channel": "football_predictions_ai",
-      "time": "2026-11-21 01:00",
-      "code": "周五008",
-      "key": "20261121_周五008",
-      "league": "西甲",
-      "category": "赛前军情",
-      "is_tip": false,
-      "match": "毕尔巴鄂 VS 西班牙人",
-      "chinese": "周五008西甲，毕尔巴鄂主场对西班牙人。方向看主胜，欧赔1.38，信心六成半。毕尔巴鄂本季5个点球全中，主场胜率四成四；西班牙人虽有五连胜高光，近期却四连败，状态低迷。伤停暂无消息，盘口资金未见异动。",
-      "original": "🔥 HOT PICK 🇪🇸 La Liga 🆚 Athletic Club vs Espanyol 🕐 Fri, 20 Nov · 20:00 UTC 💡 Match Result: Home Win 📊 Odds: 1.38 ✅ Confidence: 65% 📌 Match Facts • La Liga: hom",
-      "translated": true,
-      "channel_weight": 0.5
-    },
-    {
-      "id": 14668,
-      "channel": "forepitch_tips",
-      "time": "2026-11-20 16:00",
-      "code": "周五008",
-      "key": "20261121_周五008",
-      "league": "西甲",
-      "category": "赛前军情",
-      "is_tip": false,
-      "match": "毕尔巴鄂 VS 西班牙人",
-      "chinese": "老客们，周五西甲毕尔巴鄂主场迎战西班牙人，赛前数据模型显示主胜概率67%、平局22%、客胜仅12%，机构态度明确倾向主队。伤停方面无核心缺阵，阵容齐整。盘口稳定，资金暗流无异常，外盘方向一致看主胜。老球探拍板：主胜可期，速下注！",
-      "original": "📋 Round preview 1 · X · 2 Premier League Manchester City — Fulham: 67% · 21% · 12% AFC Bournemouth — Nottingham Forest: 49% · 28% · 23% Aston Villa — Sunderland",
-      "translated": true,
-      "channel_weight": 0.5
-    },
-    {
-      "id": 14602,
-      "channel": "betiper_official",
-      "time": "2026-11-20 05:09",
-      "code": "周五008",
-      "key": "20261121_周五008",
-      "league": "西甲",
-      "category": "推单",
-      "is_tip": true,
-      "match": "毕尔巴鄂 VS 西班牙人",
-      "chinese": "周五008西甲，毕尔巴鄂对西班牙人，外盘方向是双方不都进球，赔率1.85，偏闷战。伤停首发暂无消息，盘口资金也没见明显异动。这场先跟“不双方进球”，小注。",
-      "original": "📊 Betiper Elite Picks — Recent Results: 🔹 Corinthians vs Botafogo (Corinthians) — ✅ Won @ 1.89 Daily profit: +$89 (based on flat $100 stakes) 🌟 Betiper Elite Pi",
-      "translated": true,
-      "channel_weight": 0.5
     }
   ],
   "health": {
     "stale": false,
-    "last_updated": "2026-11-30 02:31:57",
-    "last_nonempty_at": "2026-11-30 02:31:57",
-    "live_count": 6,
+    "last_updated": "2026-11-30 06:01:33",
+    "last_nonempty_at": "2026-11-30 06:01:33",
+    "live_count": 1,
     "archived_count": 200,
-    "active_matches": 12,
+    "active_matches": 9,
     "llm_providers": [
       "local",
       "openrouter"
     ],
     "fuzzy_index": true,
-    "checked_at": "2026-11-30 02:31:57"
+    "checked_at": "2026-11-30 06:01:33"
   }
 }
