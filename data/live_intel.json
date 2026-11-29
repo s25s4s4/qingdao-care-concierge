@@ -1,7 +1,37 @@
 {
-  "updated_at": "2026-11-29 09:35:44",
-  "total_tips": 8,
+  "updated_at": "2026-11-29 14:38:52",
+  "total_tips": 10,
   "live_feed": [
+    {
+      "id": 17566,
+      "channel": "matchplug",
+      "time": "2026-11-29 14:07",
+      "code": "周日021",
+      "key": "20261130_周日021",
+      "league": "法甲",
+      "category": "赛前军情",
+      "is_tip": false,
+      "match": "里昂 VS 摩纳哥",
+      "chinese": "里昂对摩纳哥，这场看双方都有进球。外盘双方进球开1.65，水位不高，机构态度明确。两队进攻犀利，防守漏洞多，进球数大概率都能打进。重点关注双方进球，别乱碰其他盘口。",
+      "original": "Lyon vs Monaco Ligue 1 · 19:45 UTC Market: BTTS/GG Pick: GG Odds: 1.65",
+      "translated": true,
+      "channel_weight": 0.5
+    },
+    {
+      "id": 17564,
+      "channel": "betminesfootballpredictions",
+      "time": "2026-11-29 14:00",
+      "code": "周日006",
+      "key": "20261129_周日006",
+      "league": "意甲",
+      "category": "推单",
+      "is_tip": true,
+      "match": "乌迪内斯 VS 佛罗伦萨",
+      "chinese": "老客们，周日006乌迪内斯对佛罗伦萨，这场我看双方进球，主队有反击，客队也能破门。伤停和资金没明料，别追胜负深盘，重点盯进球数，临场水位再定，别上头。",
+      "original": "⚽ 🔥 SERIE A – THE REST OF TODAY’S PICKS! 🇮🇹 Here are our selections for the remaining matches, focusing on player markets and special bets! 🎯 ⚫ ⚪ UDINESE – FIOR",
+      "translated": true,
+      "channel_weight": 0.5
+    },
     {
       "id": 17546,
       "channel": "ibettingxx",
@@ -3127,9 +3157,9 @@
   ],
   "health": {
     "stale": false,
-    "last_updated": "2026-11-29 09:35:44",
-    "last_nonempty_at": "2026-11-29 09:35:44",
-    "live_count": 8,
+    "last_updated": "2026-11-29 14:38:52",
+    "last_nonempty_at": "2026-11-29 14:38:52",
+    "live_count": 10,
     "archived_count": 200,
     "active_matches": 30,
     "llm_providers": [
@@ -3137,6 +3167,6 @@
       "openrouter"
     ],
     "fuzzy_index": true,
-    "checked_at": "2026-11-29 09:35:44"
+    "checked_at": "2026-11-29 14:38:52"
   }
 }
