@@ -1,7 +1,82 @@
 {
-  "updated_at": "2026-11-29 19:43:20",
-  "total_tips": 18,
+  "updated_at": "2026-11-29 21:22:38",
+  "total_tips": 21,
   "live_feed": [
+    {
+      "id": 17584,
+      "channel": "victorspredict",
+      "time": "2026-11-29 16:00",
+      "code": "周日015",
+      "key": "20261129_周日015",
+      "league": "西甲",
+      "category": "推单",
+      "is_tip": true,
+      "match": "拉科 VS 巴萨",
+      "chinese": "老客们，周日015西甲拉科鲁尼亚（拉科）对巴塞罗那（巴萨），外盘给客胜，水位一点二七，方向看巴萨客场取胜。伤停、首发、资金异动暂无，别上头，理性参考。",
+      "original": "🏆 BANKER TIPS - 29-11-2026 Deportivo La Coruna vs Barcelona Spain: La Liga Prediction: Away (1.27) 🔗 View Details Feyenoord vs Ajax Netherlands: Eredivisie Pred",
+      "translated": true,
+      "channel_weight": 1.0
+    },
+    {
+      "id": 17385,
+      "channel": "feedinco",
+      "time": "2026-11-28 23:05",
+      "code": "周日015",
+      "key": "20261129_周日015",
+      "league": "西甲",
+      "category": "赛前军情",
+      "is_tip": false,
+      "match": "拉科 VS 巴萨",
+      "chinese": "这场（拉科鲁尼亚）对（巴塞罗那），消息只点平局或客胜，我看（巴塞罗那）不败。主队主场能咬，实力差一截。伤停、轮换、资金异动都没提，别加戏。稳一手客队不败。",
+      "original": "FEEDINCO.com Tips for Sunday, 29 November 1X - Roma - Monza O1.5 - Feyenoord - Ajax X2 - RC Deportivo de A Coruna - Barcelona X2 - Vasteraas SK - Hammarby IF",
+      "translated": true,
+      "channel_weight": 0.7931
+    },
+    {
+      "id": 17693,
+      "channel": "forepitch_tips",
+      "time": "2026-11-29 20:05",
+      "code": "周日015",
+      "key": "20261129_周日015",
+      "league": "西甲",
+      "category": "赛前军情",
+      "is_tip": false,
+      "match": "拉科 VS 巴萨",
+      "chinese": "周日015西甲（德波科鲁尼亚对巴塞罗那）本场盘口偏向总进球数不超4.5，模型预测概率77%，市场62%，模型高于市场15个百分点。",
+      "original": "🆚 Model vs market Deportivo A Coruña — Barcelona · LaLiga, 15:15 UTC Under 4.5 goals: model 77% , market 62% . The model rates this outcome higher than the mark",
+      "translated": true,
+      "channel_weight": 0.5
+    },
+    {
+      "id": 17591,
+      "channel": "sure2scoreprediction",
+      "time": "2026-11-29 15:44",
+      "code": "周日015",
+      "key": "20261129_周日015",
+      "league": "西甲",
+      "category": "推单",
+      "is_tip": true,
+      "match": "拉科 VS 巴萨",
+      "chinese": "周日015 西甲 拉科主场迎战巴萨，机构铁定客胜方向，红蓝军团实力碾压，首发轮换幅度成关键，伤停暂无核心缺阵，盘口客让深水纹丝不动，守住客胜防平即可。",
+      "original": "🚀 🚀 🚀 FREE FOOTBALL TIPS 🚀 🚀 🚀 📅 29/11/2026 ⚽ Eredivisie Netherlands 🏳️ NEC vs FC Twente ✅ Prediction: BTS/GG ⚽ La Liga Spain 🏳️ A Coruna vs Barcelona ✅ Predict",
+      "translated": true,
+      "channel_weight": 0.5
+    },
+    {
+      "id": 17681,
+      "channel": "forepitch_tips",
+      "time": "2026-11-29 19:38",
+      "code": "周日011",
+      "key": "20261129_周日011",
+      "league": "英超",
+      "category": "赛前军情",
+      "is_tip": false,
+      "match": "富勒姆 VS 伯恩茅斯",
+      "chinese": "老铁们听好：模型给富勒姆(主)战伯恩茅斯(客)定调——主打3.5球以下(近七成)，胜平负均匀偏客不败，波胆锁1:2，预期进球均1.4。伤停暂无内幕，盘口暂无异动，参考为主别上头。",
+      "original": "⚽ Premier League · 29 November, 14:05 UTC Fulham — AFC Bournemouth The model sees a clear edge. 🎯 Main pick: Under 3.5 goals · 69% Home 35% · Draw 29% · Away 36",
+      "translated": true,
+      "channel_weight": 0.5
+    },
     {
       "id": 17660,
       "channel": "TipstrrTips",
@@ -33,6 +108,21 @@
       "channel_weight": 0.5
     },
     {
+      "id": 17672,
+      "channel": "calciomercato",
+      "time": "2026-11-29 19:32",
+      "code": "周日006",
+      "key": "20261129_周日006",
+      "league": "意甲",
+      "category": "赛前军情",
+      "is_tip": false,
+      "match": "乌迪内斯 VS 佛罗伦萨",
+      "chinese": "周日，意甲十三轮，是（乌迪内斯）对（佛罗伦萨",
+      "original": "🏆 SERIE A 🏆 13ª Giornata INIZIO GARA ⚪ Udinese - Fiorentina 🟣 ⚽️",
+      "translated": true,
+      "channel_weight": 0.5
+    },
+    {
       "id": 17658,
       "channel": "calciomercato",
       "time": "2026-11-29 18:45",
@@ -59,6 +149,36 @@
       "match": "乌迪内斯 VS 佛罗伦萨",
       "chinese": "老客们，周日006乌迪内斯对佛罗伦萨，这场我看双方进球，主队有反击，客队也能破门。伤停和资金没明料，别追胜负深盘，重点盯进球数，临场水位再定，别上头。",
       "original": "⚽ 🔥 SERIE A – THE REST OF TODAY’S PICKS! 🇮🇹 Here are our selections for the remaining matches, focusing on player markets and special bets! 🎯 ⚫ ⚪ UDINESE – FIOR",
+      "translated": true,
+      "channel_weight": 0.5
+    },
+    {
+      "id": 17583,
+      "channel": "victorspredict",
+      "time": "2026-11-29 16:00",
+      "code": "周日020",
+      "key": "20261130_周日020",
+      "league": "意甲",
+      "category": "推单",
+      "is_tip": true,
+      "match": "科莫 VS 尤文图斯",
+      "chinese": "本场（科莫）对（尤文图斯）盘口1.88，机构倾向总进球超过2.5球，本场比赛预计进球多，伤停无核心缺阵，首发保持常规，资金流向外盘偏高。",
+      "original": "⭐ SUPER SINGLE TIP - 29-11-2026 Como vs Juventus Italy: Serie A Prediction: Over 2.5 (1.88) 🔗 View Details ⚠️ All predictions are informative only. No guarantee",
+      "translated": true,
+      "channel_weight": 1.0
+    },
+    {
+      "id": 17496,
+      "channel": "betiper_official",
+      "time": "2026-11-29 05:13",
+      "code": "周日020",
+      "key": "20261130_周日020",
+      "league": "意甲",
+      "category": "推单",
+      "is_tip": true,
+      "match": "科莫 VS 尤文图斯",
+      "chinese": "外盘高收益推手Ben444看好大两球半，1.88水位偏浅防上限。尤文图斯锋线火力全开，科莫主场防守松动，机构未刻意阻大，资金流向支持打穿。伤停暂无核心变动，首发按常规轮换。方向：大2.5球。",
+      "original": "📊 Betiper Elite Picks — Recent Results: 🔹 Livyi Bereh vs Kolos Kovalivka (Draw) — ❌ Lost @ 3.26 🔹 Venezia vs Bologna (Bologna) — ❌ Lost @ 2.25 🔹 Heidenheim vs 1",
       "translated": true,
       "channel_weight": 0.5
     },
@@ -123,66 +243,6 @@
       "channel_weight": 0.5
     },
     {
-      "id": 17584,
-      "channel": "victorspredict",
-      "time": "2026-11-29 16:00",
-      "code": "周日015",
-      "key": "20261129_周日015",
-      "league": "西甲",
-      "category": "推单",
-      "is_tip": true,
-      "match": "拉科 VS 巴萨",
-      "chinese": "老客们，周日015西甲拉科鲁尼亚（拉科）对巴塞罗那（巴萨），外盘给客胜，水位一点二七，方向看巴萨客场取胜。伤停、首发、资金异动暂无，别上头，理性参考。",
-      "original": "🏆 BANKER TIPS - 29-11-2026 Deportivo La Coruna vs Barcelona Spain: La Liga Prediction: Away (1.27) 🔗 View Details Feyenoord vs Ajax Netherlands: Eredivisie Pred",
-      "translated": true,
-      "channel_weight": 1.0
-    },
-    {
-      "id": 17385,
-      "channel": "feedinco",
-      "time": "2026-11-28 23:05",
-      "code": "周日015",
-      "key": "20261129_周日015",
-      "league": "西甲",
-      "category": "赛前军情",
-      "is_tip": false,
-      "match": "拉科 VS 巴萨",
-      "chinese": "这场（拉科鲁尼亚）对（巴塞罗那），消息只点平局或客胜，我看（巴塞罗那）不败。主队主场能咬，实力差一截。伤停、轮换、资金异动都没提，别加戏。稳一手客队不败。",
-      "original": "FEEDINCO.com Tips for Sunday, 29 November 1X - Roma - Monza O1.5 - Feyenoord - Ajax X2 - RC Deportivo de A Coruna - Barcelona X2 - Vasteraas SK - Hammarby IF",
-      "translated": true,
-      "channel_weight": 0.7931
-    },
-    {
-      "id": 17591,
-      "channel": "sure2scoreprediction",
-      "time": "2026-11-29 15:44",
-      "code": "周日015",
-      "key": "20261129_周日015",
-      "league": "西甲",
-      "category": "推单",
-      "is_tip": true,
-      "match": "拉科 VS 巴萨",
-      "chinese": "周日015 西甲 拉科主场迎战巴萨，机构铁定客胜方向，红蓝军团实力碾压，首发轮换幅度成关键，伤停暂无核心缺阵，盘口客让深水纹丝不动，守住客胜防平即可。",
-      "original": "🚀 🚀 🚀 FREE FOOTBALL TIPS 🚀 🚀 🚀 📅 29/11/2026 ⚽ Eredivisie Netherlands 🏳️ NEC vs FC Twente ✅ Prediction: BTS/GG ⚽ La Liga Spain 🏳️ A Coruna vs Barcelona ✅ Predict",
-      "translated": true,
-      "channel_weight": 0.5
-    },
-    {
-      "id": 17074,
-      "channel": "FabrizioRomano",
-      "time": "2026-11-27 20:35",
-      "code": "周日015",
-      "key": "20261129_周日015",
-      "league": "西甲",
-      "category": "赛前军情",
-      "is_tip": false,
-      "match": "拉科 VS 巴萨",
-      "chinese": "各位老客，巴萨传回好信儿：罗德里伤愈复出，今天已跟队合练，本场大概率进名单。中场硬度拉满，阵容更齐整。盘口暂时没动静，等首发出来再下手，别毛躁。",
-      "original": "🚨 🔵 🔴 Rodri, back available and today in team training with Barcelona squad. 🔛 🎥",
-      "translated": true,
-      "channel_weight": 0.5
-    },
-    {
       "id": 17582,
       "channel": "olimpbet",
       "time": "2026-11-29 15:05",
@@ -209,21 +269,6 @@
       "match": "里昂 VS 摩纳哥",
       "chinese": "里昂对摩纳哥，这场看双方都有进球。外盘双方进球开1.65，水位不高，机构态度明确。两队进攻犀利，防守漏洞多，进球数大概率都能打进。重点关注双方进球，别乱碰其他盘口。",
       "original": "Lyon vs Monaco Ligue 1 · 19:45 UTC Market: BTTS/GG Pick: GG Odds: 1.65",
-      "translated": true,
-      "channel_weight": 0.5
-    },
-    {
-      "id": 17496,
-      "channel": "betiper_official",
-      "time": "2026-11-29 05:13",
-      "code": "周日020",
-      "key": "20261130_周日020",
-      "league": "意甲",
-      "category": "推单",
-      "is_tip": true,
-      "match": "科莫 VS 尤文图斯",
-      "chinese": "外盘高收益推手Ben444看好大两球半，1.88水位偏浅防上限。尤文图斯锋线火力全开，科莫主场防守松动，机构未刻意阻大，资金流向支持打穿。伤停暂无核心变动，首发按常规轮换。方向：大2.5球。",
-      "original": "📊 Betiper Elite Picks — Recent Results: 🔹 Livyi Bereh vs Kolos Kovalivka (Draw) — ❌ Lost @ 3.26 🔹 Venezia vs Bologna (Bologna) — ❌ Lost @ 2.25 🔹 Heidenheim vs 1",
       "translated": true,
       "channel_weight": 0.5
     },
@@ -274,6 +319,21 @@
     }
   ],
   "archived": [
+    {
+      "id": 17074,
+      "channel": "FabrizioRomano",
+      "time": "2026-11-27 20:35",
+      "code": "周日015",
+      "key": "20261129_周日015",
+      "league": "西甲",
+      "category": "赛前军情",
+      "is_tip": false,
+      "match": "拉科 VS 巴萨",
+      "chinese": "各位老客，巴萨传回好信儿：罗德里伤愈复出，今天已跟队合练，本场大概率进名单。中场硬度拉满，阵容更齐整。盘口暂时没动静，等首发出来再下手，别毛躁。",
+      "original": "🚨 🔵 🔴 Rodri, back available and today in team training with Barcelona squad. 🔛 🎥",
+      "translated": true,
+      "channel_weight": 0.5
+    },
     {
       "id": 17273,
       "channel": "focuspredict",
@@ -3258,28 +3318,13 @@
       "original": "⚽ Brasileirão Série A · 18 November, 22:30 UTC Coritiba — Santos A confident lean, not a certainty. 🎯 Main pick: Under 3.5 goals · 67% Home 30% · Draw 29% · Awa",
       "translated": true,
       "channel_weight": 0.5
-    },
-    {
-      "id": 14180,
-      "channel": "football_predictions_ai",
-      "time": "2026-11-18 16:00",
-      "code": "周三001",
-      "key": "20261119_周三001",
-      "league": "巴甲",
-      "category": "推单",
-      "is_tip": true,
-      "match": "科里蒂巴 VS 桑托斯",
-      "chinese": "周三006 巴甲 科里蒂巴(科里蒂巴) 对战 圣托斯(圣托斯)，客胜让球0.25，水位1.36，信心74%，无伤停消息，盘口稳定。",
-      "original": "⚽ BET OF THE DAY 🇧🇷 Serie A 🆚 Coritiba vs Santos 🕐 Wed, 18 Nov · 22:30 UTC 💡 Asian Handicap: Away -0.25 📊 Odds: 1.36 ✅ Confidence: 74% 📌 Match Facts • Serie A: ",
-      "translated": true,
-      "channel_weight": 0.5
     }
   ],
   "health": {
     "stale": false,
-    "last_updated": "2026-11-29 19:43:20",
-    "last_nonempty_at": "2026-11-29 19:43:20",
-    "live_count": 18,
+    "last_updated": "2026-11-29 21:22:38",
+    "last_nonempty_at": "2026-11-29 21:22:38",
+    "live_count": 21,
     "archived_count": 200,
     "active_matches": 26,
     "llm_providers": [
@@ -3287,6 +3332,6 @@
       "openrouter"
     ],
     "fuzzy_index": true,
-    "checked_at": "2026-11-29 19:43:20"
+    "checked_at": "2026-11-29 21:22:38"
   }
 }
