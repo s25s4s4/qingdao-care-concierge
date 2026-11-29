@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-11-30 02:13:23",
-  "total_tips": 10,
+  "updated_at": "2026-11-30 02:31:57",
+  "total_tips": 6,
   "live_feed": [
     {
       "id": 17800,
@@ -47,6 +47,53 @@
       "translated": true,
       "channel_weight": 0.5
     },
+    {
+      "id": 17583,
+      "channel": "victorspredict",
+      "time": "2026-11-29 16:00",
+      "code": "周日020",
+      "key": "20261130_周日020",
+      "league": "意甲",
+      "category": "推单",
+      "is_tip": true,
+      "match": "科莫 VS 尤文图斯",
+      "chinese": "本场（科莫）对（尤文图斯）盘口1.88，机构倾向总进球超过2.5球，本场比赛预计进球多，伤停无核心缺阵，首发保持常规，资金流向外盘偏高。",
+      "original": "⭐ SUPER SINGLE TIP - 29-11-2026 Como vs Juventus Italy: Serie A Prediction: Over 2.5 (1.88) 🔗 View Details ⚠️ All predictions are informative only. No guarantee",
+      "translated": true,
+      "channel_weight": 1.0
+    },
+    {
+      "id": 17496,
+      "channel": "betiper_official",
+      "time": "2026-11-29 05:13",
+      "code": "周日020",
+      "key": "20261130_周日020",
+      "league": "意甲",
+      "category": "推单",
+      "is_tip": true,
+      "match": "科莫 VS 尤文图斯",
+      "chinese": "外盘高收益推手Ben444看好大两球半，1.88水位偏浅防上限。尤文图斯锋线火力全开，科莫主场防守松动，机构未刻意阻大，资金流向支持打穿。伤停暂无核心变动，首发按常规轮换。方向：大2.5球。",
+      "original": "📊 Betiper Elite Picks — Recent Results: 🔹 Livyi Bereh vs Kolos Kovalivka (Draw) — ❌ Lost @ 3.26 🔹 Venezia vs Bologna (Bologna) — ❌ Lost @ 2.25 🔹 Heidenheim vs 1",
+      "translated": true,
+      "channel_weight": 0.5
+    },
+    {
+      "id": 17060,
+      "channel": "calciomercato",
+      "time": "2026-11-27 19:01",
+      "code": "周一001",
+      "key": "20261201_周一001",
+      "league": "意甲",
+      "category": "赛前军情",
+      "is_tip": false,
+      "match": "莱切 VS 亚特兰大",
+      "chinese": "周一001意甲，(莱切)主场迎战(亚特兰大)，客队近期在欧战中具备2球逆转能力，86分钟后频频建功，该队历史首次在欧战逆转2球，表现出强大韧性，盘口偏客。",
+      "original": "📊 ⚫ Atalanta da record: la Dea è la prima squadra italiana a ribaltare uno svantaggio di almeno 2 gol, nelle competizioni europee, segnando dal 86’ in poi. ⚽️",
+      "translated": true,
+      "channel_weight": 0.5
+    }
+  ],
+  "archived": [
     {
       "id": 17759,
       "channel": "tribuna_football",
@@ -107,53 +154,6 @@
       "translated": true,
       "channel_weight": 0.5
     },
-    {
-      "id": 17583,
-      "channel": "victorspredict",
-      "time": "2026-11-29 16:00",
-      "code": "周日020",
-      "key": "20261130_周日020",
-      "league": "意甲",
-      "category": "推单",
-      "is_tip": true,
-      "match": "科莫 VS 尤文图斯",
-      "chinese": "本场（科莫）对（尤文图斯）盘口1.88，机构倾向总进球超过2.5球，本场比赛预计进球多，伤停无核心缺阵，首发保持常规，资金流向外盘偏高。",
-      "original": "⭐ SUPER SINGLE TIP - 29-11-2026 Como vs Juventus Italy: Serie A Prediction: Over 2.5 (1.88) 🔗 View Details ⚠️ All predictions are informative only. No guarantee",
-      "translated": true,
-      "channel_weight": 1.0
-    },
-    {
-      "id": 17496,
-      "channel": "betiper_official",
-      "time": "2026-11-29 05:13",
-      "code": "周日020",
-      "key": "20261130_周日020",
-      "league": "意甲",
-      "category": "推单",
-      "is_tip": true,
-      "match": "科莫 VS 尤文图斯",
-      "chinese": "外盘高收益推手Ben444看好大两球半，1.88水位偏浅防上限。尤文图斯锋线火力全开，科莫主场防守松动，机构未刻意阻大，资金流向支持打穿。伤停暂无核心变动，首发按常规轮换。方向：大2.5球。",
-      "original": "📊 Betiper Elite Picks — Recent Results: 🔹 Livyi Bereh vs Kolos Kovalivka (Draw) — ❌ Lost @ 3.26 🔹 Venezia vs Bologna (Bologna) — ❌ Lost @ 2.25 🔹 Heidenheim vs 1",
-      "translated": true,
-      "channel_weight": 0.5
-    },
-    {
-      "id": 17060,
-      "channel": "calciomercato",
-      "time": "2026-11-27 19:01",
-      "code": "周一001",
-      "key": "20261201_周一001",
-      "league": "意甲",
-      "category": "赛前军情",
-      "is_tip": false,
-      "match": "莱切 VS 亚特兰大",
-      "chinese": "周一001意甲，(莱切)主场迎战(亚特兰大)，客队近期在欧战中具备2球逆转能力，86分钟后频频建功，该队历史首次在欧战逆转2球，表现出强大韧性，盘口偏客。",
-      "original": "📊 ⚫ Atalanta da record: la Dea è la prima squadra italiana a ribaltare uno svantaggio di almeno 2 gol, nelle competizioni europee, segnando dal 86’ in poi. ⚽️",
-      "translated": true,
-      "channel_weight": 0.5
-    }
-  ],
-  "archived": [
     {
       "id": 17584,
       "channel": "victorspredict",
@@ -3093,80 +3093,20 @@
       "original": "📊 Betiper Elite Picks — Recent Results: 🔹 Corinthians vs Botafogo (Corinthians) — ✅ Won @ 1.89 Daily profit: +$89 (based on flat $100 stakes) 🌟 Betiper Elite Pi",
       "translated": true,
       "channel_weight": 0.5
-    },
-    {
-      "id": 14647,
-      "channel": "feedinco",
-      "time": "2026-11-20 15:05",
-      "code": "周五006",
-      "key": "20261121_周五006",
-      "league": "德甲",
-      "category": "赛前军情",
-      "is_tip": false,
-      "match": "拜仁 VS 科隆",
-      "chinese": "本场为今日热门推荐，周五006德甲（11-21 03:30）拜仁（慕尼黑）主场迎战科隆（科隆），目前未透露盘口水位及伤停信息，投注请慎重。",
-      "original": "🔥 Hot Football Picks for Today 🇫🇷 France - Ligue 2 Nancy vs Dijon 🇬🇧 England - League One Barnsley vs Sheffield Wed 🇩🇪 Germany - Bundesliga Bayern Munich vs FC ",
-      "translated": true,
-      "channel_weight": 0.7931
-    },
-    {
-      "id": 14513,
-      "channel": "feedinco",
-      "time": "2026-11-19 23:05",
-      "code": "周五006",
-      "key": "20261121_周五006",
-      "league": "德甲",
-      "category": "赛前军情",
-      "is_tip": false,
-      "match": "拜仁 VS 科隆",
-      "chinese": "周五03:30拜仁对科隆，主胜或平局+进球超1.5，盘口维持1X/O1.5，机构偏好主胜，欧赔维持高水，亚洲让球趋稳，关注伤停消息，核心阵容稳定。",
-      "original": "FEEDINCO.com Tips for Friday, 20 November 1X - Aarhus - Lyngby BK 1X - Bayern Munich - FC Köln O1.5 - FC Volendam - Jong Ajax O1.5 - Helmond Sport - FC Dordrech",
-      "translated": true,
-      "channel_weight": 0.7931
-    },
-    {
-      "id": 14857,
-      "channel": "football_betting",
-      "time": "2026-11-21 03:14",
-      "code": "周五006",
-      "key": "20261121_周五006",
-      "league": "德甲",
-      "category": "推单·已开赛",
-      "is_tip": true,
-      "match": "拜仁 VS 科隆",
-      "chinese": "老客们，周五德甲拜仁对科隆，消息只给方向：拜仁赢球，且总进球大于四点五，倾向大球。伤停、首发、盘口异动都没提，别当实锤，临场再看。",
-      "original": "🇩🇪 Football. Bundesliga 👉 Bayern Munich To Win + Total Over 4.5 - Yes",
-      "translated": true,
-      "channel_weight": 0.5
-    },
-    {
-      "id": 14654,
-      "channel": "freakbets",
-      "time": "2026-11-20 16:00",
-      "code": "周五006",
-      "key": "20261121_周五006",
-      "league": "德甲",
-      "category": "赛前军情",
-      "is_tip": false,
-      "match": "拜仁 VS 科隆",
-      "chinese": "周五凌晨，拜仁（拜仁）主场迎战科隆（科隆），开赛在即，盘口暂无明确倾向，伤停暂无报告，机构态度保持中立，老探提醒把握时机下注，慎重把握。",
-      "original": "THE WAIT IS OVER ⚽️ Good morning, freaks! Two weeks of national teams... and tonight club football is BACK 😈 Friday night opens the weekend: 🔴 Bayern 🆚 Köln 🇫🇷 ",
-      "translated": true,
-      "channel_weight": 0.5
     }
   ],
   "health": {
     "stale": false,
-    "last_updated": "2026-11-30 02:13:23",
-    "last_nonempty_at": "2026-11-30 02:13:23",
-    "live_count": 10,
+    "last_updated": "2026-11-30 02:31:57",
+    "last_nonempty_at": "2026-11-30 02:31:57",
+    "live_count": 6,
     "archived_count": 200,
-    "active_matches": 15,
+    "active_matches": 12,
     "llm_providers": [
       "local",
       "openrouter"
     ],
     "fuzzy_index": true,
-    "checked_at": "2026-11-30 02:13:23"
+    "checked_at": "2026-11-30 02:31:57"
   }
 }
