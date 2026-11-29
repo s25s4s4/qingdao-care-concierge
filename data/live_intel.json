@@ -1,7 +1,22 @@
 {
-  "updated_at": "2026-11-29 17:13:16",
-  "total_tips": 14,
+  "updated_at": "2026-11-29 18:13:58",
+  "total_tips": 16,
   "live_feed": [
+    {
+      "id": 17632,
+      "channel": "forepitch_tips",
+      "time": "2026-11-29 17:06",
+      "code": "周日017",
+      "key": "20261130_周日017",
+      "league": "英超",
+      "category": "赛前军情",
+      "is_tip": false,
+      "match": "阿森纳 VS 曼城",
+      "chinese": "周日017英超阿森纳对曼城，主胜倾向：模型主胜四成七、平两成九、客胜两成四，最可能二比一，预期进球一点六比一点一，进球数看两到三球；伤停、阵容和资金暗流暂无实料。",
+      "original": "⭐ Match of the day Arsenal — Manchester City Premier League, 16:30 UTC Model: 1 47% · X 29% · 2 24% Most likely score: 2:1 Expected goals: 1.6–1.1 Form (last 5)",
+      "translated": true,
+      "channel_weight": 0.5
+    },
     {
       "id": 17613,
       "channel": "tribuna_football",
@@ -46,6 +61,21 @@
       "original": "🔥 УВЕРЕННЫЕ ПРОГНОЗЫ НА ТОП МАТЧИ ВОСКРЕСЕНЬЯ ⚡️ 🇩🇪 Боруссия Дортмунд - Байер 🇩🇪 🏴󠁧󠁢󠁥󠁮󠁧󠁿 Арсенал - Манчестер Сити 🏴󠁧󠁢󠁥󠁮󠁧󠁿 🔜",
       "translated": true,
       "channel_weight": 0.5
+    },
+    {
+      "id": 17584,
+      "channel": "victorspredict",
+      "time": "2026-11-29 16:00",
+      "code": "周日015",
+      "key": "20261129_周日015",
+      "league": "西甲",
+      "category": "推单",
+      "is_tip": true,
+      "match": "拉科 VS 巴萨",
+      "chinese": "老客们，周日015西甲拉科鲁尼亚（拉科）对巴塞罗那（巴萨），外盘给客胜，水位一点二七，方向看巴萨客场取胜。伤停、首发、资金异动暂无，别上头，理性参考。",
+      "original": "🏆 BANKER TIPS - 29-11-2026 Deportivo La Coruna vs Barcelona Spain: La Liga Prediction: Away (1.27) 🔗 View Details Feyenoord vs Ajax Netherlands: Eredivisie Pred",
+      "translated": true,
+      "channel_weight": 1.0
     },
     {
       "id": 17385,
@@ -3217,16 +3247,16 @@
   ],
   "health": {
     "stale": false,
-    "last_updated": "2026-11-29 17:13:16",
-    "last_nonempty_at": "2026-11-29 17:13:16",
-    "live_count": 14,
+    "last_updated": "2026-11-29 18:13:58",
+    "last_nonempty_at": "2026-11-29 18:13:58",
+    "live_count": 16,
     "archived_count": 200,
-    "active_matches": 28,
+    "active_matches": 26,
     "llm_providers": [
       "local",
       "openrouter"
     ],
     "fuzzy_index": true,
-    "checked_at": "2026-11-29 17:13:16"
+    "checked_at": "2026-11-29 18:13:58"
   }
 }
