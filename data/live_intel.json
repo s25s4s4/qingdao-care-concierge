@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-01 04:04:01",
-  "total_tips": 7,
+  "updated_at": "2026-12-01 04:34:01",
+  "total_tips": 6,
   "live_feed": [
     {
       "id": 18063,
@@ -78,21 +78,6 @@
       "channel_weight": 0.5
     },
     {
-      "id": 17995,
-      "channel": "todaysoccertips",
-      "time": "2026-11-30 18:26",
-      "code": "周一002",
-      "key": "20261201_周一002",
-      "league": "挪超",
-      "category": "推单·已开赛",
-      "is_tip": true,
-      "match": "利勒斯特 VS 汉坎",
-      "chinese": "利勒斯特主场对汉坎，电报就漏一条实料：小球，两点五以下。伤停、首发、轮换一概没提，盘口水位机构也没见异动。全场就这一句能用，剩下全是广告引流，自个儿掂量。",
-      "original": "⚽ Today FREE ✅ Soccer predictions: Sfax Railways - US Tataouine ⚽ prediction: X Chernomorets 1919 - Lok. Gorna ⚽ prediction: Under 2.5 Lillestrom - HamKam ⚽ pre",
-      "translated": true,
-      "channel_weight": 0.5
-    },
-    {
       "id": 17963,
       "channel": "football_predictions_ai",
       "time": "2026-11-30 17:00",
@@ -109,6 +94,21 @@
     }
   ],
   "archived": [
+    {
+      "id": 17995,
+      "channel": "todaysoccertips",
+      "time": "2026-11-30 18:26",
+      "code": "周一002",
+      "key": "20261201_周一002",
+      "league": "挪超",
+      "category": "推单·已开赛",
+      "is_tip": true,
+      "match": "利勒斯特 VS 汉坎",
+      "chinese": "利勒斯特主场对汉坎，电报就漏一条实料：小球，两点五以下。伤停、首发、轮换一概没提，盘口水位机构也没见异动。全场就这一句能用，剩下全是广告引流，自个儿掂量。",
+      "original": "⚽ Today FREE ✅ Soccer predictions: Sfax Railways - US Tataouine ⚽ prediction: X Chernomorets 1919 - Lok. Gorna ⚽ prediction: Under 2.5 Lillestrom - HamKam ⚽ pre",
+      "translated": true,
+      "channel_weight": 0.5
+    },
     {
       "id": 17942,
       "channel": "victorspredict",
@@ -3093,35 +3093,20 @@
       "original": "FEEDINCO.com Tips for Saturday, 21 November 1X - Aston Villa - Sunderland 1X - Lazio - Lecce 1X - Real Madrid - Celta Vigo O1.5 - NEC Nijmegen - PSV Eindhoven",
       "translated": true,
       "channel_weight": 0.7931
-    },
-    {
-      "id": 15069,
-      "channel": "betistry",
-      "time": "2026-11-21 20:18",
-      "code": "周六007",
-      "key": "20261121_周六007",
-      "league": "意甲",
-      "category": "赛前军情",
-      "is_tip": false,
-      "match": "科莫 VS 卡利亚里",
-      "chinese": "周六007意甲科莫对卡利亚里，外电推荐方向明确：主胜，看好科莫主场拿三分。原文未给伤停、首发变动，也没报盘口水位和资金异动，店里别自行加戏，按主胜方向参考。",
-      "original": "Betistry Football Tips (21-11-26) 05:00 PM | 🇦🇹 Austria: LASK vs Hartberg — Tip: 1 07:00 PM | 🇦🇹 Austria: Grazer AK vs SK Rapid — Tip: 2 04:00 PM | 🇧🇪 Belgium: ",
-      "translated": true,
-      "channel_weight": 0.5
     }
   ],
   "health": {
     "stale": false,
-    "last_updated": "2026-12-01 04:04:01",
-    "last_nonempty_at": "2026-12-01 04:04:01",
-    "live_count": 7,
+    "last_updated": "2026-12-01 04:34:01",
+    "last_nonempty_at": "2026-12-01 04:34:01",
+    "live_count": 6,
     "archived_count": 200,
-    "active_matches": 6,
+    "active_matches": 5,
     "llm_providers": [
       "local",
       "openrouter"
     ],
     "fuzzy_index": true,
-    "checked_at": "2026-12-01 04:04:01"
+    "checked_at": "2026-12-01 04:34:01"
   }
 }
