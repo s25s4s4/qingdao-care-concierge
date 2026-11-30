@@ -1,7 +1,37 @@
 {
-  "updated_at": "2026-11-30 17:17:23",
-  "total_tips": 4,
+  "updated_at": "2026-11-30 18:15:35",
+  "total_tips": 5,
   "live_feed": [
+    {
+      "id": 17962,
+      "channel": "sure2scoreprediction",
+      "time": "2026-11-30 16:12",
+      "code": "周一004",
+      "key": "20261201_周一004",
+      "league": "西甲",
+      "category": "推单",
+      "is_tip": true,
+      "match": "西班牙人 VS 赫塔费",
+      "chinese": "这场西班牙人打赫塔费，情报太单薄。外盘就给个主客胜的倾向，没伤停没资金异动，纯属拍脑袋的预测。这种没干货的消息，咱老客不看。\n\n无价值",
+      "original": "🚀 🚀 🚀 FREE FOOTBALL TIPS 🚀 🚀 🚀 📅 30/11/2026 ⚽ Italy Serie A 🏳️ Cagliari vs AC Milan ✅ Prediction: Over 1.5 Goals ⚽ La Liga Spain 🏳️ Espanyol vs Getafe ✅ Predict",
+      "translated": true,
+      "channel_weight": 0.5
+    },
+    {
+      "id": 17884,
+      "channel": "betiper_official",
+      "time": "2026-11-30 05:13",
+      "code": "周一004",
+      "key": "20261201_周一004",
+      "league": "西甲",
+      "category": "推单",
+      "is_tip": true,
+      "match": "西班牙人 VS 赫塔费",
+      "chinese": "周一004西甲（西班牙人）主场应战（赫塔费），专家倾向主胜，赔率2.19，盘口偏向主队，无明显伤停与轮换，机构偏好主胜。",
+      "original": "📊 Betiper Elite Picks — Recent Results: 🔹 Guimaraes vs Estrela (Over 2.5) — ❌ Lost @ 1.88 🔹 Auxerre vs Marseille (Marseille) — ✅ Won @ 1.92 Daily profit: $-8 (b",
+      "translated": true,
+      "channel_weight": 0.5
+    },
     {
       "id": 17963,
       "channel": "football_predictions_ai",
@@ -44,21 +74,6 @@
       "match": "莱切 VS 亚特兰大",
       "chinese": "周一001意甲，(莱切)主场迎战(亚特兰大)，客队近期在欧战中具备2球逆转能力，86分钟后频频建功，该队历史首次在欧战逆转2球，表现出强大韧性，盘口偏客。",
       "original": "📊 ⚫ Atalanta da record: la Dea è la prima squadra italiana a ribaltare uno svantaggio di almeno 2 gol, nelle competizioni europee, segnando dal 86’ in poi. ⚽️",
-      "translated": true,
-      "channel_weight": 0.5
-    },
-    {
-      "id": 17884,
-      "channel": "betiper_official",
-      "time": "2026-11-30 05:13",
-      "code": "周一004",
-      "key": "20261201_周一004",
-      "league": "西甲",
-      "category": "推单",
-      "is_tip": true,
-      "match": "西班牙人 VS 赫塔费",
-      "chinese": "周一004西甲（西班牙人）主场应战（赫塔费），专家倾向主胜，赔率2.19，盘口偏向主队，无明显伤停与轮换，机构偏好主胜。",
-      "original": "📊 Betiper Elite Picks — Recent Results: 🔹 Guimaraes vs Estrela (Over 2.5) — ❌ Lost @ 1.88 🔹 Auxerre vs Marseille (Marseille) — ✅ Won @ 1.92 Daily profit: $-8 (b",
       "translated": true,
       "channel_weight": 0.5
     }
@@ -3067,9 +3082,9 @@
   ],
   "health": {
     "stale": false,
-    "last_updated": "2026-11-30 17:17:23",
-    "last_nonempty_at": "2026-11-30 17:17:23",
-    "live_count": 4,
+    "last_updated": "2026-11-30 18:15:35",
+    "last_nonempty_at": "2026-11-30 18:15:35",
+    "live_count": 5,
     "archived_count": 200,
     "active_matches": 7,
     "llm_providers": [
@@ -3077,6 +3092,6 @@
       "openrouter"
     ],
     "fuzzy_index": true,
-    "checked_at": "2026-11-30 17:17:23"
+    "checked_at": "2026-11-30 18:15:35"
   }
 }
