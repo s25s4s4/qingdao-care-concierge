@@ -1,7 +1,24 @@
 {
-  "updated_at": "2026-12-01 04:34:01",
-  "total_tips": 6,
+  "updated_at": "2026-12-01 06:00:45",
+  "total_tips": 1,
   "live_feed": [
+    {
+      "id": 17963,
+      "channel": "football_predictions_ai",
+      "time": "2026-11-30 17:00",
+      "code": "周一006",
+      "key": "20261201_周一006",
+      "league": "葡超",
+      "category": "赛前军情",
+      "is_tip": false,
+      "match": "本菲卡 VS 法马利康",
+      "chinese": "本场（本菲卡）对（法马利康），方向看半全场主/主，赔率1.52，信心六成六。伤停阵容暂无消息；本菲卡本季13个点球全进，34场吃4红，法马利康34场17场零封。",
+      "original": "🔥 HOT PICK 🇵🇹 Primeira Liga 🆚 Benfica vs Famalicao 🕐 Mon, 30 Nov · 20:15 UTC 💡 Half Time / Full Time: Home/Home 📊 Odds: 1.52 ✅ Confidence: 66% 📌 Match Facts • B",
+      "translated": true,
+      "channel_weight": 0.5
+    }
+  ],
+  "archived": [
     {
       "id": 18063,
       "channel": "TipstrrTips",
@@ -77,23 +94,6 @@
       "translated": true,
       "channel_weight": 0.5
     },
-    {
-      "id": 17963,
-      "channel": "football_predictions_ai",
-      "time": "2026-11-30 17:00",
-      "code": "周一006",
-      "key": "20261201_周一006",
-      "league": "葡超",
-      "category": "赛前军情",
-      "is_tip": false,
-      "match": "本菲卡 VS 法马利康",
-      "chinese": "本场（本菲卡）对（法马利康），方向看半全场主/主，赔率1.52，信心六成六。伤停阵容暂无消息；本菲卡本季13个点球全进，34场吃4红，法马利康34场17场零封。",
-      "original": "🔥 HOT PICK 🇵🇹 Primeira Liga 🆚 Benfica vs Famalicao 🕐 Mon, 30 Nov · 20:15 UTC 💡 Half Time / Full Time: Home/Home 📊 Odds: 1.52 ✅ Confidence: 66% 📌 Match Facts • B",
-      "translated": true,
-      "channel_weight": 0.5
-    }
-  ],
-  "archived": [
     {
       "id": 17995,
       "channel": "todaysoccertips",
@@ -3018,95 +3018,20 @@
       "original": "================================ 🎟 SINGLE TICKET | NOV 21, 2026 🎟 ================================ 🎟 SINGLE TICKET | NOV 21, 2026 🎟 🕒 Match Time: 15:00 GMT ⚽️ P",
       "translated": true,
       "channel_weight": 0.5
-    },
-    {
-      "id": 14941,
-      "channel": "sure2scoreprediction",
-      "time": "2026-11-21 13:32",
-      "code": "周六016",
-      "key": "20261121_周六016",
-      "league": "英超",
-      "category": "推单",
-      "is_tip": true,
-      "match": "切尔西 VS 利兹联",
-      "chinese": "切尔西主场迎战利兹联，外盘给出的方向就一条：大球，一点五球以上，水位压到零点二九，机构明显看好这场进球不会少。伤停和首发没透露，资金面全砸在进球数上。别的场次跟咱这场没关系，就盯这一条——大球。",
-      "original": "FREE FOOTBALL TIPS ✅ ✅ ✅ 21/11/26 England - Premier League Chelsea vs Leeds 🚀 🚀 🚀 Prediction: Over 1.5 Goals Odds .29 Turkey: Süper Lig Galatasaray vs Samsunspo",
-      "translated": true,
-      "channel_weight": 0.5
-    },
-    {
-      "id": 14692,
-      "channel": "FabrizioRomano",
-      "time": "2026-11-20 17:43",
-      "code": "周六016",
-      "key": "20261121_周六016",
-      "league": "英超",
-      "category": "赛前军情",
-      "is_tip": false,
-      "match": "切尔西 VS 利兹联",
-      "chinese": "周六晚，英格兰顶级联赛，（切尔西）对（利兹联）。主帅证实核心前锋缺阵四周，还需养伤。锋线吃紧，首发或调整。没提让球方向，大小球不提，盘口异动未见。先信伤停，稳胆不碰。",
-      "original": "🚨 ⚠️ Bukayo Saka will be out for “four more weeks”, confirms Mikel Arteta — he still needs time before returning.",
-      "translated": true,
-      "channel_weight": 0.5
-    },
-    {
-      "id": 14784,
-      "channel": "stavki",
-      "time": "2026-11-20 22:40",
-      "code": "周六016",
-      "key": "20261121_周六016",
-      "league": "英超",
-      "category": "赛前军情",
-      "is_tip": false,
-      "match": "切尔西 VS 利兹联",
-      "chinese": "各位老客，周六英超切尔西主场迎战利兹联，欧洲电报频道已发布顶级赛事预测，本场为焦点战。目前具体方向、伤停阵容及盘口异动尚未披露，但机构",
-      "original": "🔥 ЛУЧШЕЕ! ПРОГНОЗЫ НА ТОП МАТЧИ СУББОТЫ ⚡️ 🏴󠁧󠁢󠁥󠁮󠁧󠁿 Челси - Лидс Юнайтед ⚽️ ⚽️ Ньюкасл Юнайтед - Арсенал ⚽️ 🔜",
-      "translated": true,
-      "channel_weight": 0.5
-    },
-    {
-      "id": 15009,
-      "channel": "matchplug",
-      "time": "2026-11-21 18:04",
-      "code": "周六011",
-      "key": "20261121_周六011",
-      "league": "德甲",
-      "category": "赛前军情",
-      "is_tip": false,
-      "match": "柏林联合 VS 莱红牛",
-      "chinese": "周六德甲，柏林联合主场硬撼莱红牛。方向报双方进球盘，赔率1.55，看好两队都破门、进球数偏多。伤停轮换与资金异动暂无新消息，谨慎参考。",
-      "original": "Union Berlin vs RB Leipzig Bundesliga · 14:30 UTC Market: BTTS/GG Pick: GG Odds: 1.55",
-      "translated": true,
-      "channel_weight": 0.5
-    },
-    {
-      "id": 14785,
-      "channel": "feedinco",
-      "time": "2026-11-20 23:05",
-      "code": "周六014",
-      "key": "20261121_周六014",
-      "league": "英超",
-      "category": "推单",
-      "is_tip": true,
-      "match": "维拉 VS 桑德兰",
-      "chinese": "外盘铁板1X（主胜防平），维拉主场龙碰桑德兰客场虫，机构死守主队不败，盘面干净无诱惑，胆材锁主胜，防平捡漏。",
-      "original": "FEEDINCO.com Tips for Saturday, 21 November 1X - Aston Villa - Sunderland 1X - Lazio - Lecce 1X - Real Madrid - Celta Vigo O1.5 - NEC Nijmegen - PSV Eindhoven",
-      "translated": true,
-      "channel_weight": 0.7931
     }
   ],
   "health": {
     "stale": false,
-    "last_updated": "2026-12-01 04:34:01",
-    "last_nonempty_at": "2026-12-01 04:34:01",
-    "live_count": 6,
+    "last_updated": "2026-12-01 06:00:45",
+    "last_nonempty_at": "2026-12-01 06:00:45",
+    "live_count": 1,
     "archived_count": 200,
-    "active_matches": 5,
+    "active_matches": 3,
     "llm_providers": [
       "local",
       "openrouter"
     ],
     "fuzzy_index": true,
-    "checked_at": "2026-12-01 04:34:01"
+    "checked_at": "2026-12-01 06:00:45"
   }
 }
