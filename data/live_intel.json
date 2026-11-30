@@ -1,7 +1,52 @@
 {
-  "updated_at": "2026-11-30 18:15:35",
-  "total_tips": 5,
+  "updated_at": "2026-11-30 22:43:28",
+  "total_tips": 6,
   "live_feed": [
+    {
+      "id": 17942,
+      "channel": "victorspredict",
+      "time": "2026-11-30 16:00",
+      "code": "周一001",
+      "key": "20261201_周一001",
+      "league": "意甲",
+      "category": "推单",
+      "is_tip": true,
+      "match": "莱切 VS 亚特兰大",
+      "chinese": "周一意甲，莱切对亚特兰大。大小球压大，总球两半球，赔率给到一.六七。伤停阵容没提，先按现有首发看。单边偏看大，外盘没给方向，资金跟风要谨慎。别追高。",
+      "original": "⭐ SUPER SINGLE TIP - 30-11-2026 Lecce vs Atalanta Italy: Serie A Prediction: Over 2.5 (1.67) 🔗 View Details ⚠️ All predictions are informative only. No guarante",
+      "translated": true,
+      "channel_weight": 1.0
+    },
+    {
+      "id": 18029,
+      "channel": "golazzoofficial",
+      "time": "2026-11-30 22:01",
+      "code": "周一001",
+      "key": "20261201_周一001",
+      "league": "意甲",
+      "category": "推单·已开赛",
+      "is_tip": true,
+      "match": "莱切 VS 亚特兰大",
+      "chinese": "意甲莱切对亚特兰大，看客胜。机构开1.84力挺客队，资金方向一致。莱切主场一胜难求，伊利奇腱伤缺阵；亚特兰大12场21球，卡内塞卡尼缺阵，但近两次客场分别4比1、0比4大胜。建议客胜。",
+      "original": "⚽ BET OF THE DAY — November 30, 2026 1️⃣ Espanyol vs Getafe ⚽ Bet: BTTS: No (Espanyol vs Getafe) Odds: ~1.66 LaLiga | 20:00 Risk: Low Espanyol have three straig",
+      "translated": true,
+      "channel_weight": 0.5
+    },
+    {
+      "id": 17060,
+      "channel": "calciomercato",
+      "time": "2026-11-27 19:01",
+      "code": "周一001",
+      "key": "20261201_周一001",
+      "league": "意甲",
+      "category": "赛前军情",
+      "is_tip": false,
+      "match": "莱切 VS 亚特兰大",
+      "chinese": "周一001意甲，(莱切)主场迎战(亚特兰大)，客队近期在欧战中具备2球逆转能力，86分钟后频频建功，该队历史首次在欧战逆转2球，表现出强大韧性，盘口偏客。",
+      "original": "📊 ⚫ Atalanta da record: la Dea è la prima squadra italiana a ribaltare uno svantaggio di almeno 2 gol, nelle competizioni europee, segnando dal 86’ in poi. ⚽️",
+      "translated": true,
+      "channel_weight": 0.5
+    },
     {
       "id": 17962,
       "channel": "sure2scoreprediction",
@@ -44,36 +89,6 @@
       "match": "本菲卡 VS 法马利康",
       "chinese": "本场（本菲卡）对（法马利康），方向看半全场主/主，赔率1.52，信心六成六。伤停阵容暂无消息；本菲卡本季13个点球全进，34场吃4红，法马利康34场17场零封。",
       "original": "🔥 HOT PICK 🇵🇹 Primeira Liga 🆚 Benfica vs Famalicao 🕐 Mon, 30 Nov · 20:15 UTC 💡 Half Time / Full Time: Home/Home 📊 Odds: 1.52 ✅ Confidence: 66% 📌 Match Facts • B",
-      "translated": true,
-      "channel_weight": 0.5
-    },
-    {
-      "id": 17942,
-      "channel": "victorspredict",
-      "time": "2026-11-30 16:00",
-      "code": "周一001",
-      "key": "20261201_周一001",
-      "league": "意甲",
-      "category": "推单",
-      "is_tip": true,
-      "match": "莱切 VS 亚特兰大",
-      "chinese": "周一意甲，莱切对亚特兰大。大小球压大，总球两半球，赔率给到一.六七。伤停阵容没提，先按现有首发看。单边偏看大，外盘没给方向，资金跟风要谨慎。别追高。",
-      "original": "⭐ SUPER SINGLE TIP - 30-11-2026 Lecce vs Atalanta Italy: Serie A Prediction: Over 2.5 (1.67) 🔗 View Details ⚠️ All predictions are informative only. No guarante",
-      "translated": true,
-      "channel_weight": 1.0
-    },
-    {
-      "id": 17060,
-      "channel": "calciomercato",
-      "time": "2026-11-27 19:01",
-      "code": "周一001",
-      "key": "20261201_周一001",
-      "league": "意甲",
-      "category": "赛前军情",
-      "is_tip": false,
-      "match": "莱切 VS 亚特兰大",
-      "chinese": "周一001意甲，(莱切)主场迎战(亚特兰大)，客队近期在欧战中具备2球逆转能力，86分钟后频频建功，该队历史首次在欧战逆转2球，表现出强大韧性，盘口偏客。",
-      "original": "📊 ⚫ Atalanta da record: la Dea è la prima squadra italiana a ribaltare uno svantaggio di almeno 2 gol, nelle competizioni europee, segnando dal 86’ in poi. ⚽️",
       "translated": true,
       "channel_weight": 0.5
     }
@@ -3082,9 +3097,9 @@
   ],
   "health": {
     "stale": false,
-    "last_updated": "2026-11-30 18:15:35",
-    "last_nonempty_at": "2026-11-30 18:15:35",
-    "live_count": 5,
+    "last_updated": "2026-11-30 22:43:28",
+    "last_nonempty_at": "2026-11-30 22:43:28",
+    "live_count": 6,
     "archived_count": 200,
     "active_matches": 7,
     "llm_providers": [
@@ -3092,6 +3107,6 @@
       "openrouter"
     ],
     "fuzzy_index": true,
-    "checked_at": "2026-11-30 18:15:35"
+    "checked_at": "2026-11-30 22:43:28"
   }
 }
