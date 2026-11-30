@@ -1,7 +1,22 @@
 {
-  "updated_at": "2026-11-30 22:43:28",
-  "total_tips": 6,
+  "updated_at": "2026-12-01 00:44:59",
+  "total_tips": 7,
   "live_feed": [
+    {
+      "id": 17957,
+      "channel": "matchplug",
+      "time": "2026-11-30 16:19",
+      "code": "周一003",
+      "key": "20261201_周一003",
+      "league": "意甲",
+      "category": "赛前军情",
+      "is_tip": false,
+      "match": "卡利亚里 VS AC米兰",
+      "chinese": "老铁们，周一003卡利亚里主场迎米兰，别光盯着让球胜负。机构盯上牌数盘，开出大2.5张水位1.65，俩队交锋历来火药味重，裁判手一松黄牌满天飞。伤停原文没提新变动，主力该上都上。这水位机构防上意图明显，觉得场面会脏的，小博一把牌数大，别贪多！",
+      "original": "Cagliari vs AC Milan Serie A · 19:45 UTC Market: Cards Pick: Over 2.5 cards Odds: 1.65",
+      "translated": true,
+      "channel_weight": 0.5
+    },
     {
       "id": 17942,
       "channel": "victorspredict",
@@ -3097,9 +3112,9 @@
   ],
   "health": {
     "stale": false,
-    "last_updated": "2026-11-30 22:43:28",
-    "last_nonempty_at": "2026-11-30 22:43:28",
-    "live_count": 6,
+    "last_updated": "2026-12-01 00:44:59",
+    "last_nonempty_at": "2026-12-01 00:44:59",
+    "live_count": 7,
     "archived_count": 200,
     "active_matches": 7,
     "llm_providers": [
@@ -3107,6 +3122,6 @@
       "openrouter"
     ],
     "fuzzy_index": true,
-    "checked_at": "2026-11-30 22:43:28"
+    "checked_at": "2026-12-01 00:44:59"
   }
 }
