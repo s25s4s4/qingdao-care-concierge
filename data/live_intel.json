@@ -1,7 +1,8 @@
 {
-  "updated_at": "2026-12-01 06:00:45",
-  "total_tips": 1,
-  "live_feed": [
+  "updated_at": "2026-12-01 06:30:34",
+  "total_tips": 0,
+  "live_feed": [],
+  "archived": [
     {
       "id": 17963,
       "channel": "football_predictions_ai",
@@ -16,9 +17,7 @@
       "original": "🔥 HOT PICK 🇵🇹 Primeira Liga 🆚 Benfica vs Famalicao 🕐 Mon, 30 Nov · 20:15 UTC 💡 Half Time / Full Time: Home/Home 📊 Odds: 1.52 ✅ Confidence: 66% 📌 Match Facts • B",
       "translated": true,
       "channel_weight": 0.5
-    }
-  ],
-  "archived": [
+    },
     {
       "id": 18063,
       "channel": "TipstrrTips",
@@ -3003,35 +3002,20 @@
       "original": "Morning all, let’s go for back-to-back Best Bet winners shall we? ✅ 🌟 Bournemouth to Win (vs Forest) @ 1.95 Load: Bournemouth were in mental form going into the",
       "translated": true,
       "channel_weight": 0.5
-    },
-    {
-      "id": 15018,
-      "channel": "ibettingxx",
-      "time": "2026-11-21 18:36",
-      "code": "周六016",
-      "key": "20261121_周六016",
-      "league": "英超",
-      "category": "推单",
-      "is_tip": true,
-      "match": "切尔西 VS 利兹联",
-      "chinese": "周六016英超切尔西对利兹联，方向给主胜或平局双选，参考赔率一点三三，把握约七成五。伤停、首发和资金异动暂无实料，临场再看盘口，广告噱头已剔，别追高。",
-      "original": "================================ 🎟 SINGLE TICKET | NOV 21, 2026 🎟 ================================ 🎟 SINGLE TICKET | NOV 21, 2026 🎟 🕒 Match Time: 15:00 GMT ⚽️ P",
-      "translated": true,
-      "channel_weight": 0.5
     }
   ],
   "health": {
     "stale": false,
-    "last_updated": "2026-12-01 06:00:45",
+    "last_updated": "2026-12-01 06:30:34",
     "last_nonempty_at": "2026-12-01 06:00:45",
-    "live_count": 1,
+    "live_count": 0,
     "archived_count": 200,
-    "active_matches": 3,
+    "active_matches": 1,
     "llm_providers": [
       "local",
       "openrouter"
     ],
     "fuzzy_index": true,
-    "checked_at": "2026-12-01 06:00:45"
+    "checked_at": "2026-12-01 06:30:34"
   }
 }
