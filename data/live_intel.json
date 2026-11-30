@@ -1,21 +1,36 @@
 {
-  "updated_at": "2026-11-30 06:31:44",
-  "total_tips": 2,
+  "updated_at": "2026-11-30 17:17:23",
+  "total_tips": 4,
   "live_feed": [
     {
-      "id": 17884,
-      "channel": "betiper_official",
-      "time": "2026-11-30 05:13",
-      "code": "周一004",
-      "key": "20261201_周一004",
-      "league": "西甲",
-      "category": "推单",
-      "is_tip": true,
-      "match": "西班牙人 VS 赫塔费",
-      "chinese": "周一004西甲（西班牙人）主场应战（赫塔费），专家倾向主胜，赔率2.19，盘口偏向主队，无明显伤停与轮换，机构偏好主胜。",
-      "original": "📊 Betiper Elite Picks — Recent Results: 🔹 Guimaraes vs Estrela (Over 2.5) — ❌ Lost @ 1.88 🔹 Auxerre vs Marseille (Marseille) — ✅ Won @ 1.92 Daily profit: $-8 (b",
+      "id": 17963,
+      "channel": "football_predictions_ai",
+      "time": "2026-11-30 17:00",
+      "code": "周一006",
+      "key": "20261201_周一006",
+      "league": "葡超",
+      "category": "赛前军情",
+      "is_tip": false,
+      "match": "本菲卡 VS 法马利康",
+      "chinese": "本场（本菲卡）对（法马利康），方向看半全场主/主，赔率1.52，信心六成六。伤停阵容暂无消息；本菲卡本季13个点球全进，34场吃4红，法马利康34场17场零封。",
+      "original": "🔥 HOT PICK 🇵🇹 Primeira Liga 🆚 Benfica vs Famalicao 🕐 Mon, 30 Nov · 20:15 UTC 💡 Half Time / Full Time: Home/Home 📊 Odds: 1.52 ✅ Confidence: 66% 📌 Match Facts • B",
       "translated": true,
       "channel_weight": 0.5
+    },
+    {
+      "id": 17942,
+      "channel": "victorspredict",
+      "time": "2026-11-30 16:00",
+      "code": "周一001",
+      "key": "20261201_周一001",
+      "league": "意甲",
+      "category": "推单",
+      "is_tip": true,
+      "match": "莱切 VS 亚特兰大",
+      "chinese": "周一意甲，莱切对亚特兰大。大小球压大，总球两半球，赔率给到一.六七。伤停阵容没提，先按现有首发看。单边偏看大，外盘没给方向，资金跟风要谨慎。别追高。",
+      "original": "⭐ SUPER SINGLE TIP - 30-11-2026 Lecce vs Atalanta Italy: Serie A Prediction: Over 2.5 (1.67) 🔗 View Details ⚠️ All predictions are informative only. No guarante",
+      "translated": true,
+      "channel_weight": 1.0
     },
     {
       "id": 17060,
@@ -29,6 +44,21 @@
       "match": "莱切 VS 亚特兰大",
       "chinese": "周一001意甲，(莱切)主场迎战(亚特兰大)，客队近期在欧战中具备2球逆转能力，86分钟后频频建功，该队历史首次在欧战逆转2球，表现出强大韧性，盘口偏客。",
       "original": "📊 ⚫ Atalanta da record: la Dea è la prima squadra italiana a ribaltare uno svantaggio di almeno 2 gol, nelle competizioni europee, segnando dal 86’ in poi. ⚽️",
+      "translated": true,
+      "channel_weight": 0.5
+    },
+    {
+      "id": 17884,
+      "channel": "betiper_official",
+      "time": "2026-11-30 05:13",
+      "code": "周一004",
+      "key": "20261201_周一004",
+      "league": "西甲",
+      "category": "推单",
+      "is_tip": true,
+      "match": "西班牙人 VS 赫塔费",
+      "chinese": "周一004西甲（西班牙人）主场应战（赫塔费），专家倾向主胜，赔率2.19，盘口偏向主队，无明显伤停与轮换，机构偏好主胜。",
+      "original": "📊 Betiper Elite Picks — Recent Results: 🔹 Guimaraes vs Estrela (Over 2.5) — ❌ Lost @ 1.88 🔹 Auxerre vs Marseille (Marseille) — ✅ Won @ 1.92 Daily profit: $-8 (b",
       "translated": true,
       "channel_weight": 0.5
     }
@@ -3037,16 +3067,16 @@
   ],
   "health": {
     "stale": false,
-    "last_updated": "2026-11-30 06:31:44",
-    "last_nonempty_at": "2026-11-30 06:31:44",
-    "live_count": 2,
+    "last_updated": "2026-11-30 17:17:23",
+    "last_nonempty_at": "2026-11-30 17:17:23",
+    "live_count": 4,
     "archived_count": 200,
-    "active_matches": 9,
+    "active_matches": 7,
     "llm_providers": [
       "local",
       "openrouter"
     ],
     "fuzzy_index": true,
-    "checked_at": "2026-11-30 06:31:44"
+    "checked_at": "2026-11-30 17:17:23"
   }
 }
