@@ -1,7 +1,22 @@
 {
-  "updated_at": "2026-12-01 11:39:06",
-  "total_tips": 2,
+  "updated_at": "2026-12-01 16:15:30",
+  "total_tips": 3,
   "live_feed": [
+    {
+      "id": 18190,
+      "channel": "victorspredict",
+      "time": "2026-12-01 16:00",
+      "code": "周二007",
+      "key": "20261202_周二007",
+      "league": "意大利杯",
+      "category": "推单",
+      "is_tip": true,
+      "match": "国际米兰 VS 热那亚",
+      "chinese": "国米主场迎热那亚，意大利杯。方向看大，两球半，水1.52，这盘口太浅。伤停首发原文未提，资金暗流也没动静。只能参考大小球，其余自家看。",
+      "original": "⭐ SUPER SINGLE TIP - 01-12-2026 Inter vs Genoa Italy: Coppa Italia Prediction: Over 2.5 (1.52) 🔗 View Details ⚠️ All predictions are informative only. No guaran",
+      "translated": true,
+      "channel_weight": 1.0
+    },
     {
       "id": 18036,
       "channel": "feedinco",
@@ -3037,9 +3052,9 @@
   ],
   "health": {
     "stale": false,
-    "last_updated": "2026-12-01 11:39:06",
-    "last_nonempty_at": "2026-12-01 11:39:06",
-    "live_count": 2,
+    "last_updated": "2026-12-01 16:15:30",
+    "last_nonempty_at": "2026-12-01 16:15:30",
+    "live_count": 3,
     "archived_count": 200,
     "active_matches": 19,
     "llm_providers": [
@@ -3047,6 +3062,6 @@
       "openrouter"
     ],
     "fuzzy_index": true,
-    "checked_at": "2026-12-01 11:39:06"
+    "checked_at": "2026-12-01 16:15:30"
   }
 }
