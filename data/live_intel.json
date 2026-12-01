@@ -1,7 +1,37 @@
 {
-  "updated_at": "2026-12-01 18:18:07",
-  "total_tips": 6,
+  "updated_at": "2026-12-01 23:56:57",
+  "total_tips": 8,
   "live_feed": [
+    {
+      "id": 18304,
+      "channel": "feedinco",
+      "time": "2026-12-01 23:05",
+      "code": "周三010",
+      "key": "20261203_周三010",
+      "league": "英超",
+      "category": "推单",
+      "is_tip": true,
+      "match": "纽卡斯尔 VS 曼联",
+      "chinese": "周三纽卡斯尔对曼联，主打小球，全场进球不超一球。两队近来都收着打，盘口开小1.5，水位稳，机构态度一致。没伤停消息，就按小球方向下，别贪大球。",
+      "original": "FEEDINCO.com Tips for Wednesday, 02 December 1X - Liverpool - Sunderland O1.5 - Newcastle - Man Utd O1.5 - Rangers - Dundee Utd X2 - FC Dundee - Celtic 🔥 All up",
+      "translated": true,
+      "channel_weight": 0.7931
+    },
+    {
+      "id": 18303,
+      "channel": "forepitch_tips",
+      "time": "2026-12-01 22:33",
+      "code": "周二004",
+      "key": "20261202_周二004",
+      "league": "德国杯",
+      "category": "推单·已开赛",
+      "is_tip": true,
+      "match": "基尔 VS 科隆",
+      "chinese": "老客们听好，周二004德国杯基尔对科隆。客胜56%，科隆不败79%，方向偏客。大小球有分歧：小1.5球69%，大2.5球55%，双方都进球55%，参考比分1比2。没提伤停，临场盯水位。",
+      "original": "⚽ DFBPOKAL · 1 December, 17:00 UTC Holstein Kiel — 1. FC Köln The odds lean one way. 🎯 Main pick: Holstein Kiel under 1.5 goals · 69% Home 21% · Draw 24% · Away",
+      "translated": true,
+      "channel_weight": 0.5
+    },
     {
       "id": 18191,
       "channel": "victorspredict",
@@ -3097,16 +3127,16 @@
   ],
   "health": {
     "stale": false,
-    "last_updated": "2026-12-01 18:18:07",
-    "last_nonempty_at": "2026-12-01 18:18:07",
-    "live_count": 6,
+    "last_updated": "2026-12-01 23:56:57",
+    "last_nonempty_at": "2026-12-01 23:56:57",
+    "live_count": 8,
     "archived_count": 200,
-    "active_matches": 19,
+    "active_matches": 16,
     "llm_providers": [
       "local",
       "openrouter"
     ],
     "fuzzy_index": true,
-    "checked_at": "2026-12-01 18:18:07"
+    "checked_at": "2026-12-01 23:56:57"
   }
 }
