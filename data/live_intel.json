@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-02 02:51:11",
-  "total_tips": 12,
+  "updated_at": "2026-12-02 04:16:11",
+  "total_tips": 11,
   "live_feed": [
     {
       "id": 18346,
@@ -153,21 +153,6 @@
       "channel_weight": 0.7931
     },
     {
-      "id": 18303,
-      "channel": "forepitch_tips",
-      "time": "2026-12-01 22:33",
-      "code": "周二004",
-      "key": "20261202_周二004",
-      "league": "德国杯",
-      "category": "推单·已开赛",
-      "is_tip": true,
-      "match": "基尔 VS 科隆",
-      "chinese": "老客们听好，周二004德国杯基尔对科隆。客胜56%，科隆不败79%，方向偏客。大小球有分歧：小1.5球69%，大2.5球55%，双方都进球55%，参考比分1比2。没提伤停，临场盯水位。",
-      "original": "⚽ DFBPOKAL · 1 December, 17:00 UTC Holstein Kiel — 1. FC Köln The odds lean one way. 🎯 Main pick: Holstein Kiel under 1.5 goals · 69% Home 21% · Draw 24% · Away",
-      "translated": true,
-      "channel_weight": 0.5
-    },
-    {
       "id": 18003,
       "channel": "FabrizioRomano",
       "time": "2026-11-30 19:53",
@@ -184,6 +169,21 @@
     }
   ],
   "archived": [
+    {
+      "id": 18303,
+      "channel": "forepitch_tips",
+      "time": "2026-12-01 22:33",
+      "code": "周二004",
+      "key": "20261202_周二004",
+      "league": "德国杯",
+      "category": "推单·已开赛",
+      "is_tip": true,
+      "match": "基尔 VS 科隆",
+      "chinese": "老客们听好，周二004德国杯基尔对科隆。客胜56%，科隆不败79%，方向偏客。大小球有分歧：小1.5球69%，大2.5球55%，双方都进球55%，参考比分1比2。没提伤停，临场盯水位。",
+      "original": "⚽ DFBPOKAL · 1 December, 17:00 UTC Holstein Kiel — 1. FC Köln The odds lean one way. 🎯 Main pick: Holstein Kiel under 1.5 goals · 69% Home 21% · Draw 24% · Away",
+      "translated": true,
+      "channel_weight": 0.5
+    },
     {
       "id": 17963,
       "channel": "football_predictions_ai",
@@ -3168,35 +3168,20 @@
       "original": "Our daily free football tip comes from Lucra , who is backing in-form Bournemouth at around even money to get the better of Nottingham Forest in Saturday's Prem",
       "translated": true,
       "channel_weight": 0.5
-    },
-    {
-      "id": 15003,
-      "channel": "bad_man_betting_tips",
-      "time": "2026-11-21 17:49",
-      "code": "周六012",
-      "key": "20261121_周六012",
-      "league": "英超",
-      "category": "推单",
-      "is_tip": true,
-      "match": "伯恩茅斯 VS 诺丁汉",
-      "chinese": "周六英超，伯恩茅斯主场对阵诺丁汉。主胜方向明确，赔率1.95，八连胜士气正旺，近五个主场零封，包括三零大胜。诺丁汉此前四负五，状态下滑。外盘无大异动，被评为价值盘。主胜值得关注。",
-      "original": "Morning all, let’s go for back-to-back Best Bet winners shall we? ✅ 🌟 Bournemouth to Win (vs Forest) @ 1.95 Load: Bournemouth were in mental form going into the",
-      "translated": true,
-      "channel_weight": 0.5
     }
   ],
   "health": {
     "stale": false,
-    "last_updated": "2026-12-02 02:51:11",
-    "last_nonempty_at": "2026-12-02 02:51:11",
-    "live_count": 12,
+    "last_updated": "2026-12-02 04:16:11",
+    "last_nonempty_at": "2026-12-02 04:16:11",
+    "live_count": 11,
     "archived_count": 200,
-    "active_matches": 16,
+    "active_matches": 15,
     "llm_providers": [
       "local",
       "openrouter"
     ],
     "fuzzy_index": true,
-    "checked_at": "2026-12-02 02:51:11"
+    "checked_at": "2026-12-02 04:16:11"
   }
 }
