@@ -1,7 +1,22 @@
 {
-  "updated_at": "2026-12-02 00:21:19",
-  "total_tips": 9,
+  "updated_at": "2026-12-02 02:51:11",
+  "total_tips": 12,
   "live_feed": [
+    {
+      "id": 18346,
+      "channel": "forepitch_tips",
+      "time": "2026-12-02 01:31",
+      "code": "周二006",
+      "key": "20261202_周二006",
+      "league": "英超",
+      "category": "推单·已开赛",
+      "is_tip": true,
+      "match": "考文垂 VS 伊普斯",
+      "chinese": "周二006英超，考文垂（考文垂）主场让半球，机构信心强，外盘大球倾向，预计进球2比1，伤停暂无报告，整体形势看好，胜率约68%。",
+      "original": "⚽ Premier League · 1 December, 20:00 UTC Coventry City — Ipswich Town A confident lean, not a certainty. 🎯 Main pick: Coventry City +0.5 handicap · 68% Home 37%",
+      "translated": true,
+      "channel_weight": 0.5
+    },
     {
       "id": 18272,
       "channel": "TipstrrTips",
@@ -44,36 +59,6 @@
       "match": "考文垂 VS 伊普斯",
       "chinese": "老客记好，周二006英超，考文垂对伊普斯。外盘透的口风就一条：大1.5球，进球数看多，奔着两球以上打。伤停这边没信儿，资金面也稳当、没见异动。就照大球方向琢磨，别整花的。",
       "original": "🚀 🚀 🚀 FREE FOOTBALL TIPS 🚀 🚀 🚀 📅 01/12/2026 ⚽ Germany: DFB Pokal 🏳️ Bayern München vs Hertha BSC ✅ Prediction: Home win ⚽ England - Premier League 🏳️ Coventry v",
-      "translated": true,
-      "channel_weight": 0.5
-    },
-    {
-      "id": 18304,
-      "channel": "feedinco",
-      "time": "2026-12-01 23:05",
-      "code": "周三010",
-      "key": "20261203_周三010",
-      "league": "英超",
-      "category": "推单",
-      "is_tip": true,
-      "match": "纽卡斯尔 VS 曼联",
-      "chinese": "周三纽卡斯尔对曼联，主打小球，全场进球不超一球。两队近来都收着打，盘口开小1.5，水位稳，机构态度一致。没伤停消息，就按小球方向下，别贪大球。",
-      "original": "FEEDINCO.com Tips for Wednesday, 02 December 1X - Liverpool - Sunderland O1.5 - Newcastle - Man Utd O1.5 - Rangers - Dundee Utd X2 - FC Dundee - Celtic 🔥 All up",
-      "translated": true,
-      "channel_weight": 0.7931
-    },
-    {
-      "id": 18303,
-      "channel": "forepitch_tips",
-      "time": "2026-12-01 22:33",
-      "code": "周二004",
-      "key": "20261202_周二004",
-      "league": "德国杯",
-      "category": "推单·已开赛",
-      "is_tip": true,
-      "match": "基尔 VS 科隆",
-      "chinese": "老客们听好，周二004德国杯基尔对科隆。客胜56%，科隆不败79%，方向偏客。大小球有分歧：小1.5球69%，大2.5球55%，双方都进球55%，参考比分1比2。没提伤停，临场盯水位。",
-      "original": "⚽ DFBPOKAL · 1 December, 17:00 UTC Holstein Kiel — 1. FC Köln The odds lean one way. 🎯 Main pick: Holstein Kiel under 1.5 goals · 69% Home 21% · Draw 24% · Away",
       "translated": true,
       "channel_weight": 0.5
     },
@@ -121,6 +106,66 @@
       "original": "FEEDINCO.com Tips for Tuesday, 01 December 1 - Bayern Munich - Hertha BSC 1X - Internazionale Milano - Genoa 2 - CD Extremadura - Betis O1.5 - B. Monchengladbac",
       "translated": true,
       "channel_weight": 0.7931
+    },
+    {
+      "id": 18232,
+      "channel": "forepitch_tips",
+      "time": "2026-12-01 17:04",
+      "code": "周二007",
+      "key": "20261202_周二007",
+      "league": "意大利杯",
+      "category": "赛前军情",
+      "is_tip": false,
+      "match": "国际米兰 VS 热那亚",
+      "chinese": "意大利杯，国际米兰（国米）对热那亚。模型给主胜八成出头，大概率四比零。预计进球两点八对零点七。阵容伤停无消息。资金跟风偏主胜，但只是模型，不作指导。",
+      "original": "⭐ Match of the day Inter — Genoa COPPA, 20:00 UTC Model: 1 81% · X 13% · 2 6% Most likely score: 4:0 Expected goals: 2.8–0.7 Form (last 5): Inter 🟢 🟢 ⚪ 🟢 🟢 Geno",
+      "translated": true,
+      "channel_weight": 0.5
+    },
+    {
+      "id": 18224,
+      "channel": "football_predictions_ai",
+      "time": "2026-12-01 17:00",
+      "code": "周二005",
+      "key": "20261202_周二005",
+      "league": "荷兰杯",
+      "category": "推单·已开赛",
+      "is_tip": true,
+      "match": "威廉二世 VS SBV精英",
+      "chinese": "周二005荷兰杯，威廉二世主场对精英。机构开客让平半，水位一点三二，信心七成六，明摆着力挺客队；本杯赛客胜率也有五成四。可主队这季六连胜、客队五连败，冷热拧巴，这平半上盘偏险，悠着点下。",
+      "original": "🔥 HOT PICK 🇳🇱 KNVB Beker 🆚 Willem II vs Excelsior 🕐 Tue, 1 Dec · 19:00 UTC 💡 Asian Handicap: Away -0.25 📊 Odds: 1.32 ✅ Confidence: 76% 📌 Match Facts • KNVB Beke",
+      "translated": true,
+      "channel_weight": 0.5
+    },
+    {
+      "id": 18304,
+      "channel": "feedinco",
+      "time": "2026-12-01 23:05",
+      "code": "周三010",
+      "key": "20261203_周三010",
+      "league": "英超",
+      "category": "推单",
+      "is_tip": true,
+      "match": "纽卡斯尔 VS 曼联",
+      "chinese": "周三纽卡斯尔对曼联，主打小球，全场进球不超一球。两队近来都收着打，盘口开小1.5，水位稳，机构态度一致。没伤停消息，就按小球方向下，别贪大球。",
+      "original": "FEEDINCO.com Tips for Wednesday, 02 December 1X - Liverpool - Sunderland O1.5 - Newcastle - Man Utd O1.5 - Rangers - Dundee Utd X2 - FC Dundee - Celtic 🔥 All up",
+      "translated": true,
+      "channel_weight": 0.7931
+    },
+    {
+      "id": 18303,
+      "channel": "forepitch_tips",
+      "time": "2026-12-01 22:33",
+      "code": "周二004",
+      "key": "20261202_周二004",
+      "league": "德国杯",
+      "category": "推单·已开赛",
+      "is_tip": true,
+      "match": "基尔 VS 科隆",
+      "chinese": "老客们听好，周二004德国杯基尔对科隆。客胜56%，科隆不败79%，方向偏客。大小球有分歧：小1.5球69%，大2.5球55%，双方都进球55%，参考比分1比2。没提伤停，临场盯水位。",
+      "original": "⚽ DFBPOKAL · 1 December, 17:00 UTC Holstein Kiel — 1. FC Köln The odds lean one way. 🎯 Main pick: Holstein Kiel under 1.5 goals · 69% Home 21% · Draw 24% · Away",
+      "translated": true,
+      "channel_weight": 0.5
     },
     {
       "id": 18003,
@@ -3142,9 +3187,9 @@
   ],
   "health": {
     "stale": false,
-    "last_updated": "2026-12-02 00:21:19",
-    "last_nonempty_at": "2026-12-02 00:21:19",
-    "live_count": 9,
+    "last_updated": "2026-12-02 02:51:11",
+    "last_nonempty_at": "2026-12-02 02:51:11",
+    "live_count": 12,
     "archived_count": 200,
     "active_matches": 16,
     "llm_providers": [
@@ -3152,6 +3197,6 @@
       "openrouter"
     ],
     "fuzzy_index": true,
-    "checked_at": "2026-12-02 00:21:19"
+    "checked_at": "2026-12-02 02:51:11"
   }
 }
