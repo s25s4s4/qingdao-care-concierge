@@ -1,7 +1,38 @@
 {
-  "updated_at": "2026-12-01 06:30:34",
-  "total_tips": 0,
-  "live_feed": [],
+  "updated_at": "2026-12-01 11:39:06",
+  "total_tips": 2,
+  "live_feed": [
+    {
+      "id": 18036,
+      "channel": "feedinco",
+      "time": "2026-11-30 23:05",
+      "code": "周二007",
+      "key": "20261202_周二007",
+      "league": "意大利杯",
+      "category": "赛前军情",
+      "is_tip": false,
+      "match": "国际米兰 VS 热那亚",
+      "chinese": "周二007意大利杯，国际米兰（国际米兰）对阵热那亚（热那亚），盘口显示主胜或平局倾向，无伤停与阵容变动，盘口未出现显著异动。",
+      "original": "FEEDINCO.com Tips for Tuesday, 01 December 1 - Bayern Munich - Hertha BSC 1X - Internazionale Milano - Genoa 2 - CD Extremadura - Betis O1.5 - B. Monchengladbac",
+      "translated": true,
+      "channel_weight": 0.7931
+    },
+    {
+      "id": 18003,
+      "channel": "FabrizioRomano",
+      "time": "2026-11-30 19:53",
+      "code": "周三011",
+      "key": "20261203_周三011",
+      "league": "西甲",
+      "category": "赛前军情",
+      "is_tip": false,
+      "match": "巴萨 VS 马竞",
+      "chinese": "巴尔德伤愈合练大概率出战，巴萨左路攻防回血强力利好主胜。马竞客场硬仗防平为主，核心复出支撑主让盘信心，首选主胜防平。",
+      "original": "🚨 Alejandro Balde returns to team training, working to be available this week for Barça.",
+      "translated": true,
+      "channel_weight": 0.5
+    }
+  ],
   "archived": [
     {
       "id": 17963,
@@ -3006,16 +3037,16 @@
   ],
   "health": {
     "stale": false,
-    "last_updated": "2026-12-01 06:30:34",
-    "last_nonempty_at": "2026-12-01 06:00:45",
-    "live_count": 0,
+    "last_updated": "2026-12-01 11:39:06",
+    "last_nonempty_at": "2026-12-01 11:39:06",
+    "live_count": 2,
     "archived_count": 200,
-    "active_matches": 1,
+    "active_matches": 19,
     "llm_providers": [
       "local",
       "openrouter"
     ],
     "fuzzy_index": true,
-    "checked_at": "2026-12-01 06:30:34"
+    "checked_at": "2026-12-01 11:39:06"
   }
 }
