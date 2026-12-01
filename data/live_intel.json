@@ -1,7 +1,22 @@
 {
-  "updated_at": "2026-12-01 16:15:30",
-  "total_tips": 3,
+  "updated_at": "2026-12-01 17:12:31",
+  "total_tips": 4,
   "live_feed": [
+    {
+      "id": 18215,
+      "channel": "sure2scoreprediction",
+      "time": "2026-12-01 16:10",
+      "code": "周二006",
+      "key": "20261202_周二006",
+      "league": "英超",
+      "category": "推单",
+      "is_tip": true,
+      "match": "考文垂 VS 伊普斯",
+      "chinese": "老客记好，周二006英超，考文垂对伊普斯。外盘透的口风就一条：大1.5球，进球数看多，奔着两球以上打。伤停这边没信儿，资金面也稳当、没见异动。就照大球方向琢磨，别整花的。",
+      "original": "🚀 🚀 🚀 FREE FOOTBALL TIPS 🚀 🚀 🚀 📅 01/12/2026 ⚽ Germany: DFB Pokal 🏳️ Bayern München vs Hertha BSC ✅ Prediction: Home win ⚽ England - Premier League 🏳️ Coventry v",
+      "translated": true,
+      "channel_weight": 0.5
+    },
     {
       "id": 18190,
       "channel": "victorspredict",
@@ -3052,9 +3067,9 @@
   ],
   "health": {
     "stale": false,
-    "last_updated": "2026-12-01 16:15:30",
-    "last_nonempty_at": "2026-12-01 16:15:30",
-    "live_count": 3,
+    "last_updated": "2026-12-01 17:12:31",
+    "last_nonempty_at": "2026-12-01 17:12:31",
+    "live_count": 4,
     "archived_count": 200,
     "active_matches": 19,
     "llm_providers": [
@@ -3062,6 +3077,6 @@
       "openrouter"
     ],
     "fuzzy_index": true,
-    "checked_at": "2026-12-01 16:15:30"
+    "checked_at": "2026-12-01 17:12:31"
   }
 }
