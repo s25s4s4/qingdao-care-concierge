@@ -1,7 +1,37 @@
 {
-  "updated_at": "2026-12-02 04:16:11",
-  "total_tips": 11,
+  "updated_at": "2026-12-02 06:01:24",
+  "total_tips": 12,
   "live_feed": [
+    {
+      "id": 18304,
+      "channel": "feedinco",
+      "time": "2026-12-01 23:05",
+      "code": "周三010",
+      "key": "20261203_周三010",
+      "league": "英超",
+      "category": "推单",
+      "is_tip": true,
+      "match": "纽卡斯尔 VS 曼联",
+      "chinese": "周三纽卡斯尔对曼联，主打小球，全场进球不超一球。两队近来都收着打，盘口开小1.5，水位稳，机构态度一致。没伤停消息，就按小球方向下，别贪大球。",
+      "original": "FEEDINCO.com Tips for Wednesday, 02 December 1X - Liverpool - Sunderland O1.5 - Newcastle - Man Utd O1.5 - Rangers - Dundee Utd X2 - FC Dundee - Celtic 🔥 All up",
+      "translated": true,
+      "channel_weight": 0.7931
+    },
+    {
+      "id": 18256,
+      "channel": "FabrizioRomano",
+      "time": "2026-12-01 20:13",
+      "code": "周三010",
+      "key": "20261203_周三010",
+      "league": "英超",
+      "category": "推单",
+      "is_tip": true,
+      "match": "纽卡斯尔 VS 曼联",
+      "chinese": "本场（纽卡斯尔）对（曼联），（曼联）突发高层地震，高管即刻离任，军心与备战恐受扰。原文未报盘口水位，资金暗流未明，客胜别重锤，方向防平，让球谨慎，临场再看。",
+      "original": "🚨 BREAKING: Manchester United and Jason Wilcox part ways, decision made — it’s over. Director under scrutiny for several weeks and now leaving his role with imm",
+      "translated": true,
+      "channel_weight": 0.5
+    },
     {
       "id": 18346,
       "channel": "forepitch_tips",
@@ -136,21 +166,6 @@
       "original": "🔥 HOT PICK 🇳🇱 KNVB Beker 🆚 Willem II vs Excelsior 🕐 Tue, 1 Dec · 19:00 UTC 💡 Asian Handicap: Away -0.25 📊 Odds: 1.32 ✅ Confidence: 76% 📌 Match Facts • KNVB Beke",
       "translated": true,
       "channel_weight": 0.5
-    },
-    {
-      "id": 18304,
-      "channel": "feedinco",
-      "time": "2026-12-01 23:05",
-      "code": "周三010",
-      "key": "20261203_周三010",
-      "league": "英超",
-      "category": "推单",
-      "is_tip": true,
-      "match": "纽卡斯尔 VS 曼联",
-      "chinese": "周三纽卡斯尔对曼联，主打小球，全场进球不超一球。两队近来都收着打，盘口开小1.5，水位稳，机构态度一致。没伤停消息，就按小球方向下，别贪大球。",
-      "original": "FEEDINCO.com Tips for Wednesday, 02 December 1X - Liverpool - Sunderland O1.5 - Newcastle - Man Utd O1.5 - Rangers - Dundee Utd X2 - FC Dundee - Celtic 🔥 All up",
-      "translated": true,
-      "channel_weight": 0.7931
     },
     {
       "id": 18003,
@@ -3172,9 +3187,9 @@
   ],
   "health": {
     "stale": false,
-    "last_updated": "2026-12-02 04:16:11",
-    "last_nonempty_at": "2026-12-02 04:16:11",
-    "live_count": 11,
+    "last_updated": "2026-12-02 06:01:24",
+    "last_nonempty_at": "2026-12-02 06:01:24",
+    "live_count": 12,
     "archived_count": 200,
     "active_matches": 15,
     "llm_providers": [
@@ -3182,6 +3197,6 @@
       "openrouter"
     ],
     "fuzzy_index": true,
-    "checked_at": "2026-12-02 04:16:11"
+    "checked_at": "2026-12-02 06:01:24"
   }
 }
