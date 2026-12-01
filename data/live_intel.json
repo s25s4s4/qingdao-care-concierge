@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-02 06:01:24",
-  "total_tips": 12,
+  "updated_at": "2026-12-02 06:36:59",
+  "total_tips": 4,
   "live_feed": [
     {
       "id": 18304,
@@ -18,6 +18,21 @@
       "channel_weight": 0.7931
     },
     {
+      "id": 18270,
+      "channel": "FabrizioRomano",
+      "time": "2026-12-01 20:38",
+      "code": "周三010",
+      "key": "20261203_周三010",
+      "league": "英超",
+      "category": "赛前军情",
+      "is_tip": false,
+      "match": "纽卡斯尔 VS 曼联",
+      "chinese": "曼联突发，技术主管与俱乐部缘分已尽，军心恐有波动。纽卡主场对曼联，客队伤停、首发、盘口水位暂无实信，资金面也看不出方向，先观望，别急着追客胜。",
+      "original": "🚨 Jason Wilcox and Manchester United: it’s over.",
+      "translated": true,
+      "channel_weight": 0.5
+    },
+    {
       "id": 18256,
       "channel": "FabrizioRomano",
       "time": "2026-12-01 20:13",
@@ -32,6 +47,23 @@
       "translated": true,
       "channel_weight": 0.5
     },
+    {
+      "id": 18003,
+      "channel": "FabrizioRomano",
+      "time": "2026-11-30 19:53",
+      "code": "周三011",
+      "key": "20261203_周三011",
+      "league": "西甲",
+      "category": "赛前军情",
+      "is_tip": false,
+      "match": "巴萨 VS 马竞",
+      "chinese": "巴尔德伤愈合练大概率出战，巴萨左路攻防回血强力利好主胜。马竞客场硬仗防平为主，核心复出支撑主让盘信心，首选主胜防平。",
+      "original": "🚨 Alejandro Balde returns to team training, working to be available this week for Barça.",
+      "translated": true,
+      "channel_weight": 0.5
+    }
+  ],
+  "archived": [
     {
       "id": 18346,
       "channel": "forepitch_tips",
@@ -167,23 +199,6 @@
       "translated": true,
       "channel_weight": 0.5
     },
-    {
-      "id": 18003,
-      "channel": "FabrizioRomano",
-      "time": "2026-11-30 19:53",
-      "code": "周三011",
-      "key": "20261203_周三011",
-      "league": "西甲",
-      "category": "赛前军情",
-      "is_tip": false,
-      "match": "巴萨 VS 马竞",
-      "chinese": "巴尔德伤愈合练大概率出战，巴萨左路攻防回血强力利好主胜。马竞客场硬仗防平为主，核心复出支撑主让盘信心，首选主胜防平。",
-      "original": "🚨 Alejandro Balde returns to team training, working to be available this week for Barça.",
-      "translated": true,
-      "channel_weight": 0.5
-    }
-  ],
-  "archived": [
     {
       "id": 18303,
       "channel": "forepitch_tips",
@@ -3048,155 +3063,20 @@
       "original": "After their trip to Newcastle this weekend, Arsenal won't leave London for their next 11 games! 📍 😱",
       "translated": true,
       "channel_weight": 0.5
-    },
-    {
-      "id": 15031,
-      "channel": "betminesfootballpredictions",
-      "time": "2026-11-21 19:20",
-      "code": "周六021",
-      "key": "20261122_周六021",
-      "league": "西甲",
-      "category": "推单·已开赛",
-      "is_tip": true,
-      "match": "塞维利亚 VS 贝蒂斯",
-      "chinese": "周六西甲塞维利亚对贝蒂斯，球队状态火热，红牌概率高，三五以上，机构看好红牌，盘口暂无明显变动，暂无伤停与轮换信息，投注需谨慎。",
-      "original": "🔥 OUR WEEKLY DOUBLE 🔥 Three teams, three results to follow! 🏟 MANCHESTER CITY – TO WIN (1) 🏟 INTER – DOUBLE CHANCE (X2) 🏟 ROMA – TO WIN (2) 🇪🇸 SEVILLA DERBY – S",
-      "translated": true,
-      "channel_weight": 0.5
-    },
-    {
-      "id": 14875,
-      "channel": "betiper_official",
-      "time": "2026-11-21 05:09",
-      "code": "周六021",
-      "key": "20261122_周六021",
-      "league": "西甲",
-      "category": "推单",
-      "is_tip": true,
-      "match": "塞维利亚 VS 贝蒂斯",
-      "chinese": "塞维利亚对皇家贝蒂斯，方向看主胜，赔率三点零五。伤停、首发暂无准信，盘口资金也没见明显异动。这场主胜能参考，临场别追高，等盘稳一点再下手。",
-      "original": "📊 Betiper Elite Picks — Recent Results: 🔹 Farul Constanta vs Universitatea Cluj (Under 2.5) — ❌ Lost @ 1.87 Daily profit: $-100 (based on flat $100 stakes) 🌟 Be",
-      "translated": true,
-      "channel_weight": 0.5
-    },
-    {
-      "id": 15215,
-      "channel": "calciomercato",
-      "time": "2026-11-22 01:40",
-      "code": "周六018",
-      "key": "20261122_周六018",
-      "league": "意甲",
-      "category": "赛前军情",
-      "is_tip": false,
-      "match": "帕尔马 VS 罗马",
-      "chinese": "周六018意甲，帕尔马（主）0-1罗马（客）客胜，39分钟马伦进球，迪巴拉助攻，暂无伤停或阵容变动，盘口未见大幅波动，进球数倾向1球。",
-      "original": "🏆 SERIE A 🏆 11ª Giornata GOAL ⚪ Parma 0-1 Roma 🟡 ⚽️ D. Malen 👟 P. Dybala ⏱️ 39’ ⚽️",
-      "translated": true,
-      "channel_weight": 0.5
-    },
-    {
-      "id": 15156,
-      "channel": "forepitch_tips",
-      "time": "2026-11-21 22:38",
-      "code": "周六018",
-      "key": "20261122_周六018",
-      "league": "意甲",
-      "category": "赛前军情",
-      "is_tip": false,
-      "match": "帕尔马 VS 罗马",
-      "chinese": "周六晚间，意甲，(帕尔马)对(罗马)。数据模型看好小球，预计双方总进球不到四球。主队胜机九，客队胜机七十，双方进球概率五十。开球前可能调整。",
-      "original": "⚽ Serie A · 21 November, 17:00 UTC Parma — Roma The model sees a clear edge. 🎯 Main pick: Under 4 goals · 71% Home 9% · Draw 21% · Away 70% · X2 91% both score ",
-      "translated": true,
-      "channel_weight": 0.5
-    },
-    {
-      "id": 15183,
-      "channel": "KTipsFootball",
-      "time": "2026-11-22 00:20",
-      "code": "周六017",
-      "key": "20261121_周六017",
-      "league": "荷甲",
-      "category": "赛前军情",
-      "is_tip": false,
-      "match": "奈梅亨 VS 埃因霍温",
-      "chinese": "各位老客，奈梅亨对埃因霍温这场，外盘有人喊上半场大2.5球，滚球方向看进球多。伤停、首发、盘口水位原文一个字没提，别自己脑补。就这一条，参考着看，别上头。",
-      "original": "Trying first live fun bet of the day Nijmegen VS PSV (Dutch League) (Live) HT over 2.5 goals Follow at own risk and good luck 😬",
-      "translated": true,
-      "channel_weight": 0.5
-    },
-    {
-      "id": 15182,
-      "channel": "KTipsFootball",
-      "time": "2026-11-22 00:00",
-      "code": "周六017",
-      "key": "20261121_周六017",
-      "league": "荷甲",
-      "category": "赛前军情",
-      "is_tip": false,
-      "match": "奈梅亨 VS 埃因霍温",
-      "chinese": "老客们，周六017荷甲奈梅亨对埃因霍温。这条是滚球玩法：半场大2.5球，上半场就得进够3个。发帖人自己都写“风险自负”，纯娱乐性质，没提伤停、阵容，也没提盘口异动。想跟随意，别上头。",
-      "original": "Trying first live fun bet of the day Nijmegen VS PSV (Dutch League) (Live) HT over 2.5 goals Follow at own risk and good luck 😬",
-      "translated": true,
-      "channel_weight": 0.5
-    },
-    {
-      "id": 14640,
-      "channel": "football_predictions_ai",
-      "time": "2026-11-20 15:00",
-      "code": "周六017",
-      "key": "20261121_周六017",
-      "league": "荷甲",
-      "category": "推单",
-      "is_tip": true,
-      "match": "奈梅亨 VS 埃因霍温",
-      "chinese": "老球探速报：周六017荷甲奈梅亨主场迎战埃因霍温，赛前情报明确——双方进球倾向突出，机构赔率1.31。阵容方面无核心伤停，盘口资金流向平稳，无异常变动。老客们可重点关注双方进球玩法。",
-      "original": "🎰 WEEKEND ACCUMULATOR 1. 🇳🇱 Eredivisie NEC Nijmegen vs PSV Eindhoven · Sat 15:30 UTC 💡 BTTS: Yes @ 1.31 2. 🇳🇱 Eredivisie Feyenoord vs Excelsior · Sat 17:45 UTC ",
-      "translated": true,
-      "channel_weight": 0.5
-    },
-    {
-      "id": 15071,
-      "channel": "forepitch_tips",
-      "time": "2026-11-21 20:03",
-      "code": "周六008",
-      "key": "20261121_周六008",
-      "league": "德甲",
-      "category": "赛前军情",
-      "is_tip": false,
-      "match": "门兴 VS 多特蒙德",
-      "chinese": "周六008德甲（格拉德巴赫）对（多特蒙德）开球22时30分，机构偏向客胜且大球，过半概率进2球以上，双方均有得分，主推格拉德巴赫进球。暂无伤停阵容变动。",
-      "original": "⚽ Bundesliga · 21 November, 14:30 UTC Borussia Mönchengladbach — Borussia Dortmund A confident lean, not a certainty. 🎯 Main pick: Borussia Mönchengladbach to s",
-      "translated": true,
-      "channel_weight": 0.5
-    },
-    {
-      "id": 15032,
-      "channel": "TipstrrTips",
-      "time": "2026-11-21 19:05",
-      "code": "周六012",
-      "key": "20261121_周六012",
-      "league": "英超",
-      "category": "推单",
-      "is_tip": true,
-      "match": "伯恩茅斯 VS 诺丁汉",
-      "chinese": "周六英超，伯恩茅斯对诺丁汉森林，周六晚九点开球。看好伯恩茅斯取胜。赔率十比十一，接近一半一半。老球探说状态火热。伤停阵容没提，盘口也没异动。今晚按主胜踩。",
-      "original": "Our daily free football tip comes from Lucra , who is backing in-form Bournemouth at around even money to get the better of Nottingham Forest in Saturday's Prem",
-      "translated": true,
-      "channel_weight": 0.5
     }
   ],
   "health": {
     "stale": false,
-    "last_updated": "2026-12-02 06:01:24",
-    "last_nonempty_at": "2026-12-02 06:01:24",
-    "live_count": 12,
+    "last_updated": "2026-12-02 06:36:59",
+    "last_nonempty_at": "2026-12-02 06:36:59",
+    "live_count": 4,
     "archived_count": 200,
-    "active_matches": 15,
+    "active_matches": 12,
     "llm_providers": [
       "local",
       "openrouter"
     ],
     "fuzzy_index": true,
-    "checked_at": "2026-12-02 06:01:24"
+    "checked_at": "2026-12-02 06:36:59"
   }
 }
