@@ -1,7 +1,52 @@
 {
-  "updated_at": "2026-12-01 23:56:57",
-  "total_tips": 8,
+  "updated_at": "2026-12-02 00:21:19",
+  "total_tips": 9,
   "live_feed": [
+    {
+      "id": 18272,
+      "channel": "TipstrrTips",
+      "time": "2026-12-01 21:06",
+      "code": "周二006",
+      "key": "20261202_周二006",
+      "league": "英超",
+      "category": "推单·已开赛",
+      "is_tip": true,
+      "match": "考文垂 VS 伊普斯",
+      "chinese": "周二英超，考文垂（考文垂城）对伊普斯（伊普斯巢镇），凌晨开球。机构看好考文垂（考文垂城）取胜，欧赔跌到二点三八，给到值。主场偏向进球，伤停和首发没料，资金方向没异动。",
+      "original": "Our daily free football tip is provided by EV Data Picks , who is backing Coventry City as good value to get the better of Ipswich Town in Tuesday's Premier Lea",
+      "translated": true,
+      "channel_weight": 0.5
+    },
+    {
+      "id": 18185,
+      "channel": "matchplug",
+      "time": "2026-12-01 15:01",
+      "code": "周二006",
+      "key": "20261202_周二006",
+      "league": "英超",
+      "category": "赛前军情",
+      "is_tip": false,
+      "match": "考文垂 VS 伊普斯",
+      "chinese": "英超（考文垂）对（伊普斯维奇），外盘就一个方向：双方都得进球，水位一点五五。伤停、首发、资金异动一概没有，就这么干巴巴一条，老规矩，别嫌少，照着走就行。",
+      "original": "Coventry vs Ipswich Premier League · 20:00 UTC Market: BTTS/GG Pick: GG Odds: 1.55",
+      "translated": true,
+      "channel_weight": 0.5
+    },
+    {
+      "id": 18215,
+      "channel": "sure2scoreprediction",
+      "time": "2026-12-01 16:10",
+      "code": "周二006",
+      "key": "20261202_周二006",
+      "league": "英超",
+      "category": "推单",
+      "is_tip": true,
+      "match": "考文垂 VS 伊普斯",
+      "chinese": "老客记好，周二006英超，考文垂对伊普斯。外盘透的口风就一条：大1.5球，进球数看多，奔着两球以上打。伤停这边没信儿，资金面也稳当、没见异动。就照大球方向琢磨，别整花的。",
+      "original": "🚀 🚀 🚀 FREE FOOTBALL TIPS 🚀 🚀 🚀 📅 01/12/2026 ⚽ Germany: DFB Pokal 🏳️ Bayern München vs Hertha BSC ✅ Prediction: Home win ⚽ England - Premier League 🏳️ Coventry v",
+      "translated": true,
+      "channel_weight": 0.5
+    },
     {
       "id": 18304,
       "channel": "feedinco",
@@ -76,36 +121,6 @@
       "original": "FEEDINCO.com Tips for Tuesday, 01 December 1 - Bayern Munich - Hertha BSC 1X - Internazionale Milano - Genoa 2 - CD Extremadura - Betis O1.5 - B. Monchengladbac",
       "translated": true,
       "channel_weight": 0.7931
-    },
-    {
-      "id": 18185,
-      "channel": "matchplug",
-      "time": "2026-12-01 15:01",
-      "code": "周二006",
-      "key": "20261202_周二006",
-      "league": "英超",
-      "category": "赛前军情",
-      "is_tip": false,
-      "match": "考文垂 VS 伊普斯",
-      "chinese": "英超（考文垂）对（伊普斯维奇），外盘就一个方向：双方都得进球，水位一点五五。伤停、首发、资金异动一概没有，就这么干巴巴一条，老规矩，别嫌少，照着走就行。",
-      "original": "Coventry vs Ipswich Premier League · 20:00 UTC Market: BTTS/GG Pick: GG Odds: 1.55",
-      "translated": true,
-      "channel_weight": 0.5
-    },
-    {
-      "id": 18215,
-      "channel": "sure2scoreprediction",
-      "time": "2026-12-01 16:10",
-      "code": "周二006",
-      "key": "20261202_周二006",
-      "league": "英超",
-      "category": "推单",
-      "is_tip": true,
-      "match": "考文垂 VS 伊普斯",
-      "chinese": "老客记好，周二006英超，考文垂对伊普斯。外盘透的口风就一条：大1.5球，进球数看多，奔着两球以上打。伤停这边没信儿，资金面也稳当、没见异动。就照大球方向琢磨，别整花的。",
-      "original": "🚀 🚀 🚀 FREE FOOTBALL TIPS 🚀 🚀 🚀 📅 01/12/2026 ⚽ Germany: DFB Pokal 🏳️ Bayern München vs Hertha BSC ✅ Prediction: Home win ⚽ England - Premier League 🏳️ Coventry v",
-      "translated": true,
-      "channel_weight": 0.5
     },
     {
       "id": 18003,
@@ -3127,9 +3142,9 @@
   ],
   "health": {
     "stale": false,
-    "last_updated": "2026-12-01 23:56:57",
-    "last_nonempty_at": "2026-12-01 23:56:57",
-    "live_count": 8,
+    "last_updated": "2026-12-02 00:21:19",
+    "last_nonempty_at": "2026-12-02 00:21:19",
+    "live_count": 9,
     "archived_count": 200,
     "active_matches": 16,
     "llm_providers": [
@@ -3137,6 +3152,6 @@
       "openrouter"
     ],
     "fuzzy_index": true,
-    "checked_at": "2026-12-01 23:56:57"
+    "checked_at": "2026-12-02 00:21:19"
   }
 }
