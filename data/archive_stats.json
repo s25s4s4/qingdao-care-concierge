@@ -335,7 +335,15 @@
       "teams": 385,
       "teams_ge10": 8,
       "leagues": 34
+    },
+    {
+      "date": "2026-12-02",
+      "total": 635,
+      "added": 0,
+      "teams": 385,
+      "teams_ge10": 8,
+      "leagues": 34
     }
   ],
-  "updated_at": "2026-12-01 23:59:31"
+  "updated_at": "2026-12-02 00:00:36"
 }
