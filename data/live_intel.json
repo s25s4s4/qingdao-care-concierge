@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-03 06:31:09",
-  "total_tips": 5,
+  "updated_at": "2026-12-03 07:01:31",
+  "total_tips": 1,
   "live_feed": [
     {
       "id": 18597,
@@ -16,7 +16,9 @@
       "original": "FEEDINCO.com Tips for Thursday, 03 December 1 - CR Flamengo RJ - Chapecoense SC 1X - AL Taawoun FC - Abha Club 1X - Cruzeiro EC MG - SC Internacional RS 1X - Ju",
       "translated": true,
       "channel_weight": 0.7931
-    },
+    }
+  ],
+  "archived": [
     {
       "id": 18584,
       "channel": "komboanalysisandprediction",
@@ -76,9 +78,7 @@
       "original": "🚨 Alejandro Balde returns to team training, working to be available this week for Barça.",
       "translated": true,
       "channel_weight": 0.5
-    }
-  ],
-  "archived": [
+    },
     {
       "id": 18304,
       "channel": "feedinco",
@@ -3018,80 +3018,20 @@
       "original": "Mauricio Pochettino begins his Manchester United managerial career at Anfield today 🔥 United hold the advantage over Liverpool in their all-time head-to-head re",
       "translated": true,
       "channel_weight": 0.5
-    },
-    {
-      "id": 15481,
-      "channel": "TipstrrTips",
-      "time": "2026-11-22 21:10",
-      "code": "周日012",
-      "key": "20261123_周日012",
-      "league": "英超",
-      "category": "推单",
-      "is_tip": true,
-      "match": "利物浦 VS 曼联",
-      "chinese": "本场英超（利物浦）对阵（曼联）盘口2.10（11比10）显示曼联取胜或逼平更具价值，机构偏好外围下注，首发阵容保持不变，暂无伤病影响。",
-      "original": "Sunday's free football tip from Twelve a Side suggests that Mauricio Pochettino's first game in charge could make Manchester United good value at better than ev",
-      "translated": true,
-      "channel_weight": 0.5
-    },
-    {
-      "id": 15443,
-      "channel": "Upper90TipsFree",
-      "time": "2026-11-22 19:30",
-      "code": "周日012",
-      "key": "20261123_周日012",
-      "league": "英超",
-      "category": "赛前军情",
-      "is_tip": false,
-      "match": "利物浦 VS 曼联",
-      "chinese": "老客们，利物浦主场迎战曼联，电报那边的路子就一条：双方都能进球，两队都破门。伤停、首发没提，盘口水位也没见异动，就一个进球倾向。参考着下，别上头。",
-      "original": "🏴󠁧󠁢󠁥󠁮󠁧󠁿 PREMIER LEAGUE DOUBLE —————————————— [Double] - - - - - - - 🏟 Hull v Brighton (Bet Builder) 📝 BRIGHTON OVER 14.5 SHOTS 📝 BRIGHTON OVER 4.5 SHOTS IN 1ST ",
-      "translated": true,
-      "channel_weight": 0.5
-    },
-    {
-      "id": 15478,
-      "channel": "forepitch_tips",
-      "time": "2026-11-22 20:07",
-      "code": "周日010",
-      "key": "20261122_周日010",
-      "league": "德甲",
-      "category": "赛前军情",
-      "is_tip": false,
-      "match": "奥格斯堡 VS 美因茨",
-      "chinese": "奥格斯堡对美因茨，周日晚开战。模型明确看好大球，预计双方进球。主胜三一，客胜三九，平三零；大球六九，双方进球七一。伤停阵容未提，按现有首发。模型十二点数据，开赛前可能调。",
-      "original": "⚽ Bundesliga · 22 November, 14:30 UTC Augsburg — Mainz 05 The model sees a clear edge. 🎯 Main pick: Over 2.5 goals · 69% Home 31% · Draw 30% · Away 39% · X2 69%",
-      "translated": true,
-      "channel_weight": 0.5
-    },
-    {
-      "id": 15372,
-      "channel": "victorspredict",
-      "time": "2026-11-22 16:00",
-      "code": "周日006",
-      "key": "20261122_周日006",
-      "league": "西甲",
-      "category": "推单",
-      "is_tip": true,
-      "match": "巴萨 VS 比利亚雷",
-      "chinese": "巴萨主场对垒比利亚雷，机构直接开出主胜一点二五的深盘，摆明拿主队当稳胆供着。这水位低得烫手，外盘态度一边倒看多主胜。伤停阵容这边暂无风吹草动，就凭这盘口倾向，主胜方向够硬，串关做胆可以放心上。",
-      "original": "🏆 BANKER TIPS - 22-11-2026 Barcelona vs Villarreal Spain: La Liga Prediction: Home (1.25) 🔗 View Details Hougang United vs Tampines Rovers Singapore: Premier Le",
-      "translated": true,
-      "channel_weight": 1.0
     }
   ],
   "health": {
     "stale": false,
-    "last_updated": "2026-12-03 06:31:09",
-    "last_nonempty_at": "2026-12-03 06:31:09",
-    "live_count": 5,
+    "last_updated": "2026-12-03 07:01:31",
+    "last_nonempty_at": "2026-12-03 07:01:31",
+    "live_count": 1,
     "archived_count": 200,
-    "active_matches": 4,
+    "active_matches": 3,
     "llm_providers": [
       "local",
       "openrouter"
     ],
     "fuzzy_index": true,
-    "checked_at": "2026-12-03 06:31:09"
+    "checked_at": "2026-12-03 07:01:31"
   }
 }
