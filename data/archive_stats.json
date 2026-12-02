@@ -346,12 +346,12 @@
     },
     {
       "date": "2026-12-03",
-      "total": 642,
-      "added": 0,
+      "total": 645,
+      "added": 3,
       "teams": 386,
-      "teams_ge10": 10,
+      "teams_ge10": 12,
       "leagues": 35
     }
   ],
-  "updated_at": "2026-12-03 05:34:24"
+  "updated_at": "2026-12-03 05:35:24"
 }
