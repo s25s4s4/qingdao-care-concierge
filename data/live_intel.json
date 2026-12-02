@@ -1,7 +1,82 @@
 {
-  "updated_at": "2026-12-02 22:02:56",
-  "total_tips": 14,
+  "updated_at": "2026-12-02 23:11:40",
+  "total_tips": 16,
   "live_feed": [
+    {
+      "id": 18589,
+      "channel": "golazzoofficial",
+      "time": "2026-12-02 22:01",
+      "code": "周三004",
+      "key": "20261203_周三004",
+      "league": "英超",
+      "category": "推单·已开赛",
+      "is_tip": true,
+      "match": "赫尔城 VS 诺丁汉",
+      "chinese": "周三英超，赫尔城主场六战不败，客队诺丁汉森林近六场客场仅一胜且近两场零进，盘口给赫尔三点四主胜，价值明显，机构偏向客队但价格高，建议主胜。",
+      "original": "⚽ BET OF THE DAY — December 2, 2026 1️⃣ Arosa vs Celta Vigo ⚽ Bet: Match Winner: Celta Vigo (at Arosa, Copa del Rey) Odds: ~1.31 Copa del Rey | 20:00 Risk: Low ",
+      "translated": true,
+      "channel_weight": 0.5
+    },
+    {
+      "id": 18472,
+      "channel": "football_predictions_ai",
+      "time": "2026-12-02 16:00",
+      "code": "周三004",
+      "key": "20261203_周三004",
+      "league": "英超",
+      "category": "推单",
+      "is_tip": true,
+      "match": "赫尔城 VS 诺丁汉",
+      "chinese": "英超赫尔城对诺丁汉，机构开客让平半，水1.30，力挺客队。诺丁汉虽近四连败且多场零封，但盘口未退，外盘态度坚定。看好客队不败，重点关注客让平半。",
+      "original": "⚽ BET OF THE DAY 🏴󠁧󠁢󠁥󠁮󠁧󠁿 Premier League 🆚 Hull City vs Nottingham Forest 🕐 Wed, 2 Dec · 19:30 UTC 💡 Asian Handicap: Away -0.25 📊 Odds: 1.30 ✅ Confidence: 77% 📌 ",
+      "translated": true,
+      "channel_weight": 0.5
+    },
+    {
+      "id": 18460,
+      "channel": "matchplug",
+      "time": "2026-12-02 15:19",
+      "code": "周三004",
+      "key": "20261203_周三004",
+      "league": "英超",
+      "category": "赛前军情",
+      "is_tip": false,
+      "match": "赫尔城 VS 诺丁汉",
+      "chinese": "这场英超（赫尔城对诺丁汉），那边给的盘口是双方进球，也就是两队都能破门，水位一点七五。伤停、首发、资金异动原文都没提，我不瞎编。就冲这个一点七五的双方进球，我倾向两队都进。",
+      "original": "Hull City vs Nottingham Forest Premier League · 19:30 UTC Market: BTTS/GG Pick: GG Odds: 1.75",
+      "translated": true,
+      "channel_weight": 0.5
+    },
+    {
+      "id": 18467,
+      "channel": "victorspredict",
+      "time": "2026-12-02 16:00",
+      "code": "周三003",
+      "key": "20261203_周三003",
+      "league": "英超",
+      "category": "推单·已开赛",
+      "is_tip": true,
+      "match": "利物浦 VS 桑德兰",
+      "chinese": "周三003，利物浦主场迎战桑德兰。外盘开主胜1.33，机构态度明确挺红军。伤停与盘口异动原文未提，不瞎猜。首选主胜，小防平。",
+      "original": "🏆 BANKER TIPS - 02-12-2026 Sumqayıt vs Qarabag Azerbaijan: Cup Prediction: Away (1.36) 🔗 View Details Liverpool vs Sunderland England: Premier League Prediction",
+      "translated": true,
+      "channel_weight": 1.0
+    },
+    {
+      "id": 18469,
+      "channel": "focuspredict",
+      "time": "2026-12-02 16:00",
+      "code": "周三003",
+      "key": "20261203_周三003",
+      "league": "英超",
+      "category": "推单",
+      "is_tip": true,
+      "match": "利物浦 VS 桑德兰",
+      "chinese": "周三003英超，利物浦主场迎战桑德兰。外盘直接报主胜，水位1.33，方向就是看好红军主场拿下。伤停、首发、资金异动都没提，咱不瞎编。一句话：主胜，别贪高赔！",
+      "original": "🎯 ACCA TIPS - 02-12-2026 Liverpool vs Sunderland England: Premier League Prediction: Home (1.33) 🔗 View Details Dundee vs Celtic Scotland: Premiership Predictio",
+      "translated": true,
+      "channel_weight": 1.0
+    },
     {
       "id": 18584,
       "channel": "komboanalysisandprediction",
@@ -166,51 +241,6 @@
       "original": "🚀 🚀 🚀 FREE FOOTBALL TIPS 🚀 🚀 🚀 📅 02/12/2026 ⚽ Spain: La Liga 🏳️ Real Sociedad vs Real Madrid ✅ Prediction: Away win ⚽ England Premier League 🏳️ Brentford vs Ars",
       "translated": true,
       "channel_weight": 0.5
-    },
-    {
-      "id": 18472,
-      "channel": "football_predictions_ai",
-      "time": "2026-12-02 16:00",
-      "code": "周三004",
-      "key": "20261203_周三004",
-      "league": "英超",
-      "category": "推单",
-      "is_tip": true,
-      "match": "赫尔城 VS 诺丁汉",
-      "chinese": "英超赫尔城对诺丁汉，机构开客让平半，水1.30，力挺客队。诺丁汉虽近四连败且多场零封，但盘口未退，外盘态度坚定。看好客队不败，重点关注客让平半。",
-      "original": "⚽ BET OF THE DAY 🏴󠁧󠁢󠁥󠁮󠁧󠁿 Premier League 🆚 Hull City vs Nottingham Forest 🕐 Wed, 2 Dec · 19:30 UTC 💡 Asian Handicap: Away -0.25 📊 Odds: 1.30 ✅ Confidence: 77% 📌 ",
-      "translated": true,
-      "channel_weight": 0.5
-    },
-    {
-      "id": 18460,
-      "channel": "matchplug",
-      "time": "2026-12-02 15:19",
-      "code": "周三004",
-      "key": "20261203_周三004",
-      "league": "英超",
-      "category": "赛前军情",
-      "is_tip": false,
-      "match": "赫尔城 VS 诺丁汉",
-      "chinese": "这场英超（赫尔城对诺丁汉），那边给的盘口是双方进球，也就是两队都能破门，水位一点七五。伤停、首发、资金异动原文都没提，我不瞎编。就冲这个一点七五的双方进球，我倾向两队都进。",
-      "original": "Hull City vs Nottingham Forest Premier League · 19:30 UTC Market: BTTS/GG Pick: GG Odds: 1.75",
-      "translated": true,
-      "channel_weight": 0.5
-    },
-    {
-      "id": 18469,
-      "channel": "focuspredict",
-      "time": "2026-12-02 16:00",
-      "code": "周三003",
-      "key": "20261203_周三003",
-      "league": "英超",
-      "category": "推单",
-      "is_tip": true,
-      "match": "利物浦 VS 桑德兰",
-      "chinese": "周三003英超，利物浦主场迎战桑德兰。外盘直接报主胜，水位1.33，方向就是看好红军主场拿下。伤停、首发、资金异动都没提，咱不瞎编。一句话：主胜，别贪高赔！",
-      "original": "🎯 ACCA TIPS - 02-12-2026 Liverpool vs Sunderland England: Premier League Prediction: Home (1.33) 🔗 View Details Dundee vs Celtic Scotland: Premiership Predictio",
-      "translated": true,
-      "channel_weight": 1.0
     }
   ],
   "archived": [
@@ -3217,9 +3247,9 @@
   ],
   "health": {
     "stale": false,
-    "last_updated": "2026-12-02 22:02:56",
-    "last_nonempty_at": "2026-12-02 22:02:56",
-    "live_count": 14,
+    "last_updated": "2026-12-02 23:11:40",
+    "last_nonempty_at": "2026-12-02 23:11:40",
+    "live_count": 16,
     "archived_count": 200,
     "active_matches": 13,
     "llm_providers": [
@@ -3227,6 +3257,6 @@
       "openrouter"
     ],
     "fuzzy_index": true,
-    "checked_at": "2026-12-02 22:02:56"
+    "checked_at": "2026-12-02 23:11:40"
   }
 }
