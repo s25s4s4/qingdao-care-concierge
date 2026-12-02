@@ -1,7 +1,67 @@
 {
-  "updated_at": "2026-12-03 04:22:23",
+  "updated_at": "2026-12-03 05:42:31",
   "total_tips": 21,
   "live_feed": [
+    {
+      "id": 18304,
+      "channel": "feedinco",
+      "time": "2026-12-01 23:05",
+      "code": "周三010",
+      "key": "20261203_周三010",
+      "league": "英超",
+      "category": "推单",
+      "is_tip": true,
+      "match": "纽卡斯尔 VS 曼联",
+      "chinese": "周三纽卡斯尔对曼联，主打小球，全场进球不超一球。两队近来都收着打，盘口开小1.5，水位稳，机构态度一致。没伤停消息，就按小球方向下，别贪大球。",
+      "original": "FEEDINCO.com Tips for Wednesday, 02 December 1X - Liverpool - Sunderland O1.5 - Newcastle - Man Utd O1.5 - Rangers - Dundee Utd X2 - FC Dundee - Celtic 🔥 All up",
+      "translated": true,
+      "channel_weight": 0.7931
+    },
+    {
+      "id": 18608,
+      "channel": "Upper90TipsFree",
+      "time": "2026-12-02 23:40",
+      "code": "周三010",
+      "key": "20261203_周三010",
+      "league": "英超",
+      "category": "推单·已开赛",
+      "is_tip": true,
+      "match": "纽卡斯尔 VS 曼联",
+      "chinese": "这场纽卡斯尔对曼联，情报就一条：双方都能进球，走大球方向。伤停、首发一概没提，盘口水位也没露。剩下的全是三串一注单和拉会员的废话，不看。",
+      "original": "🏴󠁧󠁢󠁥󠁮󠁧󠁿 PREMIER LEAGUE TREBLE —————————————— [Treble] - - - - - - - 🏟 Liverpool v Sunderland 📝 LIVERPOOL TO WIN 📝 LIVERPOOL OVER 3 CORNERS 🏴󠁧󠁢󠁥󠁮󠁧󠁿 England Premi",
+      "translated": true,
+      "channel_weight": 0.5
+    },
+    {
+      "id": 18258,
+      "channel": "FabrizioRomano",
+      "time": "2026-12-01 20:18",
+      "code": "周三010",
+      "key": "20261203_周三010",
+      "league": "英超",
+      "category": "推单",
+      "is_tip": true,
+      "match": "纽卡斯尔 VS 曼联",
+      "chinese": "曼联一名技术总监即刻离任，高层动荡还没压住，消息面偏空。客战纽卡斯尔，客胜信心受挫，临场别硬追，优先防平，让球盘口谨慎，阵容暂无更多，先看临场。",
+      "original": "🚨 BREAKING: Manchester United and Jason Wilcox part ways, decision made — it’s over. Director under scrutiny for several weeks and now leaving his role with imm",
+      "translated": true,
+      "channel_weight": 0.5
+    },
+    {
+      "id": 18461,
+      "channel": "matchplug",
+      "time": "2026-12-02 15:20",
+      "code": "周三010",
+      "key": "20261203_周三010",
+      "league": "英超",
+      "category": "赛前军情",
+      "is_tip": false,
+      "match": "纽卡斯尔 VS 曼联",
+      "chinese": "老客们，周三这场纽卡斯尔对曼联，盘口只给双方进球，水位一点五一，方向就是两队都能破门。伤停资金暗流没消息，我不编，临场再看盘。",
+      "original": "Newcastle vs Manchester United Premier League · 20:15 UTC Market: BTTS/GG Pick: GG Odds: 1.51",
+      "translated": true,
+      "channel_weight": 0.5
+    },
     {
       "id": 18655,
       "channel": "forepitch_tips",
@@ -213,66 +273,6 @@
       "channel_weight": 0.5
     },
     {
-      "id": 18304,
-      "channel": "feedinco",
-      "time": "2026-12-01 23:05",
-      "code": "周三010",
-      "key": "20261203_周三010",
-      "league": "英超",
-      "category": "推单",
-      "is_tip": true,
-      "match": "纽卡斯尔 VS 曼联",
-      "chinese": "周三纽卡斯尔对曼联，主打小球，全场进球不超一球。两队近来都收着打，盘口开小1.5，水位稳，机构态度一致。没伤停消息，就按小球方向下，别贪大球。",
-      "original": "FEEDINCO.com Tips for Wednesday, 02 December 1X - Liverpool - Sunderland O1.5 - Newcastle - Man Utd O1.5 - Rangers - Dundee Utd X2 - FC Dundee - Celtic 🔥 All up",
-      "translated": true,
-      "channel_weight": 0.7931
-    },
-    {
-      "id": 18258,
-      "channel": "FabrizioRomano",
-      "time": "2026-12-01 20:18",
-      "code": "周三010",
-      "key": "20261203_周三010",
-      "league": "英超",
-      "category": "推单",
-      "is_tip": true,
-      "match": "纽卡斯尔 VS 曼联",
-      "chinese": "曼联一名技术总监即刻离任，高层动荡还没压住，消息面偏空。客战纽卡斯尔，客胜信心受挫，临场别硬追，优先防平，让球盘口谨慎，阵容暂无更多，先看临场。",
-      "original": "🚨 BREAKING: Manchester United and Jason Wilcox part ways, decision made — it’s over. Director under scrutiny for several weeks and now leaving his role with imm",
-      "translated": true,
-      "channel_weight": 0.5
-    },
-    {
-      "id": 18461,
-      "channel": "matchplug",
-      "time": "2026-12-02 15:20",
-      "code": "周三010",
-      "key": "20261203_周三010",
-      "league": "英超",
-      "category": "赛前军情",
-      "is_tip": false,
-      "match": "纽卡斯尔 VS 曼联",
-      "chinese": "老客们，周三这场纽卡斯尔对曼联，盘口只给双方进球，水位一点五一，方向就是两队都能破门。伤停资金暗流没消息，我不编，临场再看盘。",
-      "original": "Newcastle vs Manchester United Premier League · 20:15 UTC Market: BTTS/GG Pick: GG Odds: 1.51",
-      "translated": true,
-      "channel_weight": 0.5
-    },
-    {
-      "id": 18270,
-      "channel": "FabrizioRomano",
-      "time": "2026-12-01 20:38",
-      "code": "周三010",
-      "key": "20261203_周三010",
-      "league": "英超",
-      "category": "赛前军情",
-      "is_tip": false,
-      "match": "纽卡斯尔 VS 曼联",
-      "chinese": "曼联突发，技术主管与俱乐部缘分已尽，军心恐有波动。纽卡主场对曼联，客队伤停、首发、盘口水位暂无实信，资金面也看不出方向，先观望，别急着追客胜。",
-      "original": "🚨 Jason Wilcox and Manchester United: it’s over.",
-      "translated": true,
-      "channel_weight": 0.5
-    },
-    {
       "id": 18489,
       "channel": "football_predictions_ai",
       "time": "2026-12-02 17:00",
@@ -319,6 +319,21 @@
     }
   ],
   "archived": [
+    {
+      "id": 18270,
+      "channel": "FabrizioRomano",
+      "time": "2026-12-01 20:38",
+      "code": "周三010",
+      "key": "20261203_周三010",
+      "league": "英超",
+      "category": "赛前军情",
+      "is_tip": false,
+      "match": "纽卡斯尔 VS 曼联",
+      "chinese": "曼联突发，技术主管与俱乐部缘分已尽，军心恐有波动。纽卡主场对曼联，客队伤停、首发、盘口水位暂无实信，资金面也看不出方向，先观望，别急着追客胜。",
+      "original": "🚨 Jason Wilcox and Manchester United: it’s over.",
+      "translated": true,
+      "channel_weight": 0.5
+    },
     {
       "id": 18491,
       "channel": "daily_football_tips",
@@ -3303,35 +3318,20 @@
       "original": "Eberechi Eze’s first PL goal of the season gives Arsenal the lead at Newcastle 💥 💧 Rainbet.com the #1 Non-KYC Crypto Casino & Sportsbook",
       "translated": true,
       "channel_weight": 0.5
-    },
-    {
-      "id": 15157,
-      "channel": "forepitch_tips",
-      "time": "2026-11-21 23:00",
-      "code": "周六019",
-      "key": "20261122_周六019",
-      "league": "英超",
-      "category": "推单·已开赛",
-      "is_tip": true,
-      "match": "纽卡斯尔 VS 阿森纳",
-      "chinese": "这场模型偏客胜：阿森纳胜率五成三，平局两成五，纽卡斯尔仅两成。主推阿森纳小2.5球，七成；大球五成五，双方进球五成六，参考一比二。伤停、资金异动暂无。",
-      "original": "⚽ Premier League · 21 November, 17:30 UTC Newcastle United — Arsenal The odds lean one way. 🎯 Main pick: Arsenal under 2.5 goals · 70% Home 21% · Draw 25% · Awa",
-      "translated": true,
-      "channel_weight": 0.5
     }
   ],
   "health": {
     "stale": false,
-    "last_updated": "2026-12-03 04:22:23",
-    "last_nonempty_at": "2026-12-03 04:22:23",
+    "last_updated": "2026-12-03 05:42:31",
+    "last_nonempty_at": "2026-12-03 05:42:31",
     "live_count": 21,
     "archived_count": 200,
-    "active_matches": 12,
+    "active_matches": 11,
     "llm_providers": [
       "local",
       "openrouter"
     ],
     "fuzzy_index": true,
-    "checked_at": "2026-12-03 04:22:23"
+    "checked_at": "2026-12-03 05:42:31"
   }
 }
