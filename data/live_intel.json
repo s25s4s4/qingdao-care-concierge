@@ -1,7 +1,22 @@
 {
-  "updated_at": "2026-12-02 06:36:59",
-  "total_tips": 4,
+  "updated_at": "2026-12-02 14:40:19",
+  "total_tips": 5,
   "live_feed": [
+    {
+      "id": 18446,
+      "channel": "sure2scoreprediction",
+      "time": "2026-12-02 13:20",
+      "code": "周三009",
+      "key": "20261203_周三009",
+      "league": "英超",
+      "category": "推单",
+      "is_tip": true,
+      "match": "布伦特 VS 阿森纳",
+      "chinese": "周三英超（布伦特）主场迎战（阿森纳），盘口设大球1.5，机构坚挺看好高分，外盘明显偏大，比赛4:15开踢，预计进球2.5，无伤情报，首发未变。",
+      "original": "🚀 🚀 🚀 FREE FOOTBALL TIPS 🚀 🚀 🚀 📅 02/12/2026 ⚽ Spain: La Liga 🏳️ Real Sociedad vs Real Madrid ✅ Prediction: Away win ⚽ England Premier League 🏳️ Brentford vs Ars",
+      "translated": true,
+      "channel_weight": 0.5
+    },
     {
       "id": 18304,
       "channel": "feedinco",
@@ -3067,16 +3082,16 @@
   ],
   "health": {
     "stale": false,
-    "last_updated": "2026-12-02 06:36:59",
-    "last_nonempty_at": "2026-12-02 06:36:59",
-    "live_count": 4,
+    "last_updated": "2026-12-02 14:40:19",
+    "last_nonempty_at": "2026-12-02 14:40:19",
+    "live_count": 5,
     "archived_count": 200,
-    "active_matches": 12,
+    "active_matches": 14,
     "llm_providers": [
       "local",
       "openrouter"
     ],
     "fuzzy_index": true,
-    "checked_at": "2026-12-02 06:36:59"
+    "checked_at": "2026-12-02 14:40:19"
   }
 }
