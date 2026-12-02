@@ -1,7 +1,52 @@
 {
-  "updated_at": "2026-12-03 02:47:22",
-  "total_tips": 20,
+  "updated_at": "2026-12-03 04:22:23",
+  "total_tips": 21,
   "live_feed": [
+    {
+      "id": 18655,
+      "channel": "forepitch_tips",
+      "time": "2026-12-03 02:59",
+      "code": "周三007",
+      "key": "20261203_周三007",
+      "league": "德国杯",
+      "category": "推单·已开赛",
+      "is_tip": true,
+      "match": "法兰克福 VS 多特蒙德",
+      "chinese": "模型倾向多特不败，客胜概率五五开，大球两队进球各半。盘口暂无异动，伤停待官方名单，防平局收割。",
+      "original": "⚽ DFBPOKAL · 2 December, 19:45 UTC Eintracht Frankfurt — Borussia Dortmund A confident lean, not a certainty. 🎯 Main pick: Borussia Dortmund win or draw · 71% H",
+      "translated": true,
+      "channel_weight": 0.5
+    },
+    {
+      "id": 18610,
+      "channel": "betistry",
+      "time": "2026-12-02 23:32",
+      "code": "周三007",
+      "key": "20261203_周三007",
+      "league": "德国杯",
+      "category": "赛前军情",
+      "is_tip": false,
+      "match": "法兰克福 VS 多特蒙德",
+      "chinese": "周三007德国杯，法兰克福对多特蒙德。外盘只给个双方进球的方向，两边都能有球。没提伤停，也没晒盘口",
+      "original": "🔥 WEDNESDAY NIGHT FOOTBALL! ⚽ Three exciting fixtures, one prediction market! 🎯 Our focus: BTTS YES ✅ 📌 Bournemouth vs Brighton 📌 Real Sociedad vs Real Madrid 📌",
+      "translated": true,
+      "channel_weight": 0.5
+    },
+    {
+      "id": 18597,
+      "channel": "feedinco",
+      "time": "2026-12-02 23:05",
+      "code": "周四003",
+      "key": "20261204_周四003",
+      "league": "意大利杯",
+      "category": "赛前军情",
+      "is_tip": false,
+      "match": "尤文图斯 VS 萨索洛",
+      "chinese": "意甲杯周四003，尤文图斯（主）对阵萨索洛，盘口显示主胜或平局倾向，盘口未调整，无伤病与阵容变动，机构暂未出现明显资金波动。",
+      "original": "FEEDINCO.com Tips for Thursday, 03 December 1 - CR Flamengo RJ - Chapecoense SC 1X - AL Taawoun FC - Abha Club 1X - Cruzeiro EC MG - SC Internacional RS 1X - Ju",
+      "translated": true,
+      "channel_weight": 0.7931
+    },
     {
       "id": 18642,
       "channel": "forepitch_tips",
@@ -29,36 +74,6 @@
       "match": "维拉 VS 埃弗顿",
       "chinese": "周三凌晨这场英超，维拉主场迎战埃弗顿。外盘把主胜开到一点九五，方向很正，主队拿三分。这价不算低，主胜有价值。这场就一个方向，别上头，小注跟主队，稳一点。",
       "original": "Wednesday's free football tip comes from the Premier League, where The Banker Bet recommends the value offered by Aston Villa to pick up all three points from t",
-      "translated": true,
-      "channel_weight": 0.5
-    },
-    {
-      "id": 18610,
-      "channel": "betistry",
-      "time": "2026-12-02 23:32",
-      "code": "周三007",
-      "key": "20261203_周三007",
-      "league": "德国杯",
-      "category": "赛前军情",
-      "is_tip": false,
-      "match": "法兰克福 VS 多特蒙德",
-      "chinese": "周三007德国杯，法兰克福对多特蒙德。外盘只给个双方进球的方向，两边都能有球。没提伤停，也没晒盘口",
-      "original": "🔥 WEDNESDAY NIGHT FOOTBALL! ⚽ Three exciting fixtures, one prediction market! 🎯 Our focus: BTTS YES ✅ 📌 Bournemouth vs Brighton 📌 Real Sociedad vs Real Madrid 📌",
-      "translated": true,
-      "channel_weight": 0.5
-    },
-    {
-      "id": 18491,
-      "channel": "daily_football_tips",
-      "time": "2026-12-02 17:27",
-      "code": "周三002",
-      "key": "20261203_周三002",
-      "league": "德国杯",
-      "category": "赛前军情",
-      "is_tip": false,
-      "match": "勒沃库森 VS 莱红牛",
-      "chinese": "本场德国杯十六强，勒沃库森（勒沃库森）主场对莱红牛（莱红牛），暂无伤停、阵容变动，盘口无明显倾向，机构中立，外盘未见大幅波动。",
-      "original": "🇩🇪 LEVERKUSEN VS LEIPZIG 🇩🇪 — THE CUP BATTLE IS ON! The DFB-Pokal Round of 16 brings us an exciting clash between Bayer Leverkusen and RB Leipzig! Two ambitious",
       "translated": true,
       "channel_weight": 0.5
     },
@@ -304,6 +319,21 @@
     }
   ],
   "archived": [
+    {
+      "id": 18491,
+      "channel": "daily_football_tips",
+      "time": "2026-12-02 17:27",
+      "code": "周三002",
+      "key": "20261203_周三002",
+      "league": "德国杯",
+      "category": "赛前军情",
+      "is_tip": false,
+      "match": "勒沃库森 VS 莱红牛",
+      "chinese": "本场德国杯十六强，勒沃库森（勒沃库森）主场对莱红牛（莱红牛），暂无伤停、阵容变动，盘口无明显倾向，机构中立，外盘未见大幅波动。",
+      "original": "🇩🇪 LEVERKUSEN VS LEIPZIG 🇩🇪 — THE CUP BATTLE IS ON! The DFB-Pokal Round of 16 brings us an exciting clash between Bayer Leverkusen and RB Leipzig! Two ambitious",
+      "translated": true,
+      "channel_weight": 0.5
+    },
     {
       "id": 18256,
       "channel": "FabrizioRomano",
@@ -3288,35 +3318,20 @@
       "original": "⚽ Premier League · 21 November, 17:30 UTC Newcastle United — Arsenal The odds lean one way. 🎯 Main pick: Arsenal under 2.5 goals · 70% Home 21% · Draw 25% · Awa",
       "translated": true,
       "channel_weight": 0.5
-    },
-    {
-      "id": 14691,
-      "channel": "FabrizioRomano",
-      "time": "2026-11-20 17:38",
-      "code": "周六019",
-      "key": "20261122_周六019",
-      "league": "英超",
-      "category": "赛前军情",
-      "is_tip": false,
-      "match": "纽卡斯尔 VS 阿森纳",
-      "chinese": "阿森纳核心新援苏比门迪腿筋伤缺数周，阿尔特塔亲自证实。枪手中场硬度大损，客战圣詹姆斯公园更虚。盘口已向主队倾斜，主胜/主让方向跟上，防平局收割。",
-      "original": "🚨 ⚠️ Arsenal lose Martin Zubimendi as he’s suffered an injury. “Zubi is out with a slight hamstring issue. A few weeks out”, says Mikel Arteta.",
-      "translated": true,
-      "channel_weight": 0.5
     }
   ],
   "health": {
     "stale": false,
-    "last_updated": "2026-12-03 02:47:22",
-    "last_nonempty_at": "2026-12-03 02:47:22",
-    "live_count": 20,
+    "last_updated": "2026-12-03 04:22:23",
+    "last_nonempty_at": "2026-12-03 04:22:23",
+    "live_count": 21,
     "archived_count": 200,
-    "active_matches": 13,
+    "active_matches": 12,
     "llm_providers": [
       "local",
       "openrouter"
     ],
     "fuzzy_index": true,
-    "checked_at": "2026-12-03 02:47:22"
+    "checked_at": "2026-12-03 04:22:23"
   }
 }
