@@ -1,7 +1,67 @@
 {
-  "updated_at": "2026-12-02 23:11:40",
-  "total_tips": 16,
+  "updated_at": "2026-12-03 02:47:22",
+  "total_tips": 20,
   "live_feed": [
+    {
+      "id": 18642,
+      "channel": "forepitch_tips",
+      "time": "2026-12-03 01:45",
+      "code": "周三008",
+      "key": "20261203_周三008",
+      "league": "英超",
+      "category": "赛前军情",
+      "is_tip": false,
+      "match": "维拉 VS 埃弗顿",
+      "chinese": "维拉主场迎埃弗顿，模型力挺小球，小于三球半约六成七。主胜四成五、平两成九、客胜两成六，主队不败七成四，双方破门六成，最可能二比一。伤停暂无风吹草动，临开赛前盘口或有异动，盯紧水位再下手。",
+      "original": "⚽ Premier League · 2 December, 20:15 UTC Aston Villa — Everton The model sees a clear edge. 🎯 Main pick: Under 3.5 goals · 67% Home 45% · Draw 29% · Away 26% · ",
+      "translated": true,
+      "channel_weight": 0.5
+    },
+    {
+      "id": 18574,
+      "channel": "TipstrrTips",
+      "time": "2026-12-02 20:55",
+      "code": "周三008",
+      "key": "20261203_周三008",
+      "league": "英超",
+      "category": "推单·已开赛",
+      "is_tip": true,
+      "match": "维拉 VS 埃弗顿",
+      "chinese": "周三凌晨这场英超，维拉主场迎战埃弗顿。外盘把主胜开到一点九五，方向很正，主队拿三分。这价不算低，主胜有价值。这场就一个方向，别上头，小注跟主队，稳一点。",
+      "original": "Wednesday's free football tip comes from the Premier League, where The Banker Bet recommends the value offered by Aston Villa to pick up all three points from t",
+      "translated": true,
+      "channel_weight": 0.5
+    },
+    {
+      "id": 18610,
+      "channel": "betistry",
+      "time": "2026-12-02 23:32",
+      "code": "周三007",
+      "key": "20261203_周三007",
+      "league": "德国杯",
+      "category": "赛前军情",
+      "is_tip": false,
+      "match": "法兰克福 VS 多特蒙德",
+      "chinese": "周三007德国杯，法兰克福对多特蒙德。外盘只给个双方进球的方向，两边都能有球。没提伤停，也没晒盘口",
+      "original": "🔥 WEDNESDAY NIGHT FOOTBALL! ⚽ Three exciting fixtures, one prediction market! 🎯 Our focus: BTTS YES ✅ 📌 Bournemouth vs Brighton 📌 Real Sociedad vs Real Madrid 📌",
+      "translated": true,
+      "channel_weight": 0.5
+    },
+    {
+      "id": 18491,
+      "channel": "daily_football_tips",
+      "time": "2026-12-02 17:27",
+      "code": "周三002",
+      "key": "20261203_周三002",
+      "league": "德国杯",
+      "category": "赛前军情",
+      "is_tip": false,
+      "match": "勒沃库森 VS 莱红牛",
+      "chinese": "本场德国杯十六强，勒沃库森（勒沃库森）主场对莱红牛（莱红牛），暂无伤停、阵容变动，盘口无明显倾向，机构中立，外盘未见大幅波动。",
+      "original": "🇩🇪 LEVERKUSEN VS LEIPZIG 🇩🇪 — THE CUP BATTLE IS ON! The DFB-Pokal Round of 16 brings us an exciting clash between Bayer Leverkusen and RB Leipzig! Two ambitious",
+      "translated": true,
+      "channel_weight": 0.5
+    },
     {
       "id": 18589,
       "channel": "golazzoofficial",
@@ -3247,9 +3307,9 @@
   ],
   "health": {
     "stale": false,
-    "last_updated": "2026-12-02 23:11:40",
-    "last_nonempty_at": "2026-12-02 23:11:40",
-    "live_count": 16,
+    "last_updated": "2026-12-03 02:47:22",
+    "last_nonempty_at": "2026-12-03 02:47:22",
+    "live_count": 20,
     "archived_count": 200,
     "active_matches": 13,
     "llm_providers": [
@@ -3257,6 +3317,6 @@
       "openrouter"
     ],
     "fuzzy_index": true,
-    "checked_at": "2026-12-02 23:11:40"
+    "checked_at": "2026-12-03 02:47:22"
   }
 }
