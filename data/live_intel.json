@@ -1,7 +1,67 @@
 {
-  "updated_at": "2026-12-02 19:37:12",
-  "total_tips": 13,
+  "updated_at": "2026-12-02 22:02:56",
+  "total_tips": 14,
   "live_feed": [
+    {
+      "id": 18584,
+      "channel": "komboanalysisandprediction",
+      "time": "2026-12-02 21:16",
+      "code": "周三011",
+      "key": "20261203_周三011",
+      "league": "西甲",
+      "category": "赛前军情",
+      "is_tip": false,
+      "match": "巴萨 VS 马竞",
+      "chinese": "巴塞罗那（巴萨）主胜在即，马竞（马竞）胜率不足38%，盘口未大幅波动，机构倾向主胜，让球盘口稳定，无显著伤病与轮换报告。",
+      "original": "Atletico Madrid will not get up to 38% against Barcelona today",
+      "translated": true,
+      "channel_weight": 0.5
+    },
+    {
+      "id": 18507,
+      "channel": "forepitch_tips",
+      "time": "2026-12-02 17:02",
+      "code": "周三011",
+      "key": "20261203_周三011",
+      "league": "西甲",
+      "category": "赛前军情",
+      "is_tip": false,
+      "match": "巴萨 VS 马竞",
+      "chinese": "西甲这场，巴塞罗那主场迎战马德里竞技。外盘模型主胜七成多，看好2比1，总进球偏大。巴萨近五场全胜，马竞近两战连输。方向主胜，防平，进球数2到3球。",
+      "original": "⭐ Match of the day Barcelona — Atlético Madrid LaLiga, 20:30 UTC Model: 1 72% · X 18% · 2 10% Most likely score: 2:1 Expected goals: 2.5–1.1 Form (last 5): Barc",
+      "translated": true,
+      "channel_weight": 0.5
+    },
+    {
+      "id": 18412,
+      "channel": "tribuna_football",
+      "time": "2026-12-02 05:22",
+      "code": "周三011",
+      "key": "20261203_周三011",
+      "league": "西甲",
+      "category": "赛前军情",
+      "is_tip": false,
+      "match": "巴萨 VS 马竞",
+      "chinese": "老客们听好：巴萨（巴塞罗那）的亚马尔（拉明·亚马尔）加拉菲尼亚（拉菲尼亚），西甲进球加起来跟马竞（马德里竞技）全队一样多！一边火力全开，一边全队哑火，我看好巴萨主场拿下，进球数往大走。伤停盘口暂时没信儿。",
+      "original": "These two just can’t be stopped 🤯 Yamal and Raphinha have as many La Liga goals combined as Atlético Madrid! 😮‍💨 📲 Follow your favourite club in our Tribuna bot",
+      "translated": true,
+      "channel_weight": 0.5
+    },
+    {
+      "id": 18003,
+      "channel": "FabrizioRomano",
+      "time": "2026-11-30 19:53",
+      "code": "周三011",
+      "key": "20261203_周三011",
+      "league": "西甲",
+      "category": "赛前军情",
+      "is_tip": false,
+      "match": "巴萨 VS 马竞",
+      "chinese": "巴尔德伤愈合练大概率出战，巴萨左路攻防回血强力利好主胜。马竞客场硬仗防平为主，核心复出支撑主让盘信心，首选主胜防平。",
+      "original": "🚨 Alejandro Balde returns to team training, working to be available this week for Barça.",
+      "translated": true,
+      "channel_weight": 0.5
+    },
     {
       "id": 18304,
       "channel": "feedinco",
@@ -59,51 +119,6 @@
       "match": "纽卡斯尔 VS 曼联",
       "chinese": "曼联突发，技术主管与俱乐部缘分已尽，军心恐有波动。纽卡主场对曼联，客队伤停、首发、盘口水位暂无实信，资金面也看不出方向，先观望，别急着追客胜。",
       "original": "🚨 Jason Wilcox and Manchester United: it’s over.",
-      "translated": true,
-      "channel_weight": 0.5
-    },
-    {
-      "id": 18507,
-      "channel": "forepitch_tips",
-      "time": "2026-12-02 17:02",
-      "code": "周三011",
-      "key": "20261203_周三011",
-      "league": "西甲",
-      "category": "赛前军情",
-      "is_tip": false,
-      "match": "巴萨 VS 马竞",
-      "chinese": "西甲这场，巴塞罗那主场迎战马德里竞技。外盘模型主胜七成多，看好2比1，总进球偏大。巴萨近五场全胜，马竞近两战连输。方向主胜，防平，进球数2到3球。",
-      "original": "⭐ Match of the day Barcelona — Atlético Madrid LaLiga, 20:30 UTC Model: 1 72% · X 18% · 2 10% Most likely score: 2:1 Expected goals: 2.5–1.1 Form (last 5): Barc",
-      "translated": true,
-      "channel_weight": 0.5
-    },
-    {
-      "id": 18412,
-      "channel": "tribuna_football",
-      "time": "2026-12-02 05:22",
-      "code": "周三011",
-      "key": "20261203_周三011",
-      "league": "西甲",
-      "category": "赛前军情",
-      "is_tip": false,
-      "match": "巴萨 VS 马竞",
-      "chinese": "老客们听好：巴萨（巴塞罗那）的亚马尔（拉明·亚马尔）加拉菲尼亚（拉菲尼亚），西甲进球加起来跟马竞（马德里竞技）全队一样多！一边火力全开，一边全队哑火，我看好巴萨主场拿下，进球数往大走。伤停盘口暂时没信儿。",
-      "original": "These two just can’t be stopped 🤯 Yamal and Raphinha have as many La Liga goals combined as Atlético Madrid! 😮‍💨 📲 Follow your favourite club in our Tribuna bot",
-      "translated": true,
-      "channel_weight": 0.5
-    },
-    {
-      "id": 18003,
-      "channel": "FabrizioRomano",
-      "time": "2026-11-30 19:53",
-      "code": "周三011",
-      "key": "20261203_周三011",
-      "league": "西甲",
-      "category": "赛前军情",
-      "is_tip": false,
-      "match": "巴萨 VS 马竞",
-      "chinese": "巴尔德伤愈合练大概率出战，巴萨左路攻防回血强力利好主胜。马竞客场硬仗防平为主，核心复出支撑主让盘信心，首选主胜防平。",
-      "original": "🚨 Alejandro Balde returns to team training, working to be available this week for Barça.",
       "translated": true,
       "channel_weight": 0.5
     },
@@ -3202,16 +3217,16 @@
   ],
   "health": {
     "stale": false,
-    "last_updated": "2026-12-02 19:37:12",
-    "last_nonempty_at": "2026-12-02 19:37:12",
-    "live_count": 13,
+    "last_updated": "2026-12-02 22:02:56",
+    "last_nonempty_at": "2026-12-02 22:02:56",
+    "live_count": 14,
     "archived_count": 200,
-    "active_matches": 14,
+    "active_matches": 13,
     "llm_providers": [
       "local",
       "openrouter"
     ],
     "fuzzy_index": true,
-    "checked_at": "2026-12-02 19:37:12"
+    "checked_at": "2026-12-02 22:02:56"
   }
 }
