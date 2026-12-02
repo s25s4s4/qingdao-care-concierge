@@ -1,7 +1,67 @@
 {
-  "updated_at": "2026-12-02 18:55:20",
+  "updated_at": "2026-12-02 19:37:12",
   "total_tips": 13,
   "live_feed": [
+    {
+      "id": 18304,
+      "channel": "feedinco",
+      "time": "2026-12-01 23:05",
+      "code": "周三010",
+      "key": "20261203_周三010",
+      "league": "英超",
+      "category": "推单",
+      "is_tip": true,
+      "match": "纽卡斯尔 VS 曼联",
+      "chinese": "周三纽卡斯尔对曼联，主打小球，全场进球不超一球。两队近来都收着打，盘口开小1.5，水位稳，机构态度一致。没伤停消息，就按小球方向下，别贪大球。",
+      "original": "FEEDINCO.com Tips for Wednesday, 02 December 1X - Liverpool - Sunderland O1.5 - Newcastle - Man Utd O1.5 - Rangers - Dundee Utd X2 - FC Dundee - Celtic 🔥 All up",
+      "translated": true,
+      "channel_weight": 0.7931
+    },
+    {
+      "id": 18258,
+      "channel": "FabrizioRomano",
+      "time": "2026-12-01 20:18",
+      "code": "周三010",
+      "key": "20261203_周三010",
+      "league": "英超",
+      "category": "推单",
+      "is_tip": true,
+      "match": "纽卡斯尔 VS 曼联",
+      "chinese": "曼联一名技术总监即刻离任，高层动荡还没压住，消息面偏空。客战纽卡斯尔，客胜信心受挫，临场别硬追，优先防平，让球盘口谨慎，阵容暂无更多，先看临场。",
+      "original": "🚨 BREAKING: Manchester United and Jason Wilcox part ways, decision made — it’s over. Director under scrutiny for several weeks and now leaving his role with imm",
+      "translated": true,
+      "channel_weight": 0.5
+    },
+    {
+      "id": 18461,
+      "channel": "matchplug",
+      "time": "2026-12-02 15:20",
+      "code": "周三010",
+      "key": "20261203_周三010",
+      "league": "英超",
+      "category": "赛前军情",
+      "is_tip": false,
+      "match": "纽卡斯尔 VS 曼联",
+      "chinese": "老客们，周三这场纽卡斯尔对曼联，盘口只给双方进球，水位一点五一，方向就是两队都能破门。伤停资金暗流没消息，我不编，临场再看盘。",
+      "original": "Newcastle vs Manchester United Premier League · 20:15 UTC Market: BTTS/GG Pick: GG Odds: 1.51",
+      "translated": true,
+      "channel_weight": 0.5
+    },
+    {
+      "id": 18270,
+      "channel": "FabrizioRomano",
+      "time": "2026-12-01 20:38",
+      "code": "周三010",
+      "key": "20261203_周三010",
+      "league": "英超",
+      "category": "赛前军情",
+      "is_tip": false,
+      "match": "纽卡斯尔 VS 曼联",
+      "chinese": "曼联突发，技术主管与俱乐部缘分已尽，军心恐有波动。纽卡主场对曼联，客队伤停、首发、盘口水位暂无实信，资金面也看不出方向，先观望，别急着追客胜。",
+      "original": "🚨 Jason Wilcox and Manchester United: it’s over.",
+      "translated": true,
+      "channel_weight": 0.5
+    },
     {
       "id": 18507,
       "channel": "forepitch_tips",
@@ -93,66 +153,6 @@
       "channel_weight": 0.5
     },
     {
-      "id": 18304,
-      "channel": "feedinco",
-      "time": "2026-12-01 23:05",
-      "code": "周三010",
-      "key": "20261203_周三010",
-      "league": "英超",
-      "category": "推单",
-      "is_tip": true,
-      "match": "纽卡斯尔 VS 曼联",
-      "chinese": "周三纽卡斯尔对曼联，主打小球，全场进球不超一球。两队近来都收着打，盘口开小1.5，水位稳，机构态度一致。没伤停消息，就按小球方向下，别贪大球。",
-      "original": "FEEDINCO.com Tips for Wednesday, 02 December 1X - Liverpool - Sunderland O1.5 - Newcastle - Man Utd O1.5 - Rangers - Dundee Utd X2 - FC Dundee - Celtic 🔥 All up",
-      "translated": true,
-      "channel_weight": 0.7931
-    },
-    {
-      "id": 18461,
-      "channel": "matchplug",
-      "time": "2026-12-02 15:20",
-      "code": "周三010",
-      "key": "20261203_周三010",
-      "league": "英超",
-      "category": "赛前军情",
-      "is_tip": false,
-      "match": "纽卡斯尔 VS 曼联",
-      "chinese": "老客们，周三这场纽卡斯尔对曼联，盘口只给双方进球，水位一点五一，方向就是两队都能破门。伤停资金暗流没消息，我不编，临场再看盘。",
-      "original": "Newcastle vs Manchester United Premier League · 20:15 UTC Market: BTTS/GG Pick: GG Odds: 1.51",
-      "translated": true,
-      "channel_weight": 0.5
-    },
-    {
-      "id": 18270,
-      "channel": "FabrizioRomano",
-      "time": "2026-12-01 20:38",
-      "code": "周三010",
-      "key": "20261203_周三010",
-      "league": "英超",
-      "category": "赛前军情",
-      "is_tip": false,
-      "match": "纽卡斯尔 VS 曼联",
-      "chinese": "曼联突发，技术主管与俱乐部缘分已尽，军心恐有波动。纽卡主场对曼联，客队伤停、首发、盘口水位暂无实信，资金面也看不出方向，先观望，别急着追客胜。",
-      "original": "🚨 Jason Wilcox and Manchester United: it’s over.",
-      "translated": true,
-      "channel_weight": 0.5
-    },
-    {
-      "id": 18256,
-      "channel": "FabrizioRomano",
-      "time": "2026-12-01 20:13",
-      "code": "周三010",
-      "key": "20261203_周三010",
-      "league": "英超",
-      "category": "推单",
-      "is_tip": true,
-      "match": "纽卡斯尔 VS 曼联",
-      "chinese": "本场（纽卡斯尔）对（曼联），（曼联）突发高层地震，高管即刻离任，军心与备战恐受扰。原文未报盘口水位，资金暗流未明，客胜别重锤，方向防平，让球谨慎，临场再看。",
-      "original": "🚨 BREAKING: Manchester United and Jason Wilcox part ways, decision made — it’s over. Director under scrutiny for several weeks and now leaving his role with imm",
-      "translated": true,
-      "channel_weight": 0.5
-    },
-    {
       "id": 18472,
       "channel": "football_predictions_ai",
       "time": "2026-12-02 16:00",
@@ -199,6 +199,21 @@
     }
   ],
   "archived": [
+    {
+      "id": 18256,
+      "channel": "FabrizioRomano",
+      "time": "2026-12-01 20:13",
+      "code": "周三010",
+      "key": "20261203_周三010",
+      "league": "英超",
+      "category": "推单",
+      "is_tip": true,
+      "match": "纽卡斯尔 VS 曼联",
+      "chinese": "本场（纽卡斯尔）对（曼联），（曼联）突发高层地震，高管即刻离任，军心与备战恐受扰。原文未报盘口水位，资金暗流未明，客胜别重锤，方向防平，让球谨慎，临场再看。",
+      "original": "🚨 BREAKING: Manchester United and Jason Wilcox part ways, decision made — it’s over. Director under scrutiny for several weeks and now leaving his role with imm",
+      "translated": true,
+      "channel_weight": 0.5
+    },
     {
       "id": 18346,
       "channel": "forepitch_tips",
@@ -3183,27 +3198,12 @@
       "original": "🚨 ⚠️ Arsenal lose Martin Zubimendi as he’s suffered an injury. “Zubi is out with a slight hamstring issue. A few weeks out”, says Mikel Arteta.",
       "translated": true,
       "channel_weight": 0.5
-    },
-    {
-      "id": 14483,
-      "channel": "tribuna_football",
-      "time": "2026-11-19 19:30",
-      "code": "周六019",
-      "key": "20261122_周六019",
-      "league": "英超",
-      "category": "赛前军情",
-      "is_tip": false,
-      "match": "纽卡斯尔 VS 阿森纳",
-      "chinese": "周六019英超纽卡斯尔对阿森纳，客队周末北上后接下来十一场不用离开伦敦，免长途奔波；原文没提伤停、首发和盘口异动，方向暂不明，别硬跟。",
-      "original": "After their trip to Newcastle this weekend, Arsenal won't leave London for their next 11 games! 📍 😱",
-      "translated": true,
-      "channel_weight": 0.5
     }
   ],
   "health": {
     "stale": false,
-    "last_updated": "2026-12-02 18:55:20",
-    "last_nonempty_at": "2026-12-02 18:55:20",
+    "last_updated": "2026-12-02 19:37:12",
+    "last_nonempty_at": "2026-12-02 19:37:12",
     "live_count": 13,
     "archived_count": 200,
     "active_matches": 14,
@@ -3212,6 +3212,6 @@
       "openrouter"
     ],
     "fuzzy_index": true,
-    "checked_at": "2026-12-02 18:55:20"
+    "checked_at": "2026-12-02 19:37:12"
   }
 }
