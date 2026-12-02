@@ -1,7 +1,22 @@
 {
-  "updated_at": "2026-12-02 14:40:19",
-  "total_tips": 5,
+  "updated_at": "2026-12-02 16:12:00",
+  "total_tips": 6,
   "live_feed": [
+    {
+      "id": 18460,
+      "channel": "matchplug",
+      "time": "2026-12-02 15:19",
+      "code": "周三004",
+      "key": "20261203_周三004",
+      "league": "英超",
+      "category": "赛前军情",
+      "is_tip": false,
+      "match": "赫尔城 VS 诺丁汉",
+      "chinese": "这场英超（赫尔城对诺丁汉），那边给的盘口是双方进球，也就是两队都能破门，水位一点七五。伤停、首发、资金异动原文都没提，我不瞎编。就冲这个一点七五的双方进球，我倾向两队都进。",
+      "original": "Hull City vs Nottingham Forest Premier League · 19:30 UTC Market: BTTS/GG Pick: GG Odds: 1.75",
+      "translated": true,
+      "channel_weight": 0.5
+    },
     {
       "id": 18446,
       "channel": "sure2scoreprediction",
@@ -3082,9 +3097,9 @@
   ],
   "health": {
     "stale": false,
-    "last_updated": "2026-12-02 14:40:19",
-    "last_nonempty_at": "2026-12-02 14:40:19",
-    "live_count": 5,
+    "last_updated": "2026-12-02 16:12:00",
+    "last_nonempty_at": "2026-12-02 16:12:00",
+    "live_count": 6,
     "archived_count": 200,
     "active_matches": 14,
     "llm_providers": [
@@ -3092,6 +3107,6 @@
       "openrouter"
     ],
     "fuzzy_index": true,
-    "checked_at": "2026-12-02 14:40:19"
+    "checked_at": "2026-12-02 16:12:00"
   }
 }
