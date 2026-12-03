@@ -1,7 +1,67 @@
 {
-  "updated_at": "2026-12-04 02:51:14",
-  "total_tips": 9,
+  "updated_at": "2026-12-04 04:19:26",
+  "total_tips": 11,
   "live_feed": [
+    {
+      "id": 18934,
+      "channel": "feedinco",
+      "time": "2026-12-03 23:05",
+      "code": "周五007",
+      "key": "20261205_周五007",
+      "league": "意甲",
+      "category": "赛前军情",
+      "is_tip": false,
+      "match": "博洛尼亚 VS 罗马",
+      "chinese": "老客们，周五007意甲博洛尼亚（博洛尼亚）对罗马（罗马），频道只报大一点五球，倾向进球偏多；伤停、首发和资金异动都没提，别自己脑补，临场看水位再下手。",
+      "original": "FEEDINCO.com Tips for Friday, 04 December O1.5 - Bayern Munich - SC Paderborn 07 O1.5 - Bologna - AS Roma X2 - AL Khaleej Saihat FC - Al Ittihad Jeddah X2 - Tou",
+      "translated": true,
+      "channel_weight": 0.7931
+    },
+    {
+      "id": 18936,
+      "channel": "football_injuries",
+      "time": "2026-12-03 23:02",
+      "code": "周五007",
+      "key": "20261205_周五007",
+      "league": "意甲",
+      "category": "赛前军情",
+      "is_tip": false,
+      "match": "博洛尼亚 VS 罗马",
+      "chinese": "博洛尼亚（博洛尼亚）主场迎战罗马（罗马），因多名主力伤病未确定，预计赛前晚间公布大名单，盘口暂未出动，机构暂待信息，请关注即时。",
+      "original": "🚨 Bologna отложил публикацию заявки на матч с Roma! Главный тренер Raffaele Palladino объявит список вызванных игроков непосредственно в день встречи. ⚠️ Причин",
+      "translated": true,
+      "channel_weight": 0.5
+    },
+    {
+      "id": 18915,
+      "channel": "betistry",
+      "time": "2026-12-03 20:55",
+      "code": "周四004",
+      "key": "20261204_周四004",
+      "league": "荷兰杯",
+      "category": "推单·已开赛",
+      "is_tip": true,
+      "match": "阿贾克斯 VS 登博思",
+      "chinese": "周四004荷兰杯，阿贾克斯主场迎战登博思。外盘就一个倾向：大两球半，我看好两队放开对攻。伤停、首发、资金异动都没信儿，别瞎猜。就冲大球去，别贪。",
+      "original": "Football Tips Breakdown (03-12-26) 07:00 PM | 🇨🇾 Cyprus: Aris vs Omonia 29th May — Tip: 1 08:00 PM | 🇩🇰 Denmark: Lyngby vs Nordsjaelland — Tip: Over 1.5 gls 09:",
+      "translated": true,
+      "channel_weight": 0.5
+    },
+    {
+      "id": 18857,
+      "channel": "football_predictions_ai",
+      "time": "2026-12-03 17:00",
+      "code": "周四004",
+      "key": "20261204_周四004",
+      "league": "荷兰杯",
+      "category": "赛前军情",
+      "is_tip": false,
+      "match": "阿贾克斯 VS 登博思",
+      "chinese": "周四004荷兰杯，阿贾克斯主场迎战登博思。方向就一个字——主胜！半场全场押主/主，赔率1.33，信心七成半。登博思这赛季五个点球全罚进，脚头够硬。伤停暂无风声，盘口稳当没见异动，机构态度偏主。",
+      "original": "🔥 HOT PICK 🇳🇱 KNVB Beker 🆚 Ajax vs Den Bosch 🕐 Thu, 3 Dec · 20:00 UTC 💡 Half Time / Full Time: Home/Home 📊 Odds: 1.33 ✅ Confidence: 75% 📌 Match Facts • Den Bosc",
+      "translated": true,
+      "channel_weight": 0.5
+    },
     {
       "id": 18843,
       "channel": "victorspredict",
@@ -61,36 +121,6 @@
       "original": "🔥 МАЖОР, ХОККЕЙ И ВЕЛИКИЙ «ТОТТЕНХЭМ» 👉 Vitality на трёх поражениях. 5.28 на то, что Astralis отправят французов на 0:2 👉 Четыре овертайма подряд в личках у «Тр",
       "translated": true,
       "channel_weight": 0.5
-    },
-    {
-      "id": 18857,
-      "channel": "football_predictions_ai",
-      "time": "2026-12-03 17:00",
-      "code": "周四004",
-      "key": "20261204_周四004",
-      "league": "荷兰杯",
-      "category": "赛前军情",
-      "is_tip": false,
-      "match": "阿贾克斯 VS 登博思",
-      "chinese": "周四004荷兰杯，阿贾克斯主场迎战登博思。方向就一个字——主胜！半场全场押主/主，赔率1.33，信心七成半。登博思这赛季五个点球全罚进，脚头够硬。伤停暂无风声，盘口稳当没见异动，机构态度偏主。",
-      "original": "🔥 HOT PICK 🇳🇱 KNVB Beker 🆚 Ajax vs Den Bosch 🕐 Thu, 3 Dec · 20:00 UTC 💡 Half Time / Full Time: Home/Home 📊 Odds: 1.33 ✅ Confidence: 75% 📌 Match Facts • Den Bosc",
-      "translated": true,
-      "channel_weight": 0.5
-    },
-    {
-      "id": 18934,
-      "channel": "feedinco",
-      "time": "2026-12-03 23:05",
-      "code": "周五007",
-      "key": "20261205_周五007",
-      "league": "意甲",
-      "category": "赛前军情",
-      "is_tip": false,
-      "match": "博洛尼亚 VS 罗马",
-      "chinese": "老客们，周五007意甲博洛尼亚（博洛尼亚）对罗马（罗马），频道只报大一点五球，倾向进球偏多；伤停、首发和资金异动都没提，别自己脑补，临场看水位再下手。",
-      "original": "FEEDINCO.com Tips for Friday, 04 December O1.5 - Bayern Munich - SC Paderborn 07 O1.5 - Bologna - AS Roma X2 - AL Khaleej Saihat FC - Al Ittihad Jeddah X2 - Tou",
-      "translated": true,
-      "channel_weight": 0.7931
     },
     {
       "id": 18597,
@@ -3142,9 +3172,9 @@
   ],
   "health": {
     "stale": false,
-    "last_updated": "2026-12-04 02:51:14",
-    "last_nonempty_at": "2026-12-04 02:51:14",
-    "live_count": 9,
+    "last_updated": "2026-12-04 04:19:26",
+    "last_nonempty_at": "2026-12-04 04:19:26",
+    "live_count": 11,
     "archived_count": 200,
     "active_matches": 14,
     "llm_providers": [
@@ -3152,6 +3182,6 @@
       "openrouter"
     ],
     "fuzzy_index": true,
-    "checked_at": "2026-12-04 02:51:14"
+    "checked_at": "2026-12-04 04:19:26"
   }
 }
