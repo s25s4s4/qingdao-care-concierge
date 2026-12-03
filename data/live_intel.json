@@ -1,7 +1,67 @@
 {
-  "updated_at": "2026-12-03 16:39:04",
-  "total_tips": 6,
+  "updated_at": "2026-12-03 18:14:27",
+  "total_tips": 7,
   "live_feed": [
+    {
+      "id": 18843,
+      "channel": "victorspredict",
+      "time": "2026-12-03 16:00",
+      "code": "周四002",
+      "key": "20261204_周四002",
+      "league": "英超",
+      "category": "推单",
+      "is_tip": true,
+      "match": "热刺 VS 富勒姆",
+      "chinese": "周四002英超（热刺）对（富勒姆）。情报单推主胜，参考赔率一点八一。伤停、首发与资金异动暂无明确消息。思路偏主队，临场再看水位。",
+      "original": "⭐ SUPER SINGLE TIP - 03-12-2026 Tottenham vs Fulham England: Premier League Prediction: Home (1.81) 🔗 View Details ⚠️ All predictions are informative only. No g",
+      "translated": true,
+      "channel_weight": 1.0
+    },
+    {
+      "id": 18835,
+      "channel": "focuspredict",
+      "time": "2026-12-03 16:00",
+      "code": "周四002",
+      "key": "20261204_周四002",
+      "league": "英超",
+      "category": "推单",
+      "is_tip": true,
+      "match": "热刺 VS 富勒姆",
+      "chinese": "热刺(热刺)对富勒姆(富勒姆)周四04时00分开赛，盘口大球1.5，赔率1.30，机构看好高分，外盘持续买入，无伤病影响。",
+      "original": "🎯 ACCA TIPS - 03-12-2026 Al-Hilal Saudi FC vs Al Diriyah Saudi-Arabia: Pro League Prediction: Over 2.5 (1.35) 🔗 View Details Tottenham vs Fulham England: Premie",
+      "translated": true,
+      "channel_weight": 1.0
+    },
+    {
+      "id": 18873,
+      "channel": "forepitch_tips",
+      "time": "2026-12-03 17:02",
+      "code": "周四002",
+      "key": "20261204_周四002",
+      "league": "英超",
+      "category": "赛前军情",
+      "is_tip": false,
+      "match": "热刺 VS 富勒姆",
+      "chinese": "周四002英超，热刺主场对富勒姆。模型看好主胜，概率近五成，最可能2比1，进球期望1.6比1.1，略偏大球。热刺近五场四胜一负状态火，富勒姆五场不胜、三平两负。伤停与资金暂无消息。",
+      "original": "⭐ Match of the day Tottenham Hotspur — Fulham Premier League, 20:00 UTC Model: 1 48% · X 28% · 2 24% Most likely score: 2:1 Expected goals: 1.6–1.1 Form (last 5",
+      "translated": true,
+      "channel_weight": 0.5
+    },
+    {
+      "id": 18809,
+      "channel": "sure2scoreprediction",
+      "time": "2026-12-03 13:22",
+      "code": "周四002",
+      "key": "20261204_周四002",
+      "league": "英超",
+      "category": "推单",
+      "is_tip": true,
+      "match": "热刺 VS 富勒姆",
+      "chinese": "周四002，热刺主场迎战富勒姆。外盘就透出个大1.5球的方向，奔着进球数去，双方都得出货。伤停、资金暗流这回全没提，没别的料。就这一条方向，自己拿捏，别上头。",
+      "original": "🚀 🚀 🚀 FREE FOOTBALL TIPS 🚀 🚀 🚀 📅 03/12/2026 ⚽ Cyprus 1. Division 🏳️ Aris vs Omonia 29is Maiou ✅ Prediction: Home win ⚽ England Premier League 🏳️ Tottenham vs Fu",
+      "translated": true,
+      "channel_weight": 0.5
+    },
     {
       "id": 18597,
       "channel": "feedinco",
@@ -33,51 +93,6 @@
       "channel_weight": 0.5
     },
     {
-      "id": 18835,
-      "channel": "focuspredict",
-      "time": "2026-12-03 16:00",
-      "code": "周四002",
-      "key": "20261204_周四002",
-      "league": "英超",
-      "category": "推单",
-      "is_tip": true,
-      "match": "热刺 VS 富勒姆",
-      "chinese": "热刺(热刺)对富勒姆(富勒姆)周四04时00分开赛，盘口大球1.5，赔率1.30，机构看好高分，外盘持续买入，无伤病影响。",
-      "original": "🎯 ACCA TIPS - 03-12-2026 Al-Hilal Saudi FC vs Al Diriyah Saudi-Arabia: Pro League Prediction: Over 2.5 (1.35) 🔗 View Details Tottenham vs Fulham England: Premie",
-      "translated": true,
-      "channel_weight": 1.0
-    },
-    {
-      "id": 18809,
-      "channel": "sure2scoreprediction",
-      "time": "2026-12-03 13:22",
-      "code": "周四002",
-      "key": "20261204_周四002",
-      "league": "英超",
-      "category": "推单",
-      "is_tip": true,
-      "match": "热刺 VS 富勒姆",
-      "chinese": "周四002，热刺主场迎战富勒姆。外盘就透出个大1.5球的方向，奔着进球数去，双方都得出货。伤停、资金暗流这回全没提，没别的料。就这一条方向，自己拿捏，别上头。",
-      "original": "🚀 🚀 🚀 FREE FOOTBALL TIPS 🚀 🚀 🚀 📅 03/12/2026 ⚽ Cyprus 1. Division 🏳️ Aris vs Omonia 29is Maiou ✅ Prediction: Home win ⚽ England Premier League 🏳️ Tottenham vs Fu",
-      "translated": true,
-      "channel_weight": 0.5
-    },
-    {
-      "id": 18505,
-      "channel": "calciomercato",
-      "time": "2026-12-02 17:02",
-      "code": "周四002",
-      "key": "20261204_周四002",
-      "league": "英超",
-      "category": "赛前军情",
-      "is_tip": false,
-      "match": "热刺 VS 富勒姆",
-      "chinese": "周四（热刺）对阵（富勒姆），关键前锋里查尔金森可能离队被曼联提议，这会削弱主场火力，预计客胜或大比分，主队缺少核心，阵容轮换加快，机构关注曼联意向，盘口可能上浮。",
-      "original": "🔴 Richarlison potrebbe lasciare il Tottenham : l’attaccante brasiliano è stato offerto al Manchester United . ⚽️",
-      "translated": true,
-      "channel_weight": 0.5
-    },
-    {
       "id": 18805,
       "channel": "pionbetofficial",
       "time": "2026-12-03 13:22",
@@ -94,6 +109,21 @@
     }
   ],
   "archived": [
+    {
+      "id": 18505,
+      "channel": "calciomercato",
+      "time": "2026-12-02 17:02",
+      "code": "周四002",
+      "key": "20261204_周四002",
+      "league": "英超",
+      "category": "赛前军情",
+      "is_tip": false,
+      "match": "热刺 VS 富勒姆",
+      "chinese": "周四（热刺）对阵（富勒姆），关键前锋里查尔金森可能离队被曼联提议，这会削弱主场火力，预计客胜或大比分，主队缺少核心，阵容轮换加快，机构关注曼联意向，盘口可能上浮。",
+      "original": "🔴 Richarlison potrebbe lasciare il Tottenham : l’attaccante brasiliano è stato offerto al Manchester United . ⚽️",
+      "translated": true,
+      "channel_weight": 0.5
+    },
     {
       "id": 18584,
       "channel": "komboanalysisandprediction",
@@ -3078,28 +3108,13 @@
       "original": "How good does this look for £100 returns? 📌 Load: The stats from last matches played: 🔵 Brighton 2 goals & 7 corners 🟠 Hull 5 cards 🔴 Liverpool 3 goals & 7 corn",
       "translated": true,
       "channel_weight": 0.5
-    },
-    {
-      "id": 15448,
-      "channel": "tribuna_football",
-      "time": "2026-11-22 19:32",
-      "code": "周日012",
-      "key": "20261123_周日012",
-      "league": "英超",
-      "category": "赛前军情",
-      "is_tip": false,
-      "match": "利物浦 VS 曼联",
-      "chinese": "本场利物浦（利物浦）主场迎战曼联（曼联），历史交锋显示曼联占优，但无伤病与阵容变动信息，盘口暂无明显异动，预计比赛将是激烈的角逐",
-      "original": "Mauricio Pochettino begins his Manchester United managerial career at Anfield today 🔥 United hold the advantage over Liverpool in their all-time head-to-head re",
-      "translated": true,
-      "channel_weight": 0.5
     }
   ],
   "health": {
     "stale": false,
-    "last_updated": "2026-12-03 16:39:04",
-    "last_nonempty_at": "2026-12-03 16:39:04",
-    "live_count": 6,
+    "last_updated": "2026-12-03 18:14:27",
+    "last_nonempty_at": "2026-12-03 18:14:27",
+    "live_count": 7,
     "archived_count": 200,
     "active_matches": 15,
     "llm_providers": [
@@ -3107,6 +3122,6 @@
       "openrouter"
     ],
     "fuzzy_index": true,
-    "checked_at": "2026-12-03 16:39:04"
+    "checked_at": "2026-12-03 18:14:27"
   }
 }
