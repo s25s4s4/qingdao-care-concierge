@@ -1,7 +1,82 @@
 {
-  "updated_at": "2026-12-03 23:48:37",
-  "total_tips": 8,
+  "updated_at": "2026-12-04 01:46:24",
+  "total_tips": 9,
   "live_feed": [
+    {
+      "id": 18843,
+      "channel": "victorspredict",
+      "time": "2026-12-03 16:00",
+      "code": "周四002",
+      "key": "20261204_周四002",
+      "league": "英超",
+      "category": "推单",
+      "is_tip": true,
+      "match": "热刺 VS 富勒姆",
+      "chinese": "周四002英超（热刺）对（富勒姆）。情报单推主胜，参考赔率一点八一。伤停、首发与资金异动暂无明确消息。思路偏主队，临场再看水位。",
+      "original": "⭐ SUPER SINGLE TIP - 03-12-2026 Tottenham vs Fulham England: Premier League Prediction: Home (1.81) 🔗 View Details ⚠️ All predictions are informative only. No g",
+      "translated": true,
+      "channel_weight": 1.0
+    },
+    {
+      "id": 18835,
+      "channel": "focuspredict",
+      "time": "2026-12-03 16:00",
+      "code": "周四002",
+      "key": "20261204_周四002",
+      "league": "英超",
+      "category": "推单",
+      "is_tip": true,
+      "match": "热刺 VS 富勒姆",
+      "chinese": "热刺(热刺)对富勒姆(富勒姆)周四04时00分开赛，盘口大球1.5，赔率1.30，机构看好高分，外盘持续买入，无伤病影响。",
+      "original": "🎯 ACCA TIPS - 03-12-2026 Al-Hilal Saudi FC vs Al Diriyah Saudi-Arabia: Pro League Prediction: Over 2.5 (1.35) 🔗 View Details Tottenham vs Fulham England: Premie",
+      "translated": true,
+      "channel_weight": 1.0
+    },
+    {
+      "id": 18951,
+      "channel": "football_predictions_ai",
+      "time": "2026-12-04 01:00",
+      "code": "周四002",
+      "key": "20261204_周四002",
+      "league": "英超",
+      "category": "赛前军情",
+      "is_tip": false,
+      "match": "热刺 VS 富勒姆",
+      "chinese": "热刺近五连败，38场吃四红，乱套了；富勒姆五点球全进，也四连败。赔2.42，信心才四成，机构不敢下注。主胜水位虚，建议防平。",
+      "original": "🔥 HOT PICK 🏴󠁧󠁢󠁥󠁮󠁧󠁿 Premier League 🆚 Tottenham vs Fulham 🕐 Thu, 3 Dec · 20:00 UTC 💡 CS: 5:4 📊 Odds: 2.42 ✅ Confidence: 41% 📌 Match Facts • Tottenham have had a l",
+      "translated": true,
+      "channel_weight": 0.5
+    },
+    {
+      "id": 18873,
+      "channel": "forepitch_tips",
+      "time": "2026-12-03 17:02",
+      "code": "周四002",
+      "key": "20261204_周四002",
+      "league": "英超",
+      "category": "赛前军情",
+      "is_tip": false,
+      "match": "热刺 VS 富勒姆",
+      "chinese": "周四002英超，热刺主场对富勒姆。模型看好主胜，概率近五成，最可能2比1，进球期望1.6比1.1，略偏大球。热刺近五场四胜一负状态火，富勒姆五场不胜、三平两负。伤停与资金暂无消息。",
+      "original": "⭐ Match of the day Tottenham Hotspur — Fulham Premier League, 20:00 UTC Model: 1 48% · X 28% · 2 24% Most likely score: 2:1 Expected goals: 1.6–1.1 Form (last 5",
+      "translated": true,
+      "channel_weight": 0.5
+    },
+    {
+      "id": 18857,
+      "channel": "football_predictions_ai",
+      "time": "2026-12-03 17:00",
+      "code": "周四004",
+      "key": "20261204_周四004",
+      "league": "荷兰杯",
+      "category": "赛前军情",
+      "is_tip": false,
+      "match": "阿贾克斯 VS 登博思",
+      "chinese": "周四004荷兰杯，阿贾克斯主场迎战登博思。方向就一个字——主胜！半场全场押主/主，赔率1.33，信心七成半。登博思这赛季五个点球全罚进，脚头够硬。伤停暂无风声，盘口稳当没见异动，机构态度偏主。",
+      "original": "🔥 HOT PICK 🇳🇱 KNVB Beker 🆚 Ajax vs Den Bosch 🕐 Thu, 3 Dec · 20:00 UTC 💡 Half Time / Full Time: Home/Home 📊 Odds: 1.33 ✅ Confidence: 75% 📌 Match Facts • Den Bosc",
+      "translated": true,
+      "channel_weight": 0.5
+    },
     {
       "id": 18934,
       "channel": "feedinco",
@@ -61,52 +136,9 @@
       "original": "Juventus vs Sassuolo Coppa Italia · 20:00 UTC Market: Free Expert Tips Pick: Over 2.5 gls Odds: 1.55",
       "translated": true,
       "channel_weight": 0.5
-    },
-    {
-      "id": 18843,
-      "channel": "victorspredict",
-      "time": "2026-12-03 16:00",
-      "code": "周四002",
-      "key": "20261204_周四002",
-      "league": "英超",
-      "category": "推单",
-      "is_tip": true,
-      "match": "热刺 VS 富勒姆",
-      "chinese": "周四002英超（热刺）对（富勒姆）。情报单推主胜，参考赔率一点八一。伤停、首发与资金异动暂无明确消息。思路偏主队，临场再看水位。",
-      "original": "⭐ SUPER SINGLE TIP - 03-12-2026 Tottenham vs Fulham England: Premier League Prediction: Home (1.81) 🔗 View Details ⚠️ All predictions are informative only. No g",
-      "translated": true,
-      "channel_weight": 1.0
-    },
-    {
-      "id": 18835,
-      "channel": "focuspredict",
-      "time": "2026-12-03 16:00",
-      "code": "周四002",
-      "key": "20261204_周四002",
-      "league": "英超",
-      "category": "推单",
-      "is_tip": true,
-      "match": "热刺 VS 富勒姆",
-      "chinese": "热刺(热刺)对富勒姆(富勒姆)周四04时00分开赛，盘口大球1.5，赔率1.30，机构看好高分，外盘持续买入，无伤病影响。",
-      "original": "🎯 ACCA TIPS - 03-12-2026 Al-Hilal Saudi FC vs Al Diriyah Saudi-Arabia: Pro League Prediction: Over 2.5 (1.35) 🔗 View Details Tottenham vs Fulham England: Premie",
-      "translated": true,
-      "channel_weight": 1.0
-    },
-    {
-      "id": 18873,
-      "channel": "forepitch_tips",
-      "time": "2026-12-03 17:02",
-      "code": "周四002",
-      "key": "20261204_周四002",
-      "league": "英超",
-      "category": "赛前军情",
-      "is_tip": false,
-      "match": "热刺 VS 富勒姆",
-      "chinese": "周四002英超，热刺主场对富勒姆。模型看好主胜，概率近五成，最可能2比1，进球期望1.6比1.1，略偏大球。热刺近五场四胜一负状态火，富勒姆五场不胜、三平两负。伤停与资金暂无消息。",
-      "original": "⭐ Match of the day Tottenham Hotspur — Fulham Premier League, 20:00 UTC Model: 1 48% · X 28% · 2 24% Most likely score: 2:1 Expected goals: 1.6–1.1 Form (last 5",
-      "translated": true,
-      "channel_weight": 0.5
-    },
+    }
+  ],
+  "archived": [
     {
       "id": 18809,
       "channel": "sure2scoreprediction",
@@ -121,9 +153,7 @@
       "original": "🚀 🚀 🚀 FREE FOOTBALL TIPS 🚀 🚀 🚀 📅 03/12/2026 ⚽ Cyprus 1. Division 🏳️ Aris vs Omonia 29is Maiou ✅ Prediction: Home win ⚽ England Premier League 🏳️ Tottenham vs Fu",
       "translated": true,
       "channel_weight": 0.5
-    }
-  ],
-  "archived": [
+    },
     {
       "id": 18805,
       "channel": "pionbetofficial",
@@ -3108,28 +3138,13 @@
       "original": "Two Best Bet winners this weekend. Here’s today’s £10 to £100 Accumulator! 👆 🔗 Load: Full reasoning above, but in short: • Go Ahead Eagles seen BTTS in 5/5 at h",
       "translated": true,
       "channel_weight": 0.5
-    },
-    {
-      "id": 15382,
-      "channel": "eaglepredict",
-      "time": "2026-11-22 16:01",
-      "code": "周日012",
-      "key": "20261123_周日012",
-      "league": "英超",
-      "category": "赛前军情",
-      "is_tip": false,
-      "match": "利物浦 VS 曼联",
-      "chinese": "周日012英超（利物浦）对（曼联），新帅上任，盘口微调，机构暂未明确偏向，主队稍占优，暂无主要伤病，比赛时间11-23 00:30。",
-      "original": "𝐋𝐢𝐯𝐞𝐫𝐩𝐨𝐨𝐥 𝐯𝐬 𝐌𝐚𝐧 𝐔𝐭𝐝. 🏴󠁧󠁢󠁥󠁮󠁧󠁿 Man Utd. tries to turn the tide with a new coach. Drop your score line below 👇",
-      "translated": true,
-      "channel_weight": 0.6993
     }
   ],
   "health": {
     "stale": false,
-    "last_updated": "2026-12-03 23:48:37",
-    "last_nonempty_at": "2026-12-03 23:48:37",
-    "live_count": 8,
+    "last_updated": "2026-12-04 01:46:24",
+    "last_nonempty_at": "2026-12-04 01:46:24",
+    "live_count": 9,
     "archived_count": 200,
     "active_matches": 14,
     "llm_providers": [
@@ -3137,6 +3152,6 @@
       "openrouter"
     ],
     "fuzzy_index": true,
-    "checked_at": "2026-12-03 23:48:37"
+    "checked_at": "2026-12-04 01:46:24"
   }
 }
