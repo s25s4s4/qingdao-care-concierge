@@ -1,7 +1,22 @@
 {
-  "updated_at": "2026-12-03 07:01:31",
-  "total_tips": 1,
+  "updated_at": "2026-12-03 13:02:30",
+  "total_tips": 2,
   "live_feed": [
+    {
+      "id": 18505,
+      "channel": "calciomercato",
+      "time": "2026-12-02 17:02",
+      "code": "周四002",
+      "key": "20261204_周四002",
+      "league": "英超",
+      "category": "赛前军情",
+      "is_tip": false,
+      "match": "热刺 VS 富勒姆",
+      "chinese": "周四（热刺）对阵（富勒姆），关键前锋里查尔金森可能离队被曼联提议，这会削弱主场火力，预计客胜或大比分，主队缺少核心，阵容轮换加快，机构关注曼联意向，盘口可能上浮。",
+      "original": "🔴 Richarlison potrebbe lasciare il Tottenham : l’attaccante brasiliano è stato offerto al Manchester United . ⚽️",
+      "translated": true,
+      "channel_weight": 0.5
+    },
     {
       "id": 18597,
       "channel": "feedinco",
@@ -3022,16 +3037,16 @@
   ],
   "health": {
     "stale": false,
-    "last_updated": "2026-12-03 07:01:31",
-    "last_nonempty_at": "2026-12-03 07:01:31",
-    "live_count": 1,
+    "last_updated": "2026-12-03 13:02:30",
+    "last_nonempty_at": "2026-12-03 13:02:30",
+    "live_count": 2,
     "archived_count": 200,
-    "active_matches": 3,
+    "active_matches": 5,
     "llm_providers": [
       "local",
       "openrouter"
     ],
     "fuzzy_index": true,
-    "checked_at": "2026-12-03 07:01:31"
+    "checked_at": "2026-12-03 13:02:30"
   }
 }
