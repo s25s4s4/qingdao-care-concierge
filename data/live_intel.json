@@ -1,7 +1,22 @@
 {
-  "updated_at": "2026-12-03 14:02:00",
-  "total_tips": 3,
+  "updated_at": "2026-12-03 15:33:34",
+  "total_tips": 4,
   "live_feed": [
+    {
+      "id": 18805,
+      "channel": "pionbetofficial",
+      "time": "2026-12-03 13:22",
+      "code": "周四001",
+      "key": "20261203_周四001",
+      "league": "亚洲冠军乙级联赛",
+      "category": "赛前军情",
+      "is_tip": false,
+      "match": "阿德莱德 VS 巴吞联",
+      "chinese": "周四001亚冠乙，阿德莱德主场迎战巴吞联，18点开球，目前没有核心伤员缺阵，双方主力如常出战，盘口暂无大幅波动，投注请审慎",
+      "original": "⚽ 🔥 JADWAL AFC CHAMPIONS LEAGUE TWO – KAMIS, 3 DESEMBER 2026! 🔥 ⚽ Saatnya kembali menyaksikan persaingan seru di panggung Asia! 🏆 Enam pertandingan menarik siap",
+      "translated": true,
+      "channel_weight": 0.5
+    },
     {
       "id": 18809,
       "channel": "sure2scoreprediction",
@@ -3052,16 +3067,16 @@
   ],
   "health": {
     "stale": false,
-    "last_updated": "2026-12-03 14:02:00",
-    "last_nonempty_at": "2026-12-03 14:02:00",
-    "live_count": 3,
+    "last_updated": "2026-12-03 15:33:34",
+    "last_nonempty_at": "2026-12-03 15:33:34",
+    "live_count": 4,
     "archived_count": 200,
-    "active_matches": 5,
+    "active_matches": 15,
     "llm_providers": [
       "local",
       "openrouter"
     ],
     "fuzzy_index": true,
-    "checked_at": "2026-12-03 14:02:00"
+    "checked_at": "2026-12-03 15:33:34"
   }
 }
