@@ -1,7 +1,22 @@
 {
-  "updated_at": "2026-12-03 22:48:21",
-  "total_tips": 7,
+  "updated_at": "2026-12-03 23:48:37",
+  "total_tips": 8,
   "live_feed": [
+    {
+      "id": 18934,
+      "channel": "feedinco",
+      "time": "2026-12-03 23:05",
+      "code": "周五007",
+      "key": "20261205_周五007",
+      "league": "意甲",
+      "category": "赛前军情",
+      "is_tip": false,
+      "match": "博洛尼亚 VS 罗马",
+      "chinese": "老客们，周五007意甲博洛尼亚（博洛尼亚）对罗马（罗马），频道只报大一点五球，倾向进球偏多；伤停、首发和资金异动都没提，别自己脑补，临场看水位再下手。",
+      "original": "FEEDINCO.com Tips for Friday, 04 December O1.5 - Bayern Munich - SC Paderborn 07 O1.5 - Bologna - AS Roma X2 - AL Khaleej Saihat FC - Al Ittihad Jeddah X2 - Tou",
+      "translated": true,
+      "channel_weight": 0.7931
+    },
     {
       "id": 18597,
       "channel": "feedinco",
@@ -3112,9 +3127,9 @@
   ],
   "health": {
     "stale": false,
-    "last_updated": "2026-12-03 22:48:21",
-    "last_nonempty_at": "2026-12-03 22:48:21",
-    "live_count": 7,
+    "last_updated": "2026-12-03 23:48:37",
+    "last_nonempty_at": "2026-12-03 23:48:37",
+    "live_count": 8,
     "archived_count": 200,
     "active_matches": 14,
     "llm_providers": [
@@ -3122,6 +3137,6 @@
       "openrouter"
     ],
     "fuzzy_index": true,
-    "checked_at": "2026-12-03 22:48:21"
+    "checked_at": "2026-12-03 23:48:37"
   }
 }
