@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-04 05:48:17",
-  "total_tips": 12,
+  "updated_at": "2026-12-04 06:01:42",
+  "total_tips": 3,
   "live_feed": [
     {
       "id": 19016,
@@ -46,7 +46,9 @@
       "original": "🚨 Bologna отложил публикацию заявки на матч с Roma! Главный тренер Raffaele Palladino объявит список вызванных игроков непосредственно в день встречи. ⚠️ Причин",
       "translated": true,
       "channel_weight": 0.5
-    },
+    }
+  ],
+  "archived": [
     {
       "id": 18915,
       "channel": "betistry",
@@ -181,9 +183,7 @@
       "original": "Juventus vs Sassuolo Coppa Italia · 20:00 UTC Market: Free Expert Tips Pick: Over 2.5 gls Odds: 1.55",
       "translated": true,
       "channel_weight": 0.5
-    }
-  ],
-  "archived": [
+    },
     {
       "id": 18951,
       "channel": "football_predictions_ai",
@@ -3048,155 +3048,20 @@
       "original": "Our first free tip of the new week comes from Alpheratz , who recommends Brentford as good value at better than even money to win Monday night's Premier League ",
       "translated": true,
       "channel_weight": 0.5
-    },
-    {
-      "id": 15787,
-      "channel": "forepitch_tips",
-      "time": "2026-11-23 17:03",
-      "code": "周一005",
-      "key": "20261124_周一005",
-      "league": "英超",
-      "category": "赛前军情",
-      "is_tip": false,
-      "match": "布伦特 VS 埃弗顿",
-      "chinese": "老客们，周一005英超布伦特VS埃弗顿赛前情报：模型倾向主胜，概率47%领跑。预期进球1.7对1.2，最可能比分2比1。布伦特近5场胜负交替，主场有韧性；埃弗顿连胜后连败，客场不稳。进球数看2-3球，主胜或成方向。",
-      "original": "⭐ Match of the day Brentford — Everton Premier League, 20:00 UTC Model: 1 47% · X 28% · 2 25% Most likely score: 2:1 Expected goals: 1.7–1.2 Form (last 5): Bren",
-      "translated": true,
-      "channel_weight": 0.5
-    },
-    {
-      "id": 15835,
-      "channel": "bulletbetpredictions",
-      "time": "2026-11-23 22:00",
-      "code": "周一003",
-      "key": "20261124_周一003",
-      "league": "意甲",
-      "category": "赛前军情",
-      "is_tip": false,
-      "match": "蒙扎 VS 佛罗伦萨",
-      "chinese": "本场意甲（蒙扎）主场迎战（佛罗伦萨），目前没有明确胜负倾向，无主要伤停与阵容变动，盘口暂无显著异动。开赛时间十一月二十四日凌晨三点四十五。",
-      "original": "⚽ Monza – Fiorentina Serie A · Italy · kick-off 19:45 UTC Home and away numbers for this season are on the card. Bullet's prediction for this match is in the ap",
-      "translated": true,
-      "channel_weight": 0.5
-    },
-    {
-      "id": 15839,
-      "channel": "golazzoofficial",
-      "time": "2026-11-23 22:01",
-      "code": "周一003",
-      "key": "20261124_周一003",
-      "league": "意甲",
-      "category": "赛前军情",
-      "is_tip": false,
-      "match": "蒙扎 VS 佛罗伦萨",
-      "chinese": "蒙扎对佛罗伦萨，意甲保级战。蒙扎四连败掉进降级区，佛罗伦萨近三场不败，交锋九胜四负压制。机构开客胜1.98，偏向客队。建议客胜，防平。",
-      "original": "⚽ BET OF THE DAY — November 23, 2026 1️⃣ SC Braga (W) vs SL Benfica (W) ⚽ Bet: Match Winner: SL Benfica (W) Odds: ~5.00 Campeonato Nacional, Women | 19:00 Risk:",
-      "translated": true,
-      "channel_weight": 0.5
-    },
-    {
-      "id": 15697,
-      "channel": "betiper_official",
-      "time": "2026-11-23 05:14",
-      "code": "周一003",
-      "key": "20261124_周一003",
-      "league": "意甲",
-      "category": "推单",
-      "is_tip": true,
-      "match": "蒙扎 VS 佛罗伦萨",
-      "chinese": "周一，蒙扎主场对佛罗伦萨，开球时间凌晨三点四十五。今晚只有一条意向：黄牌数不超过三点五，赔率两元零二。伤停、阵容、盘口异动消息没有，先按没信。",
-      "original": "📊 Betiper Elite Picks — Recent Results: 🔹 Sevilla vs Real Betis (Sevilla) — ❌ Lost @ 3.05 🔹 GAIS vs Västerås SK (Both Teams To Score - No) — ❌ Lost @ 2.10 🔹 CFR",
-      "translated": true,
-      "channel_weight": 0.5
-    },
-    {
-      "id": 15766,
-      "channel": "focuspredict",
-      "time": "2026-11-23 16:00",
-      "code": "周一002",
-      "key": "20261124_周一002",
-      "league": "瑞超",
-      "category": "推单",
-      "is_tip": true,
-      "match": "哈马比 VS 哥德堡",
-      "chinese": "这场周一瑞超哈马比主场对哥德堡，外盘方向偏主胜，赔率一点二二，态度偏主队。伤停、首发、轮换都没消息，盘口异动也没提。信息有限，老客参考，别重注。",
-      "original": "🎯 ACCA TIPS - 23-11-2026 Hammarby FF vs IFK Goteborg Sweden: Allsvenskan Prediction: Home (1.22) 🔗 View Details Neftchi vs Al-Hilal Saudi FC World: AFC Champion",
-      "translated": true,
-      "channel_weight": 1.0
-    },
-    {
-      "id": 15599,
-      "channel": "football_predictions_ai",
-      "time": "2026-11-23 01:00",
-      "code": "周日017",
-      "key": "20261123_周日017",
-      "league": "法甲",
-      "category": "赛前军情",
-      "is_tip": false,
-      "match": "马赛 VS 勒芒",
-      "chinese": "周日017法甲，马赛主场对勒芒。方向：主胜，赔率1.36，信心六成六。马赛本赛季6个点球全中，近期5连胜；勒芒5个点球全中，34场吃4张红牌。伤停阵容无消息，盘口资金面无异动。",
-      "original": "🔥 HOT PICK 🇫🇷 Ligue 1 🆚 Marseille vs Le Mans 🕐 Sun, 22 Nov · 19:45 UTC 💡 Match Result: Home Win 📊 Odds: 1.36 ✅ Confidence: 66% 📌 Match Facts • Ligue 1: home win",
-      "translated": true,
-      "channel_weight": 0.5
-    },
-    {
-      "id": 15274,
-      "channel": "betminesfootballpredictions",
-      "time": "2026-11-22 04:23",
-      "code": "周日016",
-      "key": "20261123_周日016",
-      "league": "意甲",
-      "category": "推单",
-      "is_tip": true,
-      "match": "亚特兰大 VS 国际米兰",
-      "chinese": "外盘周推串关锁定国米客场不败（X2），纯方向推荐无伤停水位支撑，亚特兰大主场火力全开建议防平博胆。",
-      "original": "🔥 OUR WEEKLY DOUBLE 🔥 Three teams, three results to follow! 🏟 MANCHESTER CITY – TO WIN (1) 🏟 INTER – DOUBLE CHANCE (X2) 🏟 ROMA – TO WIN (2) 🇪🇸 SEVILLA DERBY – S",
-      "translated": true,
-      "channel_weight": 0.5
-    },
-    {
-      "id": 14991,
-      "channel": "freakbets",
-      "time": "2026-11-21 17:22",
-      "code": "周日016",
-      "key": "20261123_周日016",
-      "league": "意甲",
-      "category": "推单",
-      "is_tip": true,
-      "match": "亚特兰大 VS 国际米兰",
-      "chinese": "各位老铁，明天（周日）意甲，（亚特兰大）对（国际米兰）。方向没开，让球大小先压着。伤停阵容晚点放。盘口没异动，机构没态度，先等等看。今晚把消息盯紧，开球前再定。",
-      "original": "Good morning, freaks! ☀️ First Friday back after the break, and how did ELITE handle it? Like it never left 😈 Elite VIP 📲 (4/5 ✅ ) ✅ 2.15 🔥 ✅ 2.17 🔥 ✅ 1.53 ❌ 2.",
-      "translated": true,
-      "channel_weight": 0.5
-    },
-    {
-      "id": 15644,
-      "channel": "calciomercato",
-      "time": "2026-11-23 02:23",
-      "code": "周日014",
-      "key": "20261123_周日014",
-      "league": "意甲",
-      "category": "赛前军情",
-      "is_tip": false,
-      "match": "AC米兰 VS 弗洛西诺",
-      "chinese": "周日014意甲，(米兰)主场迎战(弗洛西诺)，盘口显示主胜，目前主胜赔率较稳，无主要伤停，首发保持不变，资金暂无大幅波动，主胜值得关注。",
-      "original": "🏆 SERIE A 🏆 12ª Giornata GOAL 🔴 Milan 4-1 Frosinone 🟡 ⚽️ A. Cisse 👟 - ⏱️ 62’ ⚽️",
-      "translated": true,
-      "channel_weight": 0.5
     }
   ],
   "health": {
     "stale": false,
-    "last_updated": "2026-12-04 05:48:17",
-    "last_nonempty_at": "2026-12-04 05:48:17",
-    "live_count": 12,
+    "last_updated": "2026-12-04 06:01:42",
+    "last_nonempty_at": "2026-12-04 06:01:42",
+    "live_count": 3,
     "archived_count": 200,
-    "active_matches": 14,
+    "active_matches": 11,
     "llm_providers": [
       "local",
       "openrouter"
     ],
     "fuzzy_index": true,
-    "checked_at": "2026-12-04 05:48:17"
+    "checked_at": "2026-12-04 06:01:42"
   }
 }
