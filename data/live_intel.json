@@ -1,7 +1,52 @@
 {
-  "updated_at": "2026-12-03 20:15:27",
-  "total_tips": 6,
+  "updated_at": "2026-12-03 22:48:21",
+  "total_tips": 7,
   "live_feed": [
+    {
+      "id": 18597,
+      "channel": "feedinco",
+      "time": "2026-12-02 23:05",
+      "code": "周四003",
+      "key": "20261204_周四003",
+      "league": "意大利杯",
+      "category": "赛前军情",
+      "is_tip": false,
+      "match": "尤文图斯 VS 萨索洛",
+      "chinese": "意甲杯周四003，尤文图斯（主）对阵萨索洛，盘口显示主胜或平局倾向，盘口未调整，无伤病与阵容变动，机构暂未出现明显资金波动。",
+      "original": "FEEDINCO.com Tips for Thursday, 03 December 1 - CR Flamengo RJ - Chapecoense SC 1X - AL Taawoun FC - Abha Club 1X - Cruzeiro EC MG - SC Internacional RS 1X - Ju",
+      "translated": true,
+      "channel_weight": 0.7931
+    },
+    {
+      "id": 18926,
+      "channel": "golazzoofficial",
+      "time": "2026-12-03 22:01",
+      "code": "周四003",
+      "key": "20261204_周四003",
+      "league": "意大利杯",
+      "category": "推单·已开赛",
+      "is_tip": true,
+      "match": "尤文图斯 VS 萨索洛",
+      "chinese": "主胜首选，尤文图斯1.35。杯赛十六强自08/09起十八次全过关，主场对萨索洛十三战场场破门共灌33球。萨索洛为周一保级战轮休主力，尤文虽刚0比3负科莫，主场晋级依旧稳。",
+      "original": "⚽ BET OF THE DAY — December 3, 2026 1️⃣ Juventus vs Sassuolo ⚽ Bet: Match Winner: Juventus Odds: ~1.35 Coppa Italia | 20:00 Risk: Low Juventus have progressed f",
+      "translated": true,
+      "channel_weight": 0.5
+    },
+    {
+      "id": 18845,
+      "channel": "matchplug",
+      "time": "2026-12-03 16:15",
+      "code": "周四003",
+      "key": "20261204_周四003",
+      "league": "意大利杯",
+      "category": "推单",
+      "is_tip": true,
+      "match": "尤文图斯 VS 萨索洛",
+      "chinese": "周四003意杯，尤文图斯打萨索洛。这场看好进球大战，直接奔着大球2.5个去，目前水位给得挺硬，机构态度很明确，就是要踢出进球数，大家盯着大球方向就行。",
+      "original": "Juventus vs Sassuolo Coppa Italia · 20:00 UTC Market: Free Expert Tips Pick: Over 2.5 gls Odds: 1.55",
+      "translated": true,
+      "channel_weight": 0.5
+    },
     {
       "id": 18843,
       "channel": "victorspredict",
@@ -59,36 +104,6 @@
       "match": "热刺 VS 富勒姆",
       "chinese": "周四002，热刺主场迎战富勒姆。外盘就透出个大1.5球的方向，奔着进球数去，双方都得出货。伤停、资金暗流这回全没提，没别的料。就这一条方向，自己拿捏，别上头。",
       "original": "🚀 🚀 🚀 FREE FOOTBALL TIPS 🚀 🚀 🚀 📅 03/12/2026 ⚽ Cyprus 1. Division 🏳️ Aris vs Omonia 29is Maiou ✅ Prediction: Home win ⚽ England Premier League 🏳️ Tottenham vs Fu",
-      "translated": true,
-      "channel_weight": 0.5
-    },
-    {
-      "id": 18597,
-      "channel": "feedinco",
-      "time": "2026-12-02 23:05",
-      "code": "周四003",
-      "key": "20261204_周四003",
-      "league": "意大利杯",
-      "category": "赛前军情",
-      "is_tip": false,
-      "match": "尤文图斯 VS 萨索洛",
-      "chinese": "意甲杯周四003，尤文图斯（主）对阵萨索洛，盘口显示主胜或平局倾向，盘口未调整，无伤病与阵容变动，机构暂未出现明显资金波动。",
-      "original": "FEEDINCO.com Tips for Thursday, 03 December 1 - CR Flamengo RJ - Chapecoense SC 1X - AL Taawoun FC - Abha Club 1X - Cruzeiro EC MG - SC Internacional RS 1X - Ju",
-      "translated": true,
-      "channel_weight": 0.7931
-    },
-    {
-      "id": 18845,
-      "channel": "matchplug",
-      "time": "2026-12-03 16:15",
-      "code": "周四003",
-      "key": "20261204_周四003",
-      "league": "意大利杯",
-      "category": "推单",
-      "is_tip": true,
-      "match": "尤文图斯 VS 萨索洛",
-      "chinese": "周四003意杯，尤文图斯打萨索洛。这场看好进球大战，直接奔着大球2.5个去，目前水位给得挺硬，机构态度很明确，就是要踢出进球数，大家盯着大球方向就行。",
-      "original": "Juventus vs Sassuolo Coppa Italia · 20:00 UTC Market: Free Expert Tips Pick: Over 2.5 gls Odds: 1.55",
       "translated": true,
       "channel_weight": 0.5
     }
@@ -3097,9 +3112,9 @@
   ],
   "health": {
     "stale": false,
-    "last_updated": "2026-12-03 20:15:27",
-    "last_nonempty_at": "2026-12-03 20:15:27",
-    "live_count": 6,
+    "last_updated": "2026-12-03 22:48:21",
+    "last_nonempty_at": "2026-12-03 22:48:21",
+    "live_count": 7,
     "archived_count": 200,
     "active_matches": 14,
     "llm_providers": [
@@ -3107,6 +3122,6 @@
       "openrouter"
     ],
     "fuzzy_index": true,
-    "checked_at": "2026-12-03 20:15:27"
+    "checked_at": "2026-12-03 22:48:21"
   }
 }
