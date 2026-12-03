@@ -1,7 +1,22 @@
 {
-  "updated_at": "2026-12-04 04:19:26",
-  "total_tips": 11,
+  "updated_at": "2026-12-04 05:48:17",
+  "total_tips": 12,
   "live_feed": [
+    {
+      "id": 19016,
+      "channel": "betiper_official",
+      "time": "2026-12-04 05:13",
+      "code": "周五010",
+      "key": "20261205_周五010",
+      "league": "西甲",
+      "category": "推单",
+      "is_tip": true,
+      "match": "阿拉维斯 VS 西班牙人",
+      "chinese": "这场我只认一个方向：主胜，阿拉维斯，推荐赔率两点零零。伤停、轮换、资金异动都没给实消息，别自己加戏。老规矩，临场看水位再下手，别重注，也别追高，稳着来。",
+      "original": "📊 Betiper Elite Picks — Recent Results: 🔹 ST Johnstone vs ST Mirren (ST Mirren) — ✅ Won @ 3.20 🔹 Atletico Paranaense vs São Paulo (Atletico Paranaense) — ❌ Lost",
+      "translated": true,
+      "channel_weight": 0.5
+    },
     {
       "id": 18934,
       "channel": "feedinco",
@@ -3172,9 +3187,9 @@
   ],
   "health": {
     "stale": false,
-    "last_updated": "2026-12-04 04:19:26",
-    "last_nonempty_at": "2026-12-04 04:19:26",
-    "live_count": 11,
+    "last_updated": "2026-12-04 05:48:17",
+    "last_nonempty_at": "2026-12-04 05:48:17",
+    "live_count": 12,
     "archived_count": 200,
     "active_matches": 14,
     "llm_providers": [
@@ -3182,6 +3197,6 @@
       "openrouter"
     ],
     "fuzzy_index": true,
-    "checked_at": "2026-12-04 04:19:26"
+    "checked_at": "2026-12-04 05:48:17"
   }
 }
