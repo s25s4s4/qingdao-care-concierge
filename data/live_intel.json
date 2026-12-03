@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-03 18:14:27",
-  "total_tips": 7,
+  "updated_at": "2026-12-03 20:15:27",
+  "total_tips": 6,
   "live_feed": [
     {
       "id": 18843,
@@ -91,7 +91,9 @@
       "original": "Juventus vs Sassuolo Coppa Italia · 20:00 UTC Market: Free Expert Tips Pick: Over 2.5 gls Odds: 1.55",
       "translated": true,
       "channel_weight": 0.5
-    },
+    }
+  ],
+  "archived": [
     {
       "id": 18805,
       "channel": "pionbetofficial",
@@ -106,9 +108,7 @@
       "original": "⚽ 🔥 JADWAL AFC CHAMPIONS LEAGUE TWO – KAMIS, 3 DESEMBER 2026! 🔥 ⚽ Saatnya kembali menyaksikan persaingan seru di panggung Asia! 🏆 Enam pertandingan menarik siap",
       "translated": true,
       "channel_weight": 0.5
-    }
-  ],
-  "archived": [
+    },
     {
       "id": 18505,
       "channel": "calciomercato",
@@ -3093,35 +3093,20 @@
       "original": "𝐋𝐢𝐯𝐞𝐫𝐩𝐨𝐨𝐥 𝐯𝐬 𝐌𝐚𝐧 𝐔𝐭𝐝. 🏴󠁧󠁢󠁥󠁮󠁧󠁿 Man Utd. tries to turn the tide with a new coach. Drop your score line below 👇",
       "translated": true,
       "channel_weight": 0.6993
-    },
-    {
-      "id": 15458,
-      "channel": "bad_man_betting_tips",
-      "time": "2026-11-22 20:03",
-      "code": "周日012",
-      "key": "20261123_周日012",
-      "league": "英超",
-      "category": "赛前军情",
-      "is_tip": false,
-      "match": "利物浦 VS 曼联",
-      "chinese": "今周日利物浦对阵曼联，利物浦近期进球3次、射门7次，曼联仅1场出场。阵容基本稳固，无重大伤停。盘口目前偏多，机构看好利物浦主胜，建议果断投注一百元回本。",
-      "original": "How good does this look for £100 returns? 📌 Load: The stats from last matches played: 🔵 Brighton 2 goals & 7 corners 🟠 Hull 5 cards 🔴 Liverpool 3 goals & 7 corn",
-      "translated": true,
-      "channel_weight": 0.5
     }
   ],
   "health": {
     "stale": false,
-    "last_updated": "2026-12-03 18:14:27",
-    "last_nonempty_at": "2026-12-03 18:14:27",
-    "live_count": 7,
+    "last_updated": "2026-12-03 20:15:27",
+    "last_nonempty_at": "2026-12-03 20:15:27",
+    "live_count": 6,
     "archived_count": 200,
-    "active_matches": 15,
+    "active_matches": 14,
     "llm_providers": [
       "local",
       "openrouter"
     ],
     "fuzzy_index": true,
-    "checked_at": "2026-12-03 18:14:27"
+    "checked_at": "2026-12-03 20:15:27"
   }
 }
