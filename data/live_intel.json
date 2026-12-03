@@ -1,21 +1,51 @@
 {
-  "updated_at": "2026-12-03 15:33:34",
-  "total_tips": 4,
+  "updated_at": "2026-12-03 16:39:04",
+  "total_tips": 6,
   "live_feed": [
     {
-      "id": 18805,
-      "channel": "pionbetofficial",
-      "time": "2026-12-03 13:22",
-      "code": "周四001",
-      "key": "20261203_周四001",
-      "league": "亚洲冠军乙级联赛",
+      "id": 18597,
+      "channel": "feedinco",
+      "time": "2026-12-02 23:05",
+      "code": "周四003",
+      "key": "20261204_周四003",
+      "league": "意大利杯",
       "category": "赛前军情",
       "is_tip": false,
-      "match": "阿德莱德 VS 巴吞联",
-      "chinese": "周四001亚冠乙，阿德莱德主场迎战巴吞联，18点开球，目前没有核心伤员缺阵，双方主力如常出战，盘口暂无大幅波动，投注请审慎",
-      "original": "⚽ 🔥 JADWAL AFC CHAMPIONS LEAGUE TWO – KAMIS, 3 DESEMBER 2026! 🔥 ⚽ Saatnya kembali menyaksikan persaingan seru di panggung Asia! 🏆 Enam pertandingan menarik siap",
+      "match": "尤文图斯 VS 萨索洛",
+      "chinese": "意甲杯周四003，尤文图斯（主）对阵萨索洛，盘口显示主胜或平局倾向，盘口未调整，无伤病与阵容变动，机构暂未出现明显资金波动。",
+      "original": "FEEDINCO.com Tips for Thursday, 03 December 1 - CR Flamengo RJ - Chapecoense SC 1X - AL Taawoun FC - Abha Club 1X - Cruzeiro EC MG - SC Internacional RS 1X - Ju",
+      "translated": true,
+      "channel_weight": 0.7931
+    },
+    {
+      "id": 18845,
+      "channel": "matchplug",
+      "time": "2026-12-03 16:15",
+      "code": "周四003",
+      "key": "20261204_周四003",
+      "league": "意大利杯",
+      "category": "推单",
+      "is_tip": true,
+      "match": "尤文图斯 VS 萨索洛",
+      "chinese": "周四003意杯，尤文图斯打萨索洛。这场看好进球大战，直接奔着大球2.5个去，目前水位给得挺硬，机构态度很明确，就是要踢出进球数，大家盯着大球方向就行。",
+      "original": "Juventus vs Sassuolo Coppa Italia · 20:00 UTC Market: Free Expert Tips Pick: Over 2.5 gls Odds: 1.55",
       "translated": true,
       "channel_weight": 0.5
+    },
+    {
+      "id": 18835,
+      "channel": "focuspredict",
+      "time": "2026-12-03 16:00",
+      "code": "周四002",
+      "key": "20261204_周四002",
+      "league": "英超",
+      "category": "推单",
+      "is_tip": true,
+      "match": "热刺 VS 富勒姆",
+      "chinese": "热刺(热刺)对富勒姆(富勒姆)周四04时00分开赛，盘口大球1.5，赔率1.30，机构看好高分，外盘持续买入，无伤病影响。",
+      "original": "🎯 ACCA TIPS - 03-12-2026 Al-Hilal Saudi FC vs Al Diriyah Saudi-Arabia: Pro League Prediction: Over 2.5 (1.35) 🔗 View Details Tottenham vs Fulham England: Premie",
+      "translated": true,
+      "channel_weight": 1.0
     },
     {
       "id": 18809,
@@ -48,19 +78,19 @@
       "channel_weight": 0.5
     },
     {
-      "id": 18597,
-      "channel": "feedinco",
-      "time": "2026-12-02 23:05",
-      "code": "周四003",
-      "key": "20261204_周四003",
-      "league": "意大利杯",
+      "id": 18805,
+      "channel": "pionbetofficial",
+      "time": "2026-12-03 13:22",
+      "code": "周四001",
+      "key": "20261203_周四001",
+      "league": "亚洲冠军乙级联赛",
       "category": "赛前军情",
       "is_tip": false,
-      "match": "尤文图斯 VS 萨索洛",
-      "chinese": "意甲杯周四003，尤文图斯（主）对阵萨索洛，盘口显示主胜或平局倾向，盘口未调整，无伤病与阵容变动，机构暂未出现明显资金波动。",
-      "original": "FEEDINCO.com Tips for Thursday, 03 December 1 - CR Flamengo RJ - Chapecoense SC 1X - AL Taawoun FC - Abha Club 1X - Cruzeiro EC MG - SC Internacional RS 1X - Ju",
+      "match": "阿德莱德 VS 巴吞联",
+      "chinese": "周四001亚冠乙，阿德莱德主场迎战巴吞联，18点开球，目前没有核心伤员缺阵，双方主力如常出战，盘口暂无大幅波动，投注请审慎",
+      "original": "⚽ 🔥 JADWAL AFC CHAMPIONS LEAGUE TWO – KAMIS, 3 DESEMBER 2026! 🔥 ⚽ Saatnya kembali menyaksikan persaingan seru di panggung Asia! 🏆 Enam pertandingan menarik siap",
       "translated": true,
-      "channel_weight": 0.7931
+      "channel_weight": 0.5
     }
   ],
   "archived": [
@@ -3067,9 +3097,9 @@
   ],
   "health": {
     "stale": false,
-    "last_updated": "2026-12-03 15:33:34",
-    "last_nonempty_at": "2026-12-03 15:33:34",
-    "live_count": 4,
+    "last_updated": "2026-12-03 16:39:04",
+    "last_nonempty_at": "2026-12-03 16:39:04",
+    "live_count": 6,
     "archived_count": 200,
     "active_matches": 15,
     "llm_providers": [
@@ -3077,6 +3107,6 @@
       "openrouter"
     ],
     "fuzzy_index": true,
-    "checked_at": "2026-12-03 15:33:34"
+    "checked_at": "2026-12-03 16:39:04"
   }
 }
