@@ -1,7 +1,67 @@
 {
-  "updated_at": "2026-12-04 23:03:27",
-  "total_tips": 10,
+  "updated_at": "2026-12-05 00:27:33",
+  "total_tips": 14,
   "live_feed": [
+    {
+      "id": 19208,
+      "channel": "feedinco",
+      "time": "2026-12-04 23:05",
+      "code": "周六007",
+      "key": "20261205_周六007",
+      "league": "意甲",
+      "category": "赛前军情",
+      "is_tip": false,
+      "match": "蒙扎 VS 科莫",
+      "chinese": "这场（蒙扎）对（科莫），消息只给平局或客胜方向，没提伤停、轮换和资金异动，盘口也没亮。老店提醒：赛前别追热，别上头，别重注，小注防平，客不败思路更稳当，临场再看水位。",
+      "original": "FEEDINCO.com Tips for Saturday, 05 December 1X - Aston Villa - Crystal Palace 1X - Leeds - Ipswich 1X - Monaco - Angers X2 - AC Monza - Como",
+      "translated": true,
+      "channel_weight": 0.7931
+    },
+    {
+      "id": 19196,
+      "channel": "calciomercato",
+      "time": "2026-12-04 22:04",
+      "code": "周六017",
+      "key": "20261206_周六017",
+      "league": "意甲",
+      "category": "赛前军情",
+      "is_tip": false,
+      "match": "弗洛西诺 VS 国际米兰",
+      "chinese": "老弟们听着，国米客场踢弗洛西诺，比塞克脚踝不适缺阵，后防又漏人。蓝黑军团让球防平，暂无盘口异动，机构未跟进，建议谨慎。",
+      "original": "❌ ⚫️ Altro problema in difesa in casa Inter : Yann Bisseck salta la trasferta di Frosinone per un fastidio alla caviglia. ⚽️",
+      "translated": true,
+      "channel_weight": 0.5
+    },
+    {
+      "id": 19082,
+      "channel": "victorspredict",
+      "time": "2026-12-04 16:00",
+      "code": "周五008",
+      "key": "20261205_周五008",
+      "league": "法甲",
+      "category": "推单·已开赛",
+      "is_tip": true,
+      "match": "图卢兹 VS 巴黎圣曼",
+      "chinese": "周五008法甲，图卢兹（图卢兹）主场迎战巴黎圣曼（巴黎圣日耳曼）。外站只甩来一句：客胜，水位1.49。伤停、首发、资金异动只字没提，我不瞎编。方向就认客队，自己掂量。",
+      "original": "🏆 BANKER TIPS - 04-12-2026 Toulouse vs Paris Saint Germain France: Ligue 1 Prediction: Away (1.49) 🔗 View Details Al-Ahli Jeddah vs Al-Faisaly FC Saudi-Arabia: ",
+      "translated": true,
+      "channel_weight": 1.0
+    },
+    {
+      "id": 19109,
+      "channel": "forepitch_tips",
+      "time": "2026-12-04 17:06",
+      "code": "周五008",
+      "key": "20261205_周五008",
+      "league": "法甲",
+      "category": "赛前军情",
+      "is_tip": false,
+      "match": "图卢兹 VS 巴黎圣曼",
+      "chinese": "周五008法甲图卢兹对巴黎圣曼，开球03时45分。模型显客胜概率61%，预测1:2，盘口已压低客胜，暂无伤病阵容变动，机构态度偏客。",
+      "original": "⭐ Match of the day Toulouse — Paris Saint-Germain Ligue 1, 19:45 UTC Model: 1 17% · X 22% · 2 61% Most likely score: 1:2 Expected goals: 1.0–1.9 Form (last 5): ",
+      "translated": true,
+      "channel_weight": 0.5
+    },
     {
       "id": 19193,
       "channel": "golazzoofficial",
@@ -3157,9 +3217,9 @@
   ],
   "health": {
     "stale": false,
-    "last_updated": "2026-12-04 23:03:27",
-    "last_nonempty_at": "2026-12-04 23:03:27",
-    "live_count": 10,
+    "last_updated": "2026-12-05 00:27:33",
+    "last_nonempty_at": "2026-12-05 00:27:33",
+    "live_count": 14,
     "archived_count": 200,
     "active_matches": 41,
     "llm_providers": [
@@ -3167,6 +3227,6 @@
       "openrouter"
     ],
     "fuzzy_index": true,
-    "checked_at": "2026-12-04 23:03:27"
+    "checked_at": "2026-12-05 00:27:33"
   }
 }
