@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-05 04:27:05",
-  "total_tips": 15,
+  "updated_at": "2026-12-05 04:59:40",
+  "total_tips": 13,
   "live_feed": [
     {
       "id": 18934,
@@ -16,6 +16,21 @@
       "original": "FEEDINCO.com Tips for Friday, 04 December O1.5 - Bayern Munich - SC Paderborn 07 O1.5 - Bologna - AS Roma X2 - AL Khaleej Saihat FC - Al Ittihad Jeddah X2 - Tou",
       "translated": true,
       "channel_weight": 0.7931
+    },
+    {
+      "id": 19279,
+      "channel": "calciomercato",
+      "time": "2026-12-05 03:46",
+      "code": "周五007",
+      "key": "20261205_周五007",
+      "league": "意甲",
+      "category": "赛前军情",
+      "is_tip": false,
+      "match": "博洛尼亚 VS 罗马",
+      "chinese": "周五007意甲第14轮博洛尼亚对罗马，开赛时间已确认；原文只有赛程标题，没有方向、伤停、资金异动，暂无可参考下注情报，别硬跟，等临场盘口再说。",
+      "original": "🏆 SERIE A 🏆 14ª Giornata INIZIO GARA 🔴 Bologna - Roma 🟡 ⚽️",
+      "translated": true,
+      "channel_weight": 0.5
     },
     {
       "id": 19227,
@@ -44,21 +59,6 @@
       "match": "博洛尼亚 VS 罗马",
       "chinese": "老客们，周五007意甲（博洛尼亚）对（罗马），十二月五日凌晨三点四十五开打；没核心伤停、没首发轮换，也没盘口水位和资金异动，其余赛程无关，方向不明，临场再看。",
       "original": "⚽ 🔥 JADWAL PERTANDINGAN SEPAK BOLA – SABTU, 5 DESEMBER 2026 (DINI HARI) 🔥 ⚽ Siapkan diri untuk menyaksikan laga seru dari kompetisi top Eropa! 🏆 📌 DAFTAR PERTAN",
-      "translated": true,
-      "channel_weight": 0.5
-    },
-    {
-      "id": 19097,
-      "channel": "forepitch_tips",
-      "time": "2026-12-04 16:04",
-      "code": "周五007",
-      "key": "20261205_周五007",
-      "league": "意甲",
-      "category": "赛前军情",
-      "is_tip": false,
-      "match": "博洛尼亚 VS 罗马",
-      "chinese": "兄弟们，周五007意甲博洛尼亚主场迎战罗马。模型数据直指客胜，红狼胜率55%碾压主队18%，平局27%难挡。这条只给胜平负概率，核心伤停、首发轮换、盘口水位异动全无，临场还得自己盯机构动向，别光信模型不看盘！",
-      "original": "📋 Round preview 1 · X · 2 Premier League Chelsea — Liverpool: 26% · 27% · 47% AFC Bournemouth — Hull City: 64% · 23% · 13% Aston Villa — Crystal Palace: 53% · 2",
       "translated": true,
       "channel_weight": 0.5
     },
@@ -138,36 +138,6 @@
       "channel_weight": 0.5
     },
     {
-      "id": 19193,
-      "channel": "golazzoofficial",
-      "time": "2026-12-04 22:01",
-      "code": "周五003",
-      "key": "20261205_周五003",
-      "league": "挪超",
-      "category": "推单·已开赛",
-      "is_tip": true,
-      "match": "莫尔德 VS 维京",
-      "chinese": "方向：坚定维京客胜(1.83)，争冠刚需+近4次交锋全胜心理占优。阵容：莫尔德近4场丢14球防线成筛子，维京近3轮轰14球克里斯蒂安森领衔锋无力。资金：盘口开大4.5高水配两队进球1.21超低水，机构明牌看穿大球护航客队拿分。",
-      "original": "⚽ BET OF THE DAY — December 4, 2026 1️⃣ Clermont vs Metz ⚽ Bet: BTTS Yes (GG) Odds: ~1.64 Ligue 2 | 19:00 Risk: Low Metz games are Ligue 2's goal-fest outlier —",
-      "translated": true,
-      "channel_weight": 0.5
-    },
-    {
-      "id": 19163,
-      "channel": "Upper90TipsFree",
-      "time": "2026-12-04 20:26",
-      "code": "周五003",
-      "key": "20261205_周五003",
-      "league": "挪超",
-      "category": "赛前军情",
-      "is_tip": false,
-      "match": "莫尔德 VS 维京",
-      "chinese": "挪超莫尔德对维京，外盘组合看双方进球，维京单场至少两球，角球数大九，合赔两点零五。店里没伤停首发风向，也没盘口异动，仅供参考。",
-      "original": "🎅 12 BETS OF XMAS - BET 1 —————————————— [Bet Builder - Treble] - - - - - - - 🏟 Molde v Viking FK 🇳🇴 Norway Eliteserien 📝 BOTH TEAMS TO SCORE 📝 VIKING FK OVER 1",
-      "translated": true,
-      "channel_weight": 0.5
-    },
-    {
       "id": 19177,
       "channel": "football_predictions_ai",
       "time": "2026-12-04 21:00",
@@ -229,6 +199,51 @@
     }
   ],
   "archived": [
+    {
+      "id": 19193,
+      "channel": "golazzoofficial",
+      "time": "2026-12-04 22:01",
+      "code": "周五003",
+      "key": "20261205_周五003",
+      "league": "挪超",
+      "category": "推单·已开赛",
+      "is_tip": true,
+      "match": "莫尔德 VS 维京",
+      "chinese": "方向：坚定维京客胜(1.83)，争冠刚需+近4次交锋全胜心理占优。阵容：莫尔德近4场丢14球防线成筛子，维京近3轮轰14球克里斯蒂安森领衔锋无力。资金：盘口开大4.5高水配两队进球1.21超低水，机构明牌看穿大球护航客队拿分。",
+      "original": "⚽ BET OF THE DAY — December 4, 2026 1️⃣ Clermont vs Metz ⚽ Bet: BTTS Yes (GG) Odds: ~1.64 Ligue 2 | 19:00 Risk: Low Metz games are Ligue 2's goal-fest outlier —",
+      "translated": true,
+      "channel_weight": 0.5
+    },
+    {
+      "id": 19163,
+      "channel": "Upper90TipsFree",
+      "time": "2026-12-04 20:26",
+      "code": "周五003",
+      "key": "20261205_周五003",
+      "league": "挪超",
+      "category": "赛前军情",
+      "is_tip": false,
+      "match": "莫尔德 VS 维京",
+      "chinese": "挪超莫尔德对维京，外盘组合看双方进球，维京单场至少两球，角球数大九，合赔两点零五。店里没伤停首发风向，也没盘口异动，仅供参考。",
+      "original": "🎅 12 BETS OF XMAS - BET 1 —————————————— [Bet Builder - Treble] - - - - - - - 🏟 Molde v Viking FK 🇳🇴 Norway Eliteserien 📝 BOTH TEAMS TO SCORE 📝 VIKING FK OVER 1",
+      "translated": true,
+      "channel_weight": 0.5
+    },
+    {
+      "id": 19097,
+      "channel": "forepitch_tips",
+      "time": "2026-12-04 16:04",
+      "code": "周五007",
+      "key": "20261205_周五007",
+      "league": "意甲",
+      "category": "赛前军情",
+      "is_tip": false,
+      "match": "博洛尼亚 VS 罗马",
+      "chinese": "兄弟们，周五007意甲博洛尼亚主场迎战罗马。模型数据直指客胜，红狼胜率55%碾压主队18%，平局27%难挡。这条只给胜平负概率，核心伤停、首发轮换、盘口水位异动全无，临场还得自己盯机构动向，别光信模型不看盘！",
+      "original": "📋 Round preview 1 · X · 2 Premier League Chelsea — Liverpool: 26% · 27% · 47% AFC Bournemouth — Hull City: 64% · 23% · 13% Aston Villa — Crystal Palace: 53% · 2",
+      "translated": true,
+      "channel_weight": 0.5
+    },
     {
       "id": 19096,
       "channel": "sure2scoreprediction",
@@ -3183,65 +3198,20 @@
       "original": "Good morning, freaks! ☀️ How do you close a weekend at FreakBets? Main Channel Highlights ✅ ✅ 1.90 Strong Bet 🔥 ✅ 1.92 Bet Of The Day 🔥 ⏳ CHAMPIONS LEAGUE IN 24",
       "translated": true,
       "channel_weight": 0.5
-    },
-    {
-      "id": 15974,
-      "channel": "matchplug",
-      "time": "2026-11-24 13:56",
-      "code": "周二001",
-      "key": "20261124_周二001",
-      "league": "亚冠",
-      "category": "赛前军情",
-      "is_tip": false,
-      "match": "纽喷气机 VS 柏太阳神",
-      "chinese": "老客们，纽喷气机主场迎战柏太阳神，这场我看好双方进球，主客都能破门。机构开的水位一点五二，不算高，说明有底气。伤停阵容暂无消息，就照进球盘走，稳当。",
-      "original": "Newcastle Jets vs Kashiwa Reysol AFC Champions League Elite · 07:45 UTC Market: BTTS/GG Pick: GG Odds: 1.52",
-      "translated": true,
-      "channel_weight": 0.5
-    },
-    {
-      "id": 15940,
-      "channel": "forepitch_tips",
-      "time": "2026-11-24 04:34",
-      "code": "周一007",
-      "key": "20261124_周一007",
-      "league": "巴甲",
-      "category": "推单·已开赛",
-      "is_tip": true,
-      "match": "博塔弗戈 VS 圣保罗",
-      "chinese": "模型倾向主胜防平（1X七七），核心看法：圣保罗单队进球数1.5以下，参考2:0。阵容端暂无核心伤停，水位变化还得看临场盘口。",
-      "original": "⚽ Brasileirão Série A · 23 November, 23:00 UTC Botafogo — São Paulo A confident lean, not a certainty. 🎯 Main pick: São Paulo under 1.5 goals · 68% Home 49% · D",
-      "translated": true,
-      "channel_weight": 0.5
-    },
-    {
-      "id": 15747,
-      "channel": "feedinco",
-      "time": "2026-11-23 15:05",
-      "code": "周一005",
-      "key": "20261124_周一005",
-      "league": "英超",
-      "category": "赛前军情",
-      "is_tip": false,
-      "match": "布伦特 VS 埃弗顿",
-      "chinese": "本场英超（布伦特）对（埃弗顿）将于11月24日04:00开赛，机构暂未公布盘口，伤情与阵容信息未披露，本场焦点对决，球队形势尚待观察。",
-      "original": "🔥 Hot Football Picks for Today 🇪🇸 Spain. La Liga Levante UD vs Elche 🇬🇧 England. Premier League Brentford vs Everton 🇮🇹 Italy. Serie A Monza 1912 vs Fiorentina ",
-      "translated": true,
-      "channel_weight": 0.7931
     }
   ],
   "health": {
     "stale": false,
-    "last_updated": "2026-12-05 04:27:05",
-    "last_nonempty_at": "2026-12-05 04:27:05",
-    "live_count": 15,
+    "last_updated": "2026-12-05 04:59:40",
+    "last_nonempty_at": "2026-12-05 04:59:40",
+    "live_count": 13,
     "archived_count": 200,
-    "active_matches": 40,
+    "active_matches": 39,
     "llm_providers": [
       "local",
       "openrouter"
     ],
     "fuzzy_index": true,
-    "checked_at": "2026-12-05 04:27:05"
+    "checked_at": "2026-12-05 04:59:40"
   }
 }
