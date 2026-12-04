@@ -1,7 +1,22 @@
 {
-  "updated_at": "2026-12-04 06:01:42",
-  "total_tips": 3,
+  "updated_at": "2026-12-04 15:41:10",
+  "total_tips": 4,
   "live_feed": [
+    {
+      "id": 19067,
+      "channel": "football_predictions_ai",
+      "time": "2026-12-04 15:00",
+      "code": "周六008",
+      "key": "20261205_周六008",
+      "league": "德甲",
+      "category": "推单",
+      "is_tip": true,
+      "match": "莱红牛 VS 美因茨",
+      "chinese": "老客们，周六008莱红牛对美因茨，外盘串关头炮就一个方向：大球，两点五以上，水位一点三零，机构给得挺稳。伤停名单没提，首发也没动静，就这一句大球倾向，剩下两场跟咱没关系。",
+      "original": "🎰 WEEKEND ACCUMULATOR 1. 🇩🇪 Bundesliga RB Leipzig vs FSV Mainz 05 · Sat 14:30 UTC 💡 Over/Under: Over 2.5 @ 1.30 2. 🇳🇱 Eredivisie Willem II vs Feyenoord · Sat 15",
+      "translated": true,
+      "channel_weight": 0.5
+    },
     {
       "id": 19016,
       "channel": "betiper_official",
@@ -3052,16 +3067,16 @@
   ],
   "health": {
     "stale": false,
-    "last_updated": "2026-12-04 06:01:42",
-    "last_nonempty_at": "2026-12-04 06:01:42",
-    "live_count": 3,
+    "last_updated": "2026-12-04 15:41:10",
+    "last_nonempty_at": "2026-12-04 15:41:10",
+    "live_count": 4,
     "archived_count": 200,
-    "active_matches": 11,
+    "active_matches": 42,
     "llm_providers": [
       "local",
       "openrouter"
     ],
     "fuzzy_index": true,
-    "checked_at": "2026-12-04 06:01:42"
+    "checked_at": "2026-12-04 15:41:10"
   }
 }
