@@ -655,3 +655,6 @@
 {"code": "周五001", "date": "2026-12-04", "league": "日职", "home": "东京FC", "away": "川崎前锋", "hg": 1, "ag": 0, "res": "胜", "src": "live500"}
 {"code": "周五002", "date": "2026-12-05", "league": "德乙", "home": "比勒费", "away": "德累斯顿", "hg": 0, "ag": 0, "res": "平", "src": "live500"}
 {"code": "周五003", "date": "2026-12-05", "league": "挪超", "home": "莫尔德", "away": "维京", "hg": 3, "ag": 5, "res": "负", "src": "live500"}
+{"code": "周五004", "date": "2026-11-28", "league": "荷乙", "home": "芬洛", "away": "瓦尔韦克", "hg": 1, "ag": 1, "res": "平", "src": "live500"}
+{"code": "周五004", "date": "2026-12-05", "league": "荷甲", "home": "特尔斯达", "away": "格罗宁根", "hg": 1, "ag": 1, "res": "平", "src": "live500"}
+{"code": "周五005", "date": "2026-12-05", "league": "荷乙", "home": "奥斯", "away": "阿尔梅勒", "hg": 2, "ag": 0, "res": "胜", "src": "live500"}
