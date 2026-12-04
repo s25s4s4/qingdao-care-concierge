@@ -1,7 +1,67 @@
 {
-  "updated_at": "2026-12-04 15:41:10",
-  "total_tips": 4,
+  "updated_at": "2026-12-04 17:22:40",
+  "total_tips": 6,
   "live_feed": [
+    {
+      "id": 18934,
+      "channel": "feedinco",
+      "time": "2026-12-03 23:05",
+      "code": "周五007",
+      "key": "20261205_周五007",
+      "league": "意甲",
+      "category": "赛前军情",
+      "is_tip": false,
+      "match": "博洛尼亚 VS 罗马",
+      "chinese": "老客们，周五007意甲博洛尼亚（博洛尼亚）对罗马（罗马），频道只报大一点五球，倾向进球偏多；伤停、首发和资金异动都没提，别自己脑补，临场看水位再下手。",
+      "original": "FEEDINCO.com Tips for Friday, 04 December O1.5 - Bayern Munich - SC Paderborn 07 O1.5 - Bologna - AS Roma X2 - AL Khaleej Saihat FC - Al Ittihad Jeddah X2 - Tou",
+      "translated": true,
+      "channel_weight": 0.7931
+    },
+    {
+      "id": 19097,
+      "channel": "forepitch_tips",
+      "time": "2026-12-04 16:04",
+      "code": "周五007",
+      "key": "20261205_周五007",
+      "league": "意甲",
+      "category": "赛前军情",
+      "is_tip": false,
+      "match": "博洛尼亚 VS 罗马",
+      "chinese": "兄弟们，周五007意甲博洛尼亚主场迎战罗马。模型数据直指客胜，红狼胜率55%碾压主队18%，平局27%难挡。这条只给胜平负概率，核心伤停、首发轮换、盘口水位异动全无，临场还得自己盯机构动向，别光信模型不看盘！",
+      "original": "📋 Round preview 1 · X · 2 Premier League Chelsea — Liverpool: 26% · 27% · 47% AFC Bournemouth — Hull City: 64% · 23% · 13% Aston Villa — Crystal Palace: 53% · 2",
+      "translated": true,
+      "channel_weight": 0.5
+    },
+    {
+      "id": 19096,
+      "channel": "sure2scoreprediction",
+      "time": "2026-12-04 16:12",
+      "code": "周五007",
+      "key": "20261205_周五007",
+      "league": "意甲",
+      "category": "推单",
+      "is_tip": true,
+      "match": "博洛尼亚 VS 罗马",
+      "chinese": "博洛尼亚对罗马这场，外盘就漏一条倾向——大球，一点五球以上。伤停、首发、资金异动一概没提，光秃秃一个进球数方向。参考着下，别当铁律，周五凌晨三点四十五开踢，自己拿捏。",
+      "original": "🚀 🚀 🚀 FREE FOOTBALL TIPS 🚀 🚀 🚀 📅 04/12/2026 ⚽ Portuguese Primeira Liga 🏳️ Sporting CP vs Marítimo ✅ Prediction: Sporting CP Win ⚽ Serie A Italy 🏳️ Bologna vs AS",
+      "translated": true,
+      "channel_weight": 0.5
+    },
+    {
+      "id": 18936,
+      "channel": "football_injuries",
+      "time": "2026-12-03 23:02",
+      "code": "周五007",
+      "key": "20261205_周五007",
+      "league": "意甲",
+      "category": "赛前军情",
+      "is_tip": false,
+      "match": "博洛尼亚 VS 罗马",
+      "chinese": "博洛尼亚（博洛尼亚）主场迎战罗马（罗马），因多名主力伤病未确定，预计赛前晚间公布大名单，盘口暂未出动，机构暂待信息，请关注即时。",
+      "original": "🚨 Bologna отложил публикацию заявки на матч с Roma! Главный тренер Raffaele Palladino объявит список вызванных игроков непосредственно в день встречи. ⚠️ Причин",
+      "translated": true,
+      "channel_weight": 0.5
+    },
     {
       "id": 19067,
       "channel": "football_predictions_ai",
@@ -29,36 +89,6 @@
       "match": "阿拉维斯 VS 西班牙人",
       "chinese": "这场我只认一个方向：主胜，阿拉维斯，推荐赔率两点零零。伤停、轮换、资金异动都没给实消息，别自己加戏。老规矩，临场看水位再下手，别重注，也别追高，稳着来。",
       "original": "📊 Betiper Elite Picks — Recent Results: 🔹 ST Johnstone vs ST Mirren (ST Mirren) — ✅ Won @ 3.20 🔹 Atletico Paranaense vs São Paulo (Atletico Paranaense) — ❌ Lost",
-      "translated": true,
-      "channel_weight": 0.5
-    },
-    {
-      "id": 18934,
-      "channel": "feedinco",
-      "time": "2026-12-03 23:05",
-      "code": "周五007",
-      "key": "20261205_周五007",
-      "league": "意甲",
-      "category": "赛前军情",
-      "is_tip": false,
-      "match": "博洛尼亚 VS 罗马",
-      "chinese": "老客们，周五007意甲博洛尼亚（博洛尼亚）对罗马（罗马），频道只报大一点五球，倾向进球偏多；伤停、首发和资金异动都没提，别自己脑补，临场看水位再下手。",
-      "original": "FEEDINCO.com Tips for Friday, 04 December O1.5 - Bayern Munich - SC Paderborn 07 O1.5 - Bologna - AS Roma X2 - AL Khaleej Saihat FC - Al Ittihad Jeddah X2 - Tou",
-      "translated": true,
-      "channel_weight": 0.7931
-    },
-    {
-      "id": 18936,
-      "channel": "football_injuries",
-      "time": "2026-12-03 23:02",
-      "code": "周五007",
-      "key": "20261205_周五007",
-      "league": "意甲",
-      "category": "赛前军情",
-      "is_tip": false,
-      "match": "博洛尼亚 VS 罗马",
-      "chinese": "博洛尼亚（博洛尼亚）主场迎战罗马（罗马），因多名主力伤病未确定，预计赛前晚间公布大名单，盘口暂未出动，机构暂待信息，请关注即时。",
-      "original": "🚨 Bologna отложил публикацию заявки на матч с Roma! Главный тренер Raffaele Palladino объявит список вызванных игроков непосредственно в день встречи. ⚠️ Причин",
       "translated": true,
       "channel_weight": 0.5
     }
@@ -3067,9 +3097,9 @@
   ],
   "health": {
     "stale": false,
-    "last_updated": "2026-12-04 15:41:10",
-    "last_nonempty_at": "2026-12-04 15:41:10",
-    "live_count": 4,
+    "last_updated": "2026-12-04 17:22:40",
+    "last_nonempty_at": "2026-12-04 17:22:40",
+    "live_count": 6,
     "archived_count": 200,
     "active_matches": 42,
     "llm_providers": [
@@ -3077,6 +3107,6 @@
       "openrouter"
     ],
     "fuzzy_index": true,
-    "checked_at": "2026-12-04 15:41:10"
+    "checked_at": "2026-12-04 17:22:40"
   }
 }
