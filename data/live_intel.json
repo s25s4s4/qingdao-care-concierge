@@ -1,7 +1,22 @@
 {
-  "updated_at": "2026-12-05 00:27:33",
-  "total_tips": 14,
+  "updated_at": "2026-12-05 01:24:24",
+  "total_tips": 15,
   "live_feed": [
+    {
+      "id": 19190,
+      "channel": "bulletbetpredictions",
+      "time": "2026-12-04 22:00",
+      "code": "周五006",
+      "key": "20261205_周五006",
+      "league": "德甲",
+      "category": "赛前军情",
+      "is_tip": false,
+      "match": "拜仁 VS 帕德博恩",
+      "chinese": "拜仁 (拜仁慕尼黑) 对 (帕德博恩) 周五006德甲，时间12-05 03:30，盘口水位平稳，暂无明确方向，无伤停阵容变动，机构暂无明显偏向。",
+      "original": "⚽ Bayern München – Paderborn Bundesliga · Germany · kick-off 19:30 UTC Home and away numbers for this season are on the card. Bullet's prediction for this match",
+      "translated": true,
+      "channel_weight": 0.5
+    },
     {
       "id": 19208,
       "channel": "feedinco",
@@ -3217,9 +3232,9 @@
   ],
   "health": {
     "stale": false,
-    "last_updated": "2026-12-05 00:27:33",
-    "last_nonempty_at": "2026-12-05 00:27:33",
-    "live_count": 14,
+    "last_updated": "2026-12-05 01:24:24",
+    "last_nonempty_at": "2026-12-05 01:24:24",
+    "live_count": 15,
     "archived_count": 200,
     "active_matches": 41,
     "llm_providers": [
@@ -3227,6 +3242,6 @@
       "openrouter"
     ],
     "fuzzy_index": true,
-    "checked_at": "2026-12-05 00:27:33"
+    "checked_at": "2026-12-05 01:24:24"
   }
 }
