@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-05 04:59:40",
-  "total_tips": 13,
+  "updated_at": "2026-12-05 05:47:34",
+  "total_tips": 12,
   "live_feed": [
     {
       "id": 18934,
@@ -138,21 +138,6 @@
       "channel_weight": 0.5
     },
     {
-      "id": 19177,
-      "channel": "football_predictions_ai",
-      "time": "2026-12-04 21:00",
-      "code": "周五004",
-      "key": "20261205_周五004",
-      "league": "荷甲",
-      "category": "推单",
-      "is_tip": true,
-      "match": "特尔斯达 VS 格罗宁根",
-      "chinese": "本场荷甲（特尔斯达）客让-0.25，赔率1.44，机构偏客，外盘流向客胜，69%信心，近六轮格罗宁根不胜，主队近况一般，暂无核心伤停。",
-      "original": "🔥 HOT PICK 🇳🇱 Eredivisie 🆚 Telstar vs Groningen 🕐 Fri, 4 Dec · 19:00 UTC 💡 Asian Handicap: Away -0.25 📊 Odds: 1.44 ✅ Confidence: 69% 📌 Match Facts • Eredivisie:",
-      "translated": true,
-      "channel_weight": 0.5
-    },
-    {
       "id": 19175,
       "channel": "TipstrrTips",
       "time": "2026-12-04 20:56",
@@ -199,6 +184,21 @@
     }
   ],
   "archived": [
+    {
+      "id": 19177,
+      "channel": "football_predictions_ai",
+      "time": "2026-12-04 21:00",
+      "code": "周五004",
+      "key": "20261205_周五004",
+      "league": "荷甲",
+      "category": "推单",
+      "is_tip": true,
+      "match": "特尔斯达 VS 格罗宁根",
+      "chinese": "本场荷甲（特尔斯达）客让-0.25，赔率1.44，机构偏客，外盘流向客胜，69%信心，近六轮格罗宁根不胜，主队近况一般，暂无核心伤停。",
+      "original": "🔥 HOT PICK 🇳🇱 Eredivisie 🆚 Telstar vs Groningen 🕐 Fri, 4 Dec · 19:00 UTC 💡 Asian Handicap: Away -0.25 📊 Odds: 1.44 ✅ Confidence: 69% 📌 Match Facts • Eredivisie:",
+      "translated": true,
+      "channel_weight": 0.5
+    },
     {
       "id": 19193,
       "channel": "golazzoofficial",
@@ -3183,35 +3183,20 @@
       "original": "❤️ ДОЖДАЛИСЬ! ЛЧ ВЕРНУЛАСЬ 👉 Но начнём вечер с хоккея. У «Динамо» 4-матчевый винстрик. На пятую победу даём 1.76 👉 «Галатасарай» Батракова в топ-6 команд Лиги ч",
       "translated": true,
       "channel_weight": 0.5
-    },
-    {
-      "id": 15781,
-      "channel": "freakbets",
-      "time": "2026-11-23 17:28",
-      "code": "周二008",
-      "key": "20261125_周二008",
-      "league": "欧冠",
-      "category": "赛前军情",
-      "is_tip": false,
-      "match": "阿森纳 VS 多特蒙德",
-      "chinese": "周二，欧冠，（阿森纳）对（多特蒙德）。开赛前夜。原文只列重头戏和热推，没给具体方向、伤停、首发或轮换。盘口水位、机构态度、外盘异动也没实料。别信广告，正常看球。",
-      "original": "Good morning, freaks! ☀️ How do you close a weekend at FreakBets? Main Channel Highlights ✅ ✅ 1.90 Strong Bet 🔥 ✅ 1.92 Bet Of The Day 🔥 ⏳ CHAMPIONS LEAGUE IN 24",
-      "translated": true,
-      "channel_weight": 0.5
     }
   ],
   "health": {
     "stale": false,
-    "last_updated": "2026-12-05 04:59:40",
-    "last_nonempty_at": "2026-12-05 04:59:40",
-    "live_count": 13,
+    "last_updated": "2026-12-05 05:47:34",
+    "last_nonempty_at": "2026-12-05 05:47:34",
+    "live_count": 12,
     "archived_count": 200,
-    "active_matches": 39,
+    "active_matches": 36,
     "llm_providers": [
       "local",
       "openrouter"
     ],
     "fuzzy_index": true,
-    "checked_at": "2026-12-05 04:59:40"
+    "checked_at": "2026-12-05 05:47:34"
   }
 }
