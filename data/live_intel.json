@@ -1,7 +1,22 @@
 {
-  "updated_at": "2026-12-05 06:15:00",
-  "total_tips": 5,
+  "updated_at": "2026-12-05 06:44:03",
+  "total_tips": 4,
   "live_feed": [
+    {
+      "id": 19234,
+      "channel": "betopickglobal",
+      "time": "2026-12-05 00:09",
+      "code": "周六006",
+      "key": "20261205_周六006",
+      "league": "西甲",
+      "category": "推单",
+      "is_tip": true,
+      "match": "桑坦德 VS 拉科",
+      "chinese": "周六006西甲，桑坦德主场迎战拉科。外盘那边就漏出一句风向：主胜或平、主队不败，没敢单挑主胜。伤停、首发一概没提，盘口水位跟机构态度全闷着。就冲这一句——主队不败，别贪深盘，稳着来。",
+      "original": "Saturday, December 5 — 2 Sure Odds ⚽ 🎾 🏀 ⚽ Spain - LaLiga (Spain - LaLiga) 14:00 1. Racing Santander vs Dep. A Coruna - 1X ¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯ 🎾",
+      "translated": true,
+      "channel_weight": 0.5
+    },
     {
       "id": 19208,
       "channel": "feedinco",
@@ -33,6 +48,23 @@
       "channel_weight": 0.5
     },
     {
+      "id": 19067,
+      "channel": "football_predictions_ai",
+      "time": "2026-12-04 15:00",
+      "code": "周六008",
+      "key": "20261205_周六008",
+      "league": "德甲",
+      "category": "推单",
+      "is_tip": true,
+      "match": "莱红牛 VS 美因茨",
+      "chinese": "老客们，周六008莱红牛对美因茨，外盘串关头炮就一个方向：大球，两点五以上，水位一点三零，机构给得挺稳。伤停名单没提，首发也没动静，就这一句大球倾向，剩下两场跟咱没关系。",
+      "original": "🎰 WEEKEND ACCUMULATOR 1. 🇩🇪 Bundesliga RB Leipzig vs FSV Mainz 05 · Sat 14:30 UTC 💡 Over/Under: Over 2.5 @ 1.30 2. 🇳🇱 Eredivisie Willem II vs Feyenoord · Sat 15",
+      "translated": true,
+      "channel_weight": 0.5
+    }
+  ],
+  "archived": [
+    {
       "id": 19175,
       "channel": "TipstrrTips",
       "time": "2026-12-04 20:56",
@@ -62,23 +94,6 @@
       "translated": true,
       "channel_weight": 0.5
     },
-    {
-      "id": 19067,
-      "channel": "football_predictions_ai",
-      "time": "2026-12-04 15:00",
-      "code": "周六008",
-      "key": "20261205_周六008",
-      "league": "德甲",
-      "category": "推单",
-      "is_tip": true,
-      "match": "莱红牛 VS 美因茨",
-      "chinese": "老客们，周六008莱红牛对美因茨，外盘串关头炮就一个方向：大球，两点五以上，水位一点三零，机构给得挺稳。伤停名单没提，首发也没动静，就这一句大球倾向，剩下两场跟咱没关系。",
-      "original": "🎰 WEEKEND ACCUMULATOR 1. 🇩🇪 Bundesliga RB Leipzig vs FSV Mainz 05 · Sat 14:30 UTC 💡 Over/Under: Over 2.5 @ 1.30 2. 🇳🇱 Eredivisie Willem II vs Feyenoord · Sat 15",
-      "translated": true,
-      "channel_weight": 0.5
-    }
-  ],
-  "archived": [
     {
       "id": 18934,
       "channel": "feedinco",
@@ -3048,50 +3063,20 @@
       "original": "Galatasaray vs Aston Villa UEFA Champions League · 17:45 UTC Market: Over 2.5 Goals Pick: Over 2.5 gls Odds: 1.48",
       "translated": true,
       "channel_weight": 0.5
-    },
-    {
-      "id": 15849,
-      "channel": "letalbets",
-      "time": "2026-11-23 22:53",
-      "code": "周二004",
-      "key": "20261125_周二004",
-      "league": "欧冠",
-      "category": "赛前军情",
-      "is_tip": false,
-      "match": "加拉塔萨 VS 维拉",
-      "chinese": "周二欧冠，加拉塔萨对维拉，盯黄牌大小。盘口4.5张，大边水1.99，雷塔贝特、必发等机构跟进，最低水1.82，外盘看大牌。没伤停不提，单看这牌数走势，大4.5可重点关注。",
-      "original": "UEFA Champions League Galatasaray - Aston Villa Más de 4.5 tarjetas Cuota: 1.99 Stake: 1.5 Casa: Retabet Cuota mínima: 1.82 Alternativas: .02 Bet365, Kirolbet, ",
-      "translated": true,
-      "channel_weight": 0.5
-    },
-    {
-      "id": 15853,
-      "channel": "feedinco",
-      "time": "2026-11-23 23:05",
-      "code": "周二005",
-      "key": "20261125_周二005",
-      "league": "欧冠",
-      "category": "赛前军情",
-      "is_tip": false,
-      "match": "博德闪耀 VS LASK林茨",
-      "chinese": "老客们，周二欧冠博德闪耀主场迎战LASK林茨！赛前情报显示大小球盘口开到1.5球，机构倾向大球方向。这场进攻节奏快，总进球有望超1.5，跟上大球别犹豫！",
-      "original": "FEEDINCO.com Tips for Tuesday, 24 November 1X - Como 1907 - AEK Athens 1X - Middlesbrough FC - Swansea City 1X - Rangers - Aberdeen O1.5 - Bodoe/Glimt - LASK Li",
-      "translated": true,
-      "channel_weight": 0.7931
     }
   ],
   "health": {
     "stale": false,
-    "last_updated": "2026-12-05 06:15:00",
-    "last_nonempty_at": "2026-12-05 06:15:00",
-    "live_count": 5,
+    "last_updated": "2026-12-05 06:44:03",
+    "last_nonempty_at": "2026-12-05 06:44:03",
+    "live_count": 4,
     "archived_count": 200,
-    "active_matches": 33,
+    "active_matches": 31,
     "llm_providers": [
       "local",
       "openrouter"
     ],
     "fuzzy_index": true,
-    "checked_at": "2026-12-05 06:15:00"
+    "checked_at": "2026-12-05 06:44:03"
   }
 }
