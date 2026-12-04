@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-05 02:56:32",
+  "updated_at": "2026-12-05 04:27:05",
   "total_tips": 15,
   "live_feed": [
     {
@@ -16,6 +16,21 @@
       "original": "FEEDINCO.com Tips for Friday, 04 December O1.5 - Bayern Munich - SC Paderborn 07 O1.5 - Bologna - AS Roma X2 - AL Khaleej Saihat FC - Al Ittihad Jeddah X2 - Tou",
       "translated": true,
       "channel_weight": 0.7931
+    },
+    {
+      "id": 19227,
+      "channel": "betistry",
+      "time": "2026-12-04 23:58",
+      "code": "周五007",
+      "key": "20261205_周五007",
+      "league": "意甲",
+      "category": "推单·已开赛",
+      "is_tip": true,
+      "match": "博洛尼亚 VS 罗马",
+      "chinese": "周五007意甲（博洛尼亚）主场迎战（罗马），比赛时间12-05 03:45，盘口显示平局或客胜，机构倾向客胜或平局，暂无伤停与阵容变动，投注请审慎。",
+      "original": "Football Prediction Breakdown (04-12-26) 07:30 PM | 🇦🇹 Austria: Altach vs Salzburg — Tip: X2 08:30 PM | 🇦🇹 Austria: Kapfenberg vs First Vienna — Tip: 2 08:30 PM",
+      "translated": true,
+      "channel_weight": 0.5
     },
     {
       "id": 19068,
@@ -44,21 +59,6 @@
       "match": "博洛尼亚 VS 罗马",
       "chinese": "兄弟们，周五007意甲博洛尼亚主场迎战罗马。模型数据直指客胜，红狼胜率55%碾压主队18%，平局27%难挡。这条只给胜平负概率，核心伤停、首发轮换、盘口水位异动全无，临场还得自己盯机构动向，别光信模型不看盘！",
       "original": "📋 Round preview 1 · X · 2 Premier League Chelsea — Liverpool: 26% · 27% · 47% AFC Bournemouth — Hull City: 64% · 23% · 13% Aston Villa — Crystal Palace: 53% · 2",
-      "translated": true,
-      "channel_weight": 0.5
-    },
-    {
-      "id": 19096,
-      "channel": "sure2scoreprediction",
-      "time": "2026-12-04 16:12",
-      "code": "周五007",
-      "key": "20261205_周五007",
-      "league": "意甲",
-      "category": "推单",
-      "is_tip": true,
-      "match": "博洛尼亚 VS 罗马",
-      "chinese": "博洛尼亚对罗马这场，外盘就漏一条倾向——大球，一点五球以上。伤停、首发、资金异动一概没提，光秃秃一个进球数方向。参考着下，别当铁律，周五凌晨三点四十五开踢，自己拿捏。",
-      "original": "🚀 🚀 🚀 FREE FOOTBALL TIPS 🚀 🚀 🚀 📅 04/12/2026 ⚽ Portuguese Primeira Liga 🏳️ Sporting CP vs Marítimo ✅ Prediction: Sporting CP Win ⚽ Serie A Italy 🏳️ Bologna vs AS",
       "translated": true,
       "channel_weight": 0.5
     },
@@ -229,6 +229,21 @@
     }
   ],
   "archived": [
+    {
+      "id": 19096,
+      "channel": "sure2scoreprediction",
+      "time": "2026-12-04 16:12",
+      "code": "周五007",
+      "key": "20261205_周五007",
+      "league": "意甲",
+      "category": "推单",
+      "is_tip": true,
+      "match": "博洛尼亚 VS 罗马",
+      "chinese": "博洛尼亚对罗马这场，外盘就漏一条倾向——大球，一点五球以上。伤停、首发、资金异动一概没提，光秃秃一个进球数方向。参考着下，别当铁律，周五凌晨三点四十五开踢，自己拿捏。",
+      "original": "🚀 🚀 🚀 FREE FOOTBALL TIPS 🚀 🚀 🚀 📅 04/12/2026 ⚽ Portuguese Primeira Liga 🏳️ Sporting CP vs Marítimo ✅ Prediction: Sporting CP Win ⚽ Serie A Italy 🏳️ Bologna vs AS",
+      "translated": true,
+      "channel_weight": 0.5
+    },
     {
       "id": 18936,
       "channel": "football_injuries",
@@ -3213,35 +3228,20 @@
       "original": "🔥 Hot Football Picks for Today 🇪🇸 Spain. La Liga Levante UD vs Elche 🇬🇧 England. Premier League Brentford vs Everton 🇮🇹 Italy. Serie A Monza 1912 vs Fiorentina ",
       "translated": true,
       "channel_weight": 0.7931
-    },
-    {
-      "id": 15846,
-      "channel": "betistry",
-      "time": "2026-11-23 22:27",
-      "code": "周一005",
-      "key": "20261124_周一005",
-      "league": "英超",
-      "category": "推单·已开赛",
-      "is_tip": true,
-      "match": "布伦特 VS 埃弗顿",
-      "chinese": "外盘统一看大球1.5，蜂巢主场进球稳，太妃糖后防软，建议防大球过关。原文无伤停盘口水位，兄弟们自个儿掂量。",
-      "original": "Football Tips Breakdown (23-11-26) 07:00 PM | 🇩🇿 Algeria: Kabylie vs MC Alger — Tip: 1X 07:00 PM | 🌏 Asia: Al Ittihad vs Pakhtakor — Tip: 1 08:00 PM | 🇧🇴 Bolivi",
-      "translated": true,
-      "channel_weight": 0.5
     }
   ],
   "health": {
     "stale": false,
-    "last_updated": "2026-12-05 02:56:32",
-    "last_nonempty_at": "2026-12-05 02:56:32",
+    "last_updated": "2026-12-05 04:27:05",
+    "last_nonempty_at": "2026-12-05 04:27:05",
     "live_count": 15,
     "archived_count": 200,
-    "active_matches": 41,
+    "active_matches": 40,
     "llm_providers": [
       "local",
       "openrouter"
     ],
     "fuzzy_index": true,
-    "checked_at": "2026-12-05 02:56:32"
+    "checked_at": "2026-12-05 04:27:05"
   }
 }
