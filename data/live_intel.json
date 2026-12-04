@@ -1,7 +1,22 @@
 {
-  "updated_at": "2026-12-04 21:25:53",
-  "total_tips": 8,
+  "updated_at": "2026-12-04 22:26:09",
+  "total_tips": 9,
   "live_feed": [
+    {
+      "id": 19163,
+      "channel": "Upper90TipsFree",
+      "time": "2026-12-04 20:26",
+      "code": "周五003",
+      "key": "20261205_周五003",
+      "league": "挪超",
+      "category": "赛前军情",
+      "is_tip": false,
+      "match": "莫尔德 VS 维京",
+      "chinese": "挪超莫尔德对维京，外盘组合看双方进球，维京单场至少两球，角球数大九，合赔两点零五。店里没伤停首发风向，也没盘口异动，仅供参考。",
+      "original": "🎅 12 BETS OF XMAS - BET 1 —————————————— [Bet Builder - Treble] - - - - - - - 🏟 Molde v Viking FK 🇳🇴 Norway Eliteserien 📝 BOTH TEAMS TO SCORE 📝 VIKING FK OVER 1",
+      "translated": true,
+      "channel_weight": 0.5
+    },
     {
       "id": 19177,
       "channel": "football_predictions_ai",
@@ -3127,9 +3142,9 @@
   ],
   "health": {
     "stale": false,
-    "last_updated": "2026-12-04 21:25:53",
-    "last_nonempty_at": "2026-12-04 21:25:53",
-    "live_count": 8,
+    "last_updated": "2026-12-04 22:26:09",
+    "last_nonempty_at": "2026-12-04 22:26:09",
+    "live_count": 9,
     "archived_count": 200,
     "active_matches": 41,
     "llm_providers": [
@@ -3137,6 +3152,6 @@
       "openrouter"
     ],
     "fuzzy_index": true,
-    "checked_at": "2026-12-04 21:25:53"
+    "checked_at": "2026-12-04 22:26:09"
   }
 }
