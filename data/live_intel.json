@@ -1,7 +1,52 @@
 {
-  "updated_at": "2026-12-04 17:22:40",
-  "total_tips": 6,
+  "updated_at": "2026-12-04 21:25:53",
+  "total_tips": 8,
   "live_feed": [
+    {
+      "id": 19177,
+      "channel": "football_predictions_ai",
+      "time": "2026-12-04 21:00",
+      "code": "周五004",
+      "key": "20261205_周五004",
+      "league": "荷甲",
+      "category": "推单",
+      "is_tip": true,
+      "match": "特尔斯达 VS 格罗宁根",
+      "chinese": "本场荷甲（特尔斯达）客让-0.25，赔率1.44，机构偏客，外盘流向客胜，69%信心，近六轮格罗宁根不胜，主队近况一般，暂无核心伤停。",
+      "original": "🔥 HOT PICK 🇳🇱 Eredivisie 🆚 Telstar vs Groningen 🕐 Fri, 4 Dec · 19:00 UTC 💡 Asian Handicap: Away -0.25 📊 Odds: 1.44 ✅ Confidence: 69% 📌 Match Facts • Eredivisie:",
+      "translated": true,
+      "channel_weight": 0.5
+    },
+    {
+      "id": 19175,
+      "channel": "TipstrrTips",
+      "time": "2026-12-04 20:56",
+      "code": "周五010",
+      "key": "20261205_周五010",
+      "league": "西甲",
+      "category": "推单",
+      "is_tip": true,
+      "match": "阿拉维斯 VS 西班牙人",
+      "chinese": "老铁们，周五010西甲，阿拉维斯主场迎战西班牙人。外盘贴士直指客队不败，西班牙人胜平开1.91水位偏浅防上。巴萨杜近期客场硬气，阿拉维斯主场乏力，盘口未见力挺主队，心态稳胆西班牙人不败，博胆30防平10。",
+      "original": "Our first free football tip of the weekend comes from Javier Rey , who is recommending Espanyol at close to even money to get at least a point from Friday night",
+      "translated": true,
+      "channel_weight": 0.5
+    },
+    {
+      "id": 19016,
+      "channel": "betiper_official",
+      "time": "2026-12-04 05:13",
+      "code": "周五010",
+      "key": "20261205_周五010",
+      "league": "西甲",
+      "category": "推单",
+      "is_tip": true,
+      "match": "阿拉维斯 VS 西班牙人",
+      "chinese": "这场我只认一个方向：主胜，阿拉维斯，推荐赔率两点零零。伤停、轮换、资金异动都没给实消息，别自己加戏。老规矩，临场看水位再下手，别重注，也别追高，稳着来。",
+      "original": "📊 Betiper Elite Picks — Recent Results: 🔹 ST Johnstone vs ST Mirren (ST Mirren) — ✅ Won @ 3.20 🔹 Atletico Paranaense vs São Paulo (Atletico Paranaense) — ❌ Lost",
+      "translated": true,
+      "channel_weight": 0.5
+    },
     {
       "id": 18934,
       "channel": "feedinco",
@@ -74,21 +119,6 @@
       "match": "莱红牛 VS 美因茨",
       "chinese": "老客们，周六008莱红牛对美因茨，外盘串关头炮就一个方向：大球，两点五以上，水位一点三零，机构给得挺稳。伤停名单没提，首发也没动静，就这一句大球倾向，剩下两场跟咱没关系。",
       "original": "🎰 WEEKEND ACCUMULATOR 1. 🇩🇪 Bundesliga RB Leipzig vs FSV Mainz 05 · Sat 14:30 UTC 💡 Over/Under: Over 2.5 @ 1.30 2. 🇳🇱 Eredivisie Willem II vs Feyenoord · Sat 15",
-      "translated": true,
-      "channel_weight": 0.5
-    },
-    {
-      "id": 19016,
-      "channel": "betiper_official",
-      "time": "2026-12-04 05:13",
-      "code": "周五010",
-      "key": "20261205_周五010",
-      "league": "西甲",
-      "category": "推单",
-      "is_tip": true,
-      "match": "阿拉维斯 VS 西班牙人",
-      "chinese": "这场我只认一个方向：主胜，阿拉维斯，推荐赔率两点零零。伤停、轮换、资金异动都没给实消息，别自己加戏。老规矩，临场看水位再下手，别重注，也别追高，稳着来。",
-      "original": "📊 Betiper Elite Picks — Recent Results: 🔹 ST Johnstone vs ST Mirren (ST Mirren) — ✅ Won @ 3.20 🔹 Atletico Paranaense vs São Paulo (Atletico Paranaense) — ❌ Lost",
       "translated": true,
       "channel_weight": 0.5
     }
@@ -3097,16 +3127,16 @@
   ],
   "health": {
     "stale": false,
-    "last_updated": "2026-12-04 17:22:40",
-    "last_nonempty_at": "2026-12-04 17:22:40",
-    "live_count": 6,
+    "last_updated": "2026-12-04 21:25:53",
+    "last_nonempty_at": "2026-12-04 21:25:53",
+    "live_count": 8,
     "archived_count": 200,
-    "active_matches": 42,
+    "active_matches": 41,
     "llm_providers": [
       "local",
       "openrouter"
     ],
     "fuzzy_index": true,
-    "checked_at": "2026-12-04 17:22:40"
+    "checked_at": "2026-12-04 21:25:53"
   }
 }
