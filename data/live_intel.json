@@ -1,7 +1,22 @@
 {
-  "updated_at": "2026-12-04 22:26:09",
-  "total_tips": 9,
+  "updated_at": "2026-12-04 23:03:27",
+  "total_tips": 10,
   "live_feed": [
+    {
+      "id": 19193,
+      "channel": "golazzoofficial",
+      "time": "2026-12-04 22:01",
+      "code": "周五003",
+      "key": "20261205_周五003",
+      "league": "挪超",
+      "category": "推单·已开赛",
+      "is_tip": true,
+      "match": "莫尔德 VS 维京",
+      "chinese": "方向：坚定维京客胜(1.83)，争冠刚需+近4次交锋全胜心理占优。阵容：莫尔德近4场丢14球防线成筛子，维京近3轮轰14球克里斯蒂安森领衔锋无力。资金：盘口开大4.5高水配两队进球1.21超低水，机构明牌看穿大球护航客队拿分。",
+      "original": "⚽ BET OF THE DAY — December 4, 2026 1️⃣ Clermont vs Metz ⚽ Bet: BTTS Yes (GG) Odds: ~1.64 Ligue 2 | 19:00 Risk: Low Metz games are Ligue 2's goal-fest outlier —",
+      "translated": true,
+      "channel_weight": 0.5
+    },
     {
       "id": 19163,
       "channel": "Upper90TipsFree",
@@ -3142,9 +3157,9 @@
   ],
   "health": {
     "stale": false,
-    "last_updated": "2026-12-04 22:26:09",
-    "last_nonempty_at": "2026-12-04 22:26:09",
-    "live_count": 9,
+    "last_updated": "2026-12-04 23:03:27",
+    "last_nonempty_at": "2026-12-04 23:03:27",
+    "live_count": 10,
     "archived_count": 200,
     "active_matches": 41,
     "llm_providers": [
@@ -3152,6 +3167,6 @@
       "openrouter"
     ],
     "fuzzy_index": true,
-    "checked_at": "2026-12-04 22:26:09"
+    "checked_at": "2026-12-04 23:03:27"
   }
 }
