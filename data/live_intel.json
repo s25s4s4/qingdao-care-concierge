@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-06 00:41:41",
-  "total_tips": 20,
+  "updated_at": "2026-12-06 01:07:47",
+  "total_tips": 16,
   "live_feed": [
     {
       "id": 19538,
@@ -168,51 +168,6 @@
       "channel_weight": 0.5
     },
     {
-      "id": 19432,
-      "channel": "Upper90TipsFree",
-      "time": "2026-12-05 18:49",
-      "code": "周六008",
-      "key": "20261205_周六008",
-      "league": "德甲",
-      "category": "赛前军情",
-      "is_tip": false,
-      "match": "莱红牛 VS 美因茨",
-      "chinese": "周六008德甲（莱红牛）主胜且两队均有得分，赔率2.60，投注3元，回报7.8元（+4.8），机构偏好（莱红牛），（美因茨）暂无伤情与阵容变动。",
-      "original": "🎅 12 BETS OF XMAS - BET 2 —————————————— [Single] - - - - - - - 🏟 RB Leipzig v Mainz 📝 RB LEIPZIG TO WIN & BTTS 🇩🇪 Germany Bundesliga - - - - - - - 📊 Odds - 2.6",
-      "translated": true,
-      "channel_weight": 0.5
-    },
-    {
-      "id": 19351,
-      "channel": "pionbetofficial",
-      "time": "2026-12-05 14:21",
-      "code": "周六008",
-      "key": "20261205_周六008",
-      "league": "德甲",
-      "category": "赛前军情",
-      "is_tip": false,
-      "match": "莱红牛 VS 美因茨",
-      "chinese": "周六008德甲（莱红牛）主场迎战（美因茨），比赛定于12月5日22时30分开踢，目前未见盘口波动及伤病变动，请自行斟酌下注。本场盘口暂无明显倾向，建议关注赛前最新资讯。",
-      "original": "⚽ 🔥 JADWAL BUNDESLIGA JERMAN 2026! 🇩🇪 Siapkan diri untuk menyaksikan pertandingan seru Bundesliga pada Sabtu, 5 Desember & Minggu, 6 Desember 2026! 🏆 JADWAL PER",
-      "translated": true,
-      "channel_weight": 0.5
-    },
-    {
-      "id": 19067,
-      "channel": "football_predictions_ai",
-      "time": "2026-12-04 15:00",
-      "code": "周六008",
-      "key": "20261205_周六008",
-      "league": "德甲",
-      "category": "推单",
-      "is_tip": true,
-      "match": "莱红牛 VS 美因茨",
-      "chinese": "老客们，周六008莱红牛对美因茨，外盘串关头炮就一个方向：大球，两点五以上，水位一点三零，机构给得挺稳。伤停名单没提，首发也没动静，就这一句大球倾向，剩下两场跟咱没关系。",
-      "original": "🎰 WEEKEND ACCUMULATOR 1. 🇩🇪 Bundesliga RB Leipzig vs FSV Mainz 05 · Sat 14:30 UTC 💡 Over/Under: Over 2.5 @ 1.30 2. 🇳🇱 Eredivisie Willem II vs Feyenoord · Sat 15",
-      "translated": true,
-      "channel_weight": 0.5
-    },
-    {
       "id": 19367,
       "channel": "victorspredict",
       "time": "2026-12-05 16:00",
@@ -273,21 +228,6 @@
       "channel_weight": 0.5
     },
     {
-      "id": 19368,
-      "channel": "focuspredict",
-      "time": "2026-12-05 16:00",
-      "code": "周六012",
-      "key": "20261205_周六012",
-      "league": "英超",
-      "category": "推单",
-      "is_tip": true,
-      "match": "利兹联 VS 伊普斯",
-      "chinese": "周六012英超，利兹联对伊普斯，消息只给大球一点五，水位一点二四；伤停、首发、资金异动都没提，本场情报就这么多，别硬追，理性参考。",
-      "original": "🎯 ACCA TIPS - 05-12-2026 Bournemouth vs Hull City England: Premier League Prediction: Home (1.43) 🔗 View Details Leeds vs Ipswich England: Premier League Predic",
-      "translated": true,
-      "channel_weight": 1.0
-    },
-    {
       "id": 19172,
       "channel": "tribuna_football",
       "time": "2026-12-04 20:19",
@@ -304,6 +244,66 @@
     }
   ],
   "archived": [
+    {
+      "id": 19432,
+      "channel": "Upper90TipsFree",
+      "time": "2026-12-05 18:49",
+      "code": "周六008",
+      "key": "20261205_周六008",
+      "league": "德甲",
+      "category": "赛前军情",
+      "is_tip": false,
+      "match": "莱红牛 VS 美因茨",
+      "chinese": "周六008德甲（莱红牛）主胜且两队均有得分，赔率2.60，投注3元，回报7.8元（+4.8），机构偏好（莱红牛），（美因茨）暂无伤情与阵容变动。",
+      "original": "🎅 12 BETS OF XMAS - BET 2 —————————————— [Single] - - - - - - - 🏟 RB Leipzig v Mainz 📝 RB LEIPZIG TO WIN & BTTS 🇩🇪 Germany Bundesliga - - - - - - - 📊 Odds - 2.6",
+      "translated": true,
+      "channel_weight": 0.5
+    },
+    {
+      "id": 19351,
+      "channel": "pionbetofficial",
+      "time": "2026-12-05 14:21",
+      "code": "周六008",
+      "key": "20261205_周六008",
+      "league": "德甲",
+      "category": "赛前军情",
+      "is_tip": false,
+      "match": "莱红牛 VS 美因茨",
+      "chinese": "周六008德甲（莱红牛）主场迎战（美因茨），比赛定于12月5日22时30分开踢，目前未见盘口波动及伤病变动，请自行斟酌下注。本场盘口暂无明显倾向，建议关注赛前最新资讯。",
+      "original": "⚽ 🔥 JADWAL BUNDESLIGA JERMAN 2026! 🇩🇪 Siapkan diri untuk menyaksikan pertandingan seru Bundesliga pada Sabtu, 5 Desember & Minggu, 6 Desember 2026! 🏆 JADWAL PER",
+      "translated": true,
+      "channel_weight": 0.5
+    },
+    {
+      "id": 19067,
+      "channel": "football_predictions_ai",
+      "time": "2026-12-04 15:00",
+      "code": "周六008",
+      "key": "20261205_周六008",
+      "league": "德甲",
+      "category": "推单",
+      "is_tip": true,
+      "match": "莱红牛 VS 美因茨",
+      "chinese": "老客们，周六008莱红牛对美因茨，外盘串关头炮就一个方向：大球，两点五以上，水位一点三零，机构给得挺稳。伤停名单没提，首发也没动静，就这一句大球倾向，剩下两场跟咱没关系。",
+      "original": "🎰 WEEKEND ACCUMULATOR 1. 🇩🇪 Bundesliga RB Leipzig vs FSV Mainz 05 · Sat 14:30 UTC 💡 Over/Under: Over 2.5 @ 1.30 2. 🇳🇱 Eredivisie Willem II vs Feyenoord · Sat 15",
+      "translated": true,
+      "channel_weight": 0.5
+    },
+    {
+      "id": 19368,
+      "channel": "focuspredict",
+      "time": "2026-12-05 16:00",
+      "code": "周六012",
+      "key": "20261205_周六012",
+      "league": "英超",
+      "category": "推单",
+      "is_tip": true,
+      "match": "利兹联 VS 伊普斯",
+      "chinese": "周六012英超，利兹联对伊普斯，消息只给大球一点五，水位一点二四；伤停、首发、资金异动都没提，本场情报就这么多，别硬追，理性参考。",
+      "original": "🎯 ACCA TIPS - 05-12-2026 Bournemouth vs Hull City England: Premier League Prediction: Home (1.43) 🔗 View Details Leeds vs Ipswich England: Premier League Predic",
+      "translated": true,
+      "channel_weight": 1.0
+    },
     {
       "id": 19208,
       "channel": "feedinco",
@@ -3243,80 +3243,20 @@
       "original": "🎯 ACCA TIPS - 24-11-2026 Slovan Bratislava vs Real Betis World: UEFA Champions League Prediction: Away (1.27) 🔗 View Details Orlando Pirates vs Golden Arrows So",
       "translated": true,
       "channel_weight": 1.0
-    },
-    {
-      "id": 16036,
-      "channel": "pensadordeapuestas",
-      "time": "2026-11-24 16:46",
-      "code": "周二010",
-      "key": "20261125_周二010",
-      "league": "欧冠",
-      "category": "赛前军情",
-      "is_tip": false,
-      "match": "布拉迪斯 VS 贝蒂斯",
-      "chinese": "周二欧冠(布拉迪斯)客场应战(贝蒂斯)，盘口暂无明确主胜客胜平局倾向，伤缺与轮换信息缺失，资金动向不明，本场为欧冠小组赛，机构暂未公布让球水位。",
-      "original": "‌ 💡 ¡Nueva Apuesta! 💡 Champions League: Slovan Bratislava – Betis / Atlético de Madrid – Viking Tipster: Pensador de Apuestas",
-      "translated": true,
-      "channel_weight": 0.5
-    },
-    {
-      "id": 16025,
-      "channel": "victorspredict",
-      "time": "2026-11-24 16:00",
-      "code": "周二006",
-      "key": "20261125_周二006",
-      "league": "欧冠",
-      "category": "推单",
-      "is_tip": true,
-      "match": "科莫 VS 雅典AEK",
-      "chinese": "周二006欧冠，(科莫)主场迎战(雅典)，机构给出主胜赔率1.30，盘口明显偏向主胜，水位偏低，暂无伤停、首发不变，建议押主胜。",
-      "original": "🏆 BANKER TIPS - 24-11-2026 Al-Nassr vs Al Sadd World: AFC Champions League Prediction: Home (1.26) 🔗 View Details Como vs AEK Athens FC World: UEFA Champions Le",
-      "translated": true,
-      "channel_weight": 1.0
-    },
-    {
-      "id": 16155,
-      "channel": "football_predictions_ai",
-      "time": "2026-11-25 01:00",
-      "code": "周二006",
-      "key": "20261125_周二006",
-      "league": "欧冠",
-      "category": "推单·已开赛",
-      "is_tip": true,
-      "match": "科莫 VS 雅典AEK",
-      "chinese": "周二006欧冠科莫(科莫)主场迎战雅典艾克(雅典艾克)，盘口大球2.5，赔率1.33，信心71%，科莫近5轮5连胜，雅典艾克近7轮7连胜。",
-      "original": "🔥 HOT PICK 🌍 UEFA Champions League 🆚 Como vs AEK Athens FC 🕐 Tue, 24 Nov · 20:00 UTC 💡 Over/Under: Over 2.5 📊 Odds: 1.33 ✅ Confidence: 71% 📌 Match Facts • UEFA ",
-      "translated": true,
-      "channel_weight": 0.5
-    },
-    {
-      "id": 16094,
-      "channel": "matchplug",
-      "time": "2026-11-24 19:51",
-      "code": "周二006",
-      "key": "20261125_周二006",
-      "league": "欧冠",
-      "category": "赛前军情",
-      "is_tip": false,
-      "match": "科莫 VS 雅典AEK",
-      "chinese": "老铁们，周二006科莫主场战雅典AEK，红单指大牌2.5高水1.62。欧冠首秀火药味重，裁判尺度松就冲，伤停暂无核心缺阵，盘口未见异动，看戏自斟酌。",
-      "original": "Como vs AEK Athens FC UEFA Champions League · 20:00 UTC Market: Cards Pick: Over 2.5 cards Odds: 1.62",
-      "translated": true,
-      "channel_weight": 0.5
     }
   ],
   "health": {
     "stale": false,
-    "last_updated": "2026-12-06 00:41:41",
-    "last_nonempty_at": "2026-12-06 00:41:41",
-    "live_count": 20,
+    "last_updated": "2026-12-06 01:07:47",
+    "last_nonempty_at": "2026-12-06 01:07:47",
+    "live_count": 16,
     "archived_count": 200,
-    "active_matches": 42,
+    "active_matches": 38,
     "llm_providers": [
       "local",
       "openrouter"
     ],
     "fuzzy_index": true,
-    "checked_at": "2026-12-06 00:41:41"
+    "checked_at": "2026-12-06 01:07:47"
   }
 }
