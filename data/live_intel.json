@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-06 03:06:43",
-  "total_tips": 10,
+  "updated_at": "2026-12-06 03:37:40",
+  "total_tips": 7,
   "live_feed": [
     {
       "id": 19540,
@@ -93,6 +93,23 @@
       "channel_weight": 0.5
     },
     {
+      "id": 19172,
+      "channel": "tribuna_football",
+      "time": "2026-12-04 20:19",
+      "code": "周日016",
+      "key": "20261207_周日016",
+      "league": "英超",
+      "category": "赛前军情",
+      "is_tip": false,
+      "match": "热刺 VS 阿森纳",
+      "chinese": "热刺近7轮5胜1平1负火热冲击德比，伤停暂无新报，盘口暂无异动参考，心态稳胆博客胜防平。",
+      "original": "Spurs are flying into the North London Derby with five wins, one draw and just a single defeat in their last seven Premier League games 🔥 Up next: a massive tes",
+      "translated": true,
+      "channel_weight": 0.5
+    }
+  ],
+  "archived": [
+    {
       "id": 19376,
       "channel": "betminesfootballpredictions",
       "time": "2026-12-05 16:10",
@@ -137,23 +154,6 @@
       "translated": true,
       "channel_weight": 0.5
     },
-    {
-      "id": 19172,
-      "channel": "tribuna_football",
-      "time": "2026-12-04 20:19",
-      "code": "周日016",
-      "key": "20261207_周日016",
-      "league": "英超",
-      "category": "赛前军情",
-      "is_tip": false,
-      "match": "热刺 VS 阿森纳",
-      "chinese": "热刺近7轮5胜1平1负火热冲击德比，伤停暂无新报，盘口暂无异动参考，心态稳胆博客胜防平。",
-      "original": "Spurs are flying into the North London Derby with five wins, one draw and just a single defeat in their last seven Premier League games 🔥 Up next: a massive tes",
-      "translated": true,
-      "channel_weight": 0.5
-    }
-  ],
-  "archived": [
     {
       "id": 19366,
       "channel": "victorspredict",
@@ -3108,65 +3108,20 @@
       "original": "🤩 🤩 🤩 🤩 🤩 ЖАРКАЯ СРЕДА И ПЯТЬ ПОВОДОВ ЗАРЯДИТЬ! 👉 СКА на серии из двух побед. Продлят за 3.73? 👉 «Барселона» забила 14 голов за четыре тура ЛЧ. ИТБ2 (3.5) за 1.",
       "translated": true,
       "channel_weight": 0.5
-    },
-    {
-      "id": 15802,
-      "channel": "tribuna_football",
-      "time": "2026-11-23 18:35",
-      "code": "周三003",
-      "key": "20261126_周三003",
-      "league": "欧冠",
-      "category": "赛前军情",
-      "is_tip": false,
-      "match": "萨巴赫 VS 巴萨",
-      "chinese": "周三欧冠萨巴赫战巴萨，老球探情报：巴萨如今是逆转王，弗里克带队屡屡2球落后翻盘，客战韧性极强。本场倾向客胜，大球可期。阵容无损，暂无伤停变动。",
-      "original": "Hansi Flick has turned Barcelona into the ULTIMATE comeback kings! 👑 2-0 down vs Villarreal → 3-2 WIN 2-0 down vs Real Madrid → 4-3 WIN 2-0 down vs Atlético Mad",
-      "translated": true,
-      "channel_weight": 0.5
-    },
-    {
-      "id": 16252,
-      "channel": "betiper_official",
-      "time": "2026-11-25 05:11",
-      "code": "周三004",
-      "key": "20261126_周三004",
-      "league": "欧冠",
-      "category": "推单",
-      "is_tip": true,
-      "match": "斯拉维亚 VS 比利亚雷",
-      "chinese": "周三欧冠(斯拉维亚)对阵(比利亚雷)，预测客队胜，赔率2.28，收益3.4%，今日利润涨96美元，首发可能变动，暂无核心伤停。",
-      "original": "📊 Betiper Elite Picks — Recent Results: 🔹 Örgryte IS vs Kalmar FF (Kalmar FF) — ❌ Lost @ 2.12 🔹 Monza vs Fiorentina (Yellow Cards Under 3.5) — ✅ Won @ 2.02 🔹 Ba",
-      "translated": true,
-      "channel_weight": 0.5
-    },
-    {
-      "id": 15712,
-      "channel": "matchpreviews",
-      "time": "2026-11-23 05:56",
-      "code": "周三005",
-      "key": "20261126_周三005",
-      "league": "欧冠",
-      "category": "赛前军情",
-      "is_tip": false,
-      "match": "里斯本 VS 曼联",
-      "chinese": "老客们，周三欧冠里斯本主场打曼联！曼联防守本赛季崩盘，英超11轮后排第19，各项赛事狂丢34球，五大联赛最多，仅一次零封。客场防线难敌里斯本攻势，倾向大球或主胜。暂无核心伤停变动，盘口资金面暂稳。",
-      "original": "▪️ Lose 4-0 to rivals Liverpool after conceding an 8th-minute red card ▪️ 19th in the Premier League after 11 games ▪️ Conceded 34 goals across all competitions",
-      "translated": true,
-      "channel_weight": 0.5
     }
   ],
   "health": {
     "stale": false,
-    "last_updated": "2026-12-06 03:06:43",
-    "last_nonempty_at": "2026-12-06 03:06:43",
-    "live_count": 10,
+    "last_updated": "2026-12-06 03:37:40",
+    "last_nonempty_at": "2026-12-06 03:37:40",
+    "live_count": 7,
     "archived_count": 200,
-    "active_matches": 34,
+    "active_matches": 33,
     "llm_providers": [
       "local",
       "openrouter"
     ],
     "fuzzy_index": true,
-    "checked_at": "2026-12-06 03:06:43"
+    "checked_at": "2026-12-06 03:37:40"
   }
 }
