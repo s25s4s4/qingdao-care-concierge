@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-06 05:35:53",
-  "total_tips": 9,
+  "updated_at": "2026-12-06 06:33:47",
+  "total_tips": 6,
   "live_feed": [
     {
       "id": 19662,
@@ -14,51 +14,6 @@
       "match": "埃沃斯堡 VS 斯图加特",
       "chinese": "周日德甲，埃沃斯堡主场迎战斯图加特。外盘看盘人和机构都偏客胜，斯图加特水1.89，让球不深。埃沃斯堡主场防守漏，斯图加特状态更好。方向：斯图加特客胜，防平。",
       "original": "📊 Betiper Elite Picks — Recent Results: 🔹 Alaves vs Espanyol (Alaves) — ❌ Lost @ 2.00 Daily profit: $-100 (based on flat $100 stakes) 🌟 Betiper Elite Picks — To",
-      "translated": true,
-      "channel_weight": 0.5
-    },
-    {
-      "id": 19377,
-      "channel": "freakbets",
-      "time": "2026-12-05 16:14",
-      "code": "周六023",
-      "key": "20261206_周六023",
-      "league": "英超",
-      "category": "赛前军情",
-      "is_tip": false,
-      "match": "布伦特 VS 曼城",
-      "chinese": "布伦特（布伦特）主场迎战曼城（曼城），周六凌晨4点开球，盘口暂无明显波动，目前没有伤病报告，首发阵容未知，投注请审慎，请把握时机。",
-      "original": "SATURDAY MENU IS SERVED 🔥 Wake up, Freaks. Today we don't watch football, we cash it. 💸 🏴󠁧󠁢󠁥󠁮󠁧󠁿 Chelsea 🆚 Liverpool 🔥 🇩🇪 Leverkusen 🆚 Gladbach 🏴󠁧󠁢󠁥󠁮󠁧󠁿 Man Unite",
-      "translated": true,
-      "channel_weight": 0.5
-    },
-    {
-      "id": 19529,
-      "channel": "prognozy",
-      "time": "2026-12-05 22:45",
-      "code": "周六023",
-      "key": "20261206_周六023",
-      "league": "英超",
-      "category": "赛前军情",
-      "is_tip": false,
-      "match": "布伦特 VS 曼城",
-      "chinese": "预测布伦特(布伦特)与曼城(曼城)战平且总进球超过1.5球，机构倾向平局大球，盘口水位稳定，目前无伤停报告，首发阵容保持不变，投注把握。",
-      "original": "⚡️ ПРОГНОЗ ПО ЛИНИИ #2 ⚽️ Брентфорд - Манчестер Сити ⚽️ ➡️ Прогноз на матч: Второй, Результат + Тотал. 2Х и ТБ (1.5) - Да 👍 Ставим тут: 🎫 Промокод: BANK Промоко",
-      "translated": true,
-      "channel_weight": 0.5
-    },
-    {
-      "id": 19519,
-      "channel": "stavki",
-      "time": "2026-12-05 22:45",
-      "code": "周六023",
-      "key": "20261206_周六023",
-      "league": "英超",
-      "category": "赛前军情",
-      "is_tip": false,
-      "match": "布伦特 VS 曼城",
-      "chinese": "周六023英超，布伦特福德主场迎战曼彻斯特城。情报就一条：看好客队不败，双选客胜带平；进球数走大，一点五球起步稳过。伤停没提，盘口也没见异动，光给个倾向，老哥们自个儿掂量。",
-      "original": "⚡️ ПРОГНОЗ ПО ЛИНИИ #2 ⚽️ Брентфорд - Манчестер Сити ⚽️ ➡️ Прогноз на матч: Второй, Результат + Тотал. 2Х и ТБ (1.5) - Да 👍 Ставим тут: 🎫 Промокод: BANK Промоко",
       "translated": true,
       "channel_weight": 0.5
     },
@@ -139,6 +94,51 @@
     }
   ],
   "archived": [
+    {
+      "id": 19377,
+      "channel": "freakbets",
+      "time": "2026-12-05 16:14",
+      "code": "周六023",
+      "key": "20261206_周六023",
+      "league": "英超",
+      "category": "赛前军情",
+      "is_tip": false,
+      "match": "布伦特 VS 曼城",
+      "chinese": "布伦特（布伦特）主场迎战曼城（曼城），周六凌晨4点开球，盘口暂无明显波动，目前没有伤病报告，首发阵容未知，投注请审慎，请把握时机。",
+      "original": "SATURDAY MENU IS SERVED 🔥 Wake up, Freaks. Today we don't watch football, we cash it. 💸 🏴󠁧󠁢󠁥󠁮󠁧󠁿 Chelsea 🆚 Liverpool 🔥 🇩🇪 Leverkusen 🆚 Gladbach 🏴󠁧󠁢󠁥󠁮󠁧󠁿 Man Unite",
+      "translated": true,
+      "channel_weight": 0.5
+    },
+    {
+      "id": 19529,
+      "channel": "prognozy",
+      "time": "2026-12-05 22:45",
+      "code": "周六023",
+      "key": "20261206_周六023",
+      "league": "英超",
+      "category": "赛前军情",
+      "is_tip": false,
+      "match": "布伦特 VS 曼城",
+      "chinese": "预测布伦特(布伦特)与曼城(曼城)战平且总进球超过1.5球，机构倾向平局大球，盘口水位稳定，目前无伤停报告，首发阵容保持不变，投注把握。",
+      "original": "⚡️ ПРОГНОЗ ПО ЛИНИИ #2 ⚽️ Брентфорд - Манчестер Сити ⚽️ ➡️ Прогноз на матч: Второй, Результат + Тотал. 2Х и ТБ (1.5) - Да 👍 Ставим тут: 🎫 Промокод: BANK Промоко",
+      "translated": true,
+      "channel_weight": 0.5
+    },
+    {
+      "id": 19519,
+      "channel": "stavki",
+      "time": "2026-12-05 22:45",
+      "code": "周六023",
+      "key": "20261206_周六023",
+      "league": "英超",
+      "category": "赛前军情",
+      "is_tip": false,
+      "match": "布伦特 VS 曼城",
+      "chinese": "周六023英超，布伦特福德主场迎战曼彻斯特城。情报就一条：看好客队不败，双选客胜带平；进球数走大，一点五球起步稳过。伤停没提，盘口也没见异动，光给个倾向，老哥们自个儿掂量。",
+      "original": "⚡️ ПРОГНОЗ ПО ЛИНИИ #2 ⚽️ Брентфорд - Манчестер Сити ⚽️ ➡️ Прогноз на матч: Второй, Результат + Тотал. 2Х и ТБ (1.5) - Да 👍 Ставим тут: 🎫 Промокод: BANK Промоко",
+      "translated": true,
+      "channel_weight": 0.5
+    },
     {
       "id": 19376,
       "channel": "betminesfootballpredictions",
@@ -3093,65 +3093,20 @@
       "original": "Lille vs Bayern München UEFA Champions League · 20:00 UTC Market: Over 2.5 Goals Pick: Over 2.5 gls Odds: 1.62",
       "translated": true,
       "channel_weight": 0.5
-    },
-    {
-      "id": 16021,
-      "channel": "FabrizioRomano",
-      "time": "2026-11-24 15:59",
-      "code": "周三010",
-      "key": "20261126_周三010",
-      "league": "欧冠",
-      "category": "赛前军情",
-      "is_tip": false,
-      "match": "里尔 VS 拜仁",
-      "chinese": "老客们，听好了！周三欧冠里尔主场迎战拜仁。拜仁CEO德雷森刚表态，穆西亚拉已伤愈回归，将给他出场机会，期待他重现巅峰。这暗示拜仁中场加强，阵容利好。咱们盯紧客队动向。",
-      "original": "🚨 Bayern CEO Dreesen asked about Jamal Musiala: “Everything that needs to be said has now been said. We should simply give things some time and let him play”. “",
-      "translated": true,
-      "channel_weight": 0.5
-    },
-    {
-      "id": 16475,
-      "channel": "football_predictions_ai",
-      "time": "2026-11-25 21:00",
-      "code": "周三003",
-      "key": "20261126_周三003",
-      "league": "欧冠",
-      "category": "赛前军情",
-      "is_tip": false,
-      "match": "萨巴赫 VS 巴萨",
-      "chinese": "周三003欧冠，萨巴赫对巴萨。方向清楚，看客胜，半场全场都押客胜，赔率1.30，信心77%。巴萨场均2.7球，火力足。伤停没信儿，就报这水位，客胜稳，可跟。",
-      "original": "🔥 HOT PICK 🌍 UEFA Champions League 🆚 Sabah FA vs Barcelona 🕐 Wed, 25 Nov · 17:45 UTC 💡 Half Time / Full Time: Away/Away 📊 Odds: 1.30 ✅ Confidence: 77% 📌 Match F",
-      "translated": true,
-      "channel_weight": 0.5
-    },
-    {
-      "id": 16389,
-      "channel": "olimpbet",
-      "time": "2026-11-25 15:01",
-      "code": "周三003",
-      "key": "20261126_周三003",
-      "league": "欧冠",
-      "category": "赛前军情",
-      "is_tip": false,
-      "match": "萨巴赫 VS 巴萨",
-      "chinese": "周三003欧冠，萨巴赫主场对巴萨。巴萨这四轮欧冠狂轰14球，火力猛。盘口开客队单场进3.5球以上，水位1.70，机构力挺巴萨客场大开杀戒。伤停暂无信儿，方向就一个——追客队大球！",
-      "original": "🤩 🤩 🤩 🤩 🤩 ЖАРКАЯ СРЕДА И ПЯТЬ ПОВОДОВ ЗАРЯДИТЬ! 👉 СКА на серии из двух побед. Продлят за 3.73? 👉 «Барселона» забила 14 голов за четыре тура ЛЧ. ИТБ2 (3.5) за 1.",
-      "translated": true,
-      "channel_weight": 0.5
     }
   ],
   "health": {
     "stale": false,
-    "last_updated": "2026-12-06 05:35:53",
-    "last_nonempty_at": "2026-12-06 05:35:53",
-    "live_count": 9,
+    "last_updated": "2026-12-06 06:33:47",
+    "last_nonempty_at": "2026-12-06 06:33:47",
+    "live_count": 6,
     "archived_count": 200,
-    "active_matches": 30,
+    "active_matches": 27,
     "llm_providers": [
       "local",
       "openrouter"
     ],
     "fuzzy_index": true,
-    "checked_at": "2026-12-06 05:35:53"
+    "checked_at": "2026-12-06 06:33:47"
   }
 }
