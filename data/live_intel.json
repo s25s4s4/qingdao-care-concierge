@@ -1,7 +1,52 @@
 {
-  "updated_at": "2026-12-05 23:20:37",
-  "total_tips": 21,
+  "updated_at": "2026-12-06 00:24:55",
+  "total_tips": 22,
   "live_feed": [
+    {
+      "id": 19538,
+      "channel": "freakbets",
+      "time": "2026-12-05 23:22",
+      "code": "周六014",
+      "key": "20261205_周六014",
+      "league": "英超",
+      "category": "赛前军情",
+      "is_tip": false,
+      "match": "伯恩茅斯 VS 赫尔城",
+      "chinese": "老铁们，情报直指伯恩茅斯主让一球，机构门槛架高稳胆。阵容端暂无核心缺阵，外盘资金单边压主胜，水位未动如山。今晚认准主胜博胆，防平收米走人！",
+      "original": "🚨 🚨 🚨 🚨 🚨 🚨 Bournemouth -1 Handicap 🏴󠁧󠁢󠁥󠁮󠁧󠁿",
+      "translated": true,
+      "channel_weight": 0.5
+    },
+    {
+      "id": 19487,
+      "channel": "matchplug",
+      "time": "2026-12-05 21:06",
+      "code": "周六014",
+      "key": "20261205_周六014",
+      "league": "英超",
+      "category": "赛前军情",
+      "is_tip": false,
+      "match": "伯恩茅斯 VS 赫尔城",
+      "chinese": "伯恩茅斯主场迎赫尔城，机构开主胜1.42低水，力挺主队拿三分。没看到伤停消息，就不瞎编。盘口就是主胜赔偏低，机构态度明确，主胜方向，低水防平，谨慎跟。",
+      "original": "Bournemouth vs Hull City Premier League · 15:00 UTC Market: 1X2 - Win Draw Win Pick: 1 Odds: 1.42",
+      "translated": true,
+      "channel_weight": 0.5
+    },
+    {
+      "id": 19529,
+      "channel": "prognozy",
+      "time": "2026-12-05 22:45",
+      "code": "周六023",
+      "key": "20261206_周六023",
+      "league": "英超",
+      "category": "赛前军情",
+      "is_tip": false,
+      "match": "布伦特 VS 曼城",
+      "chinese": "预测布伦特(布伦特)与曼城(曼城)战平且总进球超过1.5球，机构倾向平局大球，盘口水位稳定，目前无伤停报告，首发阵容保持不变，投注把握。",
+      "original": "⚡️ ПРОГНОЗ ПО ЛИНИИ #2 ⚽️ Брентфорд - Манчестер Сити ⚽️ ➡️ Прогноз на матч: Второй, Результат + Тотал. 2Х и ТБ (1.5) - Да 👍 Ставим тут: 🎫 Промокод: BANK Промоко",
+      "translated": true,
+      "channel_weight": 0.5
+    },
     {
       "id": 19519,
       "channel": "stavki",
@@ -18,17 +63,17 @@
       "channel_weight": 0.5
     },
     {
-      "id": 19487,
-      "channel": "matchplug",
-      "time": "2026-12-05 21:06",
-      "code": "周六014",
-      "key": "20261205_周六014",
-      "league": "英超",
+      "id": 19515,
+      "channel": "pensadordeapuestas",
+      "time": "2026-12-05 22:55",
+      "code": "周日022",
+      "key": "20261207_周日022",
+      "league": "西甲",
       "category": "赛前军情",
       "is_tip": false,
-      "match": "伯恩茅斯 VS 赫尔城",
-      "chinese": "伯恩茅斯主场迎赫尔城，机构开主胜1.42低水，力挺主队拿三分。没看到伤停消息，就不瞎编。盘口就是主胜赔偏低，机构态度明确，主胜方向，低水防平，谨慎跟。",
-      "original": "Bournemouth vs Hull City Premier League · 15:00 UTC Market: 1X2 - Win Draw Win Pick: 1 Odds: 1.42",
+      "match": "马竞 VS 贝蒂斯",
+      "chinese": "本周日马竞（马竞）主场迎战贝蒂斯（贝蒂斯），新投注热度升温，专家提示暂无明确方向，盘口未显异动，伤情暂无公开，资金动向不明。",
+      "original": "‌ 💡 ¡Nueva Apuesta! 💡 LaLiga EA Sports/LaLiga Hypermotion: At. Madrid – Betis / Girona – Valladolid Tipster: Jon_Astu_86",
       "translated": true,
       "channel_weight": 0.5
     },
@@ -198,36 +243,6 @@
       "channel_weight": 0.5
     },
     {
-      "id": 19350,
-      "channel": "pionbetofficial",
-      "time": "2026-12-05 14:20",
-      "code": "周六006",
-      "key": "20261205_周六006",
-      "league": "西甲",
-      "category": "赛前军情",
-      "is_tip": false,
-      "match": "桑坦德 VS 拉科",
-      "chinese": "周六006西甲，桑坦德（拉科）12-05 21:00开赛，盘口暂无明确倾向，伤情暂无报告，资金动向不明，老探提醒谨慎下注，抓住机会。",
-      "original": "⚽ 🔥 JADWAL PERTANDINGAN LA LIGA & BUNDESLIGA! 🔥 ⚽ Siapkan waktumu! Saksikan pertandingan seru dari klub-klub terbaik Eropa pada 5–6 Desember 2026! 🏆 🇪🇸 LA LIGA ",
-      "translated": true,
-      "channel_weight": 0.5
-    },
-    {
-      "id": 19234,
-      "channel": "betopickglobal",
-      "time": "2026-12-05 00:09",
-      "code": "周六006",
-      "key": "20261205_周六006",
-      "league": "西甲",
-      "category": "推单",
-      "is_tip": true,
-      "match": "桑坦德 VS 拉科",
-      "chinese": "周六006西甲，桑坦德主场迎战拉科。外盘那边就漏出一句风向：主胜或平、主队不败，没敢单挑主胜。伤停、首发一概没提，盘口水位跟机构态度全闷着。就冲这一句——主队不败，别贪深盘，稳着来。",
-      "original": "Saturday, December 5 — 2 Sure Odds ⚽ 🎾 🏀 ⚽ Spain - LaLiga (Spain - LaLiga) 14:00 1. Racing Santander vs Dep. A Coruna - 1X ¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯ 🎾",
-      "translated": true,
-      "channel_weight": 0.5
-    },
-    {
       "id": 19367,
       "channel": "victorspredict",
       "time": "2026-12-05 16:00",
@@ -319,6 +334,36 @@
     }
   ],
   "archived": [
+    {
+      "id": 19350,
+      "channel": "pionbetofficial",
+      "time": "2026-12-05 14:20",
+      "code": "周六006",
+      "key": "20261205_周六006",
+      "league": "西甲",
+      "category": "赛前军情",
+      "is_tip": false,
+      "match": "桑坦德 VS 拉科",
+      "chinese": "周六006西甲，桑坦德（拉科）12-05 21:00开赛，盘口暂无明确倾向，伤情暂无报告，资金动向不明，老探提醒谨慎下注，抓住机会。",
+      "original": "⚽ 🔥 JADWAL PERTANDINGAN LA LIGA & BUNDESLIGA! 🔥 ⚽ Siapkan waktumu! Saksikan pertandingan seru dari klub-klub terbaik Eropa pada 5–6 Desember 2026! 🏆 🇪🇸 LA LIGA ",
+      "translated": true,
+      "channel_weight": 0.5
+    },
+    {
+      "id": 19234,
+      "channel": "betopickglobal",
+      "time": "2026-12-05 00:09",
+      "code": "周六006",
+      "key": "20261205_周六006",
+      "league": "西甲",
+      "category": "推单",
+      "is_tip": true,
+      "match": "桑坦德 VS 拉科",
+      "chinese": "周六006西甲，桑坦德主场迎战拉科。外盘那边就漏出一句风向：主胜或平、主队不败，没敢单挑主胜。伤停、首发一概没提，盘口水位跟机构态度全闷着。就冲这一句——主队不败，别贪深盘，稳着来。",
+      "original": "Saturday, December 5 — 2 Sure Odds ⚽ 🎾 🏀 ⚽ Spain - LaLiga (Spain - LaLiga) 14:00 1. Racing Santander vs Dep. A Coruna - 1X ¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯ 🎾",
+      "translated": true,
+      "channel_weight": 0.5
+    },
     {
       "id": 19379,
       "channel": "daily_football_tips",
@@ -3288,50 +3333,20 @@
       "original": "⚽️ CHAMPIONS LEAGUE SHOWDOWN 😕 London is heating up: the Gunners take on Dortmund! 🏴󠁧󠁢󠁥󠁮󠁧󠁿 Arsenal have 10 points, with Dortmund 🇩🇪 just one behind. The stakes ",
       "translated": true,
       "channel_weight": 0.5
-    },
-    {
-      "id": 16119,
-      "channel": "betistry",
-      "time": "2026-11-24 21:39",
-      "code": "周二008",
-      "key": "20261125_周二008",
-      "league": "欧冠",
-      "category": "推单·已开赛",
-      "is_tip": true,
-      "match": "阿森纳 VS 多特蒙德",
-      "chinese": "周二欧冠，阿森纳主场对多特蒙德。欧洲电报频道明确提示主胜，盘口水位平稳无异常。阵容方面无核心伤停，双方主力可出战。老客们，这场球主队方向值得留意。",
-      "original": "Betistry Football Tips (24-11-26) 07:00 PM | 🌏 Asia: Al Nassr vs Al Sadd — Tip: 1 07:00 PM | 🇪🇬 Egypt: Al Masry vs Asyut Petroleum — Tip: 1 09:00 PM | 🏴󠁧󠁢󠁥󠁮󠁧󠁿 E",
-      "translated": true,
-      "channel_weight": 0.5
-    },
-    {
-      "id": 15870,
-      "channel": "stavki",
-      "time": "2026-11-24 00:04",
-      "code": "周二008",
-      "key": "20261125_周二008",
-      "league": "欧冠",
-      "category": "赛前军情",
-      "is_tip": false,
-      "match": "阿森纳 VS 多特蒙德",
-      "chinese": "周二欧冠，阿森纳主场迎战多特蒙德。枪手近期主场火力全开，攻防两端状态压制对手。机构初盘主让半一高水，后市降水趋势明显，对主队信心充足。此役看好阿森纳主场奏凯，老客重点留意。",
-      "original": "🔥 ПРОГНОЗЫ НА ТОП МАТЧИ ЛИГИ ЧЕМПИОНОВ 🇪🇺 🏴󠁧󠁢󠁥󠁮󠁧󠁿 Арсенал - Боруссия Дортмунд 🇩🇪 🏴󠁧󠁢󠁥󠁮󠁧󠁿 Манчестер Сити - Наполи 🇮🇹 🔜",
-      "translated": true,
-      "channel_weight": 0.5
     }
   ],
   "health": {
     "stale": false,
-    "last_updated": "2026-12-05 23:20:37",
-    "last_nonempty_at": "2026-12-05 23:20:37",
-    "live_count": 21,
+    "last_updated": "2026-12-06 00:24:55",
+    "last_nonempty_at": "2026-12-06 00:24:55",
+    "live_count": 22,
     "archived_count": 200,
-    "active_matches": 45,
+    "active_matches": 44,
     "llm_providers": [
       "local",
       "openrouter"
     ],
     "fuzzy_index": true,
-    "checked_at": "2026-12-05 23:20:37"
+    "checked_at": "2026-12-06 00:24:55"
   }
 }
