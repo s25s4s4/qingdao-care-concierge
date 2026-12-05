@@ -1,7 +1,52 @@
 {
-  "updated_at": "2026-12-05 16:15:59",
-  "total_tips": 11,
+  "updated_at": "2026-12-05 16:50:16",
+  "total_tips": 12,
   "live_feed": [
+    {
+      "id": 19376,
+      "channel": "betminesfootballpredictions",
+      "time": "2026-12-05 16:10",
+      "code": "周六017",
+      "key": "20261206_周六017",
+      "league": "意甲",
+      "category": "推单",
+      "is_tip": true,
+      "match": "弗洛西诺 VS 国际米兰",
+      "chinese": "客胜稳胆，劳塔罗、泽林斯基包揽进球造点，比塞克边路搞事。盘口客让深水不退，机构防上不防下，单挑客胜2-0/3-1，博劳塔罗首球。",
+      "original": "⚽ 🔥 TODAY’S FOOTBALL PREDICTIONS 🔥 ⚽ 🇮🇹 MONZA – COMO 🎯 Como to win (2) ⚽ Douvikas to score 🥅 Da Cunha 1+ shot on target 🥅 Ramon 1+ shot on target 🇮🇹 FROSINONE –",
+      "translated": true,
+      "channel_weight": 0.5
+    },
+    {
+      "id": 19076,
+      "channel": "betminesfootballpredictions",
+      "time": "2026-12-04 15:15",
+      "code": "周六017",
+      "key": "20261206_周六017",
+      "league": "意甲",
+      "category": "赛前军情",
+      "is_tip": false,
+      "match": "弗洛西诺 VS 国际米兰",
+      "chinese": "周六017，弗洛西诺内对国际米兰。盘口没水位，只给国际米兰不败，我看倾向客胜或平局。伤停资金都没信，别追主胜，稳走客队不败。",
+      "original": "🔥 ⚽ HAVE A GREAT START TO THE WEEKEND! ⚽ 🔥 Before getting into our match analysis and predictions, let’s kick off the weekend with our WEEKEND DOUBLE! 💰 📈 🎯 OUR",
+      "translated": true,
+      "channel_weight": 0.5
+    },
+    {
+      "id": 19196,
+      "channel": "calciomercato",
+      "time": "2026-12-04 22:04",
+      "code": "周六017",
+      "key": "20261206_周六017",
+      "league": "意甲",
+      "category": "赛前军情",
+      "is_tip": false,
+      "match": "弗洛西诺 VS 国际米兰",
+      "chinese": "老弟们听着，国米客场踢弗洛西诺，比塞克脚踝不适缺阵，后防又漏人。蓝黑军团让球防平，暂无盘口异动，机构未跟进，建议谨慎。",
+      "original": "❌ ⚫️ Altro problema in difesa in casa Inter : Yann Bisseck salta la trasferta di Frosinone per un fastidio alla caviglia. ⚽️",
+      "translated": true,
+      "channel_weight": 0.5
+    },
     {
       "id": 19368,
       "channel": "focuspredict",
@@ -89,36 +134,6 @@
       "match": "热刺 VS 阿森纳",
       "chinese": "热刺近7轮5胜1平1负火热冲击德比，伤停暂无新报，盘口暂无异动参考，心态稳胆博客胜防平。",
       "original": "Spurs are flying into the North London Derby with five wins, one draw and just a single defeat in their last seven Premier League games 🔥 Up next: a massive tes",
-      "translated": true,
-      "channel_weight": 0.5
-    },
-    {
-      "id": 19076,
-      "channel": "betminesfootballpredictions",
-      "time": "2026-12-04 15:15",
-      "code": "周六017",
-      "key": "20261206_周六017",
-      "league": "意甲",
-      "category": "赛前军情",
-      "is_tip": false,
-      "match": "弗洛西诺 VS 国际米兰",
-      "chinese": "周六017，弗洛西诺内对国际米兰。盘口没水位，只给国际米兰不败，我看倾向客胜或平局。伤停资金都没信，别追主胜，稳走客队不败。",
-      "original": "🔥 ⚽ HAVE A GREAT START TO THE WEEKEND! ⚽ 🔥 Before getting into our match analysis and predictions, let’s kick off the weekend with our WEEKEND DOUBLE! 💰 📈 🎯 OUR",
-      "translated": true,
-      "channel_weight": 0.5
-    },
-    {
-      "id": 19196,
-      "channel": "calciomercato",
-      "time": "2026-12-04 22:04",
-      "code": "周六017",
-      "key": "20261206_周六017",
-      "league": "意甲",
-      "category": "赛前军情",
-      "is_tip": false,
-      "match": "弗洛西诺 VS 国际米兰",
-      "chinese": "老弟们听着，国米客场踢弗洛西诺，比塞克脚踝不适缺阵，后防又漏人。蓝黑军团让球防平，暂无盘口异动，机构未跟进，建议谨慎。",
-      "original": "❌ ⚫️ Altro problema in difesa in casa Inter : Yann Bisseck salta la trasferta di Frosinone per un fastidio alla caviglia. ⚽️",
       "translated": true,
       "channel_weight": 0.5
     },
@@ -3172,16 +3187,16 @@
   ],
   "health": {
     "stale": false,
-    "last_updated": "2026-12-05 16:15:59",
-    "last_nonempty_at": "2026-12-05 16:15:59",
-    "live_count": 11,
+    "last_updated": "2026-12-05 16:50:16",
+    "last_nonempty_at": "2026-12-05 16:50:16",
+    "live_count": 12,
     "archived_count": 200,
-    "active_matches": 48,
+    "active_matches": 47,
     "llm_providers": [
       "local",
       "openrouter"
     ],
     "fuzzy_index": true,
-    "checked_at": "2026-12-05 16:15:59"
+    "checked_at": "2026-12-05 16:50:16"
   }
 }
