@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-06 00:24:55",
-  "total_tips": 22,
+  "updated_at": "2026-12-06 00:41:41",
+  "total_tips": 20,
   "live_feed": [
     {
       "id": 19538,
@@ -168,36 +168,6 @@
       "channel_weight": 0.5
     },
     {
-      "id": 19208,
-      "channel": "feedinco",
-      "time": "2026-12-04 23:05",
-      "code": "周六007",
-      "key": "20261205_周六007",
-      "league": "意甲",
-      "category": "赛前军情",
-      "is_tip": false,
-      "match": "蒙扎 VS 科莫",
-      "chinese": "这场（蒙扎）对（科莫），消息只给平局或客胜方向，没提伤停、轮换和资金异动，盘口也没亮。老店提醒：赛前别追热，别上头，别重注，小注防平，客不败思路更稳当，临场再看水位。",
-      "original": "FEEDINCO.com Tips for Saturday, 05 December 1X - Aston Villa - Crystal Palace 1X - Leeds - Ipswich 1X - Monaco - Angers X2 - AC Monza - Como",
-      "translated": true,
-      "channel_weight": 0.7931
-    },
-    {
-      "id": 19460,
-      "channel": "forepitch_tips",
-      "time": "2026-12-05 19:39",
-      "code": "周六007",
-      "key": "20261205_周六007",
-      "league": "意甲",
-      "category": "推单",
-      "is_tip": true,
-      "match": "蒙扎 VS 科莫",
-      "chinese": "意甲周六，蒙扎对科莫。模型偏客，科莫胜率69%，看好客胜或不败，大球2.5可关注。主胜仅11%，平局20%。纯算法预测，无伤停和实盘盘口，仅供参考。",
-      "original": "⚽ Serie A · 5 December, 14:00 UTC Monza — Como A confident lean, not a certainty. 🎯 Main pick: Como to win · 69% Home 11% · Draw 20% · Away 69% · X2 89% Over 2.",
-      "translated": true,
-      "channel_weight": 0.5
-    },
-    {
       "id": 19432,
       "channel": "Upper90TipsFree",
       "time": "2026-12-05 18:49",
@@ -334,6 +304,36 @@
     }
   ],
   "archived": [
+    {
+      "id": 19208,
+      "channel": "feedinco",
+      "time": "2026-12-04 23:05",
+      "code": "周六007",
+      "key": "20261205_周六007",
+      "league": "意甲",
+      "category": "赛前军情",
+      "is_tip": false,
+      "match": "蒙扎 VS 科莫",
+      "chinese": "这场（蒙扎）对（科莫），消息只给平局或客胜方向，没提伤停、轮换和资金异动，盘口也没亮。老店提醒：赛前别追热，别上头，别重注，小注防平，客不败思路更稳当，临场再看水位。",
+      "original": "FEEDINCO.com Tips for Saturday, 05 December 1X - Aston Villa - Crystal Palace 1X - Leeds - Ipswich 1X - Monaco - Angers X2 - AC Monza - Como",
+      "translated": true,
+      "channel_weight": 0.7931
+    },
+    {
+      "id": 19460,
+      "channel": "forepitch_tips",
+      "time": "2026-12-05 19:39",
+      "code": "周六007",
+      "key": "20261205_周六007",
+      "league": "意甲",
+      "category": "推单",
+      "is_tip": true,
+      "match": "蒙扎 VS 科莫",
+      "chinese": "意甲周六，蒙扎对科莫。模型偏客，科莫胜率69%，看好客胜或不败，大球2.5可关注。主胜仅11%，平局20%。纯算法预测，无伤停和实盘盘口，仅供参考。",
+      "original": "⚽ Serie A · 5 December, 14:00 UTC Monza — Como A confident lean, not a certainty. 🎯 Main pick: Como to win · 69% Home 11% · Draw 20% · Away 69% · X2 89% Over 2.",
+      "translated": true,
+      "channel_weight": 0.5
+    },
     {
       "id": 19350,
       "channel": "pionbetofficial",
@@ -3303,50 +3303,20 @@
       "original": "Como vs AEK Athens FC UEFA Champions League · 20:00 UTC Market: Cards Pick: Over 2.5 cards Odds: 1.62",
       "translated": true,
       "channel_weight": 0.5
-    },
-    {
-      "id": 16147,
-      "channel": "betminesfootballpredictions",
-      "time": "2026-11-25 00:23",
-      "code": "周二008",
-      "key": "20261125_周二008",
-      "league": "欧冠",
-      "category": "赛前军情",
-      "is_tip": false,
-      "match": "阿森纳 VS 多特蒙德",
-      "chinese": "老客们记好，周二欧冠阿森纳主场战多特蒙德。这单没报盘口、没提伤停，就甩了仨方向：哲凯雷什破门、厄德高进球或助攻、全场还得吹个点球。说白了机构看好主队火力全开，进球有戏，照这个下手就行。",
-      "original": "BetMines Football Predictions pinned « 🇪🇺 🔥 CHAMPIONS LEAGUE – TUESDAY ⚽ 🏆 🌟 A huge night of European football awaits us! Here are all our selections for tonigh",
-      "translated": true,
-      "channel_weight": 0.5
-    },
-    {
-      "id": 16129,
-      "channel": "daily_football_tips",
-      "time": "2026-11-24 22:56",
-      "code": "周二008",
-      "key": "20261125_周二008",
-      "league": "欧冠",
-      "category": "赛前军情",
-      "is_tip": false,
-      "match": "阿森纳 VS 多特蒙德",
-      "chinese": "欧冠生死战，伦敦主场阿森纳迎战多特蒙德。枪手积10分，大黄蜂仅差1分，出线白热化。双方战意爆棚，必分胜负，无平局之理。老客盯紧临盘，火候已足！",
-      "original": "⚽️ CHAMPIONS LEAGUE SHOWDOWN 😕 London is heating up: the Gunners take on Dortmund! 🏴󠁧󠁢󠁥󠁮󠁧󠁿 Arsenal have 10 points, with Dortmund 🇩🇪 just one behind. The stakes ",
-      "translated": true,
-      "channel_weight": 0.5
     }
   ],
   "health": {
     "stale": false,
-    "last_updated": "2026-12-06 00:24:55",
-    "last_nonempty_at": "2026-12-06 00:24:55",
-    "live_count": 22,
+    "last_updated": "2026-12-06 00:41:41",
+    "last_nonempty_at": "2026-12-06 00:41:41",
+    "live_count": 20,
     "archived_count": 200,
-    "active_matches": 44,
+    "active_matches": 42,
     "llm_providers": [
       "local",
       "openrouter"
     ],
     "fuzzy_index": true,
-    "checked_at": "2026-12-06 00:24:55"
+    "checked_at": "2026-12-06 00:41:41"
   }
 }
