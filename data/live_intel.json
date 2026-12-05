@@ -1,37 +1,7 @@
 {
-  "updated_at": "2026-12-06 01:07:47",
-  "total_tips": 16,
+  "updated_at": "2026-12-06 01:42:04",
+  "total_tips": 13,
   "live_feed": [
-    {
-      "id": 19538,
-      "channel": "freakbets",
-      "time": "2026-12-05 23:22",
-      "code": "周六014",
-      "key": "20261205_周六014",
-      "league": "英超",
-      "category": "赛前军情",
-      "is_tip": false,
-      "match": "伯恩茅斯 VS 赫尔城",
-      "chinese": "老铁们，情报直指伯恩茅斯主让一球，机构门槛架高稳胆。阵容端暂无核心缺阵，外盘资金单边压主胜，水位未动如山。今晚认准主胜博胆，防平收米走人！",
-      "original": "🚨 🚨 🚨 🚨 🚨 🚨 Bournemouth -1 Handicap 🏴󠁧󠁢󠁥󠁮󠁧󠁿",
-      "translated": true,
-      "channel_weight": 0.5
-    },
-    {
-      "id": 19487,
-      "channel": "matchplug",
-      "time": "2026-12-05 21:06",
-      "code": "周六014",
-      "key": "20261205_周六014",
-      "league": "英超",
-      "category": "赛前军情",
-      "is_tip": false,
-      "match": "伯恩茅斯 VS 赫尔城",
-      "chinese": "伯恩茅斯主场迎赫尔城，机构开主胜1.42低水，力挺主队拿三分。没看到伤停消息，就不瞎编。盘口就是主胜赔偏低，机构态度明确，主胜方向，低水防平，谨慎跟。",
-      "original": "Bournemouth vs Hull City Premier League · 15:00 UTC Market: 1X2 - Win Draw Win Pick: 1 Odds: 1.42",
-      "translated": true,
-      "channel_weight": 0.5
-    },
     {
       "id": 19529,
       "channel": "prognozy",
@@ -168,21 +138,6 @@
       "channel_weight": 0.5
     },
     {
-      "id": 19367,
-      "channel": "victorspredict",
-      "time": "2026-12-05 16:00",
-      "code": "周六016",
-      "key": "20261205_周六016",
-      "league": "挪超",
-      "category": "推单",
-      "is_tip": true,
-      "match": "奥勒松 VS 博德闪耀",
-      "chinese": "周六016挪超，奥勒松主场迎战博德闪耀。外盘直接给客胜，博德闪耀水位压到1.22，机构态度很明确，就是看好客队拿下。伤停阵容这边没信儿，资金面也平静没异动，方向就一个——客胜，照这个走。",
-      "original": "🏆 BANKER TIPS - 05-12-2026 Bayer Leverkusen vs Borussia Monchengladbach Germany: Bundesliga Prediction: Home (1.34) 🔗 View Details Aalesund vs Bodo/Glimt Norway",
-      "translated": true,
-      "channel_weight": 1.0
-    },
-    {
       "id": 19376,
       "channel": "betminesfootballpredictions",
       "time": "2026-12-05 16:10",
@@ -244,6 +199,51 @@
     }
   ],
   "archived": [
+    {
+      "id": 19538,
+      "channel": "freakbets",
+      "time": "2026-12-05 23:22",
+      "code": "周六014",
+      "key": "20261205_周六014",
+      "league": "英超",
+      "category": "赛前军情",
+      "is_tip": false,
+      "match": "伯恩茅斯 VS 赫尔城",
+      "chinese": "老铁们，情报直指伯恩茅斯主让一球，机构门槛架高稳胆。阵容端暂无核心缺阵，外盘资金单边压主胜，水位未动如山。今晚认准主胜博胆，防平收米走人！",
+      "original": "🚨 🚨 🚨 🚨 🚨 🚨 Bournemouth -1 Handicap 🏴󠁧󠁢󠁥󠁮󠁧󠁿",
+      "translated": true,
+      "channel_weight": 0.5
+    },
+    {
+      "id": 19487,
+      "channel": "matchplug",
+      "time": "2026-12-05 21:06",
+      "code": "周六014",
+      "key": "20261205_周六014",
+      "league": "英超",
+      "category": "赛前军情",
+      "is_tip": false,
+      "match": "伯恩茅斯 VS 赫尔城",
+      "chinese": "伯恩茅斯主场迎赫尔城，机构开主胜1.42低水，力挺主队拿三分。没看到伤停消息，就不瞎编。盘口就是主胜赔偏低，机构态度明确，主胜方向，低水防平，谨慎跟。",
+      "original": "Bournemouth vs Hull City Premier League · 15:00 UTC Market: 1X2 - Win Draw Win Pick: 1 Odds: 1.42",
+      "translated": true,
+      "channel_weight": 0.5
+    },
+    {
+      "id": 19367,
+      "channel": "victorspredict",
+      "time": "2026-12-05 16:00",
+      "code": "周六016",
+      "key": "20261205_周六016",
+      "league": "挪超",
+      "category": "推单",
+      "is_tip": true,
+      "match": "奥勒松 VS 博德闪耀",
+      "chinese": "周六016挪超，奥勒松主场迎战博德闪耀。外盘直接给客胜，博德闪耀水位压到1.22，机构态度很明确，就是看好客队拿下。伤停阵容这边没信儿，资金面也平静没异动，方向就一个——客胜，照这个走。",
+      "original": "🏆 BANKER TIPS - 05-12-2026 Bayer Leverkusen vs Borussia Monchengladbach Germany: Bundesliga Prediction: Home (1.34) 🔗 View Details Aalesund vs Bodo/Glimt Norway",
+      "translated": true,
+      "channel_weight": 1.0
+    },
     {
       "id": 19432,
       "channel": "Upper90TipsFree",
@@ -3198,65 +3198,20 @@
       "original": "🔴 ⚪️ Angelo Stiller готов вернуться в стартовый состав VfB Stuttgart на матч против Inter! ✅ Полузащитник полностью восстановился после травмы приводящей мышцы,",
       "translated": true,
       "channel_weight": 0.5
-    },
-    {
-      "id": 16015,
-      "channel": "football_injuries",
-      "time": "2026-11-24 15:36",
-      "code": "周三006",
-      "key": "20261126_周三006",
-      "league": "欧冠",
-      "category": "赛前军情",
-      "is_tip": false,
-      "match": "国际米兰 VS 斯图加特",
-      "chinese": "周三欧冠，国际米兰主场迎战斯图加特。队内中场告急：核心恰尔汗奥卢在亚特兰大之战中受伤，确诊缺席本场；替代者泽林斯基脚伤未愈，无法随队训练。中场双缺，攻防组织恐受影响。老球探提醒：伤病是硬伤，关注盘口变动，但阵容不整或成隐患。",
-      "original": "🚑 Inter столкнулся с проблемами в центре поля: Chivu может остаться без профильного опорного полузащитника. Hakan Calhanoglu получил очередное повреждение в мат",
-      "translated": true,
-      "channel_weight": 0.5
-    },
-    {
-      "id": 16180,
-      "channel": "forepitch_tips",
-      "time": "2026-11-25 01:32",
-      "code": "周二009",
-      "key": "20261125_周二009",
-      "league": "欧冠",
-      "category": "赛前军情",
-      "is_tip": false,
-      "match": "曼城 VS 那不勒斯",
-      "chinese": "老客们，欧冠这场我看曼城主胜，倾向小四点五球，参考三比一。伤停阵容暂无消息，资金暗流也没动静。模型临场还会变，别重注，稳着来。",
-      "original": "⚽ Champions League · 24 November, 20:00 UTC Manchester City — Napoli A confident lean, not a certainty. 🎯 Main pick: Under 4.5 goals · 68% Home 72% · Draw 17% ·",
-      "translated": true,
-      "channel_weight": 0.5
-    },
-    {
-      "id": 16011,
-      "channel": "focuspredict",
-      "time": "2026-11-24 16:00",
-      "code": "周二010",
-      "key": "20261125_周二010",
-      "league": "欧冠",
-      "category": "推单",
-      "is_tip": true,
-      "match": "布拉迪斯 VS 贝蒂斯",
-      "chinese": "周二这场欧冠焦点，（布拉迪斯）主场对（贝蒂斯），消息面只给客胜，赔率报一点二七。伤停、首发、盘口异动都没提，别自己加戏。老店提醒一句，方向清楚就按客胜看，别上头。",
-      "original": "🎯 ACCA TIPS - 24-11-2026 Slovan Bratislava vs Real Betis World: UEFA Champions League Prediction: Away (1.27) 🔗 View Details Orlando Pirates vs Golden Arrows So",
-      "translated": true,
-      "channel_weight": 1.0
     }
   ],
   "health": {
     "stale": false,
-    "last_updated": "2026-12-06 01:07:47",
-    "last_nonempty_at": "2026-12-06 01:07:47",
-    "live_count": 16,
+    "last_updated": "2026-12-06 01:42:04",
+    "last_nonempty_at": "2026-12-06 01:42:04",
+    "live_count": 13,
     "archived_count": 200,
-    "active_matches": 38,
+    "active_matches": 35,
     "llm_providers": [
       "local",
       "openrouter"
     ],
     "fuzzy_index": true,
-    "checked_at": "2026-12-06 01:07:47"
+    "checked_at": "2026-12-06 01:42:04"
   }
 }
