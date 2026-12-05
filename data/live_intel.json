@@ -1,21 +1,36 @@
 {
-  "updated_at": "2026-12-06 03:37:40",
-  "total_tips": 7,
+  "updated_at": "2026-12-06 05:35:53",
+  "total_tips": 9,
   "live_feed": [
     {
-      "id": 19540,
-      "channel": "feedinco",
-      "time": "2026-12-05 23:05",
-      "code": "周日012",
-      "key": "20261206_周日012",
-      "league": "意甲",
+      "id": 19662,
+      "channel": "betiper_official",
+      "time": "2026-12-06 05:19",
+      "code": "周日017",
+      "key": "20261207_周日017",
+      "league": "德甲",
+      "category": "推单",
+      "is_tip": true,
+      "match": "埃沃斯堡 VS 斯图加特",
+      "chinese": "周日德甲，埃沃斯堡主场迎战斯图加特。外盘看盘人和机构都偏客胜，斯图加特水1.89，让球不深。埃沃斯堡主场防守漏，斯图加特状态更好。方向：斯图加特客胜，防平。",
+      "original": "📊 Betiper Elite Picks — Recent Results: 🔹 Alaves vs Espanyol (Alaves) — ❌ Lost @ 2.00 Daily profit: $-100 (based on flat $100 stakes) 🌟 Betiper Elite Picks — To",
+      "translated": true,
+      "channel_weight": 0.5
+    },
+    {
+      "id": 19377,
+      "channel": "freakbets",
+      "time": "2026-12-05 16:14",
+      "code": "周六023",
+      "key": "20261206_周六023",
+      "league": "英超",
       "category": "赛前军情",
       "is_tip": false,
-      "match": "拉齐奥 VS 亚特兰大",
-      "chinese": "周日012拉齐奥战亚特兰大，外盘铁推O1.5大球。原文无伤停首发细节，盘口水位暂稳无异动。老规矩：大球方向跟防冷，别被深盘吓退。",
-      "original": "FEEDINCO.com Tips for Sunday, 06 December O1.5 - AFC Fylde - Luton O1.5 - Lazio - Atalanta O1.5 - Plymouth Parkway - Barnet X2 - Schalke 04 - Borussia Dortmund",
+      "match": "布伦特 VS 曼城",
+      "chinese": "布伦特（布伦特）主场迎战曼城（曼城），周六凌晨4点开球，盘口暂无明显波动，目前没有伤病报告，首发阵容未知，投注请审慎，请把握时机。",
+      "original": "SATURDAY MENU IS SERVED 🔥 Wake up, Freaks. Today we don't watch football, we cash it. 💸 🏴󠁧󠁢󠁥󠁮󠁧󠁿 Chelsea 🆚 Liverpool 🔥 🇩🇪 Leverkusen 🆚 Gladbach 🏴󠁧󠁢󠁥󠁮󠁧󠁿 Man Unite",
       "translated": true,
-      "channel_weight": 0.7931
+      "channel_weight": 0.5
     },
     {
       "id": 19529,
@@ -46,6 +61,21 @@
       "original": "⚡️ ПРОГНОЗ ПО ЛИНИИ #2 ⚽️ Брентфорд - Манчестер Сити ⚽️ ➡️ Прогноз на матч: Второй, Результат + Тотал. 2Х и ТБ (1.5) - Да 👍 Ставим тут: 🎫 Промокод: BANK Промоко",
       "translated": true,
       "channel_weight": 0.5
+    },
+    {
+      "id": 19540,
+      "channel": "feedinco",
+      "time": "2026-12-05 23:05",
+      "code": "周日012",
+      "key": "20261206_周日012",
+      "league": "意甲",
+      "category": "赛前军情",
+      "is_tip": false,
+      "match": "拉齐奥 VS 亚特兰大",
+      "chinese": "周日012拉齐奥战亚特兰大，外盘铁推O1.5大球。原文无伤停首发细节，盘口水位暂稳无异动。老规矩：大球方向跟防冷，别被深盘吓退。",
+      "original": "FEEDINCO.com Tips for Sunday, 06 December O1.5 - AFC Fylde - Luton O1.5 - Lazio - Atalanta O1.5 - Plymouth Parkway - Barnet X2 - Schalke 04 - Borussia Dortmund",
+      "translated": true,
+      "channel_weight": 0.7931
     },
     {
       "id": 19515,
@@ -3112,16 +3142,16 @@
   ],
   "health": {
     "stale": false,
-    "last_updated": "2026-12-06 03:37:40",
-    "last_nonempty_at": "2026-12-06 03:37:40",
-    "live_count": 7,
+    "last_updated": "2026-12-06 05:35:53",
+    "last_nonempty_at": "2026-12-06 05:35:53",
+    "live_count": 9,
     "archived_count": 200,
-    "active_matches": 33,
+    "active_matches": 30,
     "llm_providers": [
       "local",
       "openrouter"
     ],
     "fuzzy_index": true,
-    "checked_at": "2026-12-06 03:37:40"
+    "checked_at": "2026-12-06 05:35:53"
   }
 }
