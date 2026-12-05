@@ -1,7 +1,22 @@
 {
-  "updated_at": "2026-12-05 06:44:03",
-  "total_tips": 4,
+  "updated_at": "2026-12-05 11:49:33",
+  "total_tips": 5,
   "live_feed": [
+    {
+      "id": 19248,
+      "channel": "calciomercato",
+      "time": "2026-12-05 02:15",
+      "code": "周日018",
+      "key": "20261207_周日018",
+      "league": "意甲",
+      "category": "赛前军情",
+      "is_tip": false,
+      "match": "尤文图斯 VS 乌迪内斯",
+      "chinese": "周日凌晨尤文图斯(尤文)主场对阵乌迪内斯(乌迪内斯)，尤文主胜略占优势，但乌迪内斯主力前锋凯恩·戴维斯因右大腿肌伤缺席，或影响首发阵容，盘口暂无明显变动，机构保持中立。",
+      "original": "🚑 ⚪ Altro infortunio per Keinan Davis che ha riportato una lesione al bicipite femorale destro. ❌ L’attaccante dell’ Udinese ha terminato il suo 2026. ⚽️",
+      "translated": true,
+      "channel_weight": 0.5
+    },
     {
       "id": 19234,
       "channel": "betopickglobal",
@@ -3067,16 +3082,16 @@
   ],
   "health": {
     "stale": false,
-    "last_updated": "2026-12-05 06:44:03",
-    "last_nonempty_at": "2026-12-05 06:44:03",
-    "live_count": 4,
+    "last_updated": "2026-12-05 11:49:33",
+    "last_nonempty_at": "2026-12-05 11:49:33",
+    "live_count": 5,
     "archived_count": 200,
-    "active_matches": 31,
+    "active_matches": 50,
     "llm_providers": [
       "local",
       "openrouter"
     ],
     "fuzzy_index": true,
-    "checked_at": "2026-12-05 06:44:03"
+    "checked_at": "2026-12-05 11:49:33"
   }
 }
