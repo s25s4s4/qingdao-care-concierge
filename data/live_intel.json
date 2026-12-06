@@ -1,7 +1,37 @@
 {
-  "updated_at": "2026-12-06 20:59:11",
-  "total_tips": 15,
+  "updated_at": "2026-12-06 21:33:20",
+  "total_tips": 16,
   "live_feed": [
+    {
+      "id": 19830,
+      "channel": "football_predictions_ai",
+      "time": "2026-12-06 21:00",
+      "code": "周日017",
+      "key": "20261207_周日017",
+      "league": "德甲",
+      "category": "推单",
+      "is_tip": true,
+      "match": "埃沃斯堡 VS 斯图加特",
+      "chinese": "周日017德甲埃沃斯堡对斯图加特，外盘单选大2.5球，水位1.35，信心七成。本季德甲大2.5打出率69%；斯图加特点球五罚五中，本季最佳五连胜。伤停资金暂无风声，临场盯盘。",
+      "original": "🔥 HOT PICK 🇩🇪 Bundesliga 🆚 SV Elversberg vs VfB Stuttgart 🕐 Sun, 6 Dec · 16:30 UTC 💡 Over/Under: Over 2.5 📊 Odds: 1.35 ✅ Confidence: 70% 📌 Match Facts • Bundesl",
+      "translated": true,
+      "channel_weight": 0.5
+    },
+    {
+      "id": 19662,
+      "channel": "betiper_official",
+      "time": "2026-12-06 05:19",
+      "code": "周日017",
+      "key": "20261207_周日017",
+      "league": "德甲",
+      "category": "推单",
+      "is_tip": true,
+      "match": "埃沃斯堡 VS 斯图加特",
+      "chinese": "周日德甲，埃沃斯堡主场迎战斯图加特。外盘看盘人和机构都偏客胜，斯图加特水1.89，让球不深。埃沃斯堡主场防守漏，斯图加特状态更好。方向：斯图加特客胜，防平。",
+      "original": "📊 Betiper Elite Picks — Recent Results: 🔹 Alaves vs Espanyol (Alaves) — ❌ Lost @ 2.00 Daily profit: $-100 (based on flat $100 stakes) 🌟 Betiper Elite Picks — To",
+      "translated": true,
+      "channel_weight": 0.5
+    },
     {
       "id": 19818,
       "channel": "forepitch_tips",
@@ -164,21 +194,6 @@
       "match": "特鲁瓦 VS 里昂",
       "chinese": "里昂客让0.25高水1.30，机构防客胜。两队红牌王，特鲁瓦主场硬气，里昂客场不稳，防平局博胆。",
       "original": "⚽ BET OF THE DAY 🇫🇷 Ligue 1 🆚 Estac Troyes vs Lyon 🕐 Sun, 6 Dec · 14:00 UTC 💡 Asian Handicap: Away -0.25 📊 Odds: 1.30 ✅ Confidence: 77% 📌 Match Facts • Ligue 1:",
-      "translated": true,
-      "channel_weight": 0.5
-    },
-    {
-      "id": 19662,
-      "channel": "betiper_official",
-      "time": "2026-12-06 05:19",
-      "code": "周日017",
-      "key": "20261207_周日017",
-      "league": "德甲",
-      "category": "推单",
-      "is_tip": true,
-      "match": "埃沃斯堡 VS 斯图加特",
-      "chinese": "周日德甲，埃沃斯堡主场迎战斯图加特。外盘看盘人和机构都偏客胜，斯图加特水1.89，让球不深。埃沃斯堡主场防守漏，斯图加特状态更好。方向：斯图加特客胜，防平。",
-      "original": "📊 Betiper Elite Picks — Recent Results: 🔹 Alaves vs Espanyol (Alaves) — ❌ Lost @ 2.00 Daily profit: $-100 (based on flat $100 stakes) 🌟 Betiper Elite Picks — To",
       "translated": true,
       "channel_weight": 0.5
     },
@@ -3232,9 +3247,9 @@
   ],
   "health": {
     "stale": false,
-    "last_updated": "2026-12-06 20:59:11",
-    "last_nonempty_at": "2026-12-06 20:59:11",
-    "live_count": 15,
+    "last_updated": "2026-12-06 21:33:20",
+    "last_nonempty_at": "2026-12-06 21:33:20",
+    "live_count": 16,
     "archived_count": 200,
     "active_matches": 23,
     "llm_providers": [
@@ -3242,6 +3257,6 @@
       "openrouter"
     ],
     "fuzzy_index": true,
-    "checked_at": "2026-12-06 20:59:11"
+    "checked_at": "2026-12-06 21:33:20"
   }
 }
