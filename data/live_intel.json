@@ -1,7 +1,52 @@
 {
-  "updated_at": "2026-12-06 06:33:47",
-  "total_tips": 6,
+  "updated_at": "2026-12-06 16:55:33",
+  "total_tips": 8,
   "live_feed": [
+    {
+      "id": 19730,
+      "channel": "betminesfootballpredictions",
+      "time": "2026-12-06 15:10",
+      "code": "周日006",
+      "key": "20261206_周日006",
+      "league": "意甲",
+      "category": "推单",
+      "is_tip": true,
+      "match": "热那亚 VS 都灵",
+      "chinese": "本场热那亚（热那亚）与都灵（都灵）预计全场和半场均为平局，关键球员可能破门，盘口维持平局倾向，机构态度稳健，无明显伤停与阵容变动。",
+      "original": "⚽ 🔥 TODAY’S FOOTBALL PREDICTIONS 🔥 ⚽ 🇮🇹 GENOA – TORINO 🎯 Half-time draw (X) 🎯 Full-time draw (X) ⚽ Osmanic to score ⚽ Simeone to score 🟨 Ellertsson to be booked",
+      "translated": true,
+      "channel_weight": 0.5
+    },
+    {
+      "id": 19709,
+      "channel": "sure2scoreprediction",
+      "time": "2026-12-06 12:31",
+      "code": "周日016",
+      "key": "20261207_周日016",
+      "league": "英超",
+      "category": "推单",
+      "is_tip": true,
+      "match": "热刺 VS 阿森纳",
+      "chinese": "周日016英超，热刺（热刺）对阿森纳（阿森纳），外站只甩来一句：大球，全场1.5球以上，至少俩球起步。伤停、首发、盘口一个没提，别自己脑补。就这一条方向，参考着来。",
+      "original": "🚀 🚀 🚀 FREE FOOTBALL TIPS 🚀 🚀 🚀 📅 06/12/2026 ⚽ Spain: La Liga 🏳️ Athletic Club vs Real Madrid ✅ Prediction: Real Madrid to win ⚽ England: Premier League 🏳️ Totte",
+      "translated": true,
+      "channel_weight": 0.5
+    },
+    {
+      "id": 19172,
+      "channel": "tribuna_football",
+      "time": "2026-12-04 20:19",
+      "code": "周日016",
+      "key": "20261207_周日016",
+      "league": "英超",
+      "category": "赛前军情",
+      "is_tip": false,
+      "match": "热刺 VS 阿森纳",
+      "chinese": "热刺近7轮5胜1平1负火热冲击德比，伤停暂无新报，盘口暂无异动参考，心态稳胆博客胜防平。",
+      "original": "Spurs are flying into the North London Derby with five wins, one draw and just a single defeat in their last seven Premier League games 🔥 Up next: a massive tes",
+      "translated": true,
+      "channel_weight": 0.5
+    },
     {
       "id": 19662,
       "channel": "betiper_official",
@@ -74,21 +119,6 @@
       "match": "尤文图斯 VS 乌迪内斯",
       "chinese": "周日凌晨尤文图斯(尤文)主场对阵乌迪内斯(乌迪内斯)，尤文主胜略占优势，但乌迪内斯主力前锋凯恩·戴维斯因右大腿肌伤缺席，或影响首发阵容，盘口暂无明显变动，机构保持中立。",
       "original": "🚑 ⚪ Altro infortunio per Keinan Davis che ha riportato una lesione al bicipite femorale destro. ❌ L’attaccante dell’ Udinese ha terminato il suo 2026. ⚽️",
-      "translated": true,
-      "channel_weight": 0.5
-    },
-    {
-      "id": 19172,
-      "channel": "tribuna_football",
-      "time": "2026-12-04 20:19",
-      "code": "周日016",
-      "key": "20261207_周日016",
-      "league": "英超",
-      "category": "赛前军情",
-      "is_tip": false,
-      "match": "热刺 VS 阿森纳",
-      "chinese": "热刺近7轮5胜1平1负火热冲击德比，伤停暂无新报，盘口暂无异动参考，心态稳胆博客胜防平。",
-      "original": "Spurs are flying into the North London Derby with five wins, one draw and just a single defeat in their last seven Premier League games 🔥 Up next: a massive tes",
       "translated": true,
       "channel_weight": 0.5
     }
@@ -3097,16 +3127,16 @@
   ],
   "health": {
     "stale": false,
-    "last_updated": "2026-12-06 06:33:47",
-    "last_nonempty_at": "2026-12-06 06:33:47",
-    "live_count": 6,
+    "last_updated": "2026-12-06 16:55:33",
+    "last_nonempty_at": "2026-12-06 16:55:33",
+    "live_count": 8,
     "archived_count": 200,
-    "active_matches": 27,
+    "active_matches": 24,
     "llm_providers": [
       "local",
       "openrouter"
     ],
     "fuzzy_index": true,
-    "checked_at": "2026-12-06 06:33:47"
+    "checked_at": "2026-12-06 16:55:33"
   }
 }
