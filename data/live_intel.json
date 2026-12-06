@@ -1,7 +1,22 @@
 {
-  "updated_at": "2026-12-06 16:55:33",
-  "total_tips": 8,
+  "updated_at": "2026-12-06 17:24:14",
+  "total_tips": 9,
   "live_feed": [
+    {
+      "id": 19736,
+      "channel": "football_predictions_ai",
+      "time": "2026-12-06 16:00",
+      "code": "周日013",
+      "key": "20261206_周日013",
+      "league": "法甲",
+      "category": "推单",
+      "is_tip": true,
+      "match": "特鲁瓦 VS 里昂",
+      "chinese": "里昂客让0.25高水1.30，机构防客胜。两队红牌王，特鲁瓦主场硬气，里昂客场不稳，防平局博胆。",
+      "original": "⚽ BET OF THE DAY 🇫🇷 Ligue 1 🆚 Estac Troyes vs Lyon 🕐 Sun, 6 Dec · 14:00 UTC 💡 Asian Handicap: Away -0.25 📊 Odds: 1.30 ✅ Confidence: 77% 📌 Match Facts • Ligue 1:",
+      "translated": true,
+      "channel_weight": 0.5
+    },
     {
       "id": 19730,
       "channel": "betminesfootballpredictions",
@@ -3127,16 +3142,16 @@
   ],
   "health": {
     "stale": false,
-    "last_updated": "2026-12-06 16:55:33",
-    "last_nonempty_at": "2026-12-06 16:55:33",
-    "live_count": 8,
+    "last_updated": "2026-12-06 17:24:14",
+    "last_nonempty_at": "2026-12-06 17:24:14",
+    "live_count": 9,
     "archived_count": 200,
-    "active_matches": 24,
+    "active_matches": 23,
     "llm_providers": [
       "local",
       "openrouter"
     ],
     "fuzzy_index": true,
-    "checked_at": "2026-12-06 16:55:33"
+    "checked_at": "2026-12-06 17:24:14"
   }
 }
