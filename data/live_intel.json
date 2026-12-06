@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-07 06:07:08",
-  "total_tips": 2,
+  "updated_at": "2026-12-07 06:36:49",
+  "total_tips": 1,
   "live_feed": [
     {
       "id": 19680,
@@ -16,7 +16,9 @@
       "original": "Aston Villa vs Crystal Palace Premier League · 15:00 UTC Market: Accumulator Bet Pick: 1 over 5.5 corners Odds: 1.74",
       "translated": true,
       "channel_weight": 0.5
-    },
+    }
+  ],
+  "archived": [
     {
       "id": 19515,
       "channel": "pensadordeapuestas",
@@ -31,9 +33,7 @@
       "original": "‌ 💡 ¡Nueva Apuesta! 💡 LaLiga EA Sports/LaLiga Hypermotion: At. Madrid – Betis / Girona – Valladolid Tipster: Jon_Astu_86",
       "translated": true,
       "channel_weight": 0.5
-    }
-  ],
-  "archived": [
+    },
     {
       "id": 19733,
       "channel": "victorspredict",
@@ -3018,35 +3018,20 @@
       "original": "Thursday's free football tip comes from French 6Soccer , who recommends in-form Bournemouth at just shy of even money to come away from their Europa League matc",
       "translated": true,
       "channel_weight": 0.5
-    },
-    {
-      "id": 16767,
-      "channel": "letalbets",
-      "time": "2026-11-26 18:01",
-      "code": "周四005",
-      "key": "20261127_周四005",
-      "league": "欧罗巴",
-      "category": "赛前军情",
-      "is_tip": false,
-      "match": "塞尔塔 VS 伯恩茅斯",
-      "chinese": "周四005欧罗巴，塞尔塔对伯恩茅斯。主推全场牌数大4.5，法资机构开1.96，1.80以下不碰，外盘多家跟到1.95以上，态度齐。伤停没信儿，中注跟。",
-      "original": "UEFA Europa League Celta de Vigo - Bournemouth Más de 4.5 tarjetas Cuota: 1.96 Stake: 1.5 Casa: Winamax Cuota mínima: 1.80 Alternativas: .02 Bet365, .99 Retabet",
-      "translated": true,
-      "channel_weight": 0.5
     }
   ],
   "health": {
     "stale": false,
-    "last_updated": "2026-12-07 06:07:08",
-    "last_nonempty_at": "2026-12-07 06:07:08",
-    "live_count": 2,
+    "last_updated": "2026-12-07 06:36:49",
+    "last_nonempty_at": "2026-12-07 06:36:49",
+    "live_count": 1,
     "archived_count": 200,
-    "active_matches": 6,
+    "active_matches": 5,
     "llm_providers": [
       "local",
       "openrouter"
     ],
     "fuzzy_index": true,
-    "checked_at": "2026-12-07 06:07:08"
+    "checked_at": "2026-12-07 06:36:49"
   }
 }
