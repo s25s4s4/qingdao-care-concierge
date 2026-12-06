@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-07 03:18:33",
-  "total_tips": 4,
+  "updated_at": "2026-12-07 06:07:08",
+  "total_tips": 2,
   "live_feed": [
     {
       "id": 19680,
@@ -17,6 +17,23 @@
       "translated": true,
       "channel_weight": 0.5
     },
+    {
+      "id": 19515,
+      "channel": "pensadordeapuestas",
+      "time": "2026-12-05 22:55",
+      "code": "周日022",
+      "key": "20261207_周日022",
+      "league": "西甲",
+      "category": "赛前军情",
+      "is_tip": false,
+      "match": "马竞 VS 贝蒂斯",
+      "chinese": "本周日马竞（马竞）主场迎战贝蒂斯（贝蒂斯），新投注热度升温，专家提示暂无明确方向，盘口未显异动，伤情暂无公开，资金动向不明。",
+      "original": "‌ 💡 ¡Nueva Apuesta! 💡 LaLiga EA Sports/LaLiga Hypermotion: At. Madrid – Betis / Girona – Valladolid Tipster: Jon_Astu_86",
+      "translated": true,
+      "channel_weight": 0.5
+    }
+  ],
+  "archived": [
     {
       "id": 19733,
       "channel": "victorspredict",
@@ -47,23 +64,6 @@
       "translated": true,
       "channel_weight": 0.5
     },
-    {
-      "id": 19515,
-      "channel": "pensadordeapuestas",
-      "time": "2026-12-05 22:55",
-      "code": "周日022",
-      "key": "20261207_周日022",
-      "league": "西甲",
-      "category": "赛前军情",
-      "is_tip": false,
-      "match": "马竞 VS 贝蒂斯",
-      "chinese": "本周日马竞（马竞）主场迎战贝蒂斯（贝蒂斯），新投注热度升温，专家提示暂无明确方向，盘口未显异动，伤情暂无公开，资金动向不明。",
-      "original": "‌ 💡 ¡Nueva Apuesta! 💡 LaLiga EA Sports/LaLiga Hypermotion: At. Madrid – Betis / Girona – Valladolid Tipster: Jon_Astu_86",
-      "translated": true,
-      "channel_weight": 0.5
-    }
-  ],
-  "archived": [
     {
       "id": 19942,
       "channel": "calciomercato",
@@ -3033,50 +3033,20 @@
       "original": "UEFA Europa League Celta de Vigo - Bournemouth Más de 4.5 tarjetas Cuota: 1.96 Stake: 1.5 Casa: Winamax Cuota mínima: 1.80 Alternativas: .02 Bet365, .99 Retabet",
       "translated": true,
       "channel_weight": 0.5
-    },
-    {
-      "id": 16614,
-      "channel": "betiper_official",
-      "time": "2026-11-26 05:11",
-      "code": "周四005",
-      "key": "20261127_周四005",
-      "league": "欧罗巴",
-      "category": "推单",
-      "is_tip": true,
-      "match": "塞尔塔 VS 伯恩茅斯",
-      "chinese": "周四005欧罗巴，塞尔塔主场迎战伯恩茅斯。这条只给了方向——客胜，看好伯恩茅斯，水位2.02。伤停、首发、盘口异动全没风声，就这一句，自个儿拿捏。",
-      "original": "📊 Betiper Elite Picks — Recent Results: 🔹 Feyenoord vs FC Porto (FC Porto) — ✅ Won @ 2.54 🔹 Bristol City vs Wrexham (Both Teams To Score - Yes) — ✅ Won @ 1.80 D",
-      "translated": true,
-      "channel_weight": 0.5
-    },
-    {
-      "id": 16819,
-      "channel": "prognozy",
-      "time": "2026-11-26 22:33",
-      "code": "周四002",
-      "key": "20261127_周四002",
-      "league": "欧罗巴",
-      "category": "赛前军情",
-      "is_tip": false,
-      "match": "萨迪纳摩 VS 勒沃库森",
-      "chinese": "周四002欧罗巴，萨迪纳摩主场对勒沃库森。外盘方向很干脆——双方都能进球，看好两队互有斩获，别指望闷平零封。伤停阵容暂无动静，资金面也没见异动。一句话：进球数往上走，双方破门稳。",
-      "original": "⚡️ ПРОГНОЗ ПО ЛИНИИ #2 🇭🇷 Динамо Загреб - Байер 🇩🇪 ➡️ Прогноз на матч: Обе забьют - Да 👍 Ставим тут: 🎫 Промокод: BANK Промокод дарит бонус на первый депозит до ",
-      "translated": true,
-      "channel_weight": 0.5
     }
   ],
   "health": {
     "stale": false,
-    "last_updated": "2026-12-07 03:18:33",
-    "last_nonempty_at": "2026-12-07 03:18:33",
-    "live_count": 4,
+    "last_updated": "2026-12-07 06:07:08",
+    "last_nonempty_at": "2026-12-07 06:07:08",
+    "live_count": 2,
     "archived_count": 200,
-    "active_matches": 9,
+    "active_matches": 6,
     "llm_providers": [
       "local",
       "openrouter"
     ],
     "fuzzy_index": true,
-    "checked_at": "2026-12-07 03:18:33"
+    "checked_at": "2026-12-07 06:07:08"
   }
 }
