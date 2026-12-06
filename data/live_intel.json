@@ -1,7 +1,22 @@
 {
-  "updated_at": "2026-12-06 17:24:14",
-  "total_tips": 9,
+  "updated_at": "2026-12-06 18:55:27",
+  "total_tips": 10,
   "live_feed": [
+    {
+      "id": 19781,
+      "channel": "matchplug",
+      "time": "2026-12-06 18:28",
+      "code": "周日020",
+      "key": "20261207_周日020",
+      "league": "意甲",
+      "category": "推单",
+      "is_tip": true,
+      "match": "AC米兰 VS 帕尔马",
+      "chinese": "周日意甲，AC米兰迎帕尔马。外盘开大2.5，水1.58，机构看好多球。伤停阵容原文未提，不瞎编。只看进球数，防小球冷，稳妥。",
+      "original": "AC Milan vs Parma Serie A · 19:45 UTC Market: Free Expert Tips Pick: Over 2.5 gls Odds: 1.58",
+      "translated": true,
+      "channel_weight": 0.5
+    },
     {
       "id": 19736,
       "channel": "football_predictions_ai",
@@ -3142,9 +3157,9 @@
   ],
   "health": {
     "stale": false,
-    "last_updated": "2026-12-06 17:24:14",
-    "last_nonempty_at": "2026-12-06 17:24:14",
-    "live_count": 9,
+    "last_updated": "2026-12-06 18:55:27",
+    "last_nonempty_at": "2026-12-06 18:55:27",
+    "live_count": 10,
     "archived_count": 200,
     "active_matches": 23,
     "llm_providers": [
@@ -3152,6 +3167,6 @@
       "openrouter"
     ],
     "fuzzy_index": true,
-    "checked_at": "2026-12-06 17:24:14"
+    "checked_at": "2026-12-06 18:55:27"
   }
 }
