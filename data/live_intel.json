@@ -1,7 +1,52 @@
 {
-  "updated_at": "2026-12-06 21:33:20",
-  "total_tips": 16,
+  "updated_at": "2026-12-06 23:10:45",
+  "total_tips": 15,
   "live_feed": [
+    {
+      "id": 19540,
+      "channel": "feedinco",
+      "time": "2026-12-05 23:05",
+      "code": "周日012",
+      "key": "20261206_周日012",
+      "league": "意甲",
+      "category": "赛前军情",
+      "is_tip": false,
+      "match": "拉齐奥 VS 亚特兰大",
+      "chinese": "周日012拉齐奥战亚特兰大，外盘铁推O1.5大球。原文无伤停首发细节，盘口水位暂稳无异动。老规矩：大球方向跟防冷，别被深盘吓退。",
+      "original": "FEEDINCO.com Tips for Sunday, 06 December O1.5 - AFC Fylde - Luton O1.5 - Lazio - Atalanta O1.5 - Plymouth Parkway - Barnet X2 - Schalke 04 - Borussia Dortmund",
+      "translated": true,
+      "channel_weight": 0.7931
+    },
+    {
+      "id": 19878,
+      "channel": "calciomercato",
+      "time": "2026-12-06 22:29",
+      "code": "周日012",
+      "key": "20261206_周日012",
+      "league": "意甲",
+      "category": "赛前军情",
+      "is_tip": false,
+      "match": "拉齐奥 VS 亚特兰大",
+      "chinese": "周日012意甲，拉齐奥（主）0-2亚特兰大（客），客胜，2球入账；目前未提及伤停或阵容变动；盘口暂无明显波动，机构偏客，外盘看好亚特兰大。",
+      "original": "🏆 SERIE A 🏆 14ª Giornata GOAL ⚪ Lazio 0-2 Atalanta ⚫ ⚽️ N. Krstovi ć 👟 R. Bellanova ⏱️ 27’ ⚽️",
+      "translated": true,
+      "channel_weight": 0.5
+    },
+    {
+      "id": 19798,
+      "channel": "bad_man_betting_tips",
+      "time": "2026-12-06 19:19",
+      "code": "周日012",
+      "key": "20261206_周日012",
+      "league": "意甲",
+      "category": "赛前军情",
+      "is_tip": false,
+      "match": "拉齐奥 VS 亚特兰大",
+      "chinese": "周日意甲拉齐奥对亚特兰大。拉齐奥近13场不败，九场三球以上；亚特兰大近十一场仅一零封，后防漏。看主队不败，防大球。无伤停盘口消息，自行斟酌。",
+      "original": "Sunday = Accumulators. Here’s today’s. 👆 📌 Load: More research available in the images, but in short: • Ajax seen BTTS in 9/11, scoring in all 14. Utrecht seen ",
+      "translated": true,
+      "channel_weight": 0.5
+    },
     {
       "id": 19830,
       "channel": "football_predictions_ai",
@@ -44,36 +89,6 @@
       "match": "埃弗顿 VS 富勒姆",
       "chinese": "模型力挺埃弗顿不败，主胜平分39/31，客胜仅30%，首选1X防平；大2.5球五五开，双方进球六四开，参考2:1。伤停暂无新报，盘口未见异动，按模型走主队不败博胆。",
       "original": "⚽ Premier League · 6 December, 14:00 UTC Everton — Fulham The odds lean one way. 🎯 Main pick: Everton win or draw · 69% Home 39% · Draw 31% · Away 30% · 1X 70% ",
-      "translated": true,
-      "channel_weight": 0.5
-    },
-    {
-      "id": 19812,
-      "channel": "calciomercato",
-      "time": "2026-12-06 19:45",
-      "code": "周日006",
-      "key": "20261206_周日006",
-      "league": "意甲",
-      "category": "赛前军情",
-      "is_tip": false,
-      "match": "热那亚 VS 都灵",
-      "chinese": "周日006意甲热那亚对都灵，最新赛况：都灵13分钟客场先破门，热那亚暂0比1落后；进球由客队中场打进，后防送助攻。方向偏都灵客胜，原文无伤停和盘口异动，临场可盯客队。",
-      "original": "🏆 SERIE A 🏆 14ª Giornata GOAL 🔴 Genoa 0-1 Torino 🟤 ⚽️ C. Casadei 👟 P. Comuzzo ⏱️ 13’ ⚽️",
-      "translated": true,
-      "channel_weight": 0.5
-    },
-    {
-      "id": 19730,
-      "channel": "betminesfootballpredictions",
-      "time": "2026-12-06 15:10",
-      "code": "周日006",
-      "key": "20261206_周日006",
-      "league": "意甲",
-      "category": "推单",
-      "is_tip": true,
-      "match": "热那亚 VS 都灵",
-      "chinese": "本场热那亚（热那亚）与都灵（都灵）预计全场和半场均为平局，关键球员可能破门，盘口维持平局倾向，机构态度稳健，无明显伤停与阵容变动。",
-      "original": "⚽ 🔥 TODAY’S FOOTBALL PREDICTIONS 🔥 ⚽ 🇮🇹 GENOA – TORINO 🎯 Half-time draw (X) 🎯 Full-time draw (X) ⚽ Osmanic to score ⚽ Simeone to score 🟨 Ellertsson to be booked",
       "translated": true,
       "channel_weight": 0.5
     },
@@ -134,36 +149,6 @@
       "match": "热刺 VS 阿森纳",
       "chinese": "热刺近7轮5胜1平1负火热冲击德比，伤停暂无新报，盘口暂无异动参考，心态稳胆博客胜防平。",
       "original": "Spurs are flying into the North London Derby with five wins, one draw and just a single defeat in their last seven Premier League games 🔥 Up next: a massive tes",
-      "translated": true,
-      "channel_weight": 0.5
-    },
-    {
-      "id": 19540,
-      "channel": "feedinco",
-      "time": "2026-12-05 23:05",
-      "code": "周日012",
-      "key": "20261206_周日012",
-      "league": "意甲",
-      "category": "赛前军情",
-      "is_tip": false,
-      "match": "拉齐奥 VS 亚特兰大",
-      "chinese": "周日012拉齐奥战亚特兰大，外盘铁推O1.5大球。原文无伤停首发细节，盘口水位暂稳无异动。老规矩：大球方向跟防冷，别被深盘吓退。",
-      "original": "FEEDINCO.com Tips for Sunday, 06 December O1.5 - AFC Fylde - Luton O1.5 - Lazio - Atalanta O1.5 - Plymouth Parkway - Barnet X2 - Schalke 04 - Borussia Dortmund",
-      "translated": true,
-      "channel_weight": 0.7931
-    },
-    {
-      "id": 19798,
-      "channel": "bad_man_betting_tips",
-      "time": "2026-12-06 19:19",
-      "code": "周日012",
-      "key": "20261206_周日012",
-      "league": "意甲",
-      "category": "赛前军情",
-      "is_tip": false,
-      "match": "拉齐奥 VS 亚特兰大",
-      "chinese": "周日意甲拉齐奥对亚特兰大。拉齐奥近13场不败，九场三球以上；亚特兰大近十一场仅一零封，后防漏。看主队不败，防大球。无伤停盘口消息，自行斟酌。",
-      "original": "Sunday = Accumulators. Here’s today’s. 👆 📌 Load: More research available in the images, but in short: • Ajax seen BTTS in 9/11, scoring in all 14. Utrecht seen ",
       "translated": true,
       "channel_weight": 0.5
     },
@@ -244,6 +229,36 @@
     }
   ],
   "archived": [
+    {
+      "id": 19812,
+      "channel": "calciomercato",
+      "time": "2026-12-06 19:45",
+      "code": "周日006",
+      "key": "20261206_周日006",
+      "league": "意甲",
+      "category": "赛前军情",
+      "is_tip": false,
+      "match": "热那亚 VS 都灵",
+      "chinese": "周日006意甲热那亚对都灵，最新赛况：都灵13分钟客场先破门，热那亚暂0比1落后；进球由客队中场打进，后防送助攻。方向偏都灵客胜，原文无伤停和盘口异动，临场可盯客队。",
+      "original": "🏆 SERIE A 🏆 14ª Giornata GOAL 🔴 Genoa 0-1 Torino 🟤 ⚽️ C. Casadei 👟 P. Comuzzo ⏱️ 13’ ⚽️",
+      "translated": true,
+      "channel_weight": 0.5
+    },
+    {
+      "id": 19730,
+      "channel": "betminesfootballpredictions",
+      "time": "2026-12-06 15:10",
+      "code": "周日006",
+      "key": "20261206_周日006",
+      "league": "意甲",
+      "category": "推单",
+      "is_tip": true,
+      "match": "热那亚 VS 都灵",
+      "chinese": "本场热那亚（热那亚）与都灵（都灵）预计全场和半场均为平局，关键球员可能破门，盘口维持平局倾向，机构态度稳健，无明显伤停与阵容变动。",
+      "original": "⚽ 🔥 TODAY’S FOOTBALL PREDICTIONS 🔥 ⚽ 🇮🇹 GENOA – TORINO 🎯 Half-time draw (X) 🎯 Full-time draw (X) ⚽ Osmanic to score ⚽ Simeone to score 🟨 Ellertsson to be booked",
+      "translated": true,
+      "channel_weight": 0.5
+    },
     {
       "id": 19377,
       "channel": "freakbets",
@@ -3213,50 +3228,20 @@
       "original": "⚽ FOOTBALL TIPS BREAKDOWN WEDNESDAY, 25 NOVEMBER 2026 🌏 ASIA 🕖 07:00 PM — Al Taawoon vs Al Nahda 🎯 Prediction: Over 1.5 Goals 🏴󠁧󠁢󠁥󠁮󠁧󠁿 ENGLAND 🕣 08:45 PM — Bolto",
       "translated": true,
       "channel_weight": 0.5
-    },
-    {
-      "id": 16460,
-      "channel": "matchplug",
-      "time": "2026-11-25 19:36",
-      "code": "周三006",
-      "key": "20261126_周三006",
-      "league": "欧冠",
-      "category": "赛前军情",
-      "is_tip": false,
-      "match": "国际米兰 VS 斯图加特",
-      "chinese": "欧冠周三夜场，国际米兰对斯图加特。开球时间凌晨四点。方向就一个，牌口看超二点五，赔率给到一赔五。伤停阵容方面，现成消息没有，先不提轮换。资金上，这个盘口有支撑，但没异动，按报的来就行。",
-      "original": "Inter vs VfB Stuttgart UEFA Champions League · 20:00 UTC Market: Cards Pick: Over 2.5 cards Odds: 1.5",
-      "translated": true,
-      "channel_weight": 0.5
-    },
-    {
-      "id": 16349,
-      "channel": "matchplug",
-      "time": "2026-11-25 12:32",
-      "code": "周三010",
-      "key": "20261126_周三010",
-      "league": "欧冠",
-      "category": "赛前军情",
-      "is_tip": false,
-      "match": "里尔 VS 拜仁",
-      "chinese": "周三010欧冠，里尔（里尔）主场迎战拜仁（拜仁），盘口倾向大2.5球，赔率1.62，机构偏好高分，资金大额投注，伤停无核心缺阵，首发保持稳定。",
-      "original": "Lille vs Bayern München UEFA Champions League · 20:00 UTC Market: Over 2.5 Goals Pick: Over 2.5 gls Odds: 1.62",
-      "translated": true,
-      "channel_weight": 0.5
     }
   ],
   "health": {
     "stale": false,
-    "last_updated": "2026-12-06 21:33:20",
-    "last_nonempty_at": "2026-12-06 21:33:20",
-    "live_count": 16,
+    "last_updated": "2026-12-06 23:10:45",
+    "last_nonempty_at": "2026-12-06 23:10:45",
+    "live_count": 15,
     "archived_count": 200,
-    "active_matches": 23,
+    "active_matches": 20,
     "llm_providers": [
       "local",
       "openrouter"
     ],
     "fuzzy_index": true,
-    "checked_at": "2026-12-06 21:33:20"
+    "checked_at": "2026-12-06 23:10:45"
   }
 }
