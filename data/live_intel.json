@@ -1,7 +1,22 @@
 {
-  "updated_at": "2026-12-07 01:31:03",
-  "total_tips": 11,
+  "updated_at": "2026-12-07 02:32:28",
+  "total_tips": 13,
   "live_feed": [
+    {
+      "id": 19942,
+      "channel": "calciomercato",
+      "time": "2026-12-07 01:50",
+      "code": "周日018",
+      "key": "20261207_周日018",
+      "league": "意甲",
+      "category": "赛前军情",
+      "is_tip": false,
+      "match": "尤文图斯 VS 乌迪内斯",
+      "chinese": "本场半场已打完，尤文图斯一比零领先乌迪内斯，十七分钟乌迪内斯后卫乌龙送礼。暂无核心伤停、首发变动和盘口资金异动消息，这条只能当赛中参考，赛前下注价值有限。",
+      "original": "🏆 SERIE A 🏆 14ª Giornata FINE PRIMO TEMPO ⚪ Juventus 1-0 Udinese ⚪ 17’ C. Kabasele ( Autogoal ) (1-0) ⚽️",
+      "translated": true,
+      "channel_weight": 0.5
+    },
     {
       "id": 19904,
       "channel": "forepitch_tips",
@@ -44,6 +59,36 @@
       "match": "尤文图斯 VS 乌迪内斯",
       "chinese": "周日凌晨尤文图斯(尤文)主场对阵乌迪内斯(乌迪内斯)，尤文主胜略占优势，但乌迪内斯主力前锋凯恩·戴维斯因右大腿肌伤缺席，或影响首发阵容，盘口暂无明显变动，机构保持中立。",
       "original": "🚑 ⚪ Altro infortunio per Keinan Davis che ha riportato una lesione al bicipite femorale destro. ❌ L’attaccante dell’ Udinese ha terminato il suo 2026. ⚽️",
+      "translated": true,
+      "channel_weight": 0.5
+    },
+    {
+      "id": 19733,
+      "channel": "victorspredict",
+      "time": "2026-12-06 16:00",
+      "code": "周日020",
+      "key": "20261207_周日020",
+      "league": "意甲",
+      "category": "推单·已开赛",
+      "is_tip": true,
+      "match": "AC米兰 VS 帕尔马",
+      "chinese": "周日零二零意甲AC米兰对帕尔马，情报只给大小球方向：全场大于二点五球，参考水位一点六二。伤停与资金面暂无实料，别硬跟，临场再看盘口。",
+      "original": "⭐ SUPER SINGLE TIP - 06-12-2026 AC Milan vs Parma Italy: Serie A Prediction: Over 2.5 (1.62) 🔗 View Details ⚠️ All predictions are informative only. No guarante",
+      "translated": true,
+      "channel_weight": 1.0
+    },
+    {
+      "id": 19781,
+      "channel": "matchplug",
+      "time": "2026-12-06 18:28",
+      "code": "周日020",
+      "key": "20261207_周日020",
+      "league": "意甲",
+      "category": "推单",
+      "is_tip": true,
+      "match": "AC米兰 VS 帕尔马",
+      "chinese": "周日意甲，AC米兰迎帕尔马。外盘开大2.5，水1.58，机构看好多球。伤停阵容原文未提，不瞎编。只看进球数，防小球冷，稳妥。",
+      "original": "AC Milan vs Parma Serie A · 19:45 UTC Market: Free Expert Tips Pick: Over 2.5 gls Odds: 1.58",
       "translated": true,
       "channel_weight": 0.5
     },
@@ -134,21 +179,6 @@
       "match": "埃沃斯堡 VS 斯图加特",
       "chinese": "周日德甲，埃沃斯堡主场迎战斯图加特。外盘看盘人和机构都偏客胜，斯图加特水1.89，让球不深。埃沃斯堡主场防守漏，斯图加特状态更好。方向：斯图加特客胜，防平。",
       "original": "📊 Betiper Elite Picks — Recent Results: 🔹 Alaves vs Espanyol (Alaves) — ❌ Lost @ 2.00 Daily profit: $-100 (based on flat $100 stakes) 🌟 Betiper Elite Picks — To",
-      "translated": true,
-      "channel_weight": 0.5
-    },
-    {
-      "id": 19781,
-      "channel": "matchplug",
-      "time": "2026-12-06 18:28",
-      "code": "周日020",
-      "key": "20261207_周日020",
-      "league": "意甲",
-      "category": "推单",
-      "is_tip": true,
-      "match": "AC米兰 VS 帕尔马",
-      "chinese": "周日意甲，AC米兰迎帕尔马。外盘开大2.5，水1.58，机构看好多球。伤停阵容原文未提，不瞎编。只看进球数，防小球冷，稳妥。",
-      "original": "AC Milan vs Parma Serie A · 19:45 UTC Market: Free Expert Tips Pick: Over 2.5 gls Odds: 1.58",
       "translated": true,
       "channel_weight": 0.5
     },
@@ -3172,16 +3202,16 @@
   ],
   "health": {
     "stale": false,
-    "last_updated": "2026-12-07 01:31:03",
-    "last_nonempty_at": "2026-12-07 01:31:03",
-    "live_count": 11,
+    "last_updated": "2026-12-07 02:32:28",
+    "last_nonempty_at": "2026-12-07 02:32:28",
+    "live_count": 13,
     "archived_count": 200,
-    "active_matches": 13,
+    "active_matches": 12,
     "llm_providers": [
       "local",
       "openrouter"
     ],
     "fuzzy_index": true,
-    "checked_at": "2026-12-07 01:31:03"
+    "checked_at": "2026-12-07 02:32:28"
   }
 }
