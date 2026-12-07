@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-08 05:49:35",
-  "total_tips": 7,
+  "updated_at": "2026-12-08 06:06:44",
+  "total_tips": 5,
   "live_feed": [
     {
       "id": 20319,
@@ -76,7 +76,9 @@
       "original": "FEEDINCO.com Tips for Tuesday, 08 December 1X - Birmingham City - Watford 1X - West Bromwich Albion - Cardiff City O1.5 - AS Roma - Sporting CP O1.5 - Aston Vil",
       "translated": true,
       "channel_weight": 0.7931
-    },
+    }
+  ],
+  "archived": [
     {
       "id": 20105,
       "channel": "forepitch_tips",
@@ -106,9 +108,7 @@
       "original": "Aston Villa vs Crystal Palace Premier League · 15:00 UTC Market: Accumulator Bet Pick: 1 over 5.5 corners Odds: 1.74",
       "translated": true,
       "channel_weight": 0.5
-    }
-  ],
-  "archived": [
+    },
     {
       "id": 20269,
       "channel": "calciomercato",
@@ -3078,50 +3078,20 @@
       "original": "NEC Nijmegen vs Rennes UEFA Europa League · 20:00 UTC Market: BTTS/GG Pick: GG Odds: 1.51",
       "translated": true,
       "channel_weight": 0.5
-    },
-    {
-      "id": 16882,
-      "channel": "calciomercato",
-      "time": "2026-11-27 03:07",
-      "code": "周四003",
-      "key": "20261127_周四003",
-      "league": "欧罗巴",
-      "category": "赛前军情",
-      "is_tip": false,
-      "match": "奥林匹亚 VS AC米兰",
-      "chinese": "各位老客，奥林匹亚（奥林匹亚科斯）对米兰（AC米兰）打到63分钟2比2，西塞、哈钦森各进一球。四球在手，大小球看大，胜负先按平局。伤停盘口原文没提，不瞎编。",
-      "original": "🇪🇺 UEFA EUROPA LEAGUE 🇪🇺 5ª Giornata GOAL 🇬🇷 Olympiakos 2-2 Milan 🔴 ⚽️ A. Cisse 👟 O. Hutchinson ⏱️ 63’ ⚽️",
-      "translated": true,
-      "channel_weight": 0.5
-    },
-    {
-      "id": 16818,
-      "channel": "prognozy",
-      "time": "2026-11-26 22:32",
-      "code": "周四003",
-      "key": "20261127_周四003",
-      "league": "欧罗巴",
-      "category": "赛前军情",
-      "is_tip": false,
-      "match": "奥林匹亚 VS AC米兰",
-      "chinese": "周四003欧罗巴，奥林匹亚对米兰。本场只给方向：主队进球数看大于1，也就是至少两球。伤停、首发、资金异动都没。广告促销已剔除。",
-      "original": "⚡️ ПРОГНОЗ ПО ЛИНИИ #1 🇬🇷 Олимпиакос - Милан 🇮🇹 ➡️ Прогноз на матч: Индивидуальный Тотал 1-го (1)Б 👍 Ставим тут: 🎫 Промокод: BANK Промокод дарит бонус на первый",
-      "translated": true,
-      "channel_weight": 0.5
     }
   ],
   "health": {
     "stale": false,
-    "last_updated": "2026-12-08 05:49:35",
-    "last_nonempty_at": "2026-12-08 05:49:35",
-    "live_count": 7,
+    "last_updated": "2026-12-08 06:06:44",
+    "last_nonempty_at": "2026-12-08 06:06:44",
+    "live_count": 5,
     "archived_count": 200,
-    "active_matches": 13,
+    "active_matches": 11,
     "llm_providers": [
       "local",
       "openrouter"
     ],
     "fuzzy_index": true,
-    "checked_at": "2026-12-08 05:49:35"
+    "checked_at": "2026-12-08 06:06:44"
   }
 }
