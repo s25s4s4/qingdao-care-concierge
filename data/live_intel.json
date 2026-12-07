@@ -1,19 +1,19 @@
 {
-  "updated_at": "2026-12-07 16:09:45",
-  "total_tips": 2,
+  "updated_at": "2026-12-07 20:18:03",
+  "total_tips": 3,
   "live_feed": [
     {
-      "id": 20086,
-      "channel": "sure2scoreprediction",
-      "time": "2026-12-07 15:57",
-      "code": "周一004",
-      "key": "20261208_周一004",
-      "league": "西甲",
-      "category": "推单",
-      "is_tip": true,
-      "match": "塞维利亚 VS 马拉加",
-      "chinese": "本场西甲（塞维利亚）主场迎战（马拉加），机构倾向主胜，盘口水位偏高，无伤停报告，无明显轮换，资金明显倾向主胜，投注推荐主胜。",
-      "original": "🚀 🚀 🚀 FREE FOOTBALL TIPS 🚀 🚀 🚀 📅 07/12/2026 ⚽ La Liga Spain 🏳️ Sevilla vs Malaga ✅ Prediction. Sevilla win ⚽ Eerste Divisie Netherlands 🏳️ Jong Utrecht vs Almer",
+      "id": 20105,
+      "channel": "forepitch_tips",
+      "time": "2026-12-07 17:00",
+      "code": "周一002",
+      "key": "20261208_周一002",
+      "league": "意甲",
+      "category": "赛前军情",
+      "is_tip": false,
+      "match": "佛罗伦萨 VS 卡利亚里",
+      "chinese": "模型给佛罗伦萨（主）64%胜率，最像2:1，预期球1.9比0.9。紫百合近况1胜2平2负，卡利亚里（客）1胜4负状态烂。数据面单向主胜，实盘看盘口敢不敢开深，防平博主胜。",
+      "original": "⭐ Match of the day Fiorentina — Cagliari Serie A, 19:45 UTC Model: 1 64% · X 22% · 2 14% Most likely score: 2:1 Expected goals: 1.9–0.9 Form (last 5): Fiorentin",
       "translated": true,
       "channel_weight": 0.5
     },
@@ -29,6 +29,21 @@
       "match": "佛罗伦萨 VS 卡利亚里",
       "chinese": "周一002意甲佛罗伦萨对卡利亚里，主胜倾向，盘口显示总角球超过5.5，赔率1.74，机构倾向高角线，资金流向外盘，本场角球形势明显。",
       "original": "Aston Villa vs Crystal Palace Premier League · 15:00 UTC Market: Accumulator Bet Pick: 1 over 5.5 corners Odds: 1.74",
+      "translated": true,
+      "channel_weight": 0.5
+    },
+    {
+      "id": 20086,
+      "channel": "sure2scoreprediction",
+      "time": "2026-12-07 15:57",
+      "code": "周一004",
+      "key": "20261208_周一004",
+      "league": "西甲",
+      "category": "推单",
+      "is_tip": true,
+      "match": "塞维利亚 VS 马拉加",
+      "chinese": "本场西甲（塞维利亚）主场迎战（马拉加），机构倾向主胜，盘口水位偏高，无伤停报告，无明显轮换，资金明显倾向主胜，投注推荐主胜。",
+      "original": "🚀 🚀 🚀 FREE FOOTBALL TIPS 🚀 🚀 🚀 📅 07/12/2026 ⚽ La Liga Spain 🏳️ Sevilla vs Malaga ✅ Prediction. Sevilla win ⚽ Eerste Divisie Netherlands 🏳️ Jong Utrecht vs Almer",
       "translated": true,
       "channel_weight": 0.5
     }
@@ -3037,9 +3052,9 @@
   ],
   "health": {
     "stale": false,
-    "last_updated": "2026-12-07 16:09:45",
-    "last_nonempty_at": "2026-12-07 16:09:45",
-    "live_count": 2,
+    "last_updated": "2026-12-07 20:18:03",
+    "last_nonempty_at": "2026-12-07 20:18:03",
+    "live_count": 3,
     "archived_count": 200,
     "active_matches": 14,
     "llm_providers": [
@@ -3047,6 +3062,6 @@
       "openrouter"
     ],
     "fuzzy_index": true,
-    "checked_at": "2026-12-07 16:09:45"
+    "checked_at": "2026-12-07 20:18:03"
   }
 }
