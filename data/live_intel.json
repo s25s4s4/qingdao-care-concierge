@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-08 06:06:44",
-  "total_tips": 5,
+  "updated_at": "2026-12-08 06:36:09",
+  "total_tips": 2,
   "live_feed": [
     {
       "id": 20319,
@@ -17,6 +17,23 @@
       "translated": true,
       "channel_weight": 0.5
     },
+    {
+      "id": 20212,
+      "channel": "feedinco",
+      "time": "2026-12-07 23:05",
+      "code": "周二004",
+      "key": "20261209_周二004",
+      "league": "欧冠",
+      "category": "赛前军情",
+      "is_tip": false,
+      "match": "罗马 VS 里斯本",
+      "chinese": "周二欧冠，罗马主场迎战里斯本。外盘开出大小球1.5，看好全场进球超过两个，方向偏大球。至于伤停首发和盘口资金流向，这条消息没写，我不瞎编。",
+      "original": "FEEDINCO.com Tips for Tuesday, 08 December 1X - Birmingham City - Watford 1X - West Bromwich Albion - Cardiff City O1.5 - AS Roma - Sporting CP O1.5 - Aston Vil",
+      "translated": true,
+      "channel_weight": 0.7931
+    }
+  ],
+  "archived": [
     {
       "id": 20257,
       "channel": "forepitch_tips",
@@ -62,23 +79,6 @@
       "translated": true,
       "channel_weight": 0.5
     },
-    {
-      "id": 20212,
-      "channel": "feedinco",
-      "time": "2026-12-07 23:05",
-      "code": "周二004",
-      "key": "20261209_周二004",
-      "league": "欧冠",
-      "category": "赛前军情",
-      "is_tip": false,
-      "match": "罗马 VS 里斯本",
-      "chinese": "周二欧冠，罗马主场迎战里斯本。外盘开出大小球1.5，看好全场进球超过两个，方向偏大球。至于伤停首发和盘口资金流向，这条消息没写，我不瞎编。",
-      "original": "FEEDINCO.com Tips for Tuesday, 08 December 1X - Birmingham City - Watford 1X - West Bromwich Albion - Cardiff City O1.5 - AS Roma - Sporting CP O1.5 - Aston Vil",
-      "translated": true,
-      "channel_weight": 0.7931
-    }
-  ],
-  "archived": [
     {
       "id": 20105,
       "channel": "forepitch_tips",
@@ -3033,65 +3033,20 @@
       "original": "FEEDINCO.com Tips for Thursday, 26 November 1X - Braga - Kuopion Palloseura O1.5 - Freiburg - FC Twente Enschede O1.5 - Hoffenheim - Sturm Graz X2 - Viktoria Pl",
       "translated": true,
       "channel_weight": 0.7931
-    },
-    {
-      "id": 16839,
-      "channel": "football_predictions_ai",
-      "time": "2026-11-27 01:00",
-      "code": "周四009",
-      "key": "20261127_周四009",
-      "league": "欧罗巴",
-      "category": "推单·已开赛",
-      "is_tip": true,
-      "match": "霍芬海姆 VS 格风暴",
-      "chinese": "周四009欧罗巴，霍芬海姆对格拉茨风暴，我看大2.5球，水位1.35，信心七成。本季欧罗巴146场大2.5命中五成九，霍芬海姆6个点球全进，本季5连胜。伤停盘口异动暂无，仅供参考。",
-      "original": "🔥 HOT PICK 🌍 UEFA Europa League 🆚 1899 Hoffenheim vs Sturm Graz 🕐 Thu, 26 Nov · 20:00 UTC 💡 Over/Under: Over 2.5 📊 Odds: 1.35 ✅ Confidence: 70% 📌 Match Facts • ",
-      "translated": true,
-      "channel_weight": 0.5
-    },
-    {
-      "id": 16756,
-      "channel": "forepitch_tips",
-      "time": "2026-11-26 17:01",
-      "code": "周四007",
-      "key": "20261127_周四007",
-      "league": "欧罗巴",
-      "category": "赛前军情",
-      "is_tip": false,
-      "match": "水晶宫 VS 皇家社会",
-      "chinese": "本场欧罗巴联赛水晶宫(主)对阵皇家社会(客)，模型倾向主胜54%，预计3:1，主队近5场混战，客队亦有起伏，盘口暂稳偏主，无明显伤停。",
-      "original": "⭐ Match of the day Crystal Palace — Real Sociedad Europa League, 20:00 UTC Model: 1 54% · X 24% · 2 22% Most likely score: 3:1 Expected goals: 1.8–1.1 Form (las",
-      "translated": true,
-      "channel_weight": 0.5
-    },
-    {
-      "id": 16696,
-      "channel": "matchplug",
-      "time": "2026-11-26 15:23",
-      "code": "周四010",
-      "key": "20261127_周四010",
-      "league": "欧罗巴",
-      "category": "赛前军情",
-      "is_tip": false,
-      "match": "奈梅亨 VS 雷恩",
-      "chinese": "欧罗巴奈梅亨主场迎战雷恩，情报直指双方进球（GG），赔付1.51偏浅机构不忌进球。雷恩客场防线漏风，奈梅亨主场火力足，伤停无新料，跟上双响炮。",
-      "original": "NEC Nijmegen vs Rennes UEFA Europa League · 20:00 UTC Market: BTTS/GG Pick: GG Odds: 1.51",
-      "translated": true,
-      "channel_weight": 0.5
     }
   ],
   "health": {
     "stale": false,
-    "last_updated": "2026-12-08 06:06:44",
-    "last_nonempty_at": "2026-12-08 06:06:44",
-    "live_count": 5,
+    "last_updated": "2026-12-08 06:36:09",
+    "last_nonempty_at": "2026-12-08 06:36:09",
+    "live_count": 2,
     "archived_count": 200,
-    "active_matches": 11,
+    "active_matches": 9,
     "llm_providers": [
       "local",
       "openrouter"
     ],
     "fuzzy_index": true,
-    "checked_at": "2026-12-08 06:06:44"
+    "checked_at": "2026-12-08 06:36:09"
   }
 }
