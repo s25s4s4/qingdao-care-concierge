@@ -1,7 +1,37 @@
 {
-  "updated_at": "2026-12-08 01:50:57",
-  "total_tips": 5,
+  "updated_at": "2026-12-08 02:53:54",
+  "total_tips": 7,
   "live_feed": [
+    {
+      "id": 20255,
+      "channel": "calciomercato",
+      "time": "2026-12-08 01:42",
+      "code": "周一001",
+      "key": "20261208_周一001",
+      "league": "意甲",
+      "category": "赛前军情",
+      "is_tip": false,
+      "match": "威尼斯 VS 萨索洛",
+      "chinese": "周一001意甲（威尼斯）0-1（萨索洛），12-08 01:30开踢，第11分钟首开纪录，客队取三分，盘口稳居，资金倾斜客队，暂无伤停。",
+      "original": "🏆 SERIE A 🏆 14ª Giornata GOAL 🟠 Venezia 0-1 Sassuolo ⚫ ⚽️ K. Bowie 👟 D. Berardi ⏱️ 11' ⚽️",
+      "translated": true,
+      "channel_weight": 0.5
+    },
+    {
+      "id": 20253,
+      "channel": "calciomercato",
+      "time": "2026-12-08 01:00",
+      "code": "周一001",
+      "key": "20261208_周一001",
+      "league": "意甲",
+      "category": "赛前军情",
+      "is_tip": false,
+      "match": "威尼斯 VS 萨索洛",
+      "chinese": "周一001意甲（威尼斯）主场迎战（萨索洛），官方公布首发，无核心伤缺，18:30开球，盘口暂无波动，机构中立，外盘未倾向。",
+      "original": "📄 LE FORMAZIONI UFFICIALI DI 🟠 Venezia 🆚️ Sassuolo ⚫ 🏆 Serie A 🕒 18:30 📺 DAZN 🏟 Stadio Pierluigi Penzo 👮‍♂️ Daniele Doveri ⚽️",
+      "translated": true,
+      "channel_weight": 0.5
+    },
     {
       "id": 20212,
       "channel": "feedinco",
@@ -3082,9 +3112,9 @@
   ],
   "health": {
     "stale": false,
-    "last_updated": "2026-12-08 01:50:57",
-    "last_nonempty_at": "2026-12-08 01:50:57",
-    "live_count": 5,
+    "last_updated": "2026-12-08 02:53:54",
+    "last_nonempty_at": "2026-12-08 02:53:54",
+    "live_count": 7,
     "archived_count": 200,
     "active_matches": 14,
     "llm_providers": [
@@ -3092,6 +3122,6 @@
       "openrouter"
     ],
     "fuzzy_index": true,
-    "checked_at": "2026-12-08 01:50:57"
+    "checked_at": "2026-12-08 02:53:54"
   }
 }
