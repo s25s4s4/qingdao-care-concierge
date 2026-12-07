@@ -1,52 +1,7 @@
 {
-  "updated_at": "2026-12-08 03:27:25",
-  "total_tips": 8,
+  "updated_at": "2026-12-08 04:21:21",
+  "total_tips": 5,
   "live_feed": [
-    {
-      "id": 20269,
-      "channel": "calciomercato",
-      "time": "2026-12-08 02:37",
-      "code": "周一001",
-      "key": "20261208_周一001",
-      "league": "意甲",
-      "category": "赛前军情",
-      "is_tip": false,
-      "match": "威尼斯 VS 萨索洛",
-      "chinese": "周一001意甲，(威尼斯)主场迎战(萨索洛)，比赛已进入第二半时，(萨索洛)1-0领先，鲍伊第11分钟建功，第18分钟再建，客胜倾向明显。",
-      "original": "🏆 SERIE A 🏆 14ª Giornata INIZIO SECONDO TEMPO 🟠 Venezia 0-1 Sassuolo ⚫ 11' K. Bowie (D. Berardi ) (0-1) 🟥 18’ K. Bowie ⚽️",
-      "translated": true,
-      "channel_weight": 0.5
-    },
-    {
-      "id": 20255,
-      "channel": "calciomercato",
-      "time": "2026-12-08 01:42",
-      "code": "周一001",
-      "key": "20261208_周一001",
-      "league": "意甲",
-      "category": "赛前军情",
-      "is_tip": false,
-      "match": "威尼斯 VS 萨索洛",
-      "chinese": "周一001意甲（威尼斯）0-1（萨索洛），12-08 01:30开踢，第11分钟首开纪录，客队取三分，盘口稳居，资金倾斜客队，暂无伤停。",
-      "original": "🏆 SERIE A 🏆 14ª Giornata GOAL 🟠 Venezia 0-1 Sassuolo ⚫ ⚽️ K. Bowie 👟 D. Berardi ⏱️ 11' ⚽️",
-      "translated": true,
-      "channel_weight": 0.5
-    },
-    {
-      "id": 20253,
-      "channel": "calciomercato",
-      "time": "2026-12-08 01:00",
-      "code": "周一001",
-      "key": "20261208_周一001",
-      "league": "意甲",
-      "category": "赛前军情",
-      "is_tip": false,
-      "match": "威尼斯 VS 萨索洛",
-      "chinese": "周一001意甲（威尼斯）主场迎战（萨索洛），官方公布首发，无核心伤缺，18:30开球，盘口暂无波动，机构中立，外盘未倾向。",
-      "original": "📄 LE FORMAZIONI UFFICIALI DI 🟠 Venezia 🆚️ Sassuolo ⚫ 🏆 Serie A 🕒 18:30 📺 DAZN 🏟 Stadio Pierluigi Penzo 👮‍♂️ Daniele Doveri ⚽️",
-      "translated": true,
-      "channel_weight": 0.5
-    },
     {
       "id": 20212,
       "channel": "feedinco",
@@ -124,6 +79,51 @@
     }
   ],
   "archived": [
+    {
+      "id": 20269,
+      "channel": "calciomercato",
+      "time": "2026-12-08 02:37",
+      "code": "周一001",
+      "key": "20261208_周一001",
+      "league": "意甲",
+      "category": "赛前军情",
+      "is_tip": false,
+      "match": "威尼斯 VS 萨索洛",
+      "chinese": "周一001意甲，(威尼斯)主场迎战(萨索洛)，比赛已进入第二半时，(萨索洛)1-0领先，鲍伊第11分钟建功，第18分钟再建，客胜倾向明显。",
+      "original": "🏆 SERIE A 🏆 14ª Giornata INIZIO SECONDO TEMPO 🟠 Venezia 0-1 Sassuolo ⚫ 11' K. Bowie (D. Berardi ) (0-1) 🟥 18’ K. Bowie ⚽️",
+      "translated": true,
+      "channel_weight": 0.5
+    },
+    {
+      "id": 20255,
+      "channel": "calciomercato",
+      "time": "2026-12-08 01:42",
+      "code": "周一001",
+      "key": "20261208_周一001",
+      "league": "意甲",
+      "category": "赛前军情",
+      "is_tip": false,
+      "match": "威尼斯 VS 萨索洛",
+      "chinese": "周一001意甲（威尼斯）0-1（萨索洛），12-08 01:30开踢，第11分钟首开纪录，客队取三分，盘口稳居，资金倾斜客队，暂无伤停。",
+      "original": "🏆 SERIE A 🏆 14ª Giornata GOAL 🟠 Venezia 0-1 Sassuolo ⚫ ⚽️ K. Bowie 👟 D. Berardi ⏱️ 11' ⚽️",
+      "translated": true,
+      "channel_weight": 0.5
+    },
+    {
+      "id": 20253,
+      "channel": "calciomercato",
+      "time": "2026-12-08 01:00",
+      "code": "周一001",
+      "key": "20261208_周一001",
+      "league": "意甲",
+      "category": "赛前军情",
+      "is_tip": false,
+      "match": "威尼斯 VS 萨索洛",
+      "chinese": "周一001意甲（威尼斯）主场迎战（萨索洛），官方公布首发，无核心伤缺，18:30开球，盘口暂无波动，机构中立，外盘未倾向。",
+      "original": "📄 LE FORMAZIONI UFFICIALI DI 🟠 Venezia 🆚️ Sassuolo ⚫ 🏆 Serie A 🕒 18:30 📺 DAZN 🏟 Stadio Pierluigi Penzo 👮‍♂️ Daniele Doveri ⚽️",
+      "translated": true,
+      "channel_weight": 0.5
+    },
     {
       "id": 19515,
       "channel": "pensadordeapuestas",
@@ -3078,65 +3078,20 @@
       "original": "⚡️ ПРОГНОЗ ПО ЛИНИИ #1 🇬🇷 Олимпиакос - Милан 🇮🇹 ➡️ Прогноз на матч: Индивидуальный Тотал 1-го (1)Б 👍 Ставим тут: 🎫 Промокод: BANK Промокод дарит бонус на первый",
       "translated": true,
       "channel_weight": 0.5
-    },
-    {
-      "id": 16815,
-      "channel": "stavki",
-      "time": "2026-11-26 22:32",
-      "code": "周四003",
-      "key": "20261127_周四003",
-      "league": "欧罗巴",
-      "category": "赛前军情",
-      "is_tip": false,
-      "match": "奥林匹亚 VS AC米兰",
-      "chinese": "周四003欧罗巴，奥林匹亚科斯主场迎战米兰。线报就一条：主队个人进球数走大，主场进攻端有戏。伤停、资金面没动静，别多想，就盯主队进球数大球这一个点，自己拿捏。",
-      "original": "⚡️ ПРОГНОЗ ПО ЛИНИИ #1 🇬🇷 Олимпиакос - Милан 🇮🇹 ➡️ Прогноз на матч: Индивидуальный Тотал 1-го (1)Б 👍 Ставим тут: 🎫 Промокод: BANK Промокод дарит бонус на первый",
-      "translated": true,
-      "channel_weight": 0.5
-    },
-    {
-      "id": 16831,
-      "channel": "forepitch_tips",
-      "time": "2026-11-26 23:20",
-      "code": "周四005",
-      "key": "20261127_周四005",
-      "league": "欧罗巴",
-      "category": "推单·已开赛",
-      "is_tip": true,
-      "match": "塞尔塔 VS 伯恩茅斯",
-      "chinese": "塞尔塔坐镇迎伯恩茅斯，模型偏客队不败，主打小球，全场进球别指望多，1比2可防。伤停阵容和盘口水位原文未提，机构暂无明确资金流向，谨慎为上。",
-      "original": "⚽ Europa League · 26 November, 17:45 UTC Celta Vigo — AFC Bournemouth The model sees a clear edge. 🎯 Main pick: Celta Vigo under 1.5 goals · 71% Home 19% · Draw",
-      "translated": true,
-      "channel_weight": 0.5
-    },
-    {
-      "id": 16792,
-      "channel": "TipstrrTips",
-      "time": "2026-11-26 20:52",
-      "code": "周四005",
-      "key": "20261127_周四005",
-      "league": "欧罗巴",
-      "category": "推单",
-      "is_tip": true,
-      "match": "塞尔塔 VS 伯恩茅斯",
-      "chinese": "周四005欧罗巴，塞尔塔主场迎战伯恩茅斯。法国六台免费推荐：状态正火的伯恩茅斯客场全取三分，客胜水位1.95，接近平手盘。伤停阵容没消息，资金暗流也没动静。老规矩，仅供参考。",
-      "original": "Thursday's free football tip comes from French 6Soccer , who recommends in-form Bournemouth at just shy of even money to come away from their Europa League matc",
-      "translated": true,
-      "channel_weight": 0.5
     }
   ],
   "health": {
     "stale": false,
-    "last_updated": "2026-12-08 03:27:25",
-    "last_nonempty_at": "2026-12-08 03:27:25",
-    "live_count": 8,
+    "last_updated": "2026-12-08 04:21:21",
+    "last_nonempty_at": "2026-12-08 04:21:21",
+    "live_count": 5,
     "archived_count": 200,
-    "active_matches": 14,
+    "active_matches": 13,
     "llm_providers": [
       "local",
       "openrouter"
     ],
     "fuzzy_index": true,
-    "checked_at": "2026-12-08 03:27:25"
+    "checked_at": "2026-12-08 04:21:21"
   }
 }
