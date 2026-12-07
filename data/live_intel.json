@@ -1,7 +1,52 @@
 {
-  "updated_at": "2026-12-07 20:18:03",
-  "total_tips": 3,
+  "updated_at": "2026-12-08 01:50:57",
+  "total_tips": 5,
   "live_feed": [
+    {
+      "id": 20212,
+      "channel": "feedinco",
+      "time": "2026-12-07 23:05",
+      "code": "周二004",
+      "key": "20261209_周二004",
+      "league": "欧冠",
+      "category": "赛前军情",
+      "is_tip": false,
+      "match": "罗马 VS 里斯本",
+      "chinese": "周二欧冠，罗马主场迎战里斯本。外盘开出大小球1.5，看好全场进球超过两个，方向偏大球。至于伤停首发和盘口资金流向，这条消息没写，我不瞎编。",
+      "original": "FEEDINCO.com Tips for Tuesday, 08 December 1X - Birmingham City - Watford 1X - West Bromwich Albion - Cardiff City O1.5 - AS Roma - Sporting CP O1.5 - Aston Vil",
+      "translated": true,
+      "channel_weight": 0.7931
+    },
+    {
+      "id": 20180,
+      "channel": "TipstrrTips",
+      "time": "2026-12-07 22:09",
+      "code": "周一004",
+      "key": "20261208_周一004",
+      "league": "西甲",
+      "category": "赛前军情",
+      "is_tip": false,
+      "match": "塞维利亚 VS 马拉加",
+      "chinese": "本场西甲（塞维利亚）对（马拉加）盘口显示两队均有进球（是）赔率1.95盘口水位，机构倾向高分，伤停无缺，首发正常，投注倾向两队均得。",
+      "original": "Our first free tip of the new week comes from EV Data Picks , who expects goals at both ends in Monday night's La Liga clash between Sevilla and Malaga. Monday'",
+      "translated": true,
+      "channel_weight": 0.5
+    },
+    {
+      "id": 20086,
+      "channel": "sure2scoreprediction",
+      "time": "2026-12-07 15:57",
+      "code": "周一004",
+      "key": "20261208_周一004",
+      "league": "西甲",
+      "category": "推单",
+      "is_tip": true,
+      "match": "塞维利亚 VS 马拉加",
+      "chinese": "本场西甲（塞维利亚）主场迎战（马拉加），机构倾向主胜，盘口水位偏高，无伤停报告，无明显轮换，资金明显倾向主胜，投注推荐主胜。",
+      "original": "🚀 🚀 🚀 FREE FOOTBALL TIPS 🚀 🚀 🚀 📅 07/12/2026 ⚽ La Liga Spain 🏳️ Sevilla vs Malaga ✅ Prediction. Sevilla win ⚽ Eerste Divisie Netherlands 🏳️ Jong Utrecht vs Almer",
+      "translated": true,
+      "channel_weight": 0.5
+    },
     {
       "id": 20105,
       "channel": "forepitch_tips",
@@ -29,21 +74,6 @@
       "match": "佛罗伦萨 VS 卡利亚里",
       "chinese": "周一002意甲佛罗伦萨对卡利亚里，主胜倾向，盘口显示总角球超过5.5，赔率1.74，机构倾向高角线，资金流向外盘，本场角球形势明显。",
       "original": "Aston Villa vs Crystal Palace Premier League · 15:00 UTC Market: Accumulator Bet Pick: 1 over 5.5 corners Odds: 1.74",
-      "translated": true,
-      "channel_weight": 0.5
-    },
-    {
-      "id": 20086,
-      "channel": "sure2scoreprediction",
-      "time": "2026-12-07 15:57",
-      "code": "周一004",
-      "key": "20261208_周一004",
-      "league": "西甲",
-      "category": "推单",
-      "is_tip": true,
-      "match": "塞维利亚 VS 马拉加",
-      "chinese": "本场西甲（塞维利亚）主场迎战（马拉加），机构倾向主胜，盘口水位偏高，无伤停报告，无明显轮换，资金明显倾向主胜，投注推荐主胜。",
-      "original": "🚀 🚀 🚀 FREE FOOTBALL TIPS 🚀 🚀 🚀 📅 07/12/2026 ⚽ La Liga Spain 🏳️ Sevilla vs Malaga ✅ Prediction. Sevilla win ⚽ Eerste Divisie Netherlands 🏳️ Jong Utrecht vs Almer",
       "translated": true,
       "channel_weight": 0.5
     }
@@ -3052,9 +3082,9 @@
   ],
   "health": {
     "stale": false,
-    "last_updated": "2026-12-07 20:18:03",
-    "last_nonempty_at": "2026-12-07 20:18:03",
-    "live_count": 3,
+    "last_updated": "2026-12-08 01:50:57",
+    "last_nonempty_at": "2026-12-08 01:50:57",
+    "live_count": 5,
     "archived_count": 200,
     "active_matches": 14,
     "llm_providers": [
@@ -3062,6 +3092,6 @@
       "openrouter"
     ],
     "fuzzy_index": true,
-    "checked_at": "2026-12-07 20:18:03"
+    "checked_at": "2026-12-08 01:50:57"
   }
 }
