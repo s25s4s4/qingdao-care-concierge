@@ -1,19 +1,49 @@
 {
-  "updated_at": "2026-12-08 17:20:46",
-  "total_tips": 6,
+  "updated_at": "2026-12-08 18:26:58",
+  "total_tips": 11,
   "live_feed": [
     {
-      "id": 20419,
-      "channel": "matchplug",
-      "time": "2026-12-08 16:54",
-      "code": "周二002",
-      "key": "20261209_周二002",
+      "id": 20394,
+      "channel": "focuspredict",
+      "time": "2026-12-08 16:00",
+      "code": "周二010",
+      "key": "20261209_周二010",
+      "league": "欧冠",
+      "category": "推单",
+      "is_tip": true,
+      "match": "曼联 VS 莱红牛",
+      "chinese": "来，老伙计们听好了！周二凌晨曼联打莱比锡，这场我看好大球，方向直接锁定在三个球以上。目前外盘水位较低，机构对进球数信心很足，两边进攻端状态都稳，大概率是一场对攻战，稳稳地走大球！",
+      "original": "🎯 ACCA TIPS - 08-12-2026 Oxford United vs Brentford U21 England: EFL Trophy Prediction: Home (1.28) 🔗 View Details Manchester United vs RB Leipzig World: UEFA C",
+      "translated": true,
+      "channel_weight": 1.0
+    },
+    {
+      "id": 20442,
+      "channel": "betminesfootballpredictions",
+      "time": "2026-12-08 17:55",
+      "code": "周二010",
+      "key": "20261209_周二010",
       "league": "欧冠",
       "category": "赛前军情",
       "is_tip": false,
-      "match": "维京 VS 费耶诺德",
-      "chinese": "维京对费耶诺德，盯角球大小。数据开大4.5角球，水1.83，机构倾向大。两队欧冠场面较开放，角球数可期。资金未见异动，伤停原文未提。老规矩，小注试水，别重仓。",
-      "original": "Viking vs Feyenoord UEFA Champions League · 17:45 UTC Market: Accumulator Bet Pick: 2 over 4.5 corners Odds: 1.83",
+      "match": "曼联 VS 莱红牛",
+      "chinese": "周二010欧冠，曼联对莱红牛，原文只给主胜方向，附带双方进球；库尼亚看进球或助攻，点球要防。伤停、阵容和资金暗流没料，别瞎补，临场盯盘。",
+      "original": "🏆 CHAMPIONS LEAGUE – OUR PICKS ⚽ 🔥 Another exciting night of European football ahead! Here are our selections for tonight’s Champions League matches, including ",
+      "translated": true,
+      "channel_weight": 0.5
+    },
+    {
+      "id": 20441,
+      "channel": "forepitch_tips",
+      "time": "2026-12-08 17:04",
+      "code": "周二006",
+      "key": "20261209_周二006",
+      "league": "欧冠",
+      "category": "赛前军情",
+      "is_tip": false,
+      "match": "巴萨 VS 曼城",
+      "chinese": "本周二欧冠，巴萨主场对曼城。模型给主胜46%，首选3:1，预期进球巴萨占优。巴萨近五场全胜，曼城起伏不定。方向看主胜，防平，防大球。进球数看2-3个。",
+      "original": "⭐ Match of the day Barcelona — Manchester City Champions League, 20:00 UTC Model: 1 46% · X 26% · 2 28% Most likely score: 3:1 Expected goals: 1.6–1.2 Form (las",
       "translated": true,
       "channel_weight": 0.5
     },
@@ -29,6 +59,51 @@
       "match": "巴萨 VS 曼城",
       "chinese": "周二欧冠，(巴萨)主场迎战(曼城)，目前盘口未显主胜优势，伤情暂无关键缺阵，机构态度保持中立，外盘暂无明显倾向，投注需谨慎",
       "original": "MONDAY WARM-UP 🔥 New week, Freaks. What's the plan? Same as every week: cash in, repeat. 💸 Tonight's warm-up card 👇 🇮🇹 Venezia 🆚 Sassuolo 🇮🇹 Fiorentina 🆚 Caglia",
+      "translated": true,
+      "channel_weight": 0.5
+    },
+    {
+      "id": 20422,
+      "channel": "football_predictions_ai",
+      "time": "2026-12-08 17:00",
+      "code": "周二001",
+      "key": "20261209_周二001",
+      "league": "欧冠",
+      "category": "赛前军情",
+      "is_tip": false,
+      "match": "比利亚雷 VS 萨巴赫",
+      "chinese": "周二001欧冠，比利亚雷对萨巴赫。方向半全场主/主，赔率1.48，信心68%。比利亚雷8场中5场未进球63%，场均失2.30球；伤停阵容没提，资金暗流没明说。主队攻不稳防漏，轻跟。",
+      "original": "🔥 HOT PICK 🌍 UEFA Champions League 🆚 Villarreal vs Sabah FA 🕐 Tue, 8 Dec · 17:45 UTC 💡 Half Time / Full Time: Home/Home 📊 Odds: 1.48 ✅ Confidence: 68% 📌 Match F",
+      "translated": true,
+      "channel_weight": 0.5
+    },
+    {
+      "id": 20420,
+      "channel": "matchplug",
+      "time": "2026-12-08 16:57",
+      "code": "周二001",
+      "key": "20261209_周二001",
+      "league": "欧冠",
+      "category": "赛前军情",
+      "is_tip": false,
+      "match": "比利亚雷 VS 萨巴赫",
+      "chinese": "本场欧冠 (比利亚雷) 对阵 (萨巴赫) 盘口倾向不超3.5球，赔率1.65，机构坚持低分，暂无伤停与首发变动，外盘未出现大幅波动。",
+      "original": "Villarreal vs Sabah FA UEFA Champions League · 17:45 UTC Market: Accumulator Bet Pick: 1 under 3.5 gls Odds: 1.65",
+      "translated": true,
+      "channel_weight": 0.5
+    },
+    {
+      "id": 20419,
+      "channel": "matchplug",
+      "time": "2026-12-08 16:54",
+      "code": "周二002",
+      "key": "20261209_周二002",
+      "league": "欧冠",
+      "category": "赛前军情",
+      "is_tip": false,
+      "match": "维京 VS 费耶诺德",
+      "chinese": "维京对费耶诺德，盯角球大小。数据开大4.5角球，水1.83，机构倾向大。两队欧冠场面较开放，角球数可期。资金未见异动，伤停原文未提。老规矩，小注试水，别重仓。",
+      "original": "Viking vs Feyenoord UEFA Champions League · 17:45 UTC Market: Accumulator Bet Pick: 2 over 4.5 corners Odds: 1.83",
       "translated": true,
       "channel_weight": 0.5
     },
@@ -3097,9 +3172,9 @@
   ],
   "health": {
     "stale": false,
-    "last_updated": "2026-12-08 17:20:46",
-    "last_nonempty_at": "2026-12-08 17:20:46",
-    "live_count": 6,
+    "last_updated": "2026-12-08 18:26:58",
+    "last_nonempty_at": "2026-12-08 18:26:58",
+    "live_count": 11,
     "archived_count": 200,
     "active_matches": 17,
     "llm_providers": [
@@ -3107,6 +3182,6 @@
       "openrouter"
     ],
     "fuzzy_index": true,
-    "checked_at": "2026-12-08 17:20:46"
+    "checked_at": "2026-12-08 18:26:58"
   }
 }
