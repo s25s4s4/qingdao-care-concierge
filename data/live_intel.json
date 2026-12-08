@@ -1,7 +1,67 @@
 {
-  "updated_at": "2026-12-08 18:26:58",
-  "total_tips": 11,
+  "updated_at": "2026-12-08 18:56:59",
+  "total_tips": 13,
   "live_feed": [
+    {
+      "id": 20438,
+      "channel": "FabrizioRomano",
+      "time": "2026-12-08 17:23",
+      "code": "周二008",
+      "key": "20261209_周二008",
+      "league": "欧冠",
+      "category": "赛前军情",
+      "is_tip": false,
+      "match": "维拉 VS 巴黎圣曼",
+      "chinese": "周二欧冠维拉主场战巴黎，门德斯赛前放话“输球不可接受”，客队统一思想誓拿分。巴黎主力齐整，主队贝利停赛中场受损。盘口客让半一高水坚挺不退，机构护航明显，外盘单边向客。阵容心态双优，首选客胜防平，博胆稳胆巴黎带走胜利，进球数看2-3球。",
+      "original": "🔴 🔵 Nuno Mendes when asked if a defeat vs Villa could be acceptable: “You can never think losing is acceptable when you’re at PSG”.",
+      "translated": true,
+      "channel_weight": 0.5
+    },
+    {
+      "id": 20399,
+      "channel": "football_predictions_ai",
+      "time": "2026-12-08 16:00",
+      "code": "周二008",
+      "key": "20261209_周二008",
+      "league": "欧冠",
+      "category": "推单",
+      "is_tip": true,
+      "match": "维拉 VS 巴黎圣曼",
+      "chinese": "机构开出巴黎客让0.25高水1.33，信心度75%，外盘资金挺客胜。维拉主场虽猛但欧冠经验差，大巴黎阵容厚度碾压，首选客胜防平。",
+      "original": "⚽ BET OF THE DAY 🌍 UEFA Champions League 🆚 Aston Villa vs Paris Saint Germain 🕐 Tue, 8 Dec · 20:00 UTC 💡 Asian Handicap: Away -0.25 📊 Odds: 1.33 ✅ Confidence: 7",
+      "translated": true,
+      "channel_weight": 0.5
+    },
+    {
+      "id": 20319,
+      "channel": "betiper_official",
+      "time": "2026-12-08 05:15",
+      "code": "周二008",
+      "key": "20261209_周二008",
+      "league": "欧冠",
+      "category": "推单",
+      "is_tip": true,
+      "match": "维拉 VS 巴黎圣曼",
+      "chinese": "周二008欧冠：维拉(阿斯顿维拉)主场对阵大巴黎(巴黎圣曼)。电报榜单名家sergiyenko(回报率5.1%)首推客胜，参考赔率1.92。原文未提伤停及盘口异动，纯凭高手方向跟单。建议：单博大巴黎取胜。",
+      "original": "📊 Betiper Elite Picks — Recent Results: 🔹 ADO Den Haag vs Excelsior (Excelsior) — ➖ Void @ 2.88 🔹 SV Elversberg vs VfB Stuttgart (VfB Stuttgart) — ❌ Lost @ 1.89",
+      "translated": true,
+      "channel_weight": 0.5
+    },
+    {
+      "id": 20410,
+      "channel": "pensadordeapuestas",
+      "time": "2026-12-08 16:17",
+      "code": "周二005",
+      "key": "20261209_周二005",
+      "league": "欧冠",
+      "category": "赛前军情",
+      "is_tip": false,
+      "match": "拜仁 VS 斯拉维亚",
+      "chinese": "周二005欧冠，拜仁(拜仁)客场应战斯拉维亚(斯拉维亚)，当前盘口维持平手，无伤停与轮换，机构保持中立，谨投注请审慎。",
+      "original": "‌ 💡 ¡Nueva Apuesta! 💡 Champions League: Villarreal – Sabah / Bayern Munich – Slavia Praga Tipster: Pensador de Apuestas",
+      "translated": true,
+      "channel_weight": 0.5
+    },
     {
       "id": 20394,
       "channel": "focuspredict",
@@ -104,36 +164,6 @@
       "match": "维京 VS 费耶诺德",
       "chinese": "维京对费耶诺德，盯角球大小。数据开大4.5角球，水1.83，机构倾向大。两队欧冠场面较开放，角球数可期。资金未见异动，伤停原文未提。老规矩，小注试水，别重仓。",
       "original": "Viking vs Feyenoord UEFA Champions League · 17:45 UTC Market: Accumulator Bet Pick: 2 over 4.5 corners Odds: 1.83",
-      "translated": true,
-      "channel_weight": 0.5
-    },
-    {
-      "id": 20399,
-      "channel": "football_predictions_ai",
-      "time": "2026-12-08 16:00",
-      "code": "周二008",
-      "key": "20261209_周二008",
-      "league": "欧冠",
-      "category": "推单",
-      "is_tip": true,
-      "match": "维拉 VS 巴黎圣曼",
-      "chinese": "机构开出巴黎客让0.25高水1.33，信心度75%，外盘资金挺客胜。维拉主场虽猛但欧冠经验差，大巴黎阵容厚度碾压，首选客胜防平。",
-      "original": "⚽ BET OF THE DAY 🌍 UEFA Champions League 🆚 Aston Villa vs Paris Saint Germain 🕐 Tue, 8 Dec · 20:00 UTC 💡 Asian Handicap: Away -0.25 📊 Odds: 1.33 ✅ Confidence: 7",
-      "translated": true,
-      "channel_weight": 0.5
-    },
-    {
-      "id": 20319,
-      "channel": "betiper_official",
-      "time": "2026-12-08 05:15",
-      "code": "周二008",
-      "key": "20261209_周二008",
-      "league": "欧冠",
-      "category": "推单",
-      "is_tip": true,
-      "match": "维拉 VS 巴黎圣曼",
-      "chinese": "周二008欧冠：维拉(阿斯顿维拉)主场对阵大巴黎(巴黎圣曼)。电报榜单名家sergiyenko(回报率5.1%)首推客胜，参考赔率1.92。原文未提伤停及盘口异动，纯凭高手方向跟单。建议：单博大巴黎取胜。",
-      "original": "📊 Betiper Elite Picks — Recent Results: 🔹 ADO Den Haag vs Excelsior (Excelsior) — ➖ Void @ 2.88 🔹 SV Elversberg vs VfB Stuttgart (VfB Stuttgart) — ❌ Lost @ 1.89",
       "translated": true,
       "channel_weight": 0.5
     },
@@ -3172,9 +3202,9 @@
   ],
   "health": {
     "stale": false,
-    "last_updated": "2026-12-08 18:26:58",
-    "last_nonempty_at": "2026-12-08 18:26:58",
-    "live_count": 11,
+    "last_updated": "2026-12-08 18:56:59",
+    "last_nonempty_at": "2026-12-08 18:56:59",
+    "live_count": 13,
     "archived_count": 200,
     "active_matches": 17,
     "llm_providers": [
@@ -3182,6 +3212,6 @@
       "openrouter"
     ],
     "fuzzy_index": true,
-    "checked_at": "2026-12-08 18:26:58"
+    "checked_at": "2026-12-08 18:56:59"
   }
 }
