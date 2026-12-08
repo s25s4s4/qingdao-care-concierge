@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-08 20:24:54",
-  "total_tips": 15,
+  "updated_at": "2026-12-08 21:24:03",
+  "total_tips": 16,
   "live_feed": [
     {
       "id": 20394,
@@ -16,6 +16,21 @@
       "original": "🎯 ACCA TIPS - 08-12-2026 Oxford United vs Brentford U21 England: EFL Trophy Prediction: Home (1.28) 🔗 View Details Manchester United vs RB Leipzig World: UEFA C",
       "translated": true,
       "channel_weight": 1.0
+    },
+    {
+      "id": 20495,
+      "channel": "football_predictions_ai",
+      "time": "2026-12-08 21:00",
+      "code": "周二010",
+      "key": "20261209_周二010",
+      "league": "欧冠",
+      "category": "推单",
+      "is_tip": true,
+      "match": "曼联 VS 莱红牛",
+      "chinese": "欧冠曼联(曼联)主场战莱比锡(莱红牛)，机构大2.5高水1.31封顶，本季欧冠大球率六成，红牛五连胜客场乏力，曼联后防伤停轮换，外盘资金死守大球，单博大2.5防三。",
+      "original": "🔥 HOT PICK 🌍 UEFA Champions League 🆚 Manchester United vs RB Leipzig 🕐 Tue, 8 Dec · 20:00 UTC 💡 Over/Under: Over 2.5 📊 Odds: 1.31 ✅ Confidence: 72% 📌 Match Fact",
+      "translated": true,
+      "channel_weight": 0.5
     },
     {
       "id": 20407,
@@ -3232,9 +3247,9 @@
   ],
   "health": {
     "stale": false,
-    "last_updated": "2026-12-08 20:24:54",
-    "last_nonempty_at": "2026-12-08 20:24:54",
-    "live_count": 15,
+    "last_updated": "2026-12-08 21:24:03",
+    "last_nonempty_at": "2026-12-08 21:24:03",
+    "live_count": 16,
     "archived_count": 200,
     "active_matches": 17,
     "llm_providers": [
@@ -3242,6 +3257,6 @@
       "openrouter"
     ],
     "fuzzy_index": true,
-    "checked_at": "2026-12-08 20:24:54"
+    "checked_at": "2026-12-08 21:24:03"
   }
 }
