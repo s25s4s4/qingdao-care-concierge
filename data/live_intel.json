@@ -1,7 +1,22 @@
 {
-  "updated_at": "2026-12-09 00:37:16",
-  "total_tips": 17,
+  "updated_at": "2026-12-09 03:00:30",
+  "total_tips": 18,
   "live_feed": [
+    {
+      "id": 20533,
+      "channel": "feedinco",
+      "time": "2026-12-08 23:05",
+      "code": "周三007",
+      "key": "20261210_周三007",
+      "league": "欧冠",
+      "category": "赛前军情",
+      "is_tip": false,
+      "match": "斯图加特 VS 里尔",
+      "chinese": "本场欧冠斯图加特（斯图加特）对里尔（里尔）盘口倾向下3.5球让球/大小球，外盘偏向下，机构态度坚定，无伤停与阵容变动报告",
+      "original": "FEEDINCO.com Tips for Wednesday, 09 December 1X - Palermo - Cremonese O1.5 - Stuttgart - Lille U3.5 - Modern Sport FC - El Qanah FC X2 - Petrojet - Pyramids FC ",
+      "translated": true,
+      "channel_weight": 0.7931
+    },
     {
       "id": 20456,
       "channel": "letalbets",
@@ -3262,9 +3277,9 @@
   ],
   "health": {
     "stale": false,
-    "last_updated": "2026-12-09 00:37:16",
-    "last_nonempty_at": "2026-12-09 00:37:16",
-    "live_count": 17,
+    "last_updated": "2026-12-09 03:00:30",
+    "last_nonempty_at": "2026-12-09 03:00:30",
+    "live_count": 18,
     "archived_count": 200,
     "active_matches": 17,
     "llm_providers": [
@@ -3272,6 +3287,6 @@
       "openrouter"
     ],
     "fuzzy_index": true,
-    "checked_at": "2026-12-09 00:37:16"
+    "checked_at": "2026-12-09 03:00:30"
   }
 }
