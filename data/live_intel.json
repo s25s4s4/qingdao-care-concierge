@@ -1,7 +1,52 @@
 {
-  "updated_at": "2026-12-08 19:25:17",
-  "total_tips": 14,
+  "updated_at": "2026-12-08 20:24:54",
+  "total_tips": 15,
   "live_feed": [
+    {
+      "id": 20394,
+      "channel": "focuspredict",
+      "time": "2026-12-08 16:00",
+      "code": "周二010",
+      "key": "20261209_周二010",
+      "league": "欧冠",
+      "category": "推单",
+      "is_tip": true,
+      "match": "曼联 VS 莱红牛",
+      "chinese": "来，老伙计们听好了！周二凌晨曼联打莱比锡，这场我看好大球，方向直接锁定在三个球以上。目前外盘水位较低，机构对进球数信心很足，两边进攻端状态都稳，大概率是一场对攻战，稳稳地走大球！",
+      "original": "🎯 ACCA TIPS - 08-12-2026 Oxford United vs Brentford U21 England: EFL Trophy Prediction: Home (1.28) 🔗 View Details Manchester United vs RB Leipzig World: UEFA C",
+      "translated": true,
+      "channel_weight": 1.0
+    },
+    {
+      "id": 20407,
+      "channel": "matchplug",
+      "time": "2026-12-08 16:14",
+      "code": "周二010",
+      "key": "20261209_周二010",
+      "league": "欧冠",
+      "category": "赛前军情",
+      "is_tip": false,
+      "match": "曼联 VS 莱红牛",
+      "chinese": "周二凌晨，欧冠老大哥主场迎战红牛，这胜平负盘我得细说。盘口主胜，水位九五，这可是老红魔的主场作战。胜平负走向主胜为主，机构没放水，基本看好红魔开门红。红魔近期主场不败，红牛客场受考，老规矩，看盘选主，剩下的看你们的本金怎么走。",
+      "original": "Manchester United vs RB Leipzig UEFA Champions League · 20:00 UTC Market: 1X2 - Win Draw Win Pick: 1 Odds: 1.95",
+      "translated": true,
+      "channel_weight": 0.5
+    },
+    {
+      "id": 20442,
+      "channel": "betminesfootballpredictions",
+      "time": "2026-12-08 17:55",
+      "code": "周二010",
+      "key": "20261209_周二010",
+      "league": "欧冠",
+      "category": "赛前军情",
+      "is_tip": false,
+      "match": "曼联 VS 莱红牛",
+      "chinese": "周二010欧冠，曼联对莱红牛，原文只给主胜方向，附带双方进球；库尼亚看进球或助攻，点球要防。伤停、阵容和资金暗流没料，别瞎补，临场盯盘。",
+      "original": "🏆 CHAMPIONS LEAGUE – OUR PICKS ⚽ 🔥 Another exciting night of European football ahead! Here are our selections for tonight’s Champions League matches, including ",
+      "translated": true,
+      "channel_weight": 0.5
+    },
     {
       "id": 20457,
       "channel": "letalbets",
@@ -104,36 +149,6 @@
       "match": "拜仁 VS 斯拉维亚",
       "chinese": "周二005欧冠，拜仁(拜仁)客场应战斯拉维亚(斯拉维亚)，当前盘口维持平手，无伤停与轮换，机构保持中立，谨投注请审慎。",
       "original": "‌ 💡 ¡Nueva Apuesta! 💡 Champions League: Villarreal – Sabah / Bayern Munich – Slavia Praga Tipster: Pensador de Apuestas",
-      "translated": true,
-      "channel_weight": 0.5
-    },
-    {
-      "id": 20394,
-      "channel": "focuspredict",
-      "time": "2026-12-08 16:00",
-      "code": "周二010",
-      "key": "20261209_周二010",
-      "league": "欧冠",
-      "category": "推单",
-      "is_tip": true,
-      "match": "曼联 VS 莱红牛",
-      "chinese": "来，老伙计们听好了！周二凌晨曼联打莱比锡，这场我看好大球，方向直接锁定在三个球以上。目前外盘水位较低，机构对进球数信心很足，两边进攻端状态都稳，大概率是一场对攻战，稳稳地走大球！",
-      "original": "🎯 ACCA TIPS - 08-12-2026 Oxford United vs Brentford U21 England: EFL Trophy Prediction: Home (1.28) 🔗 View Details Manchester United vs RB Leipzig World: UEFA C",
-      "translated": true,
-      "channel_weight": 1.0
-    },
-    {
-      "id": 20442,
-      "channel": "betminesfootballpredictions",
-      "time": "2026-12-08 17:55",
-      "code": "周二010",
-      "key": "20261209_周二010",
-      "league": "欧冠",
-      "category": "赛前军情",
-      "is_tip": false,
-      "match": "曼联 VS 莱红牛",
-      "chinese": "周二010欧冠，曼联对莱红牛，原文只给主胜方向，附带双方进球；库尼亚看进球或助攻，点球要防。伤停、阵容和资金暗流没料，别瞎补，临场盯盘。",
-      "original": "🏆 CHAMPIONS LEAGUE – OUR PICKS ⚽ 🔥 Another exciting night of European football ahead! Here are our selections for tonight’s Champions League matches, including ",
       "translated": true,
       "channel_weight": 0.5
     },
@@ -3217,9 +3232,9 @@
   ],
   "health": {
     "stale": false,
-    "last_updated": "2026-12-08 19:25:17",
-    "last_nonempty_at": "2026-12-08 19:25:17",
-    "live_count": 14,
+    "last_updated": "2026-12-08 20:24:54",
+    "last_nonempty_at": "2026-12-08 20:24:54",
+    "live_count": 15,
     "archived_count": 200,
     "active_matches": 17,
     "llm_providers": [
@@ -3227,6 +3242,6 @@
       "openrouter"
     ],
     "fuzzy_index": true,
-    "checked_at": "2026-12-08 19:25:17"
+    "checked_at": "2026-12-08 20:24:54"
   }
 }
