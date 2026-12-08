@@ -1,7 +1,22 @@
 {
-  "updated_at": "2026-12-08 16:18:30",
-  "total_tips": 4,
+  "updated_at": "2026-12-08 16:52:55",
+  "total_tips": 5,
   "live_feed": [
+    {
+      "id": 20098,
+      "channel": "freakbets",
+      "time": "2026-12-07 16:42",
+      "code": "周二006",
+      "key": "20261209_周二006",
+      "league": "欧冠",
+      "category": "赛前军情",
+      "is_tip": false,
+      "match": "巴萨 VS 曼城",
+      "chinese": "周二欧冠，(巴萨)主场迎战(曼城)，目前盘口未显主胜优势，伤情暂无关键缺阵，机构态度保持中立，外盘暂无明显倾向，投注需谨慎",
+      "original": "MONDAY WARM-UP 🔥 New week, Freaks. What's the plan? Same as every week: cash in, repeat. 💸 Tonight's warm-up card 👇 🇮🇹 Venezia 🆚 Sassuolo 🇮🇹 Fiorentina 🆚 Caglia",
+      "translated": true,
+      "channel_weight": 0.5
+    },
     {
       "id": 20399,
       "channel": "football_predictions_ai",
@@ -3067,9 +3082,9 @@
   ],
   "health": {
     "stale": false,
-    "last_updated": "2026-12-08 16:18:30",
-    "last_nonempty_at": "2026-12-08 16:18:30",
-    "live_count": 4,
+    "last_updated": "2026-12-08 16:52:55",
+    "last_nonempty_at": "2026-12-08 16:52:55",
+    "live_count": 5,
     "archived_count": 200,
     "active_matches": 17,
     "llm_providers": [
@@ -3077,6 +3092,6 @@
       "openrouter"
     ],
     "fuzzy_index": true,
-    "checked_at": "2026-12-08 16:18:30"
+    "checked_at": "2026-12-08 16:52:55"
   }
 }
