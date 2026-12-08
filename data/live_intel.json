@@ -1,7 +1,67 @@
 {
-  "updated_at": "2026-12-08 21:24:03",
-  "total_tips": 16,
+  "updated_at": "2026-12-09 00:37:16",
+  "total_tips": 17,
   "live_feed": [
+    {
+      "id": 20456,
+      "channel": "letalbets",
+      "time": "2026-12-08 18:32",
+      "code": "周二001",
+      "key": "20261209_周二001",
+      "league": "欧冠",
+      "category": "赛前军情",
+      "is_tip": false,
+      "match": "比利亚雷 VS 萨巴赫",
+      "chinese": "老客听好，周二欧冠比利亚雷对萨巴赫，不看胜负看小牌。小于三点五张牌，机构水位二点二零，最低二点零五，外盘最高二点四零，资金压小方向明确，稳的跟小，一注别贪。",
+      "original": "UEFA Champions League Villarreal - Sabah Menos de 3.5 tarjetas Cuota: 2.20 Stake: 1 Casa: Kirolbet Cuota mínima: 2.05 Alternativas: .20 Luckia, Bet365 y Codere,",
+      "translated": true,
+      "channel_weight": 0.5
+    },
+    {
+      "id": 20457,
+      "channel": "letalbets",
+      "time": "2026-12-08 18:33",
+      "code": "周二001",
+      "key": "20261209_周二001",
+      "league": "欧冠",
+      "category": "赛前军情",
+      "is_tip": false,
+      "match": "比利亚雷 VS 萨巴赫",
+      "chinese": "周二欧冠，比利亚雷亚尔对萨巴赫。重点看黄牌小于3.5张，Kirolbet开2.20，底线2.05，外盘多家跟盘，机构偏小牌。没伤停料，单看牌数走势，这口子值得防。",
+      "original": "UEFA Champions League Villarreal - Sabah Menos de 3.5 tarjetas Cuota: 2.20 Stake: 1 Casa: Kirolbet Cuota mínima: 2.05 Alternativas: .20 Luckia, Bet365 y Codere,",
+      "translated": true,
+      "channel_weight": 0.5
+    },
+    {
+      "id": 20422,
+      "channel": "football_predictions_ai",
+      "time": "2026-12-08 17:00",
+      "code": "周二001",
+      "key": "20261209_周二001",
+      "league": "欧冠",
+      "category": "赛前军情",
+      "is_tip": false,
+      "match": "比利亚雷 VS 萨巴赫",
+      "chinese": "周二001欧冠，比利亚雷对萨巴赫。方向半全场主/主，赔率1.48，信心68%。比利亚雷8场中5场未进球63%，场均失2.30球；伤停阵容没提，资金暗流没明说。主队攻不稳防漏，轻跟。",
+      "original": "🔥 HOT PICK 🌍 UEFA Champions League 🆚 Villarreal vs Sabah FA 🕐 Tue, 8 Dec · 17:45 UTC 💡 Half Time / Full Time: Home/Home 📊 Odds: 1.48 ✅ Confidence: 68% 📌 Match F",
+      "translated": true,
+      "channel_weight": 0.5
+    },
+    {
+      "id": 20420,
+      "channel": "matchplug",
+      "time": "2026-12-08 16:57",
+      "code": "周二001",
+      "key": "20261209_周二001",
+      "league": "欧冠",
+      "category": "赛前军情",
+      "is_tip": false,
+      "match": "比利亚雷 VS 萨巴赫",
+      "chinese": "本场欧冠 (比利亚雷) 对阵 (萨巴赫) 盘口倾向不超3.5球，赔率1.65，机构坚持低分，暂无伤停与首发变动，外盘未出现大幅波动。",
+      "original": "Villarreal vs Sabah FA UEFA Champions League · 17:45 UTC Market: Accumulator Bet Pick: 1 under 3.5 gls Odds: 1.65",
+      "translated": true,
+      "channel_weight": 0.5
+    },
     {
       "id": 20394,
       "channel": "focuspredict",
@@ -59,51 +119,6 @@
       "match": "曼联 VS 莱红牛",
       "chinese": "周二010欧冠，曼联对莱红牛，原文只给主胜方向，附带双方进球；库尼亚看进球或助攻，点球要防。伤停、阵容和资金暗流没料，别瞎补，临场盯盘。",
       "original": "🏆 CHAMPIONS LEAGUE – OUR PICKS ⚽ 🔥 Another exciting night of European football ahead! Here are our selections for tonight’s Champions League matches, including ",
-      "translated": true,
-      "channel_weight": 0.5
-    },
-    {
-      "id": 20457,
-      "channel": "letalbets",
-      "time": "2026-12-08 18:33",
-      "code": "周二001",
-      "key": "20261209_周二001",
-      "league": "欧冠",
-      "category": "赛前军情",
-      "is_tip": false,
-      "match": "比利亚雷 VS 萨巴赫",
-      "chinese": "周二欧冠，比利亚雷亚尔对萨巴赫。重点看黄牌小于3.5张，Kirolbet开2.20，底线2.05，外盘多家跟盘，机构偏小牌。没伤停料，单看牌数走势，这口子值得防。",
-      "original": "UEFA Champions League Villarreal - Sabah Menos de 3.5 tarjetas Cuota: 2.20 Stake: 1 Casa: Kirolbet Cuota mínima: 2.05 Alternativas: .20 Luckia, Bet365 y Codere,",
-      "translated": true,
-      "channel_weight": 0.5
-    },
-    {
-      "id": 20422,
-      "channel": "football_predictions_ai",
-      "time": "2026-12-08 17:00",
-      "code": "周二001",
-      "key": "20261209_周二001",
-      "league": "欧冠",
-      "category": "赛前军情",
-      "is_tip": false,
-      "match": "比利亚雷 VS 萨巴赫",
-      "chinese": "周二001欧冠，比利亚雷对萨巴赫。方向半全场主/主，赔率1.48，信心68%。比利亚雷8场中5场未进球63%，场均失2.30球；伤停阵容没提，资金暗流没明说。主队攻不稳防漏，轻跟。",
-      "original": "🔥 HOT PICK 🌍 UEFA Champions League 🆚 Villarreal vs Sabah FA 🕐 Tue, 8 Dec · 17:45 UTC 💡 Half Time / Full Time: Home/Home 📊 Odds: 1.48 ✅ Confidence: 68% 📌 Match F",
-      "translated": true,
-      "channel_weight": 0.5
-    },
-    {
-      "id": 20420,
-      "channel": "matchplug",
-      "time": "2026-12-08 16:57",
-      "code": "周二001",
-      "key": "20261209_周二001",
-      "league": "欧冠",
-      "category": "赛前军情",
-      "is_tip": false,
-      "match": "比利亚雷 VS 萨巴赫",
-      "chinese": "本场欧冠 (比利亚雷) 对阵 (萨巴赫) 盘口倾向不超3.5球，赔率1.65，机构坚持低分，暂无伤停与首发变动，外盘未出现大幅波动。",
-      "original": "Villarreal vs Sabah FA UEFA Champions League · 17:45 UTC Market: Accumulator Bet Pick: 1 under 3.5 gls Odds: 1.65",
       "translated": true,
       "channel_weight": 0.5
     },
@@ -3247,9 +3262,9 @@
   ],
   "health": {
     "stale": false,
-    "last_updated": "2026-12-08 21:24:03",
-    "last_nonempty_at": "2026-12-08 21:24:03",
-    "live_count": 16,
+    "last_updated": "2026-12-09 00:37:16",
+    "last_nonempty_at": "2026-12-09 00:37:16",
+    "live_count": 17,
     "archived_count": 200,
     "active_matches": 17,
     "llm_providers": [
@@ -3257,6 +3272,6 @@
       "openrouter"
     ],
     "fuzzy_index": true,
-    "checked_at": "2026-12-08 21:24:03"
+    "checked_at": "2026-12-09 00:37:16"
   }
 }
