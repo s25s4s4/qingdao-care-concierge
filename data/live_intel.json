@@ -1,7 +1,22 @@
 {
-  "updated_at": "2026-12-08 16:52:55",
-  "total_tips": 5,
+  "updated_at": "2026-12-08 17:20:46",
+  "total_tips": 6,
   "live_feed": [
+    {
+      "id": 20419,
+      "channel": "matchplug",
+      "time": "2026-12-08 16:54",
+      "code": "周二002",
+      "key": "20261209_周二002",
+      "league": "欧冠",
+      "category": "赛前军情",
+      "is_tip": false,
+      "match": "维京 VS 费耶诺德",
+      "chinese": "维京对费耶诺德，盯角球大小。数据开大4.5角球，水1.83，机构倾向大。两队欧冠场面较开放，角球数可期。资金未见异动，伤停原文未提。老规矩，小注试水，别重仓。",
+      "original": "Viking vs Feyenoord UEFA Champions League · 17:45 UTC Market: Accumulator Bet Pick: 2 over 4.5 corners Odds: 1.83",
+      "translated": true,
+      "channel_weight": 0.5
+    },
     {
       "id": 20098,
       "channel": "freakbets",
@@ -3082,9 +3097,9 @@
   ],
   "health": {
     "stale": false,
-    "last_updated": "2026-12-08 16:52:55",
-    "last_nonempty_at": "2026-12-08 16:52:55",
-    "live_count": 5,
+    "last_updated": "2026-12-08 17:20:46",
+    "last_nonempty_at": "2026-12-08 17:20:46",
+    "live_count": 6,
     "archived_count": 200,
     "active_matches": 17,
     "llm_providers": [
@@ -3092,6 +3107,6 @@
       "openrouter"
     ],
     "fuzzy_index": true,
-    "checked_at": "2026-12-08 16:52:55"
+    "checked_at": "2026-12-08 17:20:46"
   }
 }
