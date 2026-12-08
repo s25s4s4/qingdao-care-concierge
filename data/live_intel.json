@@ -1,22 +1,7 @@
 {
-  "updated_at": "2026-12-08 06:36:09",
-  "total_tips": 2,
+  "updated_at": "2026-12-08 15:44:53",
+  "total_tips": 3,
   "live_feed": [
-    {
-      "id": 20319,
-      "channel": "betiper_official",
-      "time": "2026-12-08 05:15",
-      "code": "周二008",
-      "key": "20261209_周二008",
-      "league": "欧冠",
-      "category": "推单",
-      "is_tip": true,
-      "match": "维拉 VS 巴黎圣曼",
-      "chinese": "周二008欧冠：维拉(阿斯顿维拉)主场对阵大巴黎(巴黎圣曼)。电报榜单名家sergiyenko(回报率5.1%)首推客胜，参考赔率1.92。原文未提伤停及盘口异动，纯凭高手方向跟单。建议：单博大巴黎取胜。",
-      "original": "📊 Betiper Elite Picks — Recent Results: 🔹 ADO Den Haag vs Excelsior (Excelsior) — ➖ Void @ 2.88 🔹 SV Elversberg vs VfB Stuttgart (VfB Stuttgart) — ❌ Lost @ 1.89",
-      "translated": true,
-      "channel_weight": 0.5
-    },
     {
       "id": 20212,
       "channel": "feedinco",
@@ -31,6 +16,36 @@
       "original": "FEEDINCO.com Tips for Tuesday, 08 December 1X - Birmingham City - Watford 1X - West Bromwich Albion - Cardiff City O1.5 - AS Roma - Sporting CP O1.5 - Aston Vil",
       "translated": true,
       "channel_weight": 0.7931
+    },
+    {
+      "id": 20351,
+      "channel": "matchplug",
+      "time": "2026-12-08 13:27",
+      "code": "周二004",
+      "key": "20261209_周二004",
+      "league": "欧冠",
+      "category": "赛前军情",
+      "is_tip": false,
+      "match": "罗马 VS 里斯本",
+      "chinese": "罗马主场对阵斯波尔廷，双方均得（双赛有分）赔率1.55，机构给出1.55，机构倾向进攻，两队近期状态火热，预计全场进球数偏高，上半场即有多球爆发。",
+      "original": "AS Roma vs Sporting CP UEFA Champions League · 20:00 UTC Market: BTTS/GG Pick: GG Odds: 1.55",
+      "translated": true,
+      "channel_weight": 0.5
+    },
+    {
+      "id": 20319,
+      "channel": "betiper_official",
+      "time": "2026-12-08 05:15",
+      "code": "周二008",
+      "key": "20261209_周二008",
+      "league": "欧冠",
+      "category": "推单",
+      "is_tip": true,
+      "match": "维拉 VS 巴黎圣曼",
+      "chinese": "周二008欧冠：维拉(阿斯顿维拉)主场对阵大巴黎(巴黎圣曼)。电报榜单名家sergiyenko(回报率5.1%)首推客胜，参考赔率1.92。原文未提伤停及盘口异动，纯凭高手方向跟单。建议：单博大巴黎取胜。",
+      "original": "📊 Betiper Elite Picks — Recent Results: 🔹 ADO Den Haag vs Excelsior (Excelsior) — ➖ Void @ 2.88 🔹 SV Elversberg vs VfB Stuttgart (VfB Stuttgart) — ❌ Lost @ 1.89",
+      "translated": true,
+      "channel_weight": 0.5
     }
   ],
   "archived": [
@@ -3037,16 +3052,16 @@
   ],
   "health": {
     "stale": false,
-    "last_updated": "2026-12-08 06:36:09",
-    "last_nonempty_at": "2026-12-08 06:36:09",
-    "live_count": 2,
+    "last_updated": "2026-12-08 15:44:53",
+    "last_nonempty_at": "2026-12-08 15:44:53",
+    "live_count": 3,
     "archived_count": 200,
-    "active_matches": 9,
+    "active_matches": 17,
     "llm_providers": [
       "local",
       "openrouter"
     ],
     "fuzzy_index": true,
-    "checked_at": "2026-12-08 06:36:09"
+    "checked_at": "2026-12-08 15:44:53"
   }
 }
