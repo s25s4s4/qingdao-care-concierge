@@ -1,7 +1,54 @@
 {
-  "updated_at": "2026-12-10 04:41:27",
-  "total_tips": 10,
+  "updated_at": "2026-12-10 06:04:09",
+  "total_tips": 3,
   "live_feed": [
+    {
+      "id": 20788,
+      "channel": "victorspredict",
+      "time": "2026-12-09 16:00",
+      "code": "周三010",
+      "key": "20261210_周三010",
+      "league": "英冠",
+      "category": "推单·已开赛",
+      "is_tip": true,
+      "match": "南安普敦 VS 伯恩利",
+      "chinese": "周三英冠，南安（主）对伯恩利（客），比赛十二点十时开球，主胜赔率一六零，暂无伤停与阵容变动，机构倾向主胜，外盘亦显主胜趋势，投注请审慎慎重。",
+      "original": "⭐ SUPER SINGLE TIP - 09-12-2026 Southampton vs Burnley England: Championship Prediction: Home (1.60) 🔗 View Details ⚠️ All predictions are informative only. No ",
+      "translated": true,
+      "channel_weight": 1.0
+    },
+    {
+      "id": 20778,
+      "channel": "matchplug",
+      "time": "2026-12-09 20:44",
+      "code": "周三010",
+      "key": "20261210_周三010",
+      "league": "英冠",
+      "category": "赛前军情",
+      "is_tip": false,
+      "match": "南安普敦 VS 伯恩利",
+      "chinese": "周三010英冠，圣徒主场迎战伯恩利。外盘机构看好主胜，1X2盘口开出1.63低水，方向明指南安普敦拿下。伤停暂无核心缺阵，盘口水位平稳无异动，跟上主胜防平博冷。",
+      "original": "Southampton vs Burnley Championship · 20:00 UTC Market: 1X2 - Win Draw Win Pick: 1 Odds: 1.63",
+      "translated": true,
+      "channel_weight": 0.5
+    },
+    {
+      "id": 20468,
+      "channel": "football_injuries",
+      "time": "2026-12-08 19:06",
+      "code": "周三009",
+      "key": "20261210_周三009",
+      "league": "欧冠",
+      "category": "赛前军情",
+      "is_tip": false,
+      "match": "多特蒙德 VS 国际米兰",
+      "chinese": "多特蒙德赛前人员告急！欧冠战国际米兰前最后一练，主帅科瓦奇少了四人：斯文森大腿挫伤恢复中，安东生病缺席，卡雷察斯脚踝韧带受伤，拜尔缺席原因不明，全队仅十六名外场球员可用。",
+      "original": "🚑 У Borussia Dortmund кадровые проблемы перед матчем с Inter! На заключительной тренировке перед игрой Лиги чемпионов Нико Ковач не досчитался сразу четырёх фут",
+      "translated": true,
+      "channel_weight": 0.5
+    }
+  ],
+  "archived": [
     {
       "id": 20951,
       "channel": "forepitch_tips",
@@ -78,36 +125,6 @@
       "channel_weight": 0.5
     },
     {
-      "id": 20788,
-      "channel": "victorspredict",
-      "time": "2026-12-09 16:00",
-      "code": "周三010",
-      "key": "20261210_周三010",
-      "league": "英冠",
-      "category": "推单·已开赛",
-      "is_tip": true,
-      "match": "南安普敦 VS 伯恩利",
-      "chinese": "周三英冠，南安（主）对伯恩利（客），比赛十二点十时开球，主胜赔率一六零，暂无伤停与阵容变动，机构倾向主胜，外盘亦显主胜趋势，投注请审慎慎重。",
-      "original": "⭐ SUPER SINGLE TIP - 09-12-2026 Southampton vs Burnley England: Championship Prediction: Home (1.60) 🔗 View Details ⚠️ All predictions are informative only. No ",
-      "translated": true,
-      "channel_weight": 1.0
-    },
-    {
-      "id": 20778,
-      "channel": "matchplug",
-      "time": "2026-12-09 20:44",
-      "code": "周三010",
-      "key": "20261210_周三010",
-      "league": "英冠",
-      "category": "赛前军情",
-      "is_tip": false,
-      "match": "南安普敦 VS 伯恩利",
-      "chinese": "周三010英冠，圣徒主场迎战伯恩利。外盘机构看好主胜，1X2盘口开出1.63低水，方向明指南安普敦拿下。伤停暂无核心缺阵，盘口水位平稳无异动，跟上主胜防平博冷。",
-      "original": "Southampton vs Burnley Championship · 20:00 UTC Market: 1X2 - Win Draw Win Pick: 1 Odds: 1.63",
-      "translated": true,
-      "channel_weight": 0.5
-    },
-    {
       "id": 20765,
       "channel": "TipstrrTips",
       "time": "2026-12-09 20:53",
@@ -119,21 +136,6 @@
       "match": "林肯城 VS 斯托克城",
       "chinese": "周三英冠，林肯城主场对斯托克城。外盘机构力挺客队，斯托克城胜赔2.25。主队近九个主场仅一胜五负，状态低迷。看好斯托克城客胜，首选2.25。",
       "original": "Wednesday's free football tip comes from the EFL Championship, where EV Data Picks recommends the value offered by high-flying Stoke City to win at struggling L",
-      "translated": true,
-      "channel_weight": 0.5
-    },
-    {
-      "id": 20468,
-      "channel": "football_injuries",
-      "time": "2026-12-08 19:06",
-      "code": "周三009",
-      "key": "20261210_周三009",
-      "league": "欧冠",
-      "category": "赛前军情",
-      "is_tip": false,
-      "match": "多特蒙德 VS 国际米兰",
-      "chinese": "多特蒙德赛前人员告急！欧冠战国际米兰前最后一练，主帅科瓦奇少了四人：斯文森大腿挫伤恢复中，安东生病缺席，卡雷察斯脚踝韧带受伤，拜尔缺席原因不明，全队仅十六名外场球员可用。",
-      "original": "🚑 У Borussia Dortmund кадровые проблемы перед матчем с Inter! На заключительной тренировке перед игрой Лиги чемпионов Нико Ковач не досчитался сразу четырёх фут",
       "translated": true,
       "channel_weight": 0.5
     },
@@ -151,9 +153,7 @@
       "original": "FEEDINCO.com Tips for Wednesday, 09 December 1X - Palermo - Cremonese O1.5 - Stuttgart - Lille U3.5 - Modern Sport FC - El Qanah FC X2 - Petrojet - Pyramids FC ",
       "translated": true,
       "channel_weight": 0.7931
-    }
-  ],
-  "archived": [
+    },
     {
       "id": 20394,
       "channel": "focuspredict",
@@ -3048,125 +3048,20 @@
       "original": "Who’s ready for five Best Bet winners in a row? ✅ ✅ ✅ ✅ ✅ 🌟 Downes 2+ Fouls Committed @ 1.67 Load: This isn’t the biggest price in the world but there’s value i",
       "translated": true,
       "channel_weight": 0.5
-    },
-    {
-      "id": 17173,
-      "channel": "calciomercato",
-      "time": "2026-11-28 04:06",
-      "code": "周五006",
-      "key": "20261128_周五006",
-      "league": "意甲",
-      "category": "赛前军情",
-      "is_tip": false,
-      "match": "威尼斯 VS 博洛尼亚",
-      "chinese": "周五意甲，威尼斯队对博洛尼亚队。开场二十分钟，一个进球被主裁判取消，最终零比零。原本进球没了，双方也没进成，大小球和进球数基本没戏。别追了，先把这场看稳。",
-      "original": "🏆 SERIE A 🏆 13ª Giornata GOAL ANNULLATO 🟠 Venezia 0-0 Bologna 🔴 ❌ R. Halhal ⏱️ 20’ ⚽️",
-      "translated": true,
-      "channel_weight": 0.5
-    },
-    {
-      "id": 17156,
-      "channel": "calciomercato",
-      "time": "2026-11-28 02:54",
-      "code": "周五006",
-      "key": "20261128_周五006",
-      "league": "意甲",
-      "category": "赛前军情",
-      "is_tip": false,
-      "match": "威尼斯 VS 博洛尼亚",
-      "chinese": "周五意甲，（威尼斯）对（博洛尼亚）。官方首发刚公布，我先守名单细节。方向不跟，让球大小观望。伤停阵容随首发看，别碰早。资金也没异动，按教练组摆。",
-      "original": "📄 LE FORMAZIONI UFFICIALI DI 🟠 Venezia 🆚️ Bologna 🔴 🏆 Serie A 🕒 20:45 📺 📺 DAZN/ Sky Sport 🏟 Stadio Pierluigi Penzo 👮‍♂️ Andrea Colombo ⚽️",
-      "translated": true,
-      "channel_weight": 0.5
-    },
-    {
-      "id": 17145,
-      "channel": "forepitch_tips",
-      "time": "2026-11-28 01:23",
-      "code": "周五006",
-      "key": "20261128_周五006",
-      "league": "意甲",
-      "category": "推单·已开赛",
-      "is_tip": true,
-      "match": "威尼斯 VS 博洛尼亚",
-      "chinese": "周五意甲，威尼斯对博洛尼亚。模型偏小球，主胜不稳，客胜反而高。赔率主26、平27、客47，双边74；大小球客47，总进球倾向不足。伤停未明，首发未公布。盘口或有异动，模型十七时后可能调整。",
-      "original": "⚽ Serie A · 27 November, 19:45 UTC Venezia — Bologna The model sees a clear edge. 🎯 Main pick: Venezia under 1.5 goals · 71% Home 26% · Draw 27% · Away 47% · X2",
-      "translated": true,
-      "channel_weight": 0.5
-    },
-    {
-      "id": 17024,
-      "channel": "forepitch_tips",
-      "time": "2026-11-27 16:04",
-      "code": "周五006",
-      "key": "20261128_周五006",
-      "league": "意甲",
-      "category": "赛前军情",
-      "is_tip": false,
-      "match": "威尼斯 VS 博洛尼亚",
-      "chinese": "周五006意甲威尼斯对博洛尼亚，模型只给主胜二成六、平二成七、客胜四成七，倾向客胜。伤停、阵容、资金都没风吹草动，别加戏。概率归概率，临场再看盘。",
-      "original": "📋 Round preview 1 · X · 2 Premier League Nottingham Forest — Chelsea: 35% · 30% · 35% Leeds United — Coventry City: 53% · 27% · 20% Manchester United — Brentfor",
-      "translated": true,
-      "channel_weight": 0.5
-    },
-    {
-      "id": 16820,
-      "channel": "feedinco",
-      "time": "2026-11-26 23:05",
-      "code": "周五010",
-      "key": "20261128_周五010",
-      "league": "西甲",
-      "category": "赛前军情",
-      "is_tip": false,
-      "match": "莱万特 VS 桑坦德",
-      "chinese": "老客们，周五这场莱万特对桑坦德，外面消息只给小球方向，倾向总进球小于三个半；伤停、首发和资金异动都没提，别盲目追大，临场看小更稳。",
-      "original": "FEEDINCO.com Tips for Friday, 27 November 1X - Al Qadsiah - Al-Fayha FC O1.5 - Al-Ittihad - Club Neom SC O1.5 - SonderjyskE - Broendby IF U3.5 - Levante - Racin",
-      "translated": true,
-      "channel_weight": 0.7931
-    },
-    {
-      "id": 17146,
-      "channel": "freakbets",
-      "time": "2026-11-28 01:43",
-      "code": "周五010",
-      "key": "20261128_周五010",
-      "league": "西甲",
-      "category": "赛前军情",
-      "is_tip": false,
-      "match": "莱万特 VS 桑坦德",
-      "chinese": "本场西甲(莱万特)对(桑坦德)，暂无明确胜负方向，无伤情最新消息，盘口波动未明，资金取向不明，请自行把握，慎重下注，谨防盘口陷阱",
-      "original": "FRIDAY’S STRONG BET LOADING 🇪🇸 LEVANTE 🇪🇸 - SANTANDER 🇪🇸 Let’s get 500 Reactions ❤️ and we POSTING STRONG BET!",
-      "translated": true,
-      "channel_weight": 0.5
-    },
-    {
-      "id": 17112,
-      "channel": "Upper90TipsFree",
-      "time": "2026-11-27 23:01",
-      "code": "周五010",
-      "key": "20261128_周五010",
-      "league": "西甲",
-      "category": "赛前军情",
-      "is_tip": false,
-      "match": "莱万特 VS 桑坦德",
-      "chinese": "周五010 西甲 莱万特vs桑坦德：心水走射门数，莱万特全场大14.5、半场大5.5，串关赔2.08。会员早盘重锤压低水位，防主队狂轰滥炸不进球。盯死莱万特射门数据，防平博大。",
-      "original": "🟠 FRIDAY DOUBLE —————————————— [Double] - - - - - - - 🏟 Levante v Racing Santander (Bet Builder) 📝 LEVANTE OVER 14.5 SHOTS 📝 LEVANTE OVER 5.5 1ST HALF SHOTS 🇪🇸 ",
-      "translated": true,
-      "channel_weight": 0.5
     }
   ],
   "health": {
     "stale": false,
-    "last_updated": "2026-12-10 04:41:27",
-    "last_nonempty_at": "2026-12-10 04:41:27",
-    "live_count": 10,
+    "last_updated": "2026-12-10 06:04:09",
+    "last_nonempty_at": "2026-12-10 06:04:09",
+    "live_count": 3,
     "archived_count": 200,
-    "active_matches": 16,
+    "active_matches": 10,
     "llm_providers": [
       "local",
       "openrouter"
     ],
     "fuzzy_index": true,
-    "checked_at": "2026-12-10 04:41:27"
+    "checked_at": "2026-12-10 06:04:09"
   }
 }
