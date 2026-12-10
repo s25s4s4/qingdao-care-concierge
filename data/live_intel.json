@@ -1,7 +1,8 @@
 {
-  "updated_at": "2026-12-11 04:24:40",
-  "total_tips": 6,
-  "live_feed": [
+  "updated_at": "2026-12-11 06:31:34",
+  "total_tips": 0,
+  "live_feed": [],
+  "archived": [
     {
       "id": 21302,
       "channel": "letalbets",
@@ -91,9 +92,7 @@
       "original": "🏆 BANKER TIPS - 10-12-2026 Hapoel Beer Sheva vs Juventus World: UEFA Europa League Prediction: Away (1.30) 🔗 View Details Bournemouth vs Plzen World: UEFA Europ",
       "translated": true,
       "channel_weight": 1.0
-    }
-  ],
-  "archived": [
+    },
     {
       "id": 21143,
       "channel": "olimpbet",
@@ -3003,110 +3002,20 @@
       "original": "🚨 Ayden Heaven, left out of Manchester United squad today as he’s expected to leave in January to play more elsewhere.",
       "translated": true,
       "channel_weight": 0.5
-    },
-    {
-      "id": 17311,
-      "channel": "forepitch_tips",
-      "time": "2026-11-28 17:06",
-      "code": "周六011",
-      "key": "20261128_周六011",
-      "league": "英超",
-      "category": "赛前军情",
-      "is_tip": false,
-      "match": "曼联 VS 布伦特",
-      "chinese": "周六英超，曼联主场迎布伦特。模型主胜四成二，平两成七，客胜三成一，首选二比一，预期进球一点八对一点五，球数偏小。原文未提伤停盘口，仅参考，谨慎下注。",
-      "original": "⭐ Match of the day Manchester United — Brentford Premier League, 15:00 UTC Model: 1 42% · X 27% · 2 31% Most likely score: 2:1 Expected goals: 1.8–1.5 Form (las",
-      "translated": true,
-      "channel_weight": 0.5
-    },
-    {
-      "id": 17257,
-      "channel": "olimpbet",
-      "time": "2026-11-28 15:19",
-      "code": "周六011",
-      "key": "20261128_周六011",
-      "league": "英超",
-      "category": "赛前军情",
-      "is_tip": false,
-      "match": "曼联 VS 布伦特",
-      "chinese": "红魔主场废，蜜蜂排前六，外盘挂1.64送客队不败，机构铁心防曼联。盘口纹丝不动锁定客不败，单关博冷稳防平。",
-      "original": "🔥 НА ЧТО ЗАРЯДИТЬ В СУББОТУ? СМОТРИ В ДАЙДЖЕСТЕ! 👉 У «Зенита» лишь 1 победа над ЦСКА в 5 последних матчах, а Семака могут уволить в случае поражения. Ждёшь сенс",
-      "translated": true,
-      "channel_weight": 0.5
-    },
-    {
-      "id": 17236,
-      "channel": "matchplug",
-      "time": "2026-11-28 14:22",
-      "code": "周六011",
-      "key": "20261128_周六011",
-      "league": "英超",
-      "category": "赛前军情",
-      "is_tip": false,
-      "match": "曼联 VS 布伦特",
-      "chinese": "周六011英超，红魔（曼联）主场迎战蜜蜂（布伦特）。外盘指数直指双方进球（GG），1.51中低水防守端漏洞大，不纠结胜负，直奔对攻入市，胆拖必备，跟上！",
-      "original": "Manchester United vs Brentford Premier League · 15:00 UTC Market: BTTS/GG Pick: GG Odds: 1.51",
-      "translated": true,
-      "channel_weight": 0.5
-    },
-    {
-      "id": 17235,
-      "channel": "matchplug",
-      "time": "2026-11-28 14:21",
-      "code": "周六012",
-      "key": "20261128_周六012",
-      "league": "英超",
-      "category": "赛前军情",
-      "is_tip": false,
-      "match": "利兹联 VS 考文垂",
-      "chinese": "周六012英超，利兹联（利兹联）主场对考文垂（考文垂）。外盘只给了个方向：双方进球，水位1.81，机构就认这个。伤停、阵容、资金异动一概没提，咱不瞎编。就盯双方进球，1.81能下手。",
-      "original": "Leeds vs Coventry Premier League · 15:00 UTC Market: BTTS/GG Pick: GG Odds: 1.81",
-      "translated": true,
-      "channel_weight": 0.5
-    },
-    {
-      "id": 17261,
-      "channel": "victorspredict",
-      "time": "2026-11-28 16:00",
-      "code": "周六009",
-      "key": "20261128_周六009",
-      "league": "德甲",
-      "category": "推单",
-      "is_tip": true,
-      "match": "汉堡 VS 拜仁",
-      "chinese": "外盘机构开拜仁客胜1.33低水，铁定看好客队拿分。汉堡主场伤停暂无核心缺阵，拜仁轮换幅度未明。盘口水位纹丝不动，无热门诱盘迹象，单博客胜防平手。",
-      "original": "🏆 BANKER TIPS - 28-11-2026 Paris Saint Germain vs Lorient France: Ligue 1 Prediction: Home (1.24) 🔗 View Details Hamburger SV vs Bayern München Germany: Bundesl",
-      "translated": true,
-      "channel_weight": 1.0
-    },
-    {
-      "id": 17277,
-      "channel": "bulletbetpredictions",
-      "time": "2026-11-28 16:00",
-      "code": "周六009",
-      "key": "20261128_周六009",
-      "league": "德甲",
-      "category": "赛前军情",
-      "is_tip": false,
-      "match": "汉堡 VS 拜仁",
-      "chinese": "周六德甲，汉堡对拜仁。开赛时间有，但伤停、阵容、盘口消息都没有。连方向都没提，先别下，等店里更全消息。老球探说，别碰这场。",
-      "original": "⚽ Hamburger SV – Bayern München Bundesliga · Germany · kick-off 14:30 UTC Home and away numbers for this season are on the card. Bullet's prediction for this ma",
-      "translated": true,
-      "channel_weight": 0.5
     }
   ],
   "health": {
     "stale": false,
-    "last_updated": "2026-12-11 04:24:40",
-    "last_nonempty_at": "2026-12-11 04:24:40",
-    "live_count": 6,
+    "last_updated": "2026-12-11 06:31:34",
+    "last_nonempty_at": "2026-12-11 06:01:17",
+    "live_count": 0,
     "archived_count": 200,
-    "active_matches": 13,
+    "active_matches": 8,
     "llm_providers": [
       "local",
       "openrouter"
     ],
     "fuzzy_index": true,
-    "checked_at": "2026-12-11 04:24:40"
+    "checked_at": "2026-12-11 06:31:34"
   }
 }
