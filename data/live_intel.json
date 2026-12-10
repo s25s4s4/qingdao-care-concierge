@@ -1,7 +1,22 @@
 {
-  "updated_at": "2026-12-10 19:49:16",
-  "total_tips": 3,
+  "updated_at": "2026-12-10 22:22:19",
+  "total_tips": 4,
   "live_feed": [
+    {
+      "id": 21154,
+      "channel": "freakbets",
+      "time": "2026-12-10 16:17",
+      "code": "周四001",
+      "key": "20261211_周四001",
+      "league": "欧罗巴",
+      "category": "赛前军情",
+      "is_tip": false,
+      "match": "马赛 VS 塞尔塔",
+      "chinese": "欧罗巴联赛本场焦点，周四001，马赛（马赛）主场迎战塞尔塔（塞尔塔），开赛时间12-11 01:45，盘口暂无明确倾向，伤情暂未公布，资金动向不明。",
+      "original": "EUROPA LEAGUE NIGHT 🟠 Last Europa night of 2026, Freaks. What's the plan? Squeeze every drop out of it. 💵 The big ones tonight 👇 🇩🇪 Leverkusen 🆚 Beşiktaş 🇹🇷 🇮🇹 ",
+      "translated": true,
+      "channel_weight": 0.5
+    },
     {
       "id": 21185,
       "channel": "sure2scoreprediction",
@@ -3052,9 +3067,9 @@
   ],
   "health": {
     "stale": false,
-    "last_updated": "2026-12-10 19:49:16",
-    "last_nonempty_at": "2026-12-10 19:49:16",
-    "live_count": 3,
+    "last_updated": "2026-12-10 22:22:19",
+    "last_nonempty_at": "2026-12-10 22:22:19",
+    "live_count": 4,
     "archived_count": 200,
     "active_matches": 18,
     "llm_providers": [
@@ -3062,6 +3077,6 @@
       "openrouter"
     ],
     "fuzzy_index": true,
-    "checked_at": "2026-12-10 19:49:16"
+    "checked_at": "2026-12-10 22:22:19"
   }
 }
