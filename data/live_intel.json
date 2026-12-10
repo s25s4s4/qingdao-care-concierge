@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-10 07:34:18",
+  "updated_at": "2026-12-10 12:10:17",
   "total_tips": 0,
   "live_feed": [],
   "archived": [
@@ -3005,17 +3005,17 @@
     }
   ],
   "health": {
-    "stale": false,
-    "last_updated": "2026-12-10 07:34:18",
+    "stale": true,
+    "last_updated": "2026-12-10 12:10:17",
     "last_nonempty_at": "2026-12-10 06:04:09",
     "live_count": 0,
     "archived_count": 200,
-    "active_matches": 8,
+    "active_matches": 10,
     "llm_providers": [
       "local",
       "openrouter"
     ],
     "fuzzy_index": true,
-    "checked_at": "2026-12-10 07:34:18"
+    "checked_at": "2026-12-10 12:10:17"
   }
 }
