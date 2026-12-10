@@ -1,19 +1,19 @@
 {
-  "updated_at": "2026-12-10 23:21:07",
-  "total_tips": 5,
+  "updated_at": "2026-12-11 00:24:37",
+  "total_tips": 6,
   "live_feed": [
     {
-      "id": 21124,
-      "channel": "matchplug",
-      "time": "2026-12-10 13:29",
-      "code": "周四003",
-      "key": "20261211_周四003",
+      "id": 21143,
+      "channel": "olimpbet",
+      "time": "2026-12-10 15:04",
+      "code": "周四001",
+      "key": "20261211_周四001",
       "league": "欧罗巴",
       "category": "赛前军情",
       "is_tip": false,
-      "match": "安德莱 VS 霍芬海姆",
-      "chinese": "老球探口：周四欧罗巴，安德莱赫特主场迎战霍芬海姆，机构给出大小球大2.5，水位1.55，大球方向明显，这场进球概率高，你们看准了下。伤停这边暂无核心缺阵，阵容以主力出战，就看你们胆量了，别犹豫。",
-      "original": "Anderlecht vs 1899 Hoffenheim UEFA Europa League · 17:45 UTC Market: Over 2.5 Goals Pick: Over 2.5 gls Odds: 1.55",
+      "match": "马赛 VS 塞尔塔",
+      "chinese": "周四欧罗巴，马赛主场迎塞尔塔。塞尔塔五连败，士气低落；机构开2.26看好马赛主胜，外盘资金偏主队。建议主胜方向，防平。量力而行。",
+      "original": "🔥 СЕГОДНЯ ПРОЩАЕМСЯ С ЛЕ И ЛК — ПОСЛЕДНИЙ ТУР В ГОДУ 👉 «Сельта» на пяти поражениях. 2.26 на «Марсель» — топ? 👉 Пять голов у Шика в трёх матчах. 1.69 на банку от",
       "translated": true,
       "channel_weight": 0.5
     },
@@ -29,6 +29,21 @@
       "match": "马赛 VS 塞尔塔",
       "chinese": "欧罗巴联赛本场焦点，周四001，马赛（马赛）主场迎战塞尔塔（塞尔塔），开赛时间12-11 01:45，盘口暂无明确倾向，伤情暂未公布，资金动向不明。",
       "original": "EUROPA LEAGUE NIGHT 🟠 Last Europa night of 2026, Freaks. What's the plan? Squeeze every drop out of it. 💵 The big ones tonight 👇 🇩🇪 Leverkusen 🆚 Beşiktaş 🇹🇷 🇮🇹 ",
+      "translated": true,
+      "channel_weight": 0.5
+    },
+    {
+      "id": 21124,
+      "channel": "matchplug",
+      "time": "2026-12-10 13:29",
+      "code": "周四003",
+      "key": "20261211_周四003",
+      "league": "欧罗巴",
+      "category": "赛前军情",
+      "is_tip": false,
+      "match": "安德莱 VS 霍芬海姆",
+      "chinese": "老球探口：周四欧罗巴，安德莱赫特主场迎战霍芬海姆，机构给出大小球大2.5，水位1.55，大球方向明显，这场进球概率高，你们看准了下。伤停这边暂无核心缺阵，阵容以主力出战，就看你们胆量了，别犹豫。",
+      "original": "Anderlecht vs 1899 Hoffenheim UEFA Europa League · 17:45 UTC Market: Over 2.5 Goals Pick: Over 2.5 gls Odds: 1.55",
       "translated": true,
       "channel_weight": 0.5
     },
@@ -3082,9 +3097,9 @@
   ],
   "health": {
     "stale": false,
-    "last_updated": "2026-12-10 23:21:07",
-    "last_nonempty_at": "2026-12-10 23:21:07",
-    "live_count": 5,
+    "last_updated": "2026-12-11 00:24:37",
+    "last_nonempty_at": "2026-12-11 00:24:37",
+    "live_count": 6,
     "archived_count": 200,
     "active_matches": 18,
     "llm_providers": [
@@ -3092,6 +3107,6 @@
       "openrouter"
     ],
     "fuzzy_index": true,
-    "checked_at": "2026-12-10 23:21:07"
+    "checked_at": "2026-12-11 00:24:37"
   }
 }
