@@ -1,7 +1,23 @@
 {
-  "updated_at": "2026-12-10 15:47:10",
-  "total_tips": 0,
-  "live_feed": [],
+  "updated_at": "2026-12-10 16:45:30",
+  "total_tips": 1,
+  "live_feed": [
+    {
+      "id": 21147,
+      "channel": "victorspredict",
+      "time": "2026-12-10 16:00",
+      "code": "周四009",
+      "key": "20261211_周四009",
+      "league": "欧罗巴",
+      "category": "推单",
+      "is_tip": true,
+      "match": "伯恩茅斯 VS 比尔森",
+      "chinese": "主胜（伯恩茅斯）赔率1.28，客胜（比尔森）赔率1.30，暂无伤病与阵容变动，机构偏好主队，资金向主队倾斜，主场作战优势明显，投注建议看好主胜。",
+      "original": "🏆 BANKER TIPS - 10-12-2026 Hapoel Beer Sheva vs Juventus World: UEFA Europa League Prediction: Away (1.30) 🔗 View Details Bournemouth vs Plzen World: UEFA Europ",
+      "translated": true,
+      "channel_weight": 1.0
+    }
+  ],
   "archived": [
     {
       "id": 20788,
@@ -3005,10 +3021,10 @@
     }
   ],
   "health": {
-    "stale": true,
-    "last_updated": "2026-12-10 15:47:10",
-    "last_nonempty_at": "2026-12-10 06:04:09",
-    "live_count": 0,
+    "stale": false,
+    "last_updated": "2026-12-10 16:45:30",
+    "last_nonempty_at": "2026-12-10 16:45:30",
+    "live_count": 1,
     "archived_count": 200,
     "active_matches": 18,
     "llm_providers": [
@@ -3016,6 +3032,6 @@
       "openrouter"
     ],
     "fuzzy_index": true,
-    "checked_at": "2026-12-10 15:47:10"
+    "checked_at": "2026-12-10 16:45:30"
   }
 }
