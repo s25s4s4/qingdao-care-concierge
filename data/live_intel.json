@@ -1,7 +1,22 @@
 {
-  "updated_at": "2026-12-11 01:23:54",
-  "total_tips": 8,
+  "updated_at": "2026-12-11 03:27:50",
+  "total_tips": 9,
   "live_feed": [
+    {
+      "id": 21302,
+      "channel": "letalbets",
+      "time": "2026-12-11 01:44",
+      "code": "周四006",
+      "key": "20261211_周四006",
+      "league": "欧罗巴",
+      "category": "推单·已开赛",
+      "is_tip": true,
+      "match": "AC米兰 VS 桑德兰",
+      "chinese": "周四欧罗巴杯 (米兰) 对阵 (桑德兰)，12:11 开赛。盘口米兰赔率2.10，客队可能超4.5张黄牌，核心阵容轮换，机构看好米兰主胜，外盘略红。",
+      "original": "UEFA Europa League AC Milan - Sunderland Más de 4.5 tarjetas Cuota: 2.10 Stake: 1.5 Casa: Winamax Cuota mínima: 1.95 Alternativas: .17 Retabet, .15 Luckia, .11 ",
+      "translated": true,
+      "channel_weight": 0.5
+    },
     {
       "id": 21252,
       "channel": "letalbets",
@@ -3127,9 +3142,9 @@
   ],
   "health": {
     "stale": false,
-    "last_updated": "2026-12-11 01:23:54",
-    "last_nonempty_at": "2026-12-11 01:23:54",
-    "live_count": 8,
+    "last_updated": "2026-12-11 03:27:50",
+    "last_nonempty_at": "2026-12-11 03:27:50",
+    "live_count": 9,
     "archived_count": 200,
     "active_matches": 18,
     "llm_providers": [
@@ -3137,6 +3152,6 @@
       "openrouter"
     ],
     "fuzzy_index": true,
-    "checked_at": "2026-12-11 01:23:54"
+    "checked_at": "2026-12-11 03:27:50"
   }
 }
