@@ -1,7 +1,22 @@
 {
-  "updated_at": "2026-12-10 18:26:28",
-  "total_tips": 2,
+  "updated_at": "2026-12-10 19:49:16",
+  "total_tips": 3,
   "live_feed": [
+    {
+      "id": 21185,
+      "channel": "sure2scoreprediction",
+      "time": "2026-12-10 16:38",
+      "code": "周四010",
+      "key": "20261211_周四010",
+      "league": "欧协联",
+      "category": "推单",
+      "is_tip": true,
+      "match": "圣图尔登 VS 阿贾克斯",
+      "chinese": "周四欧协联，圣图尔登主场迎阿贾克斯。外盘看好客队不败，方向阿贾克斯赢或平。暂无核心伤停，盘口没见大资金异动。防平局，小心冷门。",
+      "original": "🚀 🚀 🚀 FREE FOOTBALL TIPS 🚀 🚀 🚀 📅 10/12/2026 ⚽ Europa Conference League 🏳️ St. Truiden vs Ajax ✅ Prediction: Ajax or Draw ⚽ UEFA Europa League 🏳️ Hapoel Beer She",
+      "translated": true,
+      "channel_weight": 0.5
+    },
     {
       "id": 21103,
       "channel": "ibettingxx",
@@ -3037,9 +3052,9 @@
   ],
   "health": {
     "stale": false,
-    "last_updated": "2026-12-10 18:26:28",
-    "last_nonempty_at": "2026-12-10 18:26:28",
-    "live_count": 2,
+    "last_updated": "2026-12-10 19:49:16",
+    "last_nonempty_at": "2026-12-10 19:49:16",
+    "live_count": 3,
     "archived_count": 200,
     "active_matches": 18,
     "llm_providers": [
@@ -3047,6 +3062,6 @@
       "openrouter"
     ],
     "fuzzy_index": true,
-    "checked_at": "2026-12-10 18:26:28"
+    "checked_at": "2026-12-10 19:49:16"
   }
 }
