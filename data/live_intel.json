@@ -1,7 +1,37 @@
 {
-  "updated_at": "2026-12-11 00:24:37",
-  "total_tips": 6,
+  "updated_at": "2026-12-11 01:23:54",
+  "total_tips": 8,
   "live_feed": [
+    {
+      "id": 21252,
+      "channel": "letalbets",
+      "time": "2026-12-10 22:25",
+      "code": "周四006",
+      "key": "20261211_周四006",
+      "league": "欧罗巴",
+      "category": "推单·已开赛",
+      "is_tip": true,
+      "match": "AC米兰 VS 桑德兰",
+      "chinese": "周四欧罗巴，(AC米兰)对(桑德兰)，盯黄牌大小。外盘开大4.5张，水2.10，最低1.95，多家机构同步跟，看牌数不会少。硬仗犯规多，按大4.5打。",
+      "original": "UEFA Europa League AC Milan - Sunderland Más de 4.5 tarjetas Cuota: 2.10 Stake: 1.5 Casa: Winamax Cuota mínima: 1.95 Alternativas: .17 Retabet, .15 Luckia, .11 ",
+      "translated": true,
+      "channel_weight": 0.5
+    },
+    {
+      "id": 21237,
+      "channel": "TipstrrTips",
+      "time": "2026-12-10 20:58",
+      "code": "周四006",
+      "key": "20261211_周四006",
+      "league": "欧罗巴",
+      "category": "推单·已开赛",
+      "is_tip": true,
+      "match": "AC米兰 VS 桑德兰",
+      "chinese": "周四006欧罗巴，米兰主场让球桑德兰，机构开1.91主胜认定米兰被低估。阵容齐整无核心缺阵，盘口水位平稳未见热推，主胜立单防平。",
+      "original": "Our daily free football pick comes from Football Tips 1111 , who believes AC Milan appear overpriced at just shy of even money to get the better of Sunderland i",
+      "translated": true,
+      "channel_weight": 0.5
+    },
     {
       "id": 21143,
       "channel": "olimpbet",
@@ -3097,9 +3127,9 @@
   ],
   "health": {
     "stale": false,
-    "last_updated": "2026-12-11 00:24:37",
-    "last_nonempty_at": "2026-12-11 00:24:37",
-    "live_count": 6,
+    "last_updated": "2026-12-11 01:23:54",
+    "last_nonempty_at": "2026-12-11 01:23:54",
+    "live_count": 8,
     "archived_count": 200,
     "active_matches": 18,
     "llm_providers": [
@@ -3107,6 +3137,6 @@
       "openrouter"
     ],
     "fuzzy_index": true,
-    "checked_at": "2026-12-11 00:24:37"
+    "checked_at": "2026-12-11 01:23:54"
   }
 }
