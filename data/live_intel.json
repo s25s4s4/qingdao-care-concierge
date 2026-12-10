@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-11 03:27:50",
-  "total_tips": 9,
+  "updated_at": "2026-12-11 04:24:40",
+  "total_tips": 6,
   "live_feed": [
     {
       "id": 21302,
@@ -44,51 +44,6 @@
       "match": "AC米兰 VS 桑德兰",
       "chinese": "周四006欧罗巴，米兰主场让球桑德兰，机构开1.91主胜认定米兰被低估。阵容齐整无核心缺阵，盘口水位平稳未见热推，主胜立单防平。",
       "original": "Our daily free football pick comes from Football Tips 1111 , who believes AC Milan appear overpriced at just shy of even money to get the better of Sunderland i",
-      "translated": true,
-      "channel_weight": 0.5
-    },
-    {
-      "id": 21143,
-      "channel": "olimpbet",
-      "time": "2026-12-10 15:04",
-      "code": "周四001",
-      "key": "20261211_周四001",
-      "league": "欧罗巴",
-      "category": "赛前军情",
-      "is_tip": false,
-      "match": "马赛 VS 塞尔塔",
-      "chinese": "周四欧罗巴，马赛主场迎塞尔塔。塞尔塔五连败，士气低落；机构开2.26看好马赛主胜，外盘资金偏主队。建议主胜方向，防平。量力而行。",
-      "original": "🔥 СЕГОДНЯ ПРОЩАЕМСЯ С ЛЕ И ЛК — ПОСЛЕДНИЙ ТУР В ГОДУ 👉 «Сельта» на пяти поражениях. 2.26 на «Марсель» — топ? 👉 Пять голов у Шика в трёх матчах. 1.69 на банку от",
-      "translated": true,
-      "channel_weight": 0.5
-    },
-    {
-      "id": 21154,
-      "channel": "freakbets",
-      "time": "2026-12-10 16:17",
-      "code": "周四001",
-      "key": "20261211_周四001",
-      "league": "欧罗巴",
-      "category": "赛前军情",
-      "is_tip": false,
-      "match": "马赛 VS 塞尔塔",
-      "chinese": "欧罗巴联赛本场焦点，周四001，马赛（马赛）主场迎战塞尔塔（塞尔塔），开赛时间12-11 01:45，盘口暂无明确倾向，伤情暂未公布，资金动向不明。",
-      "original": "EUROPA LEAGUE NIGHT 🟠 Last Europa night of 2026, Freaks. What's the plan? Squeeze every drop out of it. 💵 The big ones tonight 👇 🇩🇪 Leverkusen 🆚 Beşiktaş 🇹🇷 🇮🇹 ",
-      "translated": true,
-      "channel_weight": 0.5
-    },
-    {
-      "id": 21124,
-      "channel": "matchplug",
-      "time": "2026-12-10 13:29",
-      "code": "周四003",
-      "key": "20261211_周四003",
-      "league": "欧罗巴",
-      "category": "赛前军情",
-      "is_tip": false,
-      "match": "安德莱 VS 霍芬海姆",
-      "chinese": "老球探口：周四欧罗巴，安德莱赫特主场迎战霍芬海姆，机构给出大小球大2.5，水位1.55，大球方向明显，这场进球概率高，你们看准了下。伤停这边暂无核心缺阵，阵容以主力出战，就看你们胆量了，别犹豫。",
-      "original": "Anderlecht vs 1899 Hoffenheim UEFA Europa League · 17:45 UTC Market: Over 2.5 Goals Pick: Over 2.5 gls Odds: 1.55",
       "translated": true,
       "channel_weight": 0.5
     },
@@ -139,6 +94,51 @@
     }
   ],
   "archived": [
+    {
+      "id": 21143,
+      "channel": "olimpbet",
+      "time": "2026-12-10 15:04",
+      "code": "周四001",
+      "key": "20261211_周四001",
+      "league": "欧罗巴",
+      "category": "赛前军情",
+      "is_tip": false,
+      "match": "马赛 VS 塞尔塔",
+      "chinese": "周四欧罗巴，马赛主场迎塞尔塔。塞尔塔五连败，士气低落；机构开2.26看好马赛主胜，外盘资金偏主队。建议主胜方向，防平。量力而行。",
+      "original": "🔥 СЕГОДНЯ ПРОЩАЕМСЯ С ЛЕ И ЛК — ПОСЛЕДНИЙ ТУР В ГОДУ 👉 «Сельта» на пяти поражениях. 2.26 на «Марсель» — топ? 👉 Пять голов у Шика в трёх матчах. 1.69 на банку от",
+      "translated": true,
+      "channel_weight": 0.5
+    },
+    {
+      "id": 21154,
+      "channel": "freakbets",
+      "time": "2026-12-10 16:17",
+      "code": "周四001",
+      "key": "20261211_周四001",
+      "league": "欧罗巴",
+      "category": "赛前军情",
+      "is_tip": false,
+      "match": "马赛 VS 塞尔塔",
+      "chinese": "欧罗巴联赛本场焦点，周四001，马赛（马赛）主场迎战塞尔塔（塞尔塔），开赛时间12-11 01:45，盘口暂无明确倾向，伤情暂未公布，资金动向不明。",
+      "original": "EUROPA LEAGUE NIGHT 🟠 Last Europa night of 2026, Freaks. What's the plan? Squeeze every drop out of it. 💵 The big ones tonight 👇 🇩🇪 Leverkusen 🆚 Beşiktaş 🇹🇷 🇮🇹 ",
+      "translated": true,
+      "channel_weight": 0.5
+    },
+    {
+      "id": 21124,
+      "channel": "matchplug",
+      "time": "2026-12-10 13:29",
+      "code": "周四003",
+      "key": "20261211_周四003",
+      "league": "欧罗巴",
+      "category": "赛前军情",
+      "is_tip": false,
+      "match": "安德莱 VS 霍芬海姆",
+      "chinese": "老球探口：周四欧罗巴，安德莱赫特主场迎战霍芬海姆，机构给出大小球大2.5，水位1.55，大球方向明显，这场进球概率高，你们看准了下。伤停这边暂无核心缺阵，阵容以主力出战，就看你们胆量了，别犹豫。",
+      "original": "Anderlecht vs 1899 Hoffenheim UEFA Europa League · 17:45 UTC Market: Over 2.5 Goals Pick: Over 2.5 gls Odds: 1.55",
+      "translated": true,
+      "channel_weight": 0.5
+    },
     {
       "id": 20788,
       "channel": "victorspredict",
@@ -3093,65 +3093,20 @@
       "original": "⚽ Hamburger SV – Bayern München Bundesliga · Germany · kick-off 14:30 UTC Home and away numbers for this season are on the card. Bullet's prediction for this ma",
       "translated": true,
       "channel_weight": 0.5
-    },
-    {
-      "id": 17160,
-      "channel": "FabrizioRomano",
-      "time": "2026-11-28 03:29",
-      "code": "周六009",
-      "key": "20261128_周六009",
-      "league": "德甲",
-      "category": "赛前军情",
-      "is_tip": false,
-      "match": "汉堡 VS 拜仁",
-      "chinese": "本场德甲汉堡对拜仁：拜仁核心穆西亚拉右腿肌肉受伤，2026年前无法出场，进攻端少一爆点；客胜方向可留意，盘口与资金异动暂无可靠消息。",
-      "original": "🚨 ⚠️ FC Bayern confirm that Jamal Musiala sustained a muscle injury in his right thigh and will be sidelined for the time being. Musiala won’t feature anymore i",
-      "translated": true,
-      "channel_weight": 0.5
-    },
-    {
-      "id": 17109,
-      "channel": "FabrizioRomano",
-      "time": "2026-11-27 22:39",
-      "code": "周六009",
-      "key": "20261128_周六009",
-      "league": "德甲",
-      "category": "赛前军情",
-      "is_tip": false,
-      "match": "汉堡 VS 拜仁",
-      "chinese": "穆西亚拉大腿二度撕裂报销至明年，拜仁核心缺阵实力大打折扣，客让盘口必缩水，汉堡主场留手机会大增，防平博胆可博主胜。",
-      "original": "🚨 ⚠️ Jamal Musiala will be out until the beginning of 2027 for FC Bayern after suffering a muscle injury setback. Musiala has a new muscle fibre tear in his lef",
-      "translated": true,
-      "channel_weight": 0.5
-    },
-    {
-      "id": 16838,
-      "channel": "football_predictions_ai",
-      "time": "2026-11-27 01:00",
-      "code": "周六011",
-      "key": "20261128_周六011",
-      "league": "英超",
-      "category": "推单",
-      "is_tip": true,
-      "match": "曼联 VS 布伦特",
-      "chinese": "曼联对布伦特这场，机构就认双方进球，开1.47、六成三概率，倾向两队都能破门。布伦特这季8个点球全进，锋线稳当。伤停阵容没动静，盘口方向清楚，别的联赛花絮甭搭理。",
-      "original": "🏆 WEEKEND PREVIEW 🏴󠁧󠁢󠁥󠁮󠁧󠁿 Premier League 📊 Season Trends (110 matches) ⚽ Avg goals/match: 2.75 · Over 2.5 in 47% 🏠 Home win 44% · Draw 27% · Away win 29% 🎯 BTTS",
-      "translated": true,
-      "channel_weight": 0.5
     }
   ],
   "health": {
     "stale": false,
-    "last_updated": "2026-12-11 03:27:50",
-    "last_nonempty_at": "2026-12-11 03:27:50",
-    "live_count": 9,
+    "last_updated": "2026-12-11 04:24:40",
+    "last_nonempty_at": "2026-12-11 04:24:40",
+    "live_count": 6,
     "archived_count": 200,
-    "active_matches": 18,
+    "active_matches": 13,
     "llm_providers": [
       "local",
       "openrouter"
     ],
     "fuzzy_index": true,
-    "checked_at": "2026-12-11 03:27:50"
+    "checked_at": "2026-12-11 04:24:40"
   }
 }
