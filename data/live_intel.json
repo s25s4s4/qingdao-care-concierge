@@ -1,7 +1,37 @@
 {
-  "updated_at": "2026-12-11 19:18:51",
-  "total_tips": 9,
+  "updated_at": "2026-12-11 19:50:35",
+  "total_tips": 11,
   "live_feed": [
+    {
+      "id": 21541,
+      "channel": "matchplug",
+      "time": "2026-12-11 19:19",
+      "code": "周五006",
+      "key": "20261212_周五006",
+      "league": "法甲",
+      "category": "赛前军情",
+      "is_tip": false,
+      "match": "欧塞尔 VS 图卢兹",
+      "chinese": "老铁听好，周五006欧塞尔战图卢兹，机构大2.5挂1.78高水防上，两队攻强守弱无新伤，外盘大球资金狂砸盘口纹丝不动，铁大无疑！心胆稳跟上大2.5，博个痛快！",
+      "original": "Auxerre vs Toulouse Ligue 1 · 19:45 UTC Market: Over 2.5 Goals Pick: Over 2.5 gls Odds: 1.78",
+      "translated": true,
+      "channel_weight": 0.5
+    },
+    {
+      "id": 21524,
+      "channel": "FabrizioRomano",
+      "time": "2026-12-11 17:53",
+      "code": "周六015",
+      "key": "20261213_周六015",
+      "league": "英超",
+      "category": "赛前军情",
+      "is_tip": false,
+      "match": "曼城 VS 切尔西",
+      "chinese": "马帅赛前放话：曼城卫冕压力大非同一般，蓝军重建周期心态轻装上阵。客队主帅强调“挑战者”身份，暗示不死磕硬刚。盘口曼城让球退水防热，外盘客队受让方向资金涌入，防平局收割。核心伤停无新报，看客队不败博胆。",
+      "original": "🚨 Enzo Maresca when asked about the pressure at Man City compared to Chelsea: “Manchester City is a different pressure. This club achieved so many big things in",
+      "translated": true,
+      "channel_weight": 0.5
+    },
     {
       "id": 21533,
       "channel": "matchplug",
@@ -3142,9 +3172,9 @@
   ],
   "health": {
     "stale": false,
-    "last_updated": "2026-12-11 19:18:51",
-    "last_nonempty_at": "2026-12-11 19:18:51",
-    "live_count": 9,
+    "last_updated": "2026-12-11 19:50:35",
+    "last_nonempty_at": "2026-12-11 19:50:35",
+    "live_count": 11,
     "archived_count": 200,
     "active_matches": 36,
     "llm_providers": [
@@ -3152,6 +3182,6 @@
       "openrouter"
     ],
     "fuzzy_index": true,
-    "checked_at": "2026-12-11 19:18:51"
+    "checked_at": "2026-12-11 19:50:35"
   }
 }
