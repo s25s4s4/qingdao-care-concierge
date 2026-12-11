@@ -1,7 +1,52 @@
 {
-  "updated_at": "2026-12-11 21:19:30",
-  "total_tips": 12,
+  "updated_at": "2026-12-11 21:50:36",
+  "total_tips": 13,
   "live_feed": [
+    {
+      "id": 21578,
+      "channel": "matchplug",
+      "time": "2026-12-11 21:02",
+      "code": "周五005",
+      "key": "20261212_周五005",
+      "league": "意甲",
+      "category": "赛前军情",
+      "is_tip": false,
+      "match": "乌迪内斯 VS 弗洛西诺",
+      "chinese": "老规矩，周五005意甲乌迪内斯主场迎弗洛西诺内。外盘机构力挺客队角球，开弗洛西诺内大5.5角@2.1，乌迪内斯主场防线松、边路漏人，客队造角能力强。无主力伤停，角球盘水位稳健无诱导，这票做胆稳，跟上。",
+      "original": "Udinese vs Frosinone Serie A · 19:45 UTC Market: Accumulator Bet Pick: 2 over 5.5 corners Odds: 2.1",
+      "translated": true,
+      "channel_weight": 0.5
+    },
+    {
+      "id": 21533,
+      "channel": "matchplug",
+      "time": "2026-12-11 18:40",
+      "code": "周五005",
+      "key": "20261212_周五005",
+      "league": "意甲",
+      "category": "赛前军情",
+      "is_tip": false,
+      "match": "乌迪内斯 VS 弗洛西诺",
+      "chinese": "周五005意甲（乌迪内斯）主场迎战（弗洛西诺），双方均有得分，赔率1.5，机构看好，盘口偏高胜率，开赛19:45，暂无伤情。",
+      "original": "Udinese vs Frosinone Serie A · 19:45 UTC Market: BTTS/GG Pick: GG Odds: 1.5",
+      "translated": true,
+      "channel_weight": 0.5
+    },
+    {
+      "id": 21484,
+      "channel": "forepitch_tips",
+      "time": "2026-12-11 16:02",
+      "code": "周五005",
+      "key": "20261212_周五005",
+      "league": "意甲",
+      "category": "赛前军情",
+      "is_tip": false,
+      "match": "乌迪内斯 VS 弗洛西诺",
+      "chinese": "周五005意甲乌迪内斯（主）对弗洛西诺（客），客胜概率四六领跑，机构态度强烈偏向客胜，盘口水位中上，暂无伤停与阵容变动。",
+      "original": "📋 Round preview 1 · X · 2 Premier League Fulham — Brentford: 34% · 29% · 37% Ipswich Town — Newcastle United: 22% · 26% · 52% Liverpool — Leeds United: 58% · 24",
+      "translated": true,
+      "channel_weight": 0.5
+    },
     {
       "id": 21564,
       "channel": "forepitch_tips",
@@ -44,36 +89,6 @@
       "match": "曼城 VS 切尔西",
       "chinese": "马帅赛前放话：曼城卫冕压力大非同一般，蓝军重建周期心态轻装上阵。客队主帅强调“挑战者”身份，暗示不死磕硬刚。盘口曼城让球退水防热，外盘客队受让方向资金涌入，防平局收割。核心伤停无新报，看客队不败博胆。",
       "original": "🚨 Enzo Maresca when asked about the pressure at Man City compared to Chelsea: “Manchester City is a different pressure. This club achieved so many big things in",
-      "translated": true,
-      "channel_weight": 0.5
-    },
-    {
-      "id": 21533,
-      "channel": "matchplug",
-      "time": "2026-12-11 18:40",
-      "code": "周五005",
-      "key": "20261212_周五005",
-      "league": "意甲",
-      "category": "赛前军情",
-      "is_tip": false,
-      "match": "乌迪内斯 VS 弗洛西诺",
-      "chinese": "周五005意甲（乌迪内斯）主场迎战（弗洛西诺），双方均有得分，赔率1.5，机构看好，盘口偏高胜率，开赛19:45，暂无伤情。",
-      "original": "Udinese vs Frosinone Serie A · 19:45 UTC Market: BTTS/GG Pick: GG Odds: 1.5",
-      "translated": true,
-      "channel_weight": 0.5
-    },
-    {
-      "id": 21484,
-      "channel": "forepitch_tips",
-      "time": "2026-12-11 16:02",
-      "code": "周五005",
-      "key": "20261212_周五005",
-      "league": "意甲",
-      "category": "赛前军情",
-      "is_tip": false,
-      "match": "乌迪内斯 VS 弗洛西诺",
-      "chinese": "周五005意甲乌迪内斯（主）对弗洛西诺（客），客胜概率四六领跑，机构态度强烈偏向客胜，盘口水位中上，暂无伤停与阵容变动。",
-      "original": "📋 Round preview 1 · X · 2 Premier League Fulham — Brentford: 34% · 29% · 37% Ipswich Town — Newcastle United: 22% · 26% · 52% Liverpool — Leeds United: 58% · 24",
       "translated": true,
       "channel_weight": 0.5
     },
@@ -3187,9 +3202,9 @@
   ],
   "health": {
     "stale": false,
-    "last_updated": "2026-12-11 21:19:30",
-    "last_nonempty_at": "2026-12-11 21:19:30",
-    "live_count": 12,
+    "last_updated": "2026-12-11 21:50:36",
+    "last_nonempty_at": "2026-12-11 21:50:36",
+    "live_count": 13,
     "archived_count": 200,
     "active_matches": 35,
     "llm_providers": [
@@ -3197,6 +3212,6 @@
       "openrouter"
     ],
     "fuzzy_index": true,
-    "checked_at": "2026-12-11 21:19:30"
+    "checked_at": "2026-12-11 21:50:36"
   }
 }
