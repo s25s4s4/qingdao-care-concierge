@@ -1,7 +1,52 @@
 {
-  "updated_at": "2026-12-12 03:10:29",
+  "updated_at": "2026-12-12 04:50:29",
   "total_tips": 19,
   "live_feed": [
+    {
+      "id": 21650,
+      "channel": "forepitch_tips",
+      "time": "2026-12-12 01:20",
+      "code": "周五006",
+      "key": "20261212_周五006",
+      "league": "法甲",
+      "category": "赛前军情",
+      "is_tip": false,
+      "match": "欧塞尔 VS 图卢兹",
+      "chinese": "周五006法甲（欧塞尔）主场迎战（图卢兹），主胜23%，平局28%，客胜49%，模型倾向3.5球以下，预计进球1-2，预期进球1.0-1.5，盘口稳，无主要伤停。",
+      "original": "⚽ Ligue 1 · 11 December, 19:45 UTC Auxerre — Toulouse The odds lean one way. 🎯 Main pick: Under 3.5 goals · 68% Home 23% · Draw 28% · Away 49% · X2 77% both sco",
+      "translated": true,
+      "channel_weight": 0.5
+    },
+    {
+      "id": 21564,
+      "channel": "forepitch_tips",
+      "time": "2026-12-11 20:01",
+      "code": "周五006",
+      "key": "20261212_周五006",
+      "league": "法甲",
+      "category": "赛前军情",
+      "is_tip": false,
+      "match": "欧塞尔 VS 图卢兹",
+      "chinese": "模型看好小球，3.5大球概率模型75%对市场68%，溢价6个点，机构防上限。两队近期攻乏力守稳健，首发无新伤，盘口水位持续压低大球门槛，外盘智能钱流向小球。建议：主流3.5小球，博胆2-3球。",
+      "original": "🆚 Model vs market Auxerre — Toulouse · Ligue 1, 19:45 UTC Under 3.5 goals: model 75% , market 68% . The model rates this outcome higher than the market: a 6 pp ",
+      "translated": true,
+      "channel_weight": 0.5
+    },
+    {
+      "id": 21541,
+      "channel": "matchplug",
+      "time": "2026-12-11 19:19",
+      "code": "周五006",
+      "key": "20261212_周五006",
+      "league": "法甲",
+      "category": "赛前军情",
+      "is_tip": false,
+      "match": "欧塞尔 VS 图卢兹",
+      "chinese": "老铁听好，周五006欧塞尔战图卢兹，机构大2.5挂1.78高水防上，两队攻强守弱无新伤，外盘大球资金狂砸盘口纹丝不动，铁大无疑！心胆稳跟上大2.5，博个痛快！",
+      "original": "Auxerre vs Toulouse Ligue 1 · 19:45 UTC Market: Over 2.5 Goals Pick: Over 2.5 gls Odds: 1.78",
+      "translated": true,
+      "channel_weight": 0.5
+    },
     {
       "id": 21670,
       "channel": "bad_man_betting_tips",
@@ -138,21 +183,6 @@
       "channel_weight": 0.5
     },
     {
-      "id": 21483,
-      "channel": "todaysoccertips",
-      "time": "2026-12-11 16:26",
-      "code": "周五003",
-      "key": "20261212_周五003",
-      "league": "德乙",
-      "category": "推单·已开赛",
-      "is_tip": true,
-      "match": "马格德堡 VS 纽伦堡",
-      "chinese": "周五德乙，马格德堡主场对纽伦堡。外盘早盘看主胜，机构态度偏主队。伤停和水位原文没带，老客进店看贴单再定。",
-      "original": "⚽ Today FREE ✅ Soccer predictions: Antalyaspor - Manisa FK ⚽ prediction: 1 Magdeburg - Nurnberg ⚽ prediction: 1 A. Lustenau - Hartberg ⚽ prediction: 1X Hussein ",
-      "translated": true,
-      "channel_weight": 0.5
-    },
-    {
       "id": 21617,
       "channel": "feedinco",
       "time": "2026-12-11 23:05",
@@ -213,36 +243,6 @@
       "channel_weight": 0.5
     },
     {
-      "id": 21564,
-      "channel": "forepitch_tips",
-      "time": "2026-12-11 20:01",
-      "code": "周五006",
-      "key": "20261212_周五006",
-      "league": "法甲",
-      "category": "赛前军情",
-      "is_tip": false,
-      "match": "欧塞尔 VS 图卢兹",
-      "chinese": "模型看好小球，3.5大球概率模型75%对市场68%，溢价6个点，机构防上限。两队近期攻乏力守稳健，首发无新伤，盘口水位持续压低大球门槛，外盘智能钱流向小球。建议：主流3.5小球，博胆2-3球。",
-      "original": "🆚 Model vs market Auxerre — Toulouse · Ligue 1, 19:45 UTC Under 3.5 goals: model 75% , market 68% . The model rates this outcome higher than the market: a 6 pp ",
-      "translated": true,
-      "channel_weight": 0.5
-    },
-    {
-      "id": 21541,
-      "channel": "matchplug",
-      "time": "2026-12-11 19:19",
-      "code": "周五006",
-      "key": "20261212_周五006",
-      "league": "法甲",
-      "category": "赛前军情",
-      "is_tip": false,
-      "match": "欧塞尔 VS 图卢兹",
-      "chinese": "老铁听好，周五006欧塞尔战图卢兹，机构大2.5挂1.78高水防上，两队攻强守弱无新伤，外盘大球资金狂砸盘口纹丝不动，铁大无疑！心胆稳跟上大2.5，博个痛快！",
-      "original": "Auxerre vs Toulouse Ligue 1 · 19:45 UTC Market: Over 2.5 Goals Pick: Over 2.5 gls Odds: 1.78",
-      "translated": true,
-      "channel_weight": 0.5
-    },
-    {
       "id": 21512,
       "channel": "prognozy",
       "time": "2026-12-11 17:18",
@@ -289,6 +289,21 @@
     }
   ],
   "archived": [
+    {
+      "id": 21483,
+      "channel": "todaysoccertips",
+      "time": "2026-12-11 16:26",
+      "code": "周五003",
+      "key": "20261212_周五003",
+      "league": "德乙",
+      "category": "推单·已开赛",
+      "is_tip": true,
+      "match": "马格德堡 VS 纽伦堡",
+      "chinese": "周五德乙，马格德堡主场对纽伦堡。外盘早盘看主胜，机构态度偏主队。伤停和水位原文没带，老客进店看贴单再定。",
+      "original": "⚽ Today FREE ✅ Soccer predictions: Antalyaspor - Manisa FK ⚽ prediction: 1 Magdeburg - Nurnberg ⚽ prediction: 1 A. Lustenau - Hartberg ⚽ prediction: 1X Hussein ",
+      "translated": true,
+      "channel_weight": 0.5
+    },
     {
       "id": 21460,
       "channel": "olimpbet",
@@ -3273,35 +3288,20 @@
       "original": "📊 Ipswich vs Villa Stats Pack. On the verge of a Bet Builder winner in Leeds. I’ve got another Bet Builder for this one on my website. 💻 Load it: Enjoy the game",
       "translated": true,
       "channel_weight": 0.5
-    },
-    {
-      "id": 16983,
-      "channel": "football_predictions_ai",
-      "time": "2026-11-27 15:00",
-      "code": "周六018",
-      "key": "20261129_周六018",
-      "league": "德甲",
-      "category": "推单",
-      "is_tip": true,
-      "match": "斯图加特 VS 法兰克福",
-      "chinese": "周六018 斯图加特坐镇法兰克福，外盘三串一头胆锁定双方进球@1.30，德甲攻大守小典型局，伤停无核心变动，盘口纹丝不动，单博双响炮稳健。",
-      "original": "🎰 WEEKEND ACCUMULATOR 1. 🇩🇪 Bundesliga VfB Stuttgart vs Eintracht Frankfurt · Sat 17:30 UTC 💡 BTTS: Yes @ 1.30 2. 🇪🇸 La Liga Real Madrid vs Alaves · Sat 20:00 U",
-      "translated": true,
-      "channel_weight": 0.5
     }
   ],
   "health": {
     "stale": false,
-    "last_updated": "2026-12-12 03:10:29",
-    "last_nonempty_at": "2026-12-12 03:10:29",
+    "last_updated": "2026-12-12 04:50:29",
+    "last_nonempty_at": "2026-12-12 04:50:29",
     "live_count": 19,
     "archived_count": 200,
-    "active_matches": 35,
+    "active_matches": 34,
     "llm_providers": [
       "local",
       "openrouter"
     ],
     "fuzzy_index": true,
-    "checked_at": "2026-12-12 03:10:29"
+    "checked_at": "2026-12-12 04:50:29"
   }
 }
