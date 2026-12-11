@@ -1,7 +1,37 @@
 {
-  "updated_at": "2026-12-11 21:50:36",
-  "total_tips": 13,
+  "updated_at": "2026-12-11 22:24:30",
+  "total_tips": 14,
   "live_feed": [
+    {
+      "id": 21566,
+      "channel": "TipstrrTips",
+      "time": "2026-12-11 20:52",
+      "code": "周五004",
+      "key": "20261212_周五004",
+      "league": "德甲",
+      "category": "推单·已开赛",
+      "is_tip": true,
+      "match": "汉堡 VS 沙尔克04",
+      "chinese": "外盘推手重推汉堡主胜，指数2.25高看一线，直奔三分而来。伤停暂无内幕消息，盘口水位稳健无波。老规矩：信主场不信名气，单博主胜防平局。",
+      "original": "Our first free football tip of the weekend comes from The Low Service , who is recommending Hamburg at better than even money to pick up all three points from F",
+      "translated": true,
+      "channel_weight": 0.5
+    },
+    {
+      "id": 21518,
+      "channel": "matchplug",
+      "time": "2026-12-11 17:36",
+      "code": "周五004",
+      "key": "20261212_周五004",
+      "league": "德甲",
+      "category": "赛前军情",
+      "is_tip": false,
+      "match": "汉堡 VS 沙尔克04",
+      "chinese": "周五汉堡对沙尔克04，我选双方进球，赔1.61。两队近来攻防漏洞多，进球大门大开，本场双方都有球进概率很大。老规矩，量力而行，祝中。",
+      "original": "Hamburger SV vs FC Schalke 04 Bundesliga · 19:30 UTC Market: BTTS/GG Pick: GG Odds: 1.61",
+      "translated": true,
+      "channel_weight": 0.5
+    },
     {
       "id": 21578,
       "channel": "matchplug",
@@ -119,21 +149,6 @@
       "match": "利物浦 VS 利兹联",
       "chinese": "周六012英超，利物浦（利兹联）主场迎战，比赛时间12-12 23:00，目前机构未公布具体盘口，无伤病与轮换报告，投注请持续关注盘口变动。",
       "original": "🔥 ЖБ ПРОГНОЗЫ НА ТОП МАТЧИ СУББОТЫ 🏴󠁧󠁢󠁥󠁮󠁧󠁿 Манчестер Сити - Челси 🏴󠁧󠁢󠁥󠁮󠁧󠁿 🏴󠁧󠁢󠁥󠁮󠁧󠁿 Ливерпуль - Лидс Юнайтед ⚽️ 🔜",
-      "translated": true,
-      "channel_weight": 0.5
-    },
-    {
-      "id": 21518,
-      "channel": "matchplug",
-      "time": "2026-12-11 17:36",
-      "code": "周五004",
-      "key": "20261212_周五004",
-      "league": "德甲",
-      "category": "赛前军情",
-      "is_tip": false,
-      "match": "汉堡 VS 沙尔克04",
-      "chinese": "周五汉堡对沙尔克04，我选双方进球，赔1.61。两队近来攻防漏洞多，进球大门大开，本场双方都有球进概率很大。老规矩，量力而行，祝中。",
-      "original": "Hamburger SV vs FC Schalke 04 Bundesliga · 19:30 UTC Market: BTTS/GG Pick: GG Odds: 1.61",
       "translated": true,
       "channel_weight": 0.5
     },
@@ -3202,9 +3217,9 @@
   ],
   "health": {
     "stale": false,
-    "last_updated": "2026-12-11 21:50:36",
-    "last_nonempty_at": "2026-12-11 21:50:36",
-    "live_count": 13,
+    "last_updated": "2026-12-11 22:24:30",
+    "last_nonempty_at": "2026-12-11 22:24:30",
+    "live_count": 14,
     "archived_count": 200,
     "active_matches": 35,
     "llm_providers": [
@@ -3212,6 +3227,6 @@
       "openrouter"
     ],
     "fuzzy_index": true,
-    "checked_at": "2026-12-11 21:50:36"
+    "checked_at": "2026-12-11 22:24:30"
   }
 }
