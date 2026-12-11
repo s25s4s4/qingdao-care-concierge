@@ -1,7 +1,22 @@
 {
-  "updated_at": "2026-12-12 00:07:27",
-  "total_tips": 15,
+  "updated_at": "2026-12-12 01:02:13",
+  "total_tips": 16,
   "live_feed": [
+    {
+      "id": 21483,
+      "channel": "todaysoccertips",
+      "time": "2026-12-11 16:26",
+      "code": "周五003",
+      "key": "20261212_周五003",
+      "league": "德乙",
+      "category": "推单·已开赛",
+      "is_tip": true,
+      "match": "马格德堡 VS 纽伦堡",
+      "chinese": "周五德乙，马格德堡主场对纽伦堡。外盘早盘看主胜，机构态度偏主队。伤停和水位原文没带，老客进店看贴单再定。",
+      "original": "⚽ Today FREE ✅ Soccer predictions: Antalyaspor - Manisa FK ⚽ prediction: 1 Magdeburg - Nurnberg ⚽ prediction: 1 A. Lustenau - Hartberg ⚽ prediction: 1X Hussein ",
+      "translated": true,
+      "channel_weight": 0.5
+    },
     {
       "id": 21617,
       "channel": "feedinco",
@@ -3232,9 +3247,9 @@
   ],
   "health": {
     "stale": false,
-    "last_updated": "2026-12-12 00:07:27",
-    "last_nonempty_at": "2026-12-12 00:07:27",
-    "live_count": 15,
+    "last_updated": "2026-12-12 01:02:13",
+    "last_nonempty_at": "2026-12-12 01:02:13",
+    "live_count": 16,
     "archived_count": 200,
     "active_matches": 35,
     "llm_providers": [
@@ -3242,6 +3257,6 @@
       "openrouter"
     ],
     "fuzzy_index": true,
-    "checked_at": "2026-12-12 00:07:27"
+    "checked_at": "2026-12-12 01:02:13"
   }
 }
