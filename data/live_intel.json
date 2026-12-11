@@ -1,7 +1,23 @@
 {
-  "updated_at": "2026-12-11 06:31:34",
-  "total_tips": 0,
-  "live_feed": [],
+  "updated_at": "2026-12-11 11:37:31",
+  "total_tips": 1,
+  "live_feed": [
+    {
+      "id": 21281,
+      "channel": "football_predictions_ai",
+      "time": "2026-12-11 01:00",
+      "code": "周六010",
+      "key": "20261212_周六010",
+      "league": "英超",
+      "category": "推单",
+      "is_tip": true,
+      "match": "伊普斯 VS 纽卡斯尔",
+      "chinese": "周六伊普斯主场迎纽卡，外盘看双方都有进球，水1.52可关注。英超主队不败率高，两边进球概率过半。无伤停和盘口变动",
+      "original": "🏆 WEEKEND PREVIEW 🏴󠁧󠁢󠁥󠁮󠁧󠁿 Premier League 📊 Season Trends (140 matches) ⚽ Avg goals/match: 2.75 · Over 2.5 in 49% 🏠 Home win 42% · Draw 30% · Away win 28% 🎯 BTTS",
+      "translated": true,
+      "channel_weight": 0.5
+    }
+  ],
   "archived": [
     {
       "id": 21302,
@@ -3006,16 +3022,16 @@
   ],
   "health": {
     "stale": false,
-    "last_updated": "2026-12-11 06:31:34",
-    "last_nonempty_at": "2026-12-11 06:01:17",
-    "live_count": 0,
+    "last_updated": "2026-12-11 11:37:31",
+    "last_nonempty_at": "2026-12-11 11:37:31",
+    "live_count": 1,
     "archived_count": 200,
-    "active_matches": 8,
+    "active_matches": 37,
     "llm_providers": [
       "local",
       "openrouter"
     ],
     "fuzzy_index": true,
-    "checked_at": "2026-12-11 06:31:34"
+    "checked_at": "2026-12-11 11:37:31"
   }
 }
