@@ -1,7 +1,22 @@
 {
-  "updated_at": "2026-12-11 19:50:35",
-  "total_tips": 11,
+  "updated_at": "2026-12-11 21:19:30",
+  "total_tips": 12,
   "live_feed": [
+    {
+      "id": 21564,
+      "channel": "forepitch_tips",
+      "time": "2026-12-11 20:01",
+      "code": "周五006",
+      "key": "20261212_周五006",
+      "league": "法甲",
+      "category": "赛前军情",
+      "is_tip": false,
+      "match": "欧塞尔 VS 图卢兹",
+      "chinese": "模型看好小球，3.5大球概率模型75%对市场68%，溢价6个点，机构防上限。两队近期攻乏力守稳健，首发无新伤，盘口水位持续压低大球门槛，外盘智能钱流向小球。建议：主流3.5小球，博胆2-3球。",
+      "original": "🆚 Model vs market Auxerre — Toulouse · Ligue 1, 19:45 UTC Under 3.5 goals: model 75% , market 68% . The model rates this outcome higher than the market: a 6 pp ",
+      "translated": true,
+      "channel_weight": 0.5
+    },
     {
       "id": 21541,
       "channel": "matchplug",
@@ -3172,16 +3187,16 @@
   ],
   "health": {
     "stale": false,
-    "last_updated": "2026-12-11 19:50:35",
-    "last_nonempty_at": "2026-12-11 19:50:35",
-    "live_count": 11,
+    "last_updated": "2026-12-11 21:19:30",
+    "last_nonempty_at": "2026-12-11 21:19:30",
+    "live_count": 12,
     "archived_count": 200,
-    "active_matches": 36,
+    "active_matches": 35,
     "llm_providers": [
       "local",
       "openrouter"
     ],
     "fuzzy_index": true,
-    "checked_at": "2026-12-11 19:50:35"
+    "checked_at": "2026-12-11 21:19:30"
   }
 }
