@@ -1,7 +1,22 @@
 {
-  "updated_at": "2026-12-11 22:24:30",
-  "total_tips": 14,
+  "updated_at": "2026-12-12 00:07:27",
+  "total_tips": 15,
   "live_feed": [
+    {
+      "id": 21617,
+      "channel": "feedinco",
+      "time": "2026-12-11 23:05",
+      "code": "周六017",
+      "key": "20261213_周六017",
+      "league": "荷甲",
+      "category": "赛前军情",
+      "is_tip": false,
+      "match": "海伦芬 VS 前进之鹰",
+      "chinese": "周六(荷甲海伦芬)主场迎战(前进之鹰)，盘口显示大球，机构倾向高分，两队近期状态火热，且机构资金持续流入，投注大球更具价值。",
+      "original": "FEEDINCO.com Tips for Saturday, 12 December 1X - Al-Nassr Riyadh - Al-Shabab Riyadh 2 - Málaga - FC Barcelona O1.5 - Heerenveen - Go Ahead Eagles X2 - Eyüpspor ",
+      "translated": true,
+      "channel_weight": 0.7931
+    },
     {
       "id": 21566,
       "channel": "TipstrrTips",
@@ -3217,9 +3232,9 @@
   ],
   "health": {
     "stale": false,
-    "last_updated": "2026-12-11 22:24:30",
-    "last_nonempty_at": "2026-12-11 22:24:30",
-    "live_count": 14,
+    "last_updated": "2026-12-12 00:07:27",
+    "last_nonempty_at": "2026-12-12 00:07:27",
+    "live_count": 15,
     "archived_count": 200,
     "active_matches": 35,
     "llm_providers": [
@@ -3227,6 +3242,6 @@
       "openrouter"
     ],
     "fuzzy_index": true,
-    "checked_at": "2026-12-11 22:24:30"
+    "checked_at": "2026-12-12 00:07:27"
   }
 }
