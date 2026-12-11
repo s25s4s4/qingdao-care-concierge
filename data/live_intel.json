@@ -1,19 +1,34 @@
 {
-  "updated_at": "2026-12-11 17:16:36",
-  "total_tips": 4,
+  "updated_at": "2026-12-11 18:19:16",
+  "total_tips": 7,
   "live_feed": [
     {
-      "id": 21484,
-      "channel": "forepitch_tips",
-      "time": "2026-12-11 16:02",
-      "code": "周五005",
-      "key": "20261212_周五005",
-      "league": "意甲",
+      "id": 21518,
+      "channel": "matchplug",
+      "time": "2026-12-11 17:36",
+      "code": "周五004",
+      "key": "20261212_周五004",
+      "league": "德甲",
       "category": "赛前军情",
       "is_tip": false,
-      "match": "乌迪内斯 VS 弗洛西诺",
-      "chinese": "周五005意甲乌迪内斯（主）对弗洛西诺（客），客胜概率四六领跑，机构态度强烈偏向客胜，盘口水位中上，暂无伤停与阵容变动。",
-      "original": "📋 Round preview 1 · X · 2 Premier League Fulham — Brentford: 34% · 29% · 37% Ipswich Town — Newcastle United: 22% · 26% · 52% Liverpool — Leeds United: 58% · 24",
+      "match": "汉堡 VS 沙尔克04",
+      "chinese": "周五汉堡对沙尔克04，我选双方进球，赔1.61。两队近来攻防漏洞多，进球大门大开，本场双方都有球进概率很大。老规矩，量力而行，祝中。",
+      "original": "Hamburger SV vs FC Schalke 04 Bundesliga · 19:30 UTC Market: BTTS/GG Pick: GG Odds: 1.61",
+      "translated": true,
+      "channel_weight": 0.5
+    },
+    {
+      "id": 21516,
+      "channel": "ibettingxx",
+      "time": "2026-12-11 17:40",
+      "code": "周五008",
+      "key": "20261212_周五008",
+      "league": "西甲",
+      "category": "推单",
+      "is_tip": true,
+      "match": "埃尔切 VS 塞维利亚",
+      "chinese": "本场周五008西甲，埃尔切（主）对阵塞维利亚（客），盘口推荐大于1.5球，赔率0.29，模型84%胜率，价值本9.6分。",
+      "original": "🎯 FREE CARD 📅 Fri 11 Dec ━━━━━━━━━━━━━━ 🔥 Banker single 🏆 LaLiga · 🕒 20:00 UTC ⭐ Elche vs Sevilla 🎯 Over 1.5 .29 📊 Model 84% · Value +9.6 pts ━━━━━━━━━━━━━━ 🎟️ ",
       "translated": true,
       "channel_weight": 0.5
     },
@@ -44,6 +59,36 @@
       "match": "埃尔切 VS 塞维利亚",
       "chinese": "本场西甲 (埃尔切) 对 (塞维利亚) 让球-1.5, 赔率1.97, 机构倾向塞维利亚, 近3场塞维利亚共入18球, 伤停阵容无变, 外盘流向主让。",
       "original": "😏 САМЫЙ НИШЕВЫЙ ДАЙДЖЕСТ! ГРУЗИМ НА ВХЛ, ЕВРОЛИГУ И ЛА ЛИГУ 👉 У «Химика» 5 побед подряд. Обыграет и «Олимпию» за 1.55? 👉 В Евролиге зарубятся лидеры турнира. Жд",
+      "translated": true,
+      "channel_weight": 0.5
+    },
+    {
+      "id": 21513,
+      "channel": "stavki",
+      "time": "2026-12-11 17:18",
+      "code": "周六012",
+      "key": "20261212_周六012",
+      "league": "英超",
+      "category": "赛前军情",
+      "is_tip": false,
+      "match": "利物浦 VS 利兹联",
+      "chinese": "周六012英超，利物浦（利兹联）主场迎战，比赛时间12-12 23:00，目前机构未公布具体盘口，无伤病与轮换报告，投注请持续关注盘口变动。",
+      "original": "🔥 ЖБ ПРОГНОЗЫ НА ТОП МАТЧИ СУББОТЫ 🏴󠁧󠁢󠁥󠁮󠁧󠁿 Манчестер Сити - Челси 🏴󠁧󠁢󠁥󠁮󠁧󠁿 🏴󠁧󠁢󠁥󠁮󠁧󠁿 Ливерпуль - Лидс Юнайтед ⚽️ 🔜",
+      "translated": true,
+      "channel_weight": 0.5
+    },
+    {
+      "id": 21484,
+      "channel": "forepitch_tips",
+      "time": "2026-12-11 16:02",
+      "code": "周五005",
+      "key": "20261212_周五005",
+      "league": "意甲",
+      "category": "赛前军情",
+      "is_tip": false,
+      "match": "乌迪内斯 VS 弗洛西诺",
+      "chinese": "周五005意甲乌迪内斯（主）对弗洛西诺（客），客胜概率四六领跑，机构态度强烈偏向客胜，盘口水位中上，暂无伤停与阵容变动。",
+      "original": "📋 Round preview 1 · X · 2 Premier League Fulham — Brentford: 34% · 29% · 37% Ipswich Town — Newcastle United: 22% · 26% · 52% Liverpool — Leeds United: 58% · 24",
       "translated": true,
       "channel_weight": 0.5
     },
@@ -3067,9 +3112,9 @@
   ],
   "health": {
     "stale": false,
-    "last_updated": "2026-12-11 17:16:36",
-    "last_nonempty_at": "2026-12-11 17:16:36",
-    "live_count": 4,
+    "last_updated": "2026-12-11 18:19:16",
+    "last_nonempty_at": "2026-12-11 18:19:16",
+    "live_count": 7,
     "archived_count": 200,
     "active_matches": 37,
     "llm_providers": [
@@ -3077,6 +3122,6 @@
       "openrouter"
     ],
     "fuzzy_index": true,
-    "checked_at": "2026-12-11 17:16:36"
+    "checked_at": "2026-12-11 18:19:16"
   }
 }
