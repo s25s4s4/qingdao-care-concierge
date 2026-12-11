@@ -1,7 +1,22 @@
 {
-  "updated_at": "2026-12-11 11:37:31",
-  "total_tips": 1,
+  "updated_at": "2026-12-11 16:14:03",
+  "total_tips": 2,
   "live_feed": [
+    {
+      "id": 21460,
+      "channel": "olimpbet",
+      "time": "2026-12-11 15:04",
+      "code": "周五008",
+      "key": "20261212_周五008",
+      "league": "西甲",
+      "category": "赛前军情",
+      "is_tip": false,
+      "match": "埃尔切 VS 塞维利亚",
+      "chinese": "本场西甲 (埃尔切) 对 (塞维利亚) 让球-1.5, 赔率1.97, 机构倾向塞维利亚, 近3场塞维利亚共入18球, 伤停阵容无变, 外盘流向主让。",
+      "original": "😏 САМЫЙ НИШЕВЫЙ ДАЙДЖЕСТ! ГРУЗИМ НА ВХЛ, ЕВРОЛИГУ И ЛА ЛИГУ 👉 У «Химика» 5 побед подряд. Обыграет и «Олимпию» за 1.55? 👉 В Евролиге зарубятся лидеры турнира. Жд",
+      "translated": true,
+      "channel_weight": 0.5
+    },
     {
       "id": 21281,
       "channel": "football_predictions_ai",
@@ -3022,9 +3037,9 @@
   ],
   "health": {
     "stale": false,
-    "last_updated": "2026-12-11 11:37:31",
-    "last_nonempty_at": "2026-12-11 11:37:31",
-    "live_count": 1,
+    "last_updated": "2026-12-11 16:14:03",
+    "last_nonempty_at": "2026-12-11 16:14:03",
+    "live_count": 2,
     "archived_count": 200,
     "active_matches": 37,
     "llm_providers": [
@@ -3032,6 +3047,6 @@
       "openrouter"
     ],
     "fuzzy_index": true,
-    "checked_at": "2026-12-11 11:37:31"
+    "checked_at": "2026-12-11 16:14:03"
   }
 }
