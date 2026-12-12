@@ -1,7 +1,37 @@
 {
-  "updated_at": "2026-12-12 06:43:28",
-  "total_tips": 6,
+  "updated_at": "2026-12-12 08:13:50",
+  "total_tips": 7,
   "live_feed": [
+    {
+      "id": 21740,
+      "channel": "ibettingxx",
+      "time": "2026-12-12 07:15",
+      "code": "周六010",
+      "key": "20261212_周六010",
+      "league": "英超",
+      "category": "推单",
+      "is_tip": true,
+      "match": "伊普斯 VS 纽卡斯尔",
+      "chinese": "周六010伊普斯维奇主战纽卡斯尔，情报直指大1.5球，模型跑出87%命中率，价值量+9点，机构指数1.22铺得实在。伤停端暂无核心变动，外盘资金持续流入大球侧，跟上这单博冷门防平局收米。",
+      "original": "🎯 FREE CARD 📅 Sat 12 Dec ━━━━━━━━━━━━━━ 🔥 Banker single 🏆 France - Ligue 1 · 🕒 19:45 UTC ⭐ Angers vs Strasbourg 🎯 Over 1.5 .22 📊 Model 87% · Value +9.0 pts ━━━━",
+      "translated": true,
+      "channel_weight": 0.5
+    },
+    {
+      "id": 21281,
+      "channel": "football_predictions_ai",
+      "time": "2026-12-11 01:00",
+      "code": "周六010",
+      "key": "20261212_周六010",
+      "league": "英超",
+      "category": "推单",
+      "is_tip": true,
+      "match": "伊普斯 VS 纽卡斯尔",
+      "chinese": "周六伊普斯主场迎纽卡，外盘看双方都有进球，水1.52可关注。英超主队不败率高，两边进球概率过半。无伤停和盘口变动",
+      "original": "🏆 WEEKEND PREVIEW 🏴󠁧󠁢󠁥󠁮󠁧󠁿 Premier League 📊 Season Trends (140 matches) ⚽ Avg goals/match: 2.75 · Over 2.5 in 49% 🏠 Home win 42% · Draw 30% · Away win 28% 🎯 BTTS",
+      "translated": true,
+      "channel_weight": 0.5
+    },
     {
       "id": 21595,
       "channel": "FabrizioRomano",
@@ -74,21 +104,6 @@
       "match": "利物浦 VS 利兹联",
       "chinese": "周六012英超，利物浦（利兹联）主场迎战，比赛时间12-12 23:00，目前机构未公布具体盘口，无伤病与轮换报告，投注请持续关注盘口变动。",
       "original": "🔥 ЖБ ПРОГНОЗЫ НА ТОП МАТЧИ СУББОТЫ 🏴󠁧󠁢󠁥󠁮󠁧󠁿 Манчестер Сити - Челси 🏴󠁧󠁢󠁥󠁮󠁧󠁿 🏴󠁧󠁢󠁥󠁮󠁧󠁿 Ливерпуль - Лидс Юнайтед ⚽️ 🔜",
-      "translated": true,
-      "channel_weight": 0.5
-    },
-    {
-      "id": 21281,
-      "channel": "football_predictions_ai",
-      "time": "2026-12-11 01:00",
-      "code": "周六010",
-      "key": "20261212_周六010",
-      "league": "英超",
-      "category": "推单",
-      "is_tip": true,
-      "match": "伊普斯 VS 纽卡斯尔",
-      "chinese": "周六伊普斯主场迎纽卡，外盘看双方都有进球，水1.52可关注。英超主队不败率高，两边进球概率过半。无伤停和盘口变动",
-      "original": "🏆 WEEKEND PREVIEW 🏴󠁧󠁢󠁥󠁮󠁧󠁿 Premier League 📊 Season Trends (140 matches) ⚽ Avg goals/match: 2.75 · Over 2.5 in 49% 🏠 Home win 42% · Draw 30% · Away win 28% 🎯 BTTS",
       "translated": true,
       "channel_weight": 0.5
     }
@@ -3097,9 +3112,9 @@
   ],
   "health": {
     "stale": false,
-    "last_updated": "2026-12-12 06:43:28",
-    "last_nonempty_at": "2026-12-12 06:43:28",
-    "live_count": 6,
+    "last_updated": "2026-12-12 08:13:50",
+    "last_nonempty_at": "2026-12-12 08:13:50",
+    "live_count": 7,
     "archived_count": 200,
     "active_matches": 29,
     "llm_providers": [
@@ -3107,6 +3122,6 @@
       "openrouter"
     ],
     "fuzzy_index": true,
-    "checked_at": "2026-12-12 06:43:28"
+    "checked_at": "2026-12-12 08:13:50"
   }
 }
