@@ -1,7 +1,22 @@
 {
-  "updated_at": "2026-12-12 08:13:50",
-  "total_tips": 7,
+  "updated_at": "2026-12-12 16:14:15",
+  "total_tips": 8,
   "live_feed": [
+    {
+      "id": 21778,
+      "channel": "forepitch_tips",
+      "time": "2026-12-12 14:35",
+      "code": "周六003",
+      "key": "20261212_周六003",
+      "league": "日职",
+      "category": "赛前军情",
+      "is_tip": false,
+      "match": "大阪钢巴 VS 东京绿茵",
+      "chinese": "听好了，大阪钢巴主场对东京绿茵，模型看好大球，两球以上机会大。主队不败概率高，主胜或平局可防，临场盘口可能波动，建议关注主让方向。",
+      "original": "⚽ JPN · 12 December, 07:00 UTC Gamba Osaka — Tokyo Verdy An edge, but no guarantee. 🎯 Main pick: Over 1.5 goals · 69% Home 55% · Draw 26% · Away 19% · 1X 81% bo",
+      "translated": true,
+      "channel_weight": 0.5
+    },
     {
       "id": 21740,
       "channel": "ibettingxx",
@@ -3112,16 +3127,16 @@
   ],
   "health": {
     "stale": false,
-    "last_updated": "2026-12-12 08:13:50",
-    "last_nonempty_at": "2026-12-12 08:13:50",
-    "live_count": 7,
+    "last_updated": "2026-12-12 16:14:15",
+    "last_nonempty_at": "2026-12-12 16:14:15",
+    "live_count": 8,
     "archived_count": 200,
-    "active_matches": 29,
+    "active_matches": 44,
     "llm_providers": [
       "local",
       "openrouter"
     ],
     "fuzzy_index": true,
-    "checked_at": "2026-12-12 08:13:50"
+    "checked_at": "2026-12-12 16:14:15"
   }
 }
