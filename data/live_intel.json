@@ -1,7 +1,22 @@
 {
-  "updated_at": "2026-12-13 04:47:33",
-  "total_tips": 3,
+  "updated_at": "2026-12-13 05:54:19",
+  "total_tips": 4,
   "live_feed": [
+    {
+      "id": 22114,
+      "channel": "calciomercato",
+      "time": "2026-12-13 05:15",
+      "code": "周六018",
+      "key": "20261213_周六018",
+      "league": "意甲",
+      "category": "赛前军情",
+      "is_tip": false,
+      "match": "科莫 VS 博洛尼亚",
+      "chinese": "周六018意甲，(科莫)主场对阵(博洛尼亚)，比赛已1-1战平，第70分钟进球，形势倾向平局，盘口保持中性，若有变动请及时关注。",
+      "original": "🏆 SERIE A 🏆 15ª Giornata GOAL ⚪ Como 1-1 Bologna 🔴 ⚽️ J. Ramon 👟 N. Paz ⏱️ 70' ⚽️",
+      "translated": true,
+      "channel_weight": 0.5
+    },
     {
       "id": 21841,
       "channel": "Upper90TipsFree",
@@ -3052,9 +3067,9 @@
   ],
   "health": {
     "stale": false,
-    "last_updated": "2026-12-13 04:47:33",
-    "last_nonempty_at": "2026-12-13 04:47:33",
-    "live_count": 3,
+    "last_updated": "2026-12-13 05:54:19",
+    "last_nonempty_at": "2026-12-13 05:54:19",
+    "live_count": 4,
     "archived_count": 200,
     "active_matches": 28,
     "llm_providers": [
@@ -3062,6 +3077,6 @@
       "openrouter"
     ],
     "fuzzy_index": true,
-    "checked_at": "2026-12-13 04:47:33"
+    "checked_at": "2026-12-13 05:54:19"
   }
 }
