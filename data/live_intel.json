@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-13 02:36:48",
-  "total_tips": 8,
+  "updated_at": "2026-12-13 03:35:28",
+  "total_tips": 7,
   "live_feed": [
     {
       "id": 22015,
@@ -29,21 +29,6 @@
       "match": "科莫 VS 博洛尼亚",
       "chinese": "周六018意甲，科莫对博洛尼亚。看博洛尼亚客场不败，平局退本。原文未提伤停阵容，盘口也未见异动，只是个17.33的长赔串子。只能参考，切勿重注。",
       "original": "💰 UNDERDOG LONGSHOT (Sat) —————————————— [Double] - - - - - - - 🏟 Dortmund v Augsburg 📝 AUGSBURG DRAW NO BET 🇩🇪 Germany Bundesliga ➕ 🏟 Como v Bologna 📝 BOLOGNA ",
-      "translated": true,
-      "channel_weight": 0.5
-    },
-    {
-      "id": 21929,
-      "channel": "forepitch_tips",
-      "time": "2026-12-12 21:47",
-      "code": "周六013",
-      "key": "20261213_周六013",
-      "league": "法甲",
-      "category": "推单",
-      "is_tip": true,
-      "match": "巴黎圣曼 VS 巴黎FC",
-      "chinese": "本场法甲（12日）巴黎圣日耳曼（主）对阵巴黎足球俱乐部（客），主胜概率68%，机构倾向主胜，盘口维持主胜，无主要伤病，首发未变，投注主胜。",
-      "original": "⚽ Ligue 1 · 12 December, 16:15 UTC Paris Saint-Germain — Paris FC An edge, but no guarantee. 🎯 Main pick: Paris Saint-Germain to win · 68% Home 69% · Draw 19% ·",
       "translated": true,
       "channel_weight": 0.5
     },
@@ -124,6 +109,21 @@
     }
   ],
   "archived": [
+    {
+      "id": 21929,
+      "channel": "forepitch_tips",
+      "time": "2026-12-12 21:47",
+      "code": "周六013",
+      "key": "20261213_周六013",
+      "league": "法甲",
+      "category": "推单",
+      "is_tip": true,
+      "match": "巴黎圣曼 VS 巴黎FC",
+      "chinese": "本场法甲（12日）巴黎圣日耳曼（主）对阵巴黎足球俱乐部（客），主胜概率68%，机构倾向主胜，盘口维持主胜，无主要伤病，首发未变，投注主胜。",
+      "original": "⚽ Ligue 1 · 12 December, 16:15 UTC Paris Saint-Germain — Paris FC An edge, but no guarantee. 🎯 Main pick: Paris Saint-Germain to win · 68% Home 69% · Draw 19% ·",
+      "translated": true,
+      "channel_weight": 0.5
+    },
     {
       "id": 21786,
       "channel": "focuspredict",
@@ -3108,35 +3108,20 @@
       "original": "📊 Betiper Elite Picks — Recent Results: 🔹 Livyi Bereh vs Kolos Kovalivka (Draw) — ❌ Lost @ 3.26 🔹 Venezia vs Bologna (Bologna) — ❌ Lost @ 2.25 🔹 Heidenheim vs 1",
       "translated": true,
       "channel_weight": 0.5
-    },
-    {
-      "id": 17759,
-      "channel": "tribuna_football",
-      "time": "2026-11-29 23:41",
-      "code": "周日017",
-      "key": "20261130_周日017",
-      "league": "英超",
-      "category": "赛前军情",
-      "is_tip": false,
-      "match": "阿森纳 VS 曼城",
-      "chinese": "周日英超，阿森纳（阿森纳）对阵曼城（曼城），双方首发已出炉，无核心伤病，盘口暂无大幅波动，主胜略微倾向。老队长把握时机，投注需谨慎",
-      "original": "Arsenal and Man City have confirmed their starting line-ups for today’s blockbuster clash 🔥 Let us know which side looks stronger on paper ahead of kickoff 💭 Be",
-      "translated": true,
-      "channel_weight": 0.5
     }
   ],
   "health": {
     "stale": false,
-    "last_updated": "2026-12-13 02:36:48",
-    "last_nonempty_at": "2026-12-13 02:36:48",
-    "live_count": 8,
+    "last_updated": "2026-12-13 03:35:28",
+    "last_nonempty_at": "2026-12-13 03:35:28",
+    "live_count": 7,
     "archived_count": 200,
-    "active_matches": 33,
+    "active_matches": 31,
     "llm_providers": [
       "local",
       "openrouter"
     ],
     "fuzzy_index": true,
-    "checked_at": "2026-12-13 02:36:48"
+    "checked_at": "2026-12-13 03:35:28"
   }
 }
