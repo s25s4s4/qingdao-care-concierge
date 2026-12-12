@@ -1,7 +1,22 @@
 {
-  "updated_at": "2026-12-13 03:35:28",
-  "total_tips": 7,
+  "updated_at": "2026-12-13 04:47:33",
+  "total_tips": 3,
   "live_feed": [
+    {
+      "id": 21841,
+      "channel": "Upper90TipsFree",
+      "time": "2026-12-12 18:58",
+      "code": "周六018",
+      "key": "20261213_周六018",
+      "league": "意甲",
+      "category": "推单·已开赛",
+      "is_tip": true,
+      "match": "科莫 VS 博洛尼亚",
+      "chinese": "周六018意甲（科莫）主场迎战（博洛尼亚），博洛尼亚+1.5亚洲让球，赔率2.42，投注3单位，中奖回报7.26单位，盘口稳，无伤病信息。",
+      "original": "💠 UNDERDOG DOUBLE (Sat) —————————————— [Double] - - - - - - - 🏟 Dortmund v Augsburg 📝 AUGSBURG OVER 3.5 SHOTS ON TARGET* 🇩🇪 Germany Bundesliga ➕ 🏟 Como v Bologn",
+      "translated": true,
+      "channel_weight": 0.5
+    },
     {
       "id": 22015,
       "channel": "forepitch_tips",
@@ -31,7 +46,9 @@
       "original": "💰 UNDERDOG LONGSHOT (Sat) —————————————— [Double] - - - - - - - 🏟 Dortmund v Augsburg 📝 AUGSBURG DRAW NO BET 🇩🇪 Germany Bundesliga ➕ 🏟 Como v Bologna 📝 BOLOGNA ",
       "translated": true,
       "channel_weight": 0.5
-    },
+    }
+  ],
+  "archived": [
     {
       "id": 21820,
       "channel": "forepitch_tips",
@@ -106,9 +123,7 @@
       "original": "FEEDINCO.com Tips for Saturday, 12 December 1X - Al-Nassr Riyadh - Al-Shabab Riyadh 2 - Málaga - FC Barcelona O1.5 - Heerenveen - Go Ahead Eagles X2 - Eyüpspor ",
       "translated": true,
       "channel_weight": 0.7931
-    }
-  ],
-  "archived": [
+    },
     {
       "id": 21929,
       "channel": "forepitch_tips",
@@ -3033,95 +3048,20 @@
       "original": "📊 ⚫ Atalanta da record: la Dea è la prima squadra italiana a ribaltare uno svantaggio di almeno 2 gol, nelle competizioni europee, segnando dal 86’ in poi. ⚽️",
       "translated": true,
       "channel_weight": 0.5
-    },
-    {
-      "id": 17800,
-      "channel": "forepitch_tips",
-      "time": "2026-11-30 01:20",
-      "code": "周日021",
-      "key": "20261130_周日021",
-      "league": "法甲",
-      "category": "推单·已开赛",
-      "is_tip": true,
-      "match": "里昂 VS 摩纳哥",
-      "chinese": "模型力挺里昂受半球，主胜平概率七成二，大球、双响概率均超六成，心水2:1。伤停暂无变动，盘口未见异动，防平博主胜。",
-      "original": "⚽ Ligue 1 · 29 November, 19:45 UTC Lyon — Monaco An edge, but no guarantee. 🎯 Main pick: Lyon +0.5 handicap · 70% Home 46% · Draw 26% · Away 28% · 1X 72% Over 2",
-      "translated": true,
-      "channel_weight": 0.5
-    },
-    {
-      "id": 17773,
-      "channel": "daily_football_tips",
-      "time": "2026-11-30 00:46",
-      "code": "周日021",
-      "key": "20261130_周日021",
-      "league": "法甲",
-      "category": "赛前军情",
-      "is_tip": false,
-      "match": "里昂 VS 摩纳哥",
-      "chinese": "周日法甲（里昂）对（摩纳哥），两队仅差一分，形势胶着，主胜或客胜皆有可能；暂无伤病、首发基本不变；盘口暂未出现显著波动，机构态度中立。",
-      "original": "🇫🇷 Lyon vs Monaco: just one point separates them! Lyon sit fifth, with Monaco in seventh. A win could see Monaco leapfrog their rivals, while Lyon have a chance",
-      "translated": true,
-      "channel_weight": 0.5
-    },
-    {
-      "id": 17566,
-      "channel": "matchplug",
-      "time": "2026-11-29 14:07",
-      "code": "周日021",
-      "key": "20261130_周日021",
-      "league": "法甲",
-      "category": "赛前军情",
-      "is_tip": false,
-      "match": "里昂 VS 摩纳哥",
-      "chinese": "里昂对摩纳哥，这场看双方都有进球。外盘双方进球开1.65，水位不高，机构态度明确。两队进攻犀利，防守漏洞多，进球数大概率都能打进。重点关注双方进球，别乱碰其他盘口。",
-      "original": "Lyon vs Monaco Ligue 1 · 19:45 UTC Market: BTTS/GG Pick: GG Odds: 1.65",
-      "translated": true,
-      "channel_weight": 0.5
-    },
-    {
-      "id": 17583,
-      "channel": "victorspredict",
-      "time": "2026-11-29 16:00",
-      "code": "周日020",
-      "key": "20261130_周日020",
-      "league": "意甲",
-      "category": "推单",
-      "is_tip": true,
-      "match": "科莫 VS 尤文图斯",
-      "chinese": "本场（科莫）对（尤文图斯）盘口1.88，机构倾向总进球超过2.5球，本场比赛预计进球多，伤停无核心缺阵，首发保持常规，资金流向外盘偏高。",
-      "original": "⭐ SUPER SINGLE TIP - 29-11-2026 Como vs Juventus Italy: Serie A Prediction: Over 2.5 (1.88) 🔗 View Details ⚠️ All predictions are informative only. No guarantee",
-      "translated": true,
-      "channel_weight": 1.0
-    },
-    {
-      "id": 17496,
-      "channel": "betiper_official",
-      "time": "2026-11-29 05:13",
-      "code": "周日020",
-      "key": "20261130_周日020",
-      "league": "意甲",
-      "category": "推单",
-      "is_tip": true,
-      "match": "科莫 VS 尤文图斯",
-      "chinese": "外盘高收益推手Ben444看好大两球半，1.88水位偏浅防上限。尤文图斯锋线火力全开，科莫主场防守松动，机构未刻意阻大，资金流向支持打穿。伤停暂无核心变动，首发按常规轮换。方向：大2.5球。",
-      "original": "📊 Betiper Elite Picks — Recent Results: 🔹 Livyi Bereh vs Kolos Kovalivka (Draw) — ❌ Lost @ 3.26 🔹 Venezia vs Bologna (Bologna) — ❌ Lost @ 2.25 🔹 Heidenheim vs 1",
-      "translated": true,
-      "channel_weight": 0.5
     }
   ],
   "health": {
     "stale": false,
-    "last_updated": "2026-12-13 03:35:28",
-    "last_nonempty_at": "2026-12-13 03:35:28",
-    "live_count": 7,
+    "last_updated": "2026-12-13 04:47:33",
+    "last_nonempty_at": "2026-12-13 04:47:33",
+    "live_count": 3,
     "archived_count": 200,
-    "active_matches": 31,
+    "active_matches": 28,
     "llm_providers": [
       "local",
       "openrouter"
     ],
     "fuzzy_index": true,
-    "checked_at": "2026-12-13 03:35:28"
+    "checked_at": "2026-12-13 04:47:33"
   }
 }
