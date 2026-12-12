@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-13 00:56:41",
-  "total_tips": 16,
+  "updated_at": "2026-12-13 01:25:22",
+  "total_tips": 9,
   "live_feed": [
     {
       "id": 21786,
@@ -63,21 +63,6 @@
       "channel_weight": 0.5
     },
     {
-      "id": 21819,
-      "channel": "todaysoccertips",
-      "time": "2026-12-12 17:26",
-      "code": "周六008",
-      "key": "20261212_周六008",
-      "league": "德甲",
-      "category": "推单",
-      "is_tip": true,
-      "match": "多特蒙德 VS 奥格斯堡",
-      "chinese": "多特蒙德(多特蒙德)主场作战状态火热，奥格斯堡(奥格斯堡)近期客场失利，盘口暂未出现大幅变动，机构仍保持偏好主胜，预计最终比分两比一",
-      "original": "⚽ Soccer #Tipsters selections for #today : 💲 ✅ Tipster: Andrew Johnson - EPL tips Kick-off: 12 12 2026, 13:30, England , Championship GAME: Preston - Middlesbro",
-      "translated": true,
-      "channel_weight": 0.5
-    },
-    {
       "id": 21820,
       "channel": "forepitch_tips",
       "time": "2026-12-12 17:02",
@@ -134,6 +119,38 @@
       "match": "曼城 VS 切尔西",
       "chinese": "马帅赛前放话：曼城卫冕压力大非同一般，蓝军重建周期心态轻装上阵。客队主帅强调“挑战者”身份，暗示不死磕硬刚。盘口曼城让球退水防热，外盘客队受让方向资金涌入，防平局收割。核心伤停无新报，看客队不败博胆。",
       "original": "🚨 Enzo Maresca when asked about the pressure at Man City compared to Chelsea: “Manchester City is a different pressure. This club achieved so many big things in",
+      "translated": true,
+      "channel_weight": 0.5
+    },
+    {
+      "id": 21617,
+      "channel": "feedinco",
+      "time": "2026-12-11 23:05",
+      "code": "周六017",
+      "key": "20261213_周六017",
+      "league": "荷甲",
+      "category": "赛前军情",
+      "is_tip": false,
+      "match": "海伦芬 VS 前进之鹰",
+      "chinese": "周六(荷甲海伦芬)主场迎战(前进之鹰)，盘口显示大球，机构倾向高分，两队近期状态火热，且机构资金持续流入，投注大球更具价值。",
+      "original": "FEEDINCO.com Tips for Saturday, 12 December 1X - Al-Nassr Riyadh - Al-Shabab Riyadh 2 - Málaga - FC Barcelona O1.5 - Heerenveen - Go Ahead Eagles X2 - Eyüpspor ",
+      "translated": true,
+      "channel_weight": 0.7931
+    }
+  ],
+  "archived": [
+    {
+      "id": 21819,
+      "channel": "todaysoccertips",
+      "time": "2026-12-12 17:26",
+      "code": "周六008",
+      "key": "20261212_周六008",
+      "league": "德甲",
+      "category": "推单",
+      "is_tip": true,
+      "match": "多特蒙德 VS 奥格斯堡",
+      "chinese": "多特蒙德(多特蒙德)主场作战状态火热，奥格斯堡(奥格斯堡)近期客场失利，盘口暂未出现大幅变动，机构仍保持偏好主胜，预计最终比分两比一",
+      "original": "⚽ Soccer #Tipsters selections for #today : 💲 ✅ Tipster: Andrew Johnson - EPL tips Kick-off: 12 12 2026, 13:30, England , Championship GAME: Preston - Middlesbro",
       "translated": true,
       "channel_weight": 0.5
     },
@@ -227,23 +244,6 @@
       "translated": true,
       "channel_weight": 0.5
     },
-    {
-      "id": 21617,
-      "channel": "feedinco",
-      "time": "2026-12-11 23:05",
-      "code": "周六017",
-      "key": "20261213_周六017",
-      "league": "荷甲",
-      "category": "赛前军情",
-      "is_tip": false,
-      "match": "海伦芬 VS 前进之鹰",
-      "chinese": "周六(荷甲海伦芬)主场迎战(前进之鹰)，盘口显示大球，机构倾向高分，两队近期状态火热，且机构资金持续流入，投注大球更具价值。",
-      "original": "FEEDINCO.com Tips for Saturday, 12 December 1X - Al-Nassr Riyadh - Al-Shabab Riyadh 2 - Málaga - FC Barcelona O1.5 - Heerenveen - Go Ahead Eagles X2 - Eyüpspor ",
-      "translated": true,
-      "channel_weight": 0.7931
-    }
-  ],
-  "archived": [
     {
       "id": 21778,
       "channel": "forepitch_tips",
@@ -3138,125 +3138,20 @@
       "original": "⭐ Match of the day Arsenal — Manchester City Premier League, 16:30 UTC Model: 1 47% · X 29% · 2 24% Most likely score: 2:1 Expected goals: 1.6–1.1 Form (last 5)",
       "translated": true,
       "channel_weight": 0.5
-    },
-    {
-      "id": 17584,
-      "channel": "victorspredict",
-      "time": "2026-11-29 16:00",
-      "code": "周日015",
-      "key": "20261129_周日015",
-      "league": "西甲",
-      "category": "推单",
-      "is_tip": true,
-      "match": "拉科 VS 巴萨",
-      "chinese": "老客们，周日015西甲拉科鲁尼亚（拉科）对巴塞罗那（巴萨），外盘给客胜，水位一点二七，方向看巴萨客场取胜。伤停、首发、资金异动暂无，别上头，理性参考。",
-      "original": "🏆 BANKER TIPS - 29-11-2026 Deportivo La Coruna vs Barcelona Spain: La Liga Prediction: Away (1.27) 🔗 View Details Feyenoord vs Ajax Netherlands: Eredivisie Pred",
-      "translated": true,
-      "channel_weight": 1.0
-    },
-    {
-      "id": 17385,
-      "channel": "feedinco",
-      "time": "2026-11-28 23:05",
-      "code": "周日015",
-      "key": "20261129_周日015",
-      "league": "西甲",
-      "category": "赛前军情",
-      "is_tip": false,
-      "match": "拉科 VS 巴萨",
-      "chinese": "这场（拉科鲁尼亚）对（巴塞罗那），消息只点平局或客胜，我看（巴塞罗那）不败。主队主场能咬，实力差一截。伤停、轮换、资金异动都没提，别加戏。稳一手客队不败。",
-      "original": "FEEDINCO.com Tips for Sunday, 29 November 1X - Roma - Monza O1.5 - Feyenoord - Ajax X2 - RC Deportivo de A Coruna - Barcelona X2 - Vasteraas SK - Hammarby IF",
-      "translated": true,
-      "channel_weight": 0.7931
-    },
-    {
-      "id": 17693,
-      "channel": "forepitch_tips",
-      "time": "2026-11-29 20:05",
-      "code": "周日015",
-      "key": "20261129_周日015",
-      "league": "西甲",
-      "category": "赛前军情",
-      "is_tip": false,
-      "match": "拉科 VS 巴萨",
-      "chinese": "周日015西甲（德波科鲁尼亚对巴塞罗那）本场盘口偏向总进球数不超4.5，模型预测概率77%，市场62%，模型高于市场15个百分点。",
-      "original": "🆚 Model vs market Deportivo A Coruña — Barcelona · LaLiga, 15:15 UTC Under 4.5 goals: model 77% , market 62% . The model rates this outcome higher than the mark",
-      "translated": true,
-      "channel_weight": 0.5
-    },
-    {
-      "id": 17591,
-      "channel": "sure2scoreprediction",
-      "time": "2026-11-29 15:44",
-      "code": "周日015",
-      "key": "20261129_周日015",
-      "league": "西甲",
-      "category": "推单",
-      "is_tip": true,
-      "match": "拉科 VS 巴萨",
-      "chinese": "周日015 西甲 拉科主场迎战巴萨，机构铁定客胜方向，红蓝军团实力碾压，首发轮换幅度成关键，伤停暂无核心缺阵，盘口客让深水纹丝不动，守住客胜防平即可。",
-      "original": "🚀 🚀 🚀 FREE FOOTBALL TIPS 🚀 🚀 🚀 📅 29/11/2026 ⚽ Eredivisie Netherlands 🏳️ NEC vs FC Twente ✅ Prediction: BTS/GG ⚽ La Liga Spain 🏳️ A Coruna vs Barcelona ✅ Predict",
-      "translated": true,
-      "channel_weight": 0.5
-    },
-    {
-      "id": 17613,
-      "channel": "tribuna_football",
-      "time": "2026-11-29 16:42",
-      "code": "周日017",
-      "key": "20261130_周日017",
-      "league": "英超",
-      "category": "赛前军情",
-      "is_tip": false,
-      "match": "阿森纳 VS 曼城",
-      "chinese": "各位老客，周日017英超，阿森纳主场迎战曼城。曼城近五轮只赢一场，状态稀烂，客场没底气。盘口暂无明牌，我看好主队阿森纳不败，主胜优先，下手谨慎点。",
-      "original": "The Premier League have prepared something very interesting for us today 🔥 Man City have won just one of their last five games, but they still want to challenge",
-      "translated": true,
-      "channel_weight": 0.5
-    },
-    {
-      "id": 17680,
-      "channel": "forepitch_tips",
-      "time": "2026-11-29 19:38",
-      "code": "周日013",
-      "key": "20261129_周日013",
-      "league": "英超",
-      "category": "赛前军情",
-      "is_tip": false,
-      "match": "水晶宫 VS 赫尔城",
-      "chinese": "主推小球，三球半以下，概率近七成。主胜四成八、平两成六、客胜两成五，主队不败压七成五。双方进球约六成，参考比分二比一，预期进球一七对一一。模型临场或有微调，稳着看，别上头。",
-      "original": "⚽ Premier League · 29 November, 14:05 UTC Crystal Palace — Hull City A confident lean, not a certainty. 🎯 Main pick: Under 3.5 goals · 69% Home 48% · Draw 26% ·",
-      "translated": true,
-      "channel_weight": 0.5
-    },
-    {
-      "id": 17681,
-      "channel": "forepitch_tips",
-      "time": "2026-11-29 19:38",
-      "code": "周日011",
-      "key": "20261129_周日011",
-      "league": "英超",
-      "category": "赛前军情",
-      "is_tip": false,
-      "match": "富勒姆 VS 伯恩茅斯",
-      "chinese": "老铁们听好：模型给富勒姆(主)战伯恩茅斯(客)定调——主打3.5球以下(近七成)，胜平负均匀偏客不败，波胆锁1:2，预期进球均1.4。伤停暂无内幕，盘口暂无异动，参考为主别上头。",
-      "original": "⚽ Premier League · 29 November, 14:05 UTC Fulham — AFC Bournemouth The model sees a clear edge. 🎯 Main pick: Under 3.5 goals · 69% Home 35% · Draw 29% · Away 36",
-      "translated": true,
-      "channel_weight": 0.5
     }
   ],
   "health": {
     "stale": false,
-    "last_updated": "2026-12-13 00:56:41",
-    "last_nonempty_at": "2026-12-13 00:56:41",
-    "live_count": 16,
+    "last_updated": "2026-12-13 01:25:22",
+    "last_nonempty_at": "2026-12-13 01:25:22",
+    "live_count": 9,
     "archived_count": 200,
-    "active_matches": 38,
+    "active_matches": 34,
     "llm_providers": [
       "local",
       "openrouter"
     ],
     "fuzzy_index": true,
-    "checked_at": "2026-12-13 00:56:41"
+    "checked_at": "2026-12-13 01:25:22"
   }
 }
