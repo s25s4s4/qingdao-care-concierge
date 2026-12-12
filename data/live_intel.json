@@ -1,7 +1,52 @@
 {
-  "updated_at": "2026-12-12 18:39:46",
-  "total_tips": 12,
+  "updated_at": "2026-12-12 19:37:10",
+  "total_tips": 14,
   "live_feed": [
+    {
+      "id": 21786,
+      "channel": "focuspredict",
+      "time": "2026-12-12 16:00",
+      "code": "周六011",
+      "key": "20261212_周六011",
+      "league": "英超",
+      "category": "推单",
+      "is_tip": true,
+      "match": "富勒姆 VS 布伦特",
+      "chinese": "情报来了：外盘统一看好布伦特客胜平1.39，富勒姆主胜被唱衰。两队无核心伤停，盘口水位平稳无诱导，单博客胜防平。",
+      "original": "🎯 ACCA TIPS - 12-12-2026 Fulham vs Brentford England: Premier League Prediction: Away Win or Draw (1.39) 🔗 View Details Ayr Utd vs Livingston Scotland: Champion",
+      "translated": true,
+      "channel_weight": 1.0
+    },
+    {
+      "id": 21838,
+      "channel": "TipstrrTips",
+      "time": "2026-12-12 18:52",
+      "code": "周六011",
+      "key": "20261212_周六011",
+      "league": "英超",
+      "category": "推单",
+      "is_tip": true,
+      "match": "富勒姆 VS 布伦特",
+      "chinese": "周六富勒姆坐镇主场迎战布伦特，外盘看好布伦特客胜，胜赔2.25。机构给客队支持，伦敦德比主队难占便宜。重点防客胜，平局做个防守。",
+      "original": "Our daily free football tip is provided by Alpheratz , who expects Brentford to get the better of hosts Fulham in Saturday afternoon's Premier League London der",
+      "translated": true,
+      "channel_weight": 0.5
+    },
+    {
+      "id": 21819,
+      "channel": "todaysoccertips",
+      "time": "2026-12-12 17:26",
+      "code": "周六008",
+      "key": "20261212_周六008",
+      "league": "德甲",
+      "category": "推单",
+      "is_tip": true,
+      "match": "多特蒙德 VS 奥格斯堡",
+      "chinese": "多特蒙德(多特蒙德)主场作战状态火热，奥格斯堡(奥格斯堡)近期客场失利，盘口暂未出现大幅变动，机构仍保持偏好主胜，预计最终比分两比一",
+      "original": "⚽ Soccer #Tipsters selections for #today : 💲 ✅ Tipster: Andrew Johnson - EPL tips Kick-off: 12 12 2026, 13:30, England , Championship GAME: Preston - Middlesbro",
+      "translated": true,
+      "channel_weight": 0.5
+    },
     {
       "id": 21820,
       "channel": "forepitch_tips",
@@ -61,21 +106,6 @@
       "original": "🚨 Enzo Maresca when asked about the pressure at Man City compared to Chelsea: “Manchester City is a different pressure. This club achieved so many big things in",
       "translated": true,
       "channel_weight": 0.5
-    },
-    {
-      "id": 21786,
-      "channel": "focuspredict",
-      "time": "2026-12-12 16:00",
-      "code": "周六011",
-      "key": "20261212_周六011",
-      "league": "英超",
-      "category": "推单",
-      "is_tip": true,
-      "match": "富勒姆 VS 布伦特",
-      "chinese": "情报来了：外盘统一看好布伦特客胜平1.39，富勒姆主胜被唱衰。两队无核心伤停，盘口水位平稳无诱导，单博客胜防平。",
-      "original": "🎯 ACCA TIPS - 12-12-2026 Fulham vs Brentford England: Premier League Prediction: Away Win or Draw (1.39) 🔗 View Details Ayr Utd vs Livingston Scotland: Champion",
-      "translated": true,
-      "channel_weight": 1.0
     },
     {
       "id": 21785,
@@ -3187,16 +3217,16 @@
   ],
   "health": {
     "stale": false,
-    "last_updated": "2026-12-12 18:39:46",
-    "last_nonempty_at": "2026-12-12 18:39:46",
-    "live_count": 12,
+    "last_updated": "2026-12-12 19:37:10",
+    "last_nonempty_at": "2026-12-12 19:37:10",
+    "live_count": 14,
     "archived_count": 200,
-    "active_matches": 42,
+    "active_matches": 41,
     "llm_providers": [
       "local",
       "openrouter"
     ],
     "fuzzy_index": true,
-    "checked_at": "2026-12-12 18:39:46"
+    "checked_at": "2026-12-12 19:37:10"
   }
 }
