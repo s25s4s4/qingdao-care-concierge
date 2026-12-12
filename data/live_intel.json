@@ -1,7 +1,22 @@
 {
-  "updated_at": "2026-12-12 19:37:10",
-  "total_tips": 14,
+  "updated_at": "2026-12-12 23:26:23",
+  "total_tips": 15,
   "live_feed": [
+    {
+      "id": 21929,
+      "channel": "forepitch_tips",
+      "time": "2026-12-12 21:47",
+      "code": "周六013",
+      "key": "20261213_周六013",
+      "league": "法甲",
+      "category": "推单",
+      "is_tip": true,
+      "match": "巴黎圣曼 VS 巴黎FC",
+      "chinese": "本场法甲（12日）巴黎圣日耳曼（主）对阵巴黎足球俱乐部（客），主胜概率68%，机构倾向主胜，盘口维持主胜，无主要伤病，首发未变，投注主胜。",
+      "original": "⚽ Ligue 1 · 12 December, 16:15 UTC Paris Saint-Germain — Paris FC An edge, but no guarantee. 🎯 Main pick: Paris Saint-Germain to win · 68% Home 69% · Draw 19% ·",
+      "translated": true,
+      "channel_weight": 0.5
+    },
     {
       "id": 21786,
       "channel": "focuspredict",
@@ -3217,9 +3232,9 @@
   ],
   "health": {
     "stale": false,
-    "last_updated": "2026-12-12 19:37:10",
-    "last_nonempty_at": "2026-12-12 19:37:10",
-    "live_count": 14,
+    "last_updated": "2026-12-12 23:26:23",
+    "last_nonempty_at": "2026-12-12 23:26:23",
+    "live_count": 15,
     "archived_count": 200,
     "active_matches": 41,
     "llm_providers": [
@@ -3227,6 +3242,6 @@
       "openrouter"
     ],
     "fuzzy_index": true,
-    "checked_at": "2026-12-12 19:37:10"
+    "checked_at": "2026-12-12 23:26:23"
   }
 }
