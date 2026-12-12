@@ -1,22 +1,7 @@
 {
-  "updated_at": "2026-12-12 23:26:23",
-  "total_tips": 15,
+  "updated_at": "2026-12-13 00:56:41",
+  "total_tips": 16,
   "live_feed": [
-    {
-      "id": 21929,
-      "channel": "forepitch_tips",
-      "time": "2026-12-12 21:47",
-      "code": "周六013",
-      "key": "20261213_周六013",
-      "league": "法甲",
-      "category": "推单",
-      "is_tip": true,
-      "match": "巴黎圣曼 VS 巴黎FC",
-      "chinese": "本场法甲（12日）巴黎圣日耳曼（主）对阵巴黎足球俱乐部（客），主胜概率68%，机构倾向主胜，盘口维持主胜，无主要伤病，首发未变，投注主胜。",
-      "original": "⚽ Ligue 1 · 12 December, 16:15 UTC Paris Saint-Germain — Paris FC An edge, but no guarantee. 🎯 Main pick: Paris Saint-Germain to win · 68% Home 69% · Draw 19% ·",
-      "translated": true,
-      "channel_weight": 0.5
-    },
     {
       "id": 21786,
       "channel": "focuspredict",
@@ -33,6 +18,21 @@
       "channel_weight": 1.0
     },
     {
+      "id": 21893,
+      "channel": "forepitch_tips",
+      "time": "2026-12-12 20:35",
+      "code": "周六011",
+      "key": "20261212_周六011",
+      "league": "英超",
+      "category": "赛前军情",
+      "is_tip": false,
+      "match": "富勒姆 VS 布伦特",
+      "chinese": "模型倾向客胜走1:2，主胜仅35%客胜37%，首推3.5大球仅68%概率，双方xG合计才2.9，防平半全场让客。无伤停内幕，纯数模参考。",
+      "original": "⚽ Premier League · 12 December, 15:00 UTC Fulham — Brentford A confident lean, not a certainty. 🎯 Main pick: Under 3.5 goals · 68% Home 35% · Draw 29% · Away 37",
+      "translated": true,
+      "channel_weight": 0.5
+    },
+    {
       "id": 21838,
       "channel": "TipstrrTips",
       "time": "2026-12-12 18:52",
@@ -44,6 +44,21 @@
       "match": "富勒姆 VS 布伦特",
       "chinese": "周六富勒姆坐镇主场迎战布伦特，外盘看好布伦特客胜，胜赔2.25。机构给客队支持，伦敦德比主队难占便宜。重点防客胜，平局做个防守。",
       "original": "Our daily free football tip is provided by Alpheratz , who expects Brentford to get the better of hosts Fulham in Saturday afternoon's Premier League London der",
+      "translated": true,
+      "channel_weight": 0.5
+    },
+    {
+      "id": 21929,
+      "channel": "forepitch_tips",
+      "time": "2026-12-12 21:47",
+      "code": "周六013",
+      "key": "20261213_周六013",
+      "league": "法甲",
+      "category": "推单",
+      "is_tip": true,
+      "match": "巴黎圣曼 VS 巴黎FC",
+      "chinese": "本场法甲（12日）巴黎圣日耳曼（主）对阵巴黎足球俱乐部（客），主胜概率68%，机构倾向主胜，盘口维持主胜，无主要伤病，首发未变，投注主胜。",
+      "original": "⚽ Ligue 1 · 12 December, 16:15 UTC Paris Saint-Germain — Paris FC An edge, but no guarantee. 🎯 Main pick: Paris Saint-Germain to win · 68% Home 69% · Draw 19% ·",
       "translated": true,
       "channel_weight": 0.5
     },
@@ -3232,16 +3247,16 @@
   ],
   "health": {
     "stale": false,
-    "last_updated": "2026-12-12 23:26:23",
-    "last_nonempty_at": "2026-12-12 23:26:23",
-    "live_count": 15,
+    "last_updated": "2026-12-13 00:56:41",
+    "last_nonempty_at": "2026-12-13 00:56:41",
+    "live_count": 16,
     "archived_count": 200,
-    "active_matches": 41,
+    "active_matches": 38,
     "llm_providers": [
       "local",
       "openrouter"
     ],
     "fuzzy_index": true,
-    "checked_at": "2026-12-12 23:26:23"
+    "checked_at": "2026-12-13 00:56:41"
   }
 }
