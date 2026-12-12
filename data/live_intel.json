@@ -1,7 +1,8 @@
 {
-  "updated_at": "2026-12-13 05:54:19",
-  "total_tips": 4,
-  "live_feed": [
+  "updated_at": "2026-12-13 06:10:43",
+  "total_tips": 0,
+  "live_feed": [],
+  "archived": [
     {
       "id": 22114,
       "channel": "calciomercato",
@@ -61,9 +62,7 @@
       "original": "💰 UNDERDOG LONGSHOT (Sat) —————————————— [Double] - - - - - - - 🏟 Dortmund v Augsburg 📝 AUGSBURG DRAW NO BET 🇩🇪 Germany Bundesliga ➕ 🏟 Como v Bologna 📝 BOLOGNA ",
       "translated": true,
       "channel_weight": 0.5
-    }
-  ],
-  "archived": [
+    },
     {
       "id": 21820,
       "channel": "forepitch_tips",
@@ -3003,80 +3002,20 @@
       "original": "⚽ Today FREE ✅ Soccer predictions: Sfax Railways - US Tataouine ⚽ prediction: X Chernomorets 1919 - Lok. Gorna ⚽ prediction: Under 2.5 Lillestrom - HamKam ⚽ pre",
       "translated": true,
       "channel_weight": 0.5
-    },
-    {
-      "id": 17942,
-      "channel": "victorspredict",
-      "time": "2026-11-30 16:00",
-      "code": "周一001",
-      "key": "20261201_周一001",
-      "league": "意甲",
-      "category": "推单",
-      "is_tip": true,
-      "match": "莱切 VS 亚特兰大",
-      "chinese": "周一意甲，莱切对亚特兰大。大小球压大，总球两半球，赔率给到一.六七。伤停阵容没提，先按现有首发看。单边偏看大，外盘没给方向，资金跟风要谨慎。别追高。",
-      "original": "⭐ SUPER SINGLE TIP - 30-11-2026 Lecce vs Atalanta Italy: Serie A Prediction: Over 2.5 (1.67) 🔗 View Details ⚠️ All predictions are informative only. No guarante",
-      "translated": true,
-      "channel_weight": 1.0
-    },
-    {
-      "id": 17936,
-      "channel": "matchplug",
-      "time": "2026-11-30 15:20",
-      "code": "周一001",
-      "key": "20261201_周一001",
-      "league": "意甲",
-      "category": "赛前军情",
-      "is_tip": false,
-      "match": "莱切 VS 亚特兰大",
-      "chinese": "老客们听好，莱切对亚特兰大这场，外盘直接开大球二点五，水位一点六五，机构态度明摆着往多进球上压。伤停和资金异动这头没信儿，别瞎猜。一句话：进球数看多，大球方向。",
-      "original": "Lecce vs Atalanta Serie A · 17:30 UTC Market: Over 2.5 Goals Pick: Over 2.5 gls Odds: 1.65",
-      "translated": true,
-      "channel_weight": 0.5
-    },
-    {
-      "id": 18029,
-      "channel": "golazzoofficial",
-      "time": "2026-11-30 22:01",
-      "code": "周一001",
-      "key": "20261201_周一001",
-      "league": "意甲",
-      "category": "推单·已开赛",
-      "is_tip": true,
-      "match": "莱切 VS 亚特兰大",
-      "chinese": "意甲莱切对亚特兰大，看客胜。机构开1.84力挺客队，资金方向一致。莱切主场一胜难求，伊利奇腱伤缺阵；亚特兰大12场21球，卡内塞卡尼缺阵，但近两次客场分别4比1、0比4大胜。建议客胜。",
-      "original": "⚽ BET OF THE DAY — November 30, 2026 1️⃣ Espanyol vs Getafe ⚽ Bet: BTTS: No (Espanyol vs Getafe) Odds: ~1.66 LaLiga | 20:00 Risk: Low Espanyol have three straig",
-      "translated": true,
-      "channel_weight": 0.5
-    },
-    {
-      "id": 17060,
-      "channel": "calciomercato",
-      "time": "2026-11-27 19:01",
-      "code": "周一001",
-      "key": "20261201_周一001",
-      "league": "意甲",
-      "category": "赛前军情",
-      "is_tip": false,
-      "match": "莱切 VS 亚特兰大",
-      "chinese": "周一001意甲，(莱切)主场迎战(亚特兰大)，客队近期在欧战中具备2球逆转能力，86分钟后频频建功，该队历史首次在欧战逆转2球，表现出强大韧性，盘口偏客。",
-      "original": "📊 ⚫ Atalanta da record: la Dea è la prima squadra italiana a ribaltare uno svantaggio di almeno 2 gol, nelle competizioni europee, segnando dal 86’ in poi. ⚽️",
-      "translated": true,
-      "channel_weight": 0.5
     }
   ],
   "health": {
     "stale": false,
-    "last_updated": "2026-12-13 05:54:19",
+    "last_updated": "2026-12-13 06:10:43",
     "last_nonempty_at": "2026-12-13 05:54:19",
-    "live_count": 4,
+    "live_count": 0,
     "archived_count": 200,
-    "active_matches": 28,
+    "active_matches": 27,
     "llm_providers": [
       "local",
       "openrouter"
     ],
     "fuzzy_index": true,
-    "checked_at": "2026-12-13 05:54:19"
+    "checked_at": "2026-12-13 06:10:43"
   }
 }
