@@ -1,7 +1,22 @@
 {
-  "updated_at": "2026-12-13 23:06:35",
-  "total_tips": 12,
+  "updated_at": "2026-12-14 00:28:57",
+  "total_tips": 8,
   "live_feed": [
+    {
+      "id": 22322,
+      "channel": "forepitch_tips",
+      "time": "2026-12-13 22:00",
+      "code": "周日016",
+      "key": "20261214_周日016",
+      "league": "德甲",
+      "category": "赛前军情",
+      "is_tip": false,
+      "match": "霍芬海姆 VS 拜仁",
+      "chinese": "模型数据摆这：拜仁客胜稳，概率六五；主推小四五，防一比三；双方大概率都有球。伤停内部暂无风声，盘口暂时没大异动，按这思路跟着走。",
+      "original": "⚽ Bundesliga · 13 December, 16:30 UTC Hoffenheim — Bayern München The model sees a clear edge. 🎯 Main pick: Under 4.5 goals · 68% Home 14% · Draw 21% · Away 65%",
+      "translated": true,
+      "channel_weight": 0.5
+    },
     {
       "id": 22271,
       "channel": "TipstrrTips",
@@ -78,6 +93,38 @@
       "channel_weight": 0.5
     },
     {
+      "id": 22178,
+      "channel": "victorspredict",
+      "time": "2026-12-13 16:00",
+      "code": "周日020",
+      "key": "20261214_周日020",
+      "league": "法甲",
+      "category": "推单",
+      "is_tip": true,
+      "match": "里昂 VS 马赛",
+      "chinese": "电报单关指大球：里昂战马赛看大2.5，赔付1.76。伤停未提，盘口无异动参考，单看攻防属性防平博大，心态稳跟上。",
+      "original": "⭐ SUPER SINGLE TIP - 13-12-2026 Lyon vs Marseille France: Ligue 1 Prediction: Over 2.5 (1.76) 🔗 View Details ⚠️ All predictions are informative only. No guarant",
+      "translated": true,
+      "channel_weight": 1.0
+    },
+    {
+      "id": 22138,
+      "channel": "matchplug",
+      "time": "2026-12-13 12:10",
+      "code": "周日014",
+      "key": "20261214_周日014",
+      "league": "挪超",
+      "category": "赛前军情",
+      "is_tip": false,
+      "match": "利勒斯特 VS 特罗姆瑟",
+      "chinese": "周日014挪超，利勒斯特主场迎战特罗姆瑟。市场聚焦大球2.5，机构给出水位1.55，有热度。双方近期进攻均有火力，暂无核心伤停官方通报，关注首发轮换。此盘力度足以参考冲球。",
+      "original": "Lillestrom vs Tromso Eliteserien · 16:00 UTC Market: Over 2.5 Goals Pick: Over 2.5 gls Odds: 1.55",
+      "translated": true,
+      "channel_weight": 0.5
+    }
+  ],
+  "archived": [
+    {
       "id": 22176,
       "channel": "sure2scoreprediction",
       "time": "2026-12-13 15:49",
@@ -152,38 +199,6 @@
       "translated": true,
       "channel_weight": 0.5
     },
-    {
-      "id": 22178,
-      "channel": "victorspredict",
-      "time": "2026-12-13 16:00",
-      "code": "周日020",
-      "key": "20261214_周日020",
-      "league": "法甲",
-      "category": "推单",
-      "is_tip": true,
-      "match": "里昂 VS 马赛",
-      "chinese": "电报单关指大球：里昂战马赛看大2.5，赔付1.76。伤停未提，盘口无异动参考，单看攻防属性防平博大，心态稳跟上。",
-      "original": "⭐ SUPER SINGLE TIP - 13-12-2026 Lyon vs Marseille France: Ligue 1 Prediction: Over 2.5 (1.76) 🔗 View Details ⚠️ All predictions are informative only. No guarant",
-      "translated": true,
-      "channel_weight": 1.0
-    },
-    {
-      "id": 22138,
-      "channel": "matchplug",
-      "time": "2026-12-13 12:10",
-      "code": "周日014",
-      "key": "20261214_周日014",
-      "league": "挪超",
-      "category": "赛前军情",
-      "is_tip": false,
-      "match": "利勒斯特 VS 特罗姆瑟",
-      "chinese": "周日014挪超，利勒斯特主场迎战特罗姆瑟。市场聚焦大球2.5，机构给出水位1.55，有热度。双方近期进攻均有火力，暂无核心伤停官方通报，关注首发轮换。此盘力度足以参考冲球。",
-      "original": "Lillestrom vs Tromso Eliteserien · 16:00 UTC Market: Over 2.5 Goals Pick: Over 2.5 gls Odds: 1.55",
-      "translated": true,
-      "channel_weight": 0.5
-    }
-  ],
-  "archived": [
     {
       "id": 22260,
       "channel": "calciomercato",
@@ -3108,95 +3123,20 @@
       "original": "⭐ Match of the day Inter — Genoa COPPA, 20:00 UTC Model: 1 81% · X 13% · 2 6% Most likely score: 4:0 Expected goals: 2.8–0.7 Form (last 5): Inter 🟢 🟢 ⚪ 🟢 🟢 Geno",
       "translated": true,
       "channel_weight": 0.5
-    },
-    {
-      "id": 18224,
-      "channel": "football_predictions_ai",
-      "time": "2026-12-01 17:00",
-      "code": "周二005",
-      "key": "20261202_周二005",
-      "league": "荷兰杯",
-      "category": "推单·已开赛",
-      "is_tip": true,
-      "match": "威廉二世 VS SBV精英",
-      "chinese": "周二005荷兰杯，威廉二世主场对精英。机构开客让平半，水位一点三二，信心七成六，明摆着力挺客队；本杯赛客胜率也有五成四。可主队这季六连胜、客队五连败，冷热拧巴，这平半上盘偏险，悠着点下。",
-      "original": "🔥 HOT PICK 🇳🇱 KNVB Beker 🆚 Willem II vs Excelsior 🕐 Tue, 1 Dec · 19:00 UTC 💡 Asian Handicap: Away -0.25 📊 Odds: 1.32 ✅ Confidence: 76% 📌 Match Facts • KNVB Beke",
-      "translated": true,
-      "channel_weight": 0.5
-    },
-    {
-      "id": 18303,
-      "channel": "forepitch_tips",
-      "time": "2026-12-01 22:33",
-      "code": "周二004",
-      "key": "20261202_周二004",
-      "league": "德国杯",
-      "category": "推单·已开赛",
-      "is_tip": true,
-      "match": "基尔 VS 科隆",
-      "chinese": "老客们听好，周二004德国杯基尔对科隆。客胜56%，科隆不败79%，方向偏客。大小球有分歧：小1.5球69%，大2.5球55%，双方都进球55%，参考比分1比2。没提伤停，临场盯水位。",
-      "original": "⚽ DFBPOKAL · 1 December, 17:00 UTC Holstein Kiel — 1. FC Köln The odds lean one way. 🎯 Main pick: Holstein Kiel under 1.5 goals · 69% Home 21% · Draw 24% · Away",
-      "translated": true,
-      "channel_weight": 0.5
-    },
-    {
-      "id": 17963,
-      "channel": "football_predictions_ai",
-      "time": "2026-11-30 17:00",
-      "code": "周一006",
-      "key": "20261201_周一006",
-      "league": "葡超",
-      "category": "赛前军情",
-      "is_tip": false,
-      "match": "本菲卡 VS 法马利康",
-      "chinese": "本场（本菲卡）对（法马利康），方向看半全场主/主，赔率1.52，信心六成六。伤停阵容暂无消息；本菲卡本季13个点球全进，34场吃4红，法马利康34场17场零封。",
-      "original": "🔥 HOT PICK 🇵🇹 Primeira Liga 🆚 Benfica vs Famalicao 🕐 Mon, 30 Nov · 20:15 UTC 💡 Half Time / Full Time: Home/Home 📊 Odds: 1.52 ✅ Confidence: 66% 📌 Match Facts • B",
-      "translated": true,
-      "channel_weight": 0.5
-    },
-    {
-      "id": 18063,
-      "channel": "TipstrrTips",
-      "time": "2026-12-01 01:04",
-      "code": "周一004",
-      "key": "20261201_周一004",
-      "league": "西甲",
-      "category": "推单·已开赛",
-      "is_tip": true,
-      "match": "西班牙人 VS 赫塔费",
-      "chinese": "周一004：外站推西班牙人主胜@2.00平手。缺伤停首发情报，机构水位无异动，店里参考主胜博胆，防平。",
-      "original": "Our first free tip of the new week comes from The Low Service , who recommends Espanyol as good value at around even money to win Monday night's La Liga clash a",
-      "translated": true,
-      "channel_weight": 0.5
-    },
-    {
-      "id": 17962,
-      "channel": "sure2scoreprediction",
-      "time": "2026-11-30 16:12",
-      "code": "周一004",
-      "key": "20261201_周一004",
-      "league": "西甲",
-      "category": "推单",
-      "is_tip": true,
-      "match": "西班牙人 VS 赫塔费",
-      "chinese": "这场西班牙人打赫塔费，情报太单薄。外盘就给个主客胜的倾向，没伤停没资金异动，纯属拍脑袋的预测。这种没干货的消息，咱老客不看。\n\n无价值",
-      "original": "🚀 🚀 🚀 FREE FOOTBALL TIPS 🚀 🚀 🚀 📅 30/11/2026 ⚽ Italy Serie A 🏳️ Cagliari vs AC Milan ✅ Prediction: Over 1.5 Goals ⚽ La Liga Spain 🏳️ Espanyol vs Getafe ✅ Predict",
-      "translated": true,
-      "channel_weight": 0.5
     }
   ],
   "health": {
     "stale": false,
-    "last_updated": "2026-12-13 23:06:35",
-    "last_nonempty_at": "2026-12-13 23:06:35",
-    "live_count": 12,
+    "last_updated": "2026-12-14 00:28:57",
+    "last_nonempty_at": "2026-12-14 00:28:57",
+    "live_count": 8,
     "archived_count": 200,
-    "active_matches": 20,
+    "active_matches": 16,
     "llm_providers": [
       "local",
       "openrouter"
     ],
     "fuzzy_index": true,
-    "checked_at": "2026-12-13 23:06:35"
+    "checked_at": "2026-12-14 00:28:57"
   }
 }
