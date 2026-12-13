@@ -1,7 +1,22 @@
 {
-  "updated_at": "2026-12-13 10:35:45",
-  "total_tips": 1,
+  "updated_at": "2026-12-13 14:39:58",
+  "total_tips": 2,
   "live_feed": [
+    {
+      "id": 22138,
+      "channel": "matchplug",
+      "time": "2026-12-13 12:10",
+      "code": "周日014",
+      "key": "20261214_周日014",
+      "league": "挪超",
+      "category": "赛前军情",
+      "is_tip": false,
+      "match": "利勒斯特 VS 特罗姆瑟",
+      "chinese": "周日014挪超，利勒斯特主场迎战特罗姆瑟。市场聚焦大球2.5，机构给出水位1.55，有热度。双方近期进攻均有火力，暂无核心伤停官方通报，关注首发轮换。此盘力度足以参考冲球。",
+      "original": "Lillestrom vs Tromso Eliteserien · 16:00 UTC Market: Over 2.5 Goals Pick: Over 2.5 gls Odds: 1.55",
+      "translated": true,
+      "channel_weight": 0.5
+    },
     {
       "id": 22108,
       "channel": "betiper_official",
@@ -3022,9 +3037,9 @@
   ],
   "health": {
     "stale": false,
-    "last_updated": "2026-12-13 10:35:45",
-    "last_nonempty_at": "2026-12-13 10:35:45",
-    "live_count": 1,
+    "last_updated": "2026-12-13 14:39:58",
+    "last_nonempty_at": "2026-12-13 14:39:58",
+    "live_count": 2,
     "archived_count": 200,
     "active_matches": 25,
     "llm_providers": [
@@ -3032,6 +3047,6 @@
       "openrouter"
     ],
     "fuzzy_index": true,
-    "checked_at": "2026-12-13 10:35:45"
+    "checked_at": "2026-12-13 14:39:58"
   }
 }
