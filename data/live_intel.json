@@ -1,7 +1,22 @@
 {
-  "updated_at": "2026-12-14 00:28:57",
-  "total_tips": 8,
+  "updated_at": "2026-12-14 00:57:16",
+  "total_tips": 9,
   "live_feed": [
+    {
+      "id": 22344,
+      "channel": "betopickglobal",
+      "time": "2026-12-13 22:55",
+      "code": "周一003",
+      "key": "20261215_周一003",
+      "league": "法乙",
+      "category": "推单",
+      "is_tip": true,
+      "match": "索肖 VS 蒙彼利埃",
+      "chinese": "周一法乙，索肖主场迎战蒙彼利埃。亚盘主让两球，暂无水位。伤停资金原文未提，机构没异动。老规矩，主队主场占优，看主让球胜，防平。",
+      "original": "Monday, December 14 — 2 Sure Odds ⚽ 🎾 🏀 ⚽ France. Ligue 2 (France) 19:45 1. Sochaux-Montbeliard vs Montpellier - Asian Handicap 2(+1) ¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯",
+      "translated": true,
+      "channel_weight": 0.5
+    },
     {
       "id": 22322,
       "channel": "forepitch_tips",
@@ -3127,16 +3142,16 @@
   ],
   "health": {
     "stale": false,
-    "last_updated": "2026-12-14 00:28:57",
-    "last_nonempty_at": "2026-12-14 00:28:57",
-    "live_count": 8,
+    "last_updated": "2026-12-14 00:57:16",
+    "last_nonempty_at": "2026-12-14 00:57:16",
+    "live_count": 9,
     "archived_count": 200,
-    "active_matches": 16,
+    "active_matches": 14,
     "llm_providers": [
       "local",
       "openrouter"
     ],
     "fuzzy_index": true,
-    "checked_at": "2026-12-14 00:28:57"
+    "checked_at": "2026-12-14 00:57:16"
   }
 }
