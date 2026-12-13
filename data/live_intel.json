@@ -1,7 +1,37 @@
 {
-  "updated_at": "2026-12-14 00:57:16",
-  "total_tips": 9,
+  "updated_at": "2026-12-14 01:22:26",
+  "total_tips": 10,
   "live_feed": [
+    {
+      "id": 22290,
+      "channel": "komboanalysisandprediction",
+      "time": "2026-12-13 21:28",
+      "code": "周日018",
+      "key": "20261214_周日018",
+      "league": "英超",
+      "category": "赛前军情",
+      "is_tip": false,
+      "match": "水晶宫 VS 曼联",
+      "chinese": "曼联十二月没零封过，后防是筛子。客场打水晶宫，防丢球，重点看大球，二球半以上有戏。水晶宫进球概率大，曼联客胜不稳，单选防平。",
+      "original": "No clean sheet for Manchester United in December",
+      "translated": true,
+      "channel_weight": 0.5
+    },
+    {
+      "id": 22271,
+      "channel": "TipstrrTips",
+      "time": "2026-12-13 20:33",
+      "code": "周日018",
+      "key": "20261214_周日018",
+      "league": "英超",
+      "category": "推单",
+      "is_tip": true,
+      "match": "水晶宫 VS 曼联",
+      "chinese": "周日018，水晶宫对曼联。外盘模型看好曼联客胜，欧指2.20，机构偏客。原文未提伤停，我不瞎编。只报方向，谨慎跟。",
+      "original": "Sunday's free tip comes from the Premier League, where AI-Odds Results is expecting Manchester United to win their crucial bottom-of-the-table clash at Crystal ",
+      "translated": true,
+      "channel_weight": 0.5
+    },
     {
       "id": 22344,
       "channel": "betopickglobal",
@@ -29,21 +59,6 @@
       "match": "霍芬海姆 VS 拜仁",
       "chinese": "模型数据摆这：拜仁客胜稳，概率六五；主推小四五，防一比三；双方大概率都有球。伤停内部暂无风声，盘口暂时没大异动，按这思路跟着走。",
       "original": "⚽ Bundesliga · 13 December, 16:30 UTC Hoffenheim — Bayern München The model sees a clear edge. 🎯 Main pick: Under 4.5 goals · 68% Home 14% · Draw 21% · Away 65%",
-      "translated": true,
-      "channel_weight": 0.5
-    },
-    {
-      "id": 22271,
-      "channel": "TipstrrTips",
-      "time": "2026-12-13 20:33",
-      "code": "周日018",
-      "key": "20261214_周日018",
-      "league": "英超",
-      "category": "推单",
-      "is_tip": true,
-      "match": "水晶宫 VS 曼联",
-      "chinese": "周日018，水晶宫对曼联。外盘模型看好曼联客胜，欧指2.20，机构偏客。原文未提伤停，我不瞎编。只报方向，谨慎跟。",
-      "original": "Sunday's free tip comes from the Premier League, where AI-Odds Results is expecting Manchester United to win their crucial bottom-of-the-table clash at Crystal ",
       "translated": true,
       "channel_weight": 0.5
     },
@@ -3142,9 +3157,9 @@
   ],
   "health": {
     "stale": false,
-    "last_updated": "2026-12-14 00:57:16",
-    "last_nonempty_at": "2026-12-14 00:57:16",
-    "live_count": 9,
+    "last_updated": "2026-12-14 01:22:26",
+    "last_nonempty_at": "2026-12-14 01:22:26",
+    "live_count": 10,
     "archived_count": 200,
     "active_matches": 14,
     "llm_providers": [
@@ -3152,6 +3167,6 @@
       "openrouter"
     ],
     "fuzzy_index": true,
-    "checked_at": "2026-12-14 00:57:16"
+    "checked_at": "2026-12-14 01:22:26"
   }
 }
