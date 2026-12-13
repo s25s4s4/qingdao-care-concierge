@@ -1,7 +1,67 @@
 {
-  "updated_at": "2026-12-13 19:24:08",
-  "total_tips": 10,
+  "updated_at": "2026-12-13 20:58:22",
+  "total_tips": 12,
   "live_feed": [
+    {
+      "id": 22260,
+      "channel": "calciomercato",
+      "time": "2026-12-13 20:21",
+      "code": "周日005",
+      "key": "20261213_周日005",
+      "league": "意甲",
+      "category": "赛前军情",
+      "is_tip": false,
+      "match": "拉齐奥 VS 罗马",
+      "chinese": "赛前周日005意甲拉齐奥（主）与罗马（客）战平1-1，第45+4分钟索乌进球被吹无效，盘口保持平局，机构未大幅波动，资金偏向客队",
+      "original": "🏆 SERIE A 🏆 15ª Giornata GOAL ANNULLATO ⚪ Lazio 1-1 Roma 🟡 ❌ M. Soulé ⏱️ 45+4’ ⚽️",
+      "translated": true,
+      "channel_weight": 0.5
+    },
+    {
+      "id": 22197,
+      "channel": "matchplug",
+      "time": "2026-12-13 16:34",
+      "code": "周日005",
+      "key": "20261213_周日005",
+      "league": "意甲",
+      "category": "赛前军情",
+      "is_tip": false,
+      "match": "拉齐奥 VS 罗马",
+      "chinese": "周日005意甲，拉齐奥（拉齐奥）主场迎战罗马（罗马），双方近期均有进球，双方均有进球赔率1.55，机构偏向高分，暂无伤停报告。",
+      "original": "Lazio vs AS Roma Serie A · 11:30 UTC Market: BTTS/GG Pick: GG Odds: 1.55",
+      "translated": true,
+      "channel_weight": 0.5
+    },
+    {
+      "id": 22176,
+      "channel": "sure2scoreprediction",
+      "time": "2026-12-13 15:49",
+      "code": "周日006",
+      "key": "20261213_周日006",
+      "league": "西甲",
+      "category": "推单",
+      "is_tip": true,
+      "match": "马竞 VS 巴伦西亚",
+      "chinese": "本场西甲（马竞）主场迎（瓦伦西亚），机构坚定主胜，盘口近期上升，让球暂无，无伤停报告，资金明显倾向主胜，预计进球数约2球。",
+      "original": "🚀 🚀 🚀 FREE FOOTBALL TIPS 🚀 🚀 🚀 📅 13/12/2026 ⚽ England: Premier League 🏳️ Arsenal vs Bournemouth ✅ Prediction: Over 1.5 Goals ⚽ Spain: La Liga 🏳️ Atletico Madrid",
+      "translated": true,
+      "channel_weight": 0.5
+    },
+    {
+      "id": 22171,
+      "channel": "focuspredict",
+      "time": "2026-12-13 16:00",
+      "code": "周日008",
+      "key": "20261213_周日008",
+      "league": "英超",
+      "category": "推单",
+      "is_tip": true,
+      "match": "阿森纳 VS 伯恩茅斯",
+      "chinese": "周日008英超（阿森纳）对（伯恩茅斯）预测大1.5，赔率1.26，暂无伤情，盘口未大幅波动，目前机构仍看好高分，机构坚持高分倾向。",
+      "original": "🎯 ACCA TIPS - 13-12-2026 Arsenal vs Bournemouth England: Premier League Prediction: Over 1.5 (1.26) 🔗 View Details 1899 Hoffenheim vs Bayern Munchen Germany: Bu",
+      "translated": true,
+      "channel_weight": 1.0
+    },
     {
       "id": 22223,
       "channel": "prognozy",
@@ -44,21 +104,6 @@
       "match": "阿森纳 VS 伯恩茅斯",
       "chinese": "阿森纳对伯恩茅斯，模型主胜六成八，最可能三比一，预期进球两点。方向主胜，大球可追，平局可防，盘口水位店里看。",
       "original": "⭐ Match of the day Arsenal — AFC Bournemouth Premier League, 14:00 UTC Model: 1 68% · X 21% · 2 11% Most likely score: 3:1 Expected goals: 2.0–0.8 Form (last 5)",
-      "translated": true,
-      "channel_weight": 0.5
-    },
-    {
-      "id": 22168,
-      "channel": "olimpbet",
-      "time": "2026-12-13 15:06",
-      "code": "周日008",
-      "key": "20261213_周日008",
-      "league": "英超",
-      "category": "赛前军情",
-      "is_tip": false,
-      "match": "阿森纳 VS 伯恩茅斯",
-      "chinese": "阿森纳主场迎战伯恩茅斯，客队近四场交手三胜，盘口显示客胜赔率两点零四，机构偏向客胜，伤停无重大变动，预计比赛节奏快，胜负难料。",
-      "original": "😍 ЗОЛОТО, А НЕ ВОСКРЕСЕНЬЕ! СЕГОДНЯ ГРУЗИМ НА ЭТО 👉 FURIA обыгрывала NaVi в швейцарке. Возьмёт и финал Мажора за 1.54? 👉 Два топа Серии А зарубятся друг с друго",
       "translated": true,
       "channel_weight": 0.5
     },
@@ -108,21 +153,6 @@
       "channel_weight": 0.5
     },
     {
-      "id": 22197,
-      "channel": "matchplug",
-      "time": "2026-12-13 16:34",
-      "code": "周日005",
-      "key": "20261213_周日005",
-      "league": "意甲",
-      "category": "赛前军情",
-      "is_tip": false,
-      "match": "拉齐奥 VS 罗马",
-      "chinese": "周日005意甲，拉齐奥（拉齐奥）主场迎战罗马（罗马），双方近期均有进球，双方均有进球赔率1.55，机构偏向高分，暂无伤停报告。",
-      "original": "Lazio vs AS Roma Serie A · 11:30 UTC Market: BTTS/GG Pick: GG Odds: 1.55",
-      "translated": true,
-      "channel_weight": 0.5
-    },
-    {
       "id": 22178,
       "channel": "victorspredict",
       "time": "2026-12-13 16:00",
@@ -154,6 +184,21 @@
     }
   ],
   "archived": [
+    {
+      "id": 22168,
+      "channel": "olimpbet",
+      "time": "2026-12-13 15:06",
+      "code": "周日008",
+      "key": "20261213_周日008",
+      "league": "英超",
+      "category": "赛前军情",
+      "is_tip": false,
+      "match": "阿森纳 VS 伯恩茅斯",
+      "chinese": "阿森纳主场迎战伯恩茅斯，客队近四场交手三胜，盘口显示客胜赔率两点零四，机构偏向客胜，伤停无重大变动，预计比赛节奏快，胜负难料。",
+      "original": "😍 ЗОЛОТО, А НЕ ВОСКРЕСЕНЬЕ! СЕГОДНЯ ГРУЗИМ НА ЭТО 👉 FURIA обыгрывала NaVi в швейцарке. Возьмёт и финал Мажора за 1.54? 👉 Два топа Серии А зарубятся друг с друго",
+      "translated": true,
+      "channel_weight": 0.5
+    },
     {
       "id": 22174,
       "channel": "bulletbetpredictions",
@@ -3138,28 +3183,13 @@
       "original": "😍 В ПОНЕДЕЛЬНИК ЛЬЁМ НА ЭТО! 👉 У «Динамо» 5-матчевый винстрик. Обыграет и «Торпедо» за 1.74? 👉 В 5 последних очных встречах «Факела» и «Спартака» забивала лишь ",
       "translated": true,
       "channel_weight": 0.5
-    },
-    {
-      "id": 17957,
-      "channel": "matchplug",
-      "time": "2026-11-30 16:19",
-      "code": "周一003",
-      "key": "20261201_周一003",
-      "league": "意甲",
-      "category": "赛前军情",
-      "is_tip": false,
-      "match": "卡利亚里 VS AC米兰",
-      "chinese": "老铁们，周一003卡利亚里主场迎米兰，别光盯着让球胜负。机构盯上牌数盘，开出大2.5张水位1.65，俩队交锋历来火药味重，裁判手一松黄牌满天飞。伤停原文没提新变动，主力该上都上。这水位机构防上意图明显，觉得场面会脏的，小博一把牌数大，别贪多！",
-      "original": "Cagliari vs AC Milan Serie A · 19:45 UTC Market: Cards Pick: Over 2.5 cards Odds: 1.65",
-      "translated": true,
-      "channel_weight": 0.5
     }
   ],
   "health": {
     "stale": false,
-    "last_updated": "2026-12-13 19:24:08",
-    "last_nonempty_at": "2026-12-13 19:24:08",
-    "live_count": 10,
+    "last_updated": "2026-12-13 20:58:22",
+    "last_nonempty_at": "2026-12-13 20:58:22",
+    "live_count": 12,
     "archived_count": 200,
     "active_matches": 21,
     "llm_providers": [
@@ -3167,6 +3197,6 @@
       "openrouter"
     ],
     "fuzzy_index": true,
-    "checked_at": "2026-12-13 19:24:08"
+    "checked_at": "2026-12-13 20:58:22"
   }
 }
