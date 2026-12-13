@@ -1,7 +1,97 @@
 {
-  "updated_at": "2026-12-13 16:59:30",
-  "total_tips": 3,
+  "updated_at": "2026-12-13 18:33:12",
+  "total_tips": 10,
   "live_feed": [
+    {
+      "id": 22224,
+      "channel": "prognozy",
+      "time": "2026-12-13 17:48",
+      "code": "周日019",
+      "key": "20261214_周日019",
+      "league": "意甲",
+      "category": "赛前军情",
+      "is_tip": false,
+      "match": "那不勒斯 VS AC米兰",
+      "chinese": "那不勒斯近三个主场对AC米兰全赢且都进球，AC米兰六连胜争冠，看双方都有进球，主队不败。暂无伤停，盘口没异动，外盘没跟风。",
+      "original": "⚡️ ПРОГНОЗ ПО ЛИНИИ #3 🇮🇹 Наполи - Милан 🇮🇹 Несмотря на поражение от «Лечче» (0:1), «Наполи» создал немало опасных моментов в том поединке Серии А (xG 3.05), а ",
+      "translated": true,
+      "channel_weight": 0.5
+    },
+    {
+      "id": 22221,
+      "channel": "stavki",
+      "time": "2026-12-13 17:48",
+      "code": "周日019",
+      "key": "20261214_周日019",
+      "league": "意甲",
+      "category": "赛前军情",
+      "is_tip": false,
+      "match": "那不勒斯 VS AC米兰",
+      "chinese": "那不勒斯主场近三次对米兰都进球赢球，上轮虽输但机会多；米兰六连胜争冠。看双方进球，主队防平或小胜，进球数偏大。无伤停盘口水位，仅凭近况与交锋走势。",
+      "original": "⚡️ ПРОГНОЗ ПО ЛИНИИ #3 🇮🇹 Наполи - Милан 🇮🇹 Несмотря на поражение от «Лечче» (0:1), «Наполи» создал немало опасных моментов в том поединке Серии А (xG 3.05), а ",
+      "translated": true,
+      "channel_weight": 0.5
+    },
+    {
+      "id": 22108,
+      "channel": "betiper_official",
+      "time": "2026-12-13 05:14",
+      "code": "周日019",
+      "key": "20261214_周日019",
+      "league": "意甲",
+      "category": "推单",
+      "is_tip": true,
+      "match": "那不勒斯 VS AC米兰",
+      "chinese": "周日意甲那不勒斯对阵米兰，开赛十二点四五分。博彩达人预测米兰获胜，赔率三点二三，倾向客胜。伤停暂无，近期盘口为三点二三，机构看好米兰。",
+      "original": "📊 Betiper Elite Picks — Recent Results: 🔹 Arminia Bielefeld vs 1. FC Kaiserslautern (Arminia Bielefeld) — ❌ Lost @ 2.02 🔹 Kilmarnock vs Dundee (Yellow Cards Und",
+      "translated": true,
+      "channel_weight": 0.5
+    },
+    {
+      "id": 22220,
+      "channel": "stavki",
+      "time": "2026-12-13 17:45",
+      "code": "周日008",
+      "key": "20261213_周日008",
+      "league": "英超",
+      "category": "赛前军情",
+      "is_tip": false,
+      "match": "阿森纳 VS 伯恩茅斯",
+      "chinese": "周日008英超，阿森纳（阿森纳）主场迎战伯恩茅斯（伯恩茅斯），阿森纳近5场不胜，萨卡缺阵；伯恩茅斯近3场全败。盘口显示阿森纳胜且总进球不超5.5，机构偏主胜，资金向阿森纳倾斜。",
+      "original": "⚡️ ПРОГНОЗ ПО ЛИНИИ #2 🏴󠁧󠁢󠁥󠁮󠁧󠁿 Арсенал - Борнмут ⚽️ «Арсенал» не побеждает в 5 матчах чемпионата подряд, но сохраняет лидерство в АПЛ. Постепенно решаются кадро",
+      "translated": true,
+      "channel_weight": 0.5
+    },
+    {
+      "id": 22214,
+      "channel": "forepitch_tips",
+      "time": "2026-12-13 17:04",
+      "code": "周日008",
+      "key": "20261213_周日008",
+      "league": "英超",
+      "category": "赛前军情",
+      "is_tip": false,
+      "match": "阿森纳 VS 伯恩茅斯",
+      "chinese": "阿森纳对伯恩茅斯，模型主胜六成八，最可能三比一，预期进球两点。方向主胜，大球可追，平局可防，盘口水位店里看。",
+      "original": "⭐ Match of the day Arsenal — AFC Bournemouth Premier League, 14:00 UTC Model: 1 68% · X 21% · 2 11% Most likely score: 3:1 Expected goals: 2.0–0.8 Form (last 5)",
+      "translated": true,
+      "channel_weight": 0.5
+    },
+    {
+      "id": 22168,
+      "channel": "olimpbet",
+      "time": "2026-12-13 15:06",
+      "code": "周日008",
+      "key": "20261213_周日008",
+      "league": "英超",
+      "category": "赛前军情",
+      "is_tip": false,
+      "match": "阿森纳 VS 伯恩茅斯",
+      "chinese": "阿森纳主场迎战伯恩茅斯，客队近四场交手三胜，盘口显示客胜赔率两点零四，机构偏向客胜，伤停无重大变动，预计比赛节奏快，胜负难料。",
+      "original": "😍 ЗОЛОТО, А НЕ ВОСКРЕСЕНЬЕ! СЕГОДНЯ ГРУЗИМ НА ЭТО 👉 FURIA обыгрывала NaVi в швейцарке. Возьмёт и финал Мажора за 1.54? 👉 Два топа Серии А зарубятся друг с друго",
+      "translated": true,
+      "channel_weight": 0.5
+    },
     {
       "id": 22174,
       "channel": "bulletbetpredictions",
@@ -18,6 +108,36 @@
       "channel_weight": 0.5
     },
     {
+      "id": 22197,
+      "channel": "matchplug",
+      "time": "2026-12-13 16:34",
+      "code": "周日005",
+      "key": "20261213_周日005",
+      "league": "意甲",
+      "category": "赛前军情",
+      "is_tip": false,
+      "match": "拉齐奥 VS 罗马",
+      "chinese": "周日005意甲，拉齐奥（拉齐奥）主场迎战罗马（罗马），双方近期均有进球，双方均有进球赔率1.55，机构偏向高分，暂无伤停报告。",
+      "original": "Lazio vs AS Roma Serie A · 11:30 UTC Market: BTTS/GG Pick: GG Odds: 1.55",
+      "translated": true,
+      "channel_weight": 0.5
+    },
+    {
+      "id": 22178,
+      "channel": "victorspredict",
+      "time": "2026-12-13 16:00",
+      "code": "周日020",
+      "key": "20261214_周日020",
+      "league": "法甲",
+      "category": "推单",
+      "is_tip": true,
+      "match": "里昂 VS 马赛",
+      "chinese": "电报单关指大球：里昂战马赛看大2.5，赔付1.76。伤停未提，盘口无异动参考，单看攻防属性防平博大，心态稳跟上。",
+      "original": "⭐ SUPER SINGLE TIP - 13-12-2026 Lyon vs Marseille France: Ligue 1 Prediction: Over 2.5 (1.76) 🔗 View Details ⚠️ All predictions are informative only. No guarant",
+      "translated": true,
+      "channel_weight": 1.0
+    },
+    {
       "id": 22138,
       "channel": "matchplug",
       "time": "2026-12-13 12:10",
@@ -29,21 +149,6 @@
       "match": "利勒斯特 VS 特罗姆瑟",
       "chinese": "周日014挪超，利勒斯特主场迎战特罗姆瑟。市场聚焦大球2.5，机构给出水位1.55，有热度。双方近期进攻均有火力，暂无核心伤停官方通报，关注首发轮换。此盘力度足以参考冲球。",
       "original": "Lillestrom vs Tromso Eliteserien · 16:00 UTC Market: Over 2.5 Goals Pick: Over 2.5 gls Odds: 1.55",
-      "translated": true,
-      "channel_weight": 0.5
-    },
-    {
-      "id": 22108,
-      "channel": "betiper_official",
-      "time": "2026-12-13 05:14",
-      "code": "周日019",
-      "key": "20261214_周日019",
-      "league": "意甲",
-      "category": "推单",
-      "is_tip": true,
-      "match": "那不勒斯 VS AC米兰",
-      "chinese": "周日意甲那不勒斯对阵米兰，开赛十二点四五分。博彩达人预测米兰获胜，赔率三点二三，倾向客胜。伤停暂无，近期盘口为三点二三，机构看好米兰。",
-      "original": "📊 Betiper Elite Picks — Recent Results: 🔹 Arminia Bielefeld vs 1. FC Kaiserslautern (Arminia Bielefeld) — ❌ Lost @ 2.02 🔹 Kilmarnock vs Dundee (Yellow Cards Und",
       "translated": true,
       "channel_weight": 0.5
     }
@@ -3052,9 +3157,9 @@
   ],
   "health": {
     "stale": false,
-    "last_updated": "2026-12-13 16:59:30",
-    "last_nonempty_at": "2026-12-13 16:59:30",
-    "live_count": 3,
+    "last_updated": "2026-12-13 18:33:12",
+    "last_nonempty_at": "2026-12-13 18:33:12",
+    "live_count": 10,
     "archived_count": 200,
     "active_matches": 22,
     "llm_providers": [
@@ -3062,6 +3167,6 @@
       "openrouter"
     ],
     "fuzzy_index": true,
-    "checked_at": "2026-12-13 16:59:30"
+    "checked_at": "2026-12-13 18:33:12"
   }
 }
