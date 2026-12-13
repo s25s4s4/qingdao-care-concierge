@@ -1,7 +1,22 @@
 {
-  "updated_at": "2026-12-13 14:39:58",
-  "total_tips": 2,
+  "updated_at": "2026-12-13 16:59:30",
+  "total_tips": 3,
   "live_feed": [
+    {
+      "id": 22174,
+      "channel": "bulletbetpredictions",
+      "time": "2026-12-13 16:00",
+      "code": "周日008",
+      "key": "20261213_周日008",
+      "league": "英超",
+      "category": "赛前军情",
+      "is_tip": false,
+      "match": "阿森纳 VS 伯恩茅斯",
+      "chinese": "本场英超阿森纳（阿森纳）主场迎战伯恩茅斯（伯恩茅斯），开赛时间22点，目前盘口未显示明确胜负倾向，伤停与阵容信息未披露，资金动向不明。",
+      "original": "⚽ Arsenal – AFC Bournemouth Premier League · England · kick-off 14:00 UTC Home and away numbers for this season are on the card. Bullet's prediction for this ma",
+      "translated": true,
+      "channel_weight": 0.5
+    },
     {
       "id": 22138,
       "channel": "matchplug",
@@ -3037,16 +3052,16 @@
   ],
   "health": {
     "stale": false,
-    "last_updated": "2026-12-13 14:39:58",
-    "last_nonempty_at": "2026-12-13 14:39:58",
-    "live_count": 2,
+    "last_updated": "2026-12-13 16:59:30",
+    "last_nonempty_at": "2026-12-13 16:59:30",
+    "live_count": 3,
     "archived_count": 200,
-    "active_matches": 25,
+    "active_matches": 22,
     "llm_providers": [
       "local",
       "openrouter"
     ],
     "fuzzy_index": true,
-    "checked_at": "2026-12-13 14:39:58"
+    "checked_at": "2026-12-13 16:59:30"
   }
 }
