@@ -1,22 +1,7 @@
 {
-  "updated_at": "2026-12-14 02:27:11",
-  "total_tips": 10,
+  "updated_at": "2026-12-14 03:09:00",
+  "total_tips": 8,
   "live_feed": [
-    {
-      "id": 22426,
-      "channel": "calciomercato",
-      "time": "2026-12-14 01:38",
-      "code": "周日017",
-      "key": "20261214_周日017",
-      "league": "意甲",
-      "category": "赛前军情",
-      "is_tip": false,
-      "match": "帕尔马 VS 佛罗伦萨",
-      "chinese": "帕尔马 (帕尔马) 主场取得一球领先，主胜气势旺盛；暂无核心伤停，首发如常；让球盘口仍在平盘，盘口从平到主胜，外盘资金流向增加，机构倾向主队。",
-      "original": "🏆 SERIE A 🏆 15ª Giornata GOAL ⚪ Parma 1-0 Fiorentina 🟣 ⚽️ N. Elphege 👟 E. Valeri ⏱️ 38' ⚽️",
-      "translated": true,
-      "channel_weight": 0.5
-    },
     {
       "id": 22421,
       "channel": "forepitch_tips",
@@ -123,21 +108,6 @@
       "channel_weight": 0.5
     },
     {
-      "id": 22322,
-      "channel": "forepitch_tips",
-      "time": "2026-12-13 22:00",
-      "code": "周日016",
-      "key": "20261214_周日016",
-      "league": "德甲",
-      "category": "赛前军情",
-      "is_tip": false,
-      "match": "霍芬海姆 VS 拜仁",
-      "chinese": "模型数据摆这：拜仁客胜稳，概率六五；主推小四五，防一比三；双方大概率都有球。伤停内部暂无风声，盘口暂时没大异动，按这思路跟着走。",
-      "original": "⚽ Bundesliga · 13 December, 16:30 UTC Hoffenheim — Bayern München The model sees a clear edge. 🎯 Main pick: Under 4.5 goals · 68% Home 14% · Draw 21% · Away 65%",
-      "translated": true,
-      "channel_weight": 0.5
-    },
-    {
       "id": 22178,
       "channel": "victorspredict",
       "time": "2026-12-13 16:00",
@@ -154,6 +124,36 @@
     }
   ],
   "archived": [
+    {
+      "id": 22426,
+      "channel": "calciomercato",
+      "time": "2026-12-14 01:38",
+      "code": "周日017",
+      "key": "20261214_周日017",
+      "league": "意甲",
+      "category": "赛前军情",
+      "is_tip": false,
+      "match": "帕尔马 VS 佛罗伦萨",
+      "chinese": "帕尔马 (帕尔马) 主场取得一球领先，主胜气势旺盛；暂无核心伤停，首发如常；让球盘口仍在平盘，盘口从平到主胜，外盘资金流向增加，机构倾向主队。",
+      "original": "🏆 SERIE A 🏆 15ª Giornata GOAL ⚪ Parma 1-0 Fiorentina 🟣 ⚽️ N. Elphege 👟 E. Valeri ⏱️ 38' ⚽️",
+      "translated": true,
+      "channel_weight": 0.5
+    },
+    {
+      "id": 22322,
+      "channel": "forepitch_tips",
+      "time": "2026-12-13 22:00",
+      "code": "周日016",
+      "key": "20261214_周日016",
+      "league": "德甲",
+      "category": "赛前军情",
+      "is_tip": false,
+      "match": "霍芬海姆 VS 拜仁",
+      "chinese": "模型数据摆这：拜仁客胜稳，概率六五；主推小四五，防一比三；双方大概率都有球。伤停内部暂无风声，盘口暂时没大异动，按这思路跟着走。",
+      "original": "⚽ Bundesliga · 13 December, 16:30 UTC Hoffenheim — Bayern München The model sees a clear edge. 🎯 Main pick: Under 4.5 goals · 68% Home 14% · Draw 21% · Away 65%",
+      "translated": true,
+      "channel_weight": 0.5
+    },
     {
       "id": 22138,
       "channel": "matchplug",
@@ -3123,50 +3123,20 @@
       "original": "Coventry vs Ipswich Premier League · 20:00 UTC Market: BTTS/GG Pick: GG Odds: 1.55",
       "translated": true,
       "channel_weight": 0.5
-    },
-    {
-      "id": 18215,
-      "channel": "sure2scoreprediction",
-      "time": "2026-12-01 16:10",
-      "code": "周二006",
-      "key": "20261202_周二006",
-      "league": "英超",
-      "category": "推单",
-      "is_tip": true,
-      "match": "考文垂 VS 伊普斯",
-      "chinese": "老客记好，周二006英超，考文垂对伊普斯。外盘透的口风就一条：大1.5球，进球数看多，奔着两球以上打。伤停这边没信儿，资金面也稳当、没见异动。就照大球方向琢磨，别整花的。",
-      "original": "🚀 🚀 🚀 FREE FOOTBALL TIPS 🚀 🚀 🚀 📅 01/12/2026 ⚽ Germany: DFB Pokal 🏳️ Bayern München vs Hertha BSC ✅ Prediction: Home win ⚽ England - Premier League 🏳️ Coventry v",
-      "translated": true,
-      "channel_weight": 0.5
-    },
-    {
-      "id": 18191,
-      "channel": "victorspredict",
-      "time": "2026-12-01 16:00",
-      "code": "周二007",
-      "key": "20261202_周二007",
-      "league": "意大利杯",
-      "category": "推单",
-      "is_tip": true,
-      "match": "国际米兰 VS 热那亚",
-      "chinese": "周二意大利杯，国际米兰主场迎战热那亚。外盘直接开主胜1.26超低水，机构态度死死压主队，看好国米拿下。原文没提伤停首发，我不瞎编。单看这水位，主队信心十足，重点关注主胜方向。",
-      "original": "🏆 BANKER TIPS - 01-12-2026 Bayern München vs Hertha BSC Germany: DFB Pokal Prediction: Home (1.33) 🔗 View Details Inter vs Genoa Italy: Coppa Italia Prediction:",
-      "translated": true,
-      "channel_weight": 1.0
     }
   ],
   "health": {
     "stale": false,
-    "last_updated": "2026-12-14 02:27:11",
-    "last_nonempty_at": "2026-12-14 02:27:11",
-    "live_count": 10,
+    "last_updated": "2026-12-14 03:09:00",
+    "last_nonempty_at": "2026-12-14 03:09:00",
+    "live_count": 8,
     "archived_count": 200,
-    "active_matches": 11,
+    "active_matches": 8,
     "llm_providers": [
       "local",
       "openrouter"
     ],
     "fuzzy_index": true,
-    "checked_at": "2026-12-14 02:27:11"
+    "checked_at": "2026-12-14 03:09:00"
   }
 }
