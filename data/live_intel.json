@@ -1,7 +1,52 @@
 {
-  "updated_at": "2026-12-14 03:09:00",
-  "total_tips": 8,
+  "updated_at": "2026-12-14 04:06:23",
+  "total_tips": 9,
   "live_feed": [
+    {
+      "id": 22475,
+      "channel": "matchpreviews",
+      "time": "2026-12-14 03:44",
+      "code": "周日018",
+      "key": "20261214_周日018",
+      "league": "英超",
+      "category": "赛前军情",
+      "is_tip": false,
+      "match": "水晶宫 VS 曼联",
+      "chinese": "水晶宫主场迎战曼联，开赛时间12-14 03:00，目前比赛已出现1-0领先，两队在积分榜底部持平11分，主队暂无伤停，盘口暂未明显波动，形势略有利于主队，本场让球盘口暂保持在0.5，若继续领先，胜率将提升。",
+      "original": "Jean-Philippe Mateta gives Crystal Palace a 1-0 lead over Manchester United. As it stands, the two teams are level at the bottom of the Premier League on 11 poi",
+      "translated": true,
+      "channel_weight": 0.5
+    },
+    {
+      "id": 22290,
+      "channel": "komboanalysisandprediction",
+      "time": "2026-12-13 21:28",
+      "code": "周日018",
+      "key": "20261214_周日018",
+      "league": "英超",
+      "category": "赛前军情",
+      "is_tip": false,
+      "match": "水晶宫 VS 曼联",
+      "chinese": "曼联十二月没零封过，后防是筛子。客场打水晶宫，防丢球，重点看大球，二球半以上有戏。水晶宫进球概率大，曼联客胜不稳，单选防平。",
+      "original": "No clean sheet for Manchester United in December",
+      "translated": true,
+      "channel_weight": 0.5
+    },
+    {
+      "id": 22271,
+      "channel": "TipstrrTips",
+      "time": "2026-12-13 20:33",
+      "code": "周日018",
+      "key": "20261214_周日018",
+      "league": "英超",
+      "category": "推单",
+      "is_tip": true,
+      "match": "水晶宫 VS 曼联",
+      "chinese": "周日018，水晶宫对曼联。外盘模型看好曼联客胜，欧指2.20，机构偏客。原文未提伤停，我不瞎编。只报方向，谨慎跟。",
+      "original": "Sunday's free tip comes from the Premier League, where AI-Odds Results is expecting Manchester United to win their crucial bottom-of-the-table clash at Crystal ",
+      "translated": true,
+      "channel_weight": 0.5
+    },
     {
       "id": 22421,
       "channel": "forepitch_tips",
@@ -59,36 +104,6 @@
       "match": "那不勒斯 VS AC米兰",
       "chinese": "那不勒斯近三个主场对AC米兰全赢且都进球，AC米兰六连胜争冠，看双方都有进球，主队不败。暂无伤停，盘口没异动，外盘没跟风。",
       "original": "⚡️ ПРОГНОЗ ПО ЛИНИИ #3 🇮🇹 Наполи - Милан 🇮🇹 Несмотря на поражение от «Лечче» (0:1), «Наполи» создал немало опасных моментов в том поединке Серии А (xG 3.05), а ",
-      "translated": true,
-      "channel_weight": 0.5
-    },
-    {
-      "id": 22290,
-      "channel": "komboanalysisandprediction",
-      "time": "2026-12-13 21:28",
-      "code": "周日018",
-      "key": "20261214_周日018",
-      "league": "英超",
-      "category": "赛前军情",
-      "is_tip": false,
-      "match": "水晶宫 VS 曼联",
-      "chinese": "曼联十二月没零封过，后防是筛子。客场打水晶宫，防丢球，重点看大球，二球半以上有戏。水晶宫进球概率大，曼联客胜不稳，单选防平。",
-      "original": "No clean sheet for Manchester United in December",
-      "translated": true,
-      "channel_weight": 0.5
-    },
-    {
-      "id": 22271,
-      "channel": "TipstrrTips",
-      "time": "2026-12-13 20:33",
-      "code": "周日018",
-      "key": "20261214_周日018",
-      "league": "英超",
-      "category": "推单",
-      "is_tip": true,
-      "match": "水晶宫 VS 曼联",
-      "chinese": "周日018，水晶宫对曼联。外盘模型看好曼联客胜，欧指2.20，机构偏客。原文未提伤停，我不瞎编。只报方向，谨慎跟。",
-      "original": "Sunday's free tip comes from the Premier League, where AI-Odds Results is expecting Manchester United to win their crucial bottom-of-the-table clash at Crystal ",
       "translated": true,
       "channel_weight": 0.5
     },
@@ -3127,9 +3142,9 @@
   ],
   "health": {
     "stale": false,
-    "last_updated": "2026-12-14 03:09:00",
-    "last_nonempty_at": "2026-12-14 03:09:00",
-    "live_count": 8,
+    "last_updated": "2026-12-14 04:06:23",
+    "last_nonempty_at": "2026-12-14 04:06:23",
+    "live_count": 9,
     "archived_count": 200,
     "active_matches": 8,
     "llm_providers": [
@@ -3137,6 +3152,6 @@
       "openrouter"
     ],
     "fuzzy_index": true,
-    "checked_at": "2026-12-14 03:09:00"
+    "checked_at": "2026-12-14 04:06:23"
   }
 }
