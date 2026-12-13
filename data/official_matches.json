@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-13 18:48:43",
+  "updated_at": "2026-12-13 18:50:45",
   "total": 83,
   "matches": [
     {
@@ -281,7 +281,7 @@
         "result": "HIT",
         "score": "4-2",
         "source": "stored_score",
-        "settled_at": "2026-12-13T18:48:39",
+        "settled_at": "2026-12-13T18:50:41",
         "outcome": "让平",
         "tip": "让胜/防让平",
         "market": "hhad"
@@ -591,7 +591,7 @@
         "result": "HIT",
         "score": "3-2",
         "source": "stored_score",
-        "settled_at": "2026-12-13T18:48:39",
+        "settled_at": "2026-12-13T18:50:41",
         "outcome": "主胜",
         "tip": "主胜/防平",
         "market": "had"
@@ -898,7 +898,7 @@
         "result": "HIT",
         "score": "0-1",
         "source": "stored_score",
-        "settled_at": "2026-12-13T18:48:39",
+        "settled_at": "2026-12-13T18:50:41",
         "outcome": "客胜",
         "tip": "客胜/防平",
         "market": "had"
@@ -1205,7 +1205,7 @@
         "result": "MISS",
         "score": "0-0",
         "source": "stored_score",
-        "settled_at": "2026-12-13T18:48:39",
+        "settled_at": "2026-12-13T18:50:41",
         "outcome": "平局",
         "tip": "主胜",
         "market": "had"
@@ -1491,7 +1491,7 @@
         "result": "MISS",
         "score": "3-5",
         "source": "stored_score",
-        "settled_at": "2026-12-13T18:48:39",
+        "settled_at": "2026-12-13T18:50:41",
         "outcome": "让负",
         "tip": "让胜/防让平",
         "market": "hhad"
@@ -1824,7 +1824,7 @@
         "result": "HIT",
         "score": "2-1",
         "source": "stored_score",
-        "settled_at": "2026-12-13T18:48:39",
+        "settled_at": "2026-12-13T18:50:41",
         "outcome": "主胜",
         "tip": "主胜/防平",
         "market": "had"
@@ -2152,7 +2152,7 @@
         "result": "HIT",
         "score": "2-1",
         "source": "stored_score",
-        "settled_at": "2026-12-13T18:48:39",
+        "settled_at": "2026-12-13T18:50:41",
         "outcome": "主胜",
         "tip": "主胜",
         "market": "had"
@@ -2462,7 +2462,7 @@
         "result": "MISS",
         "score": "1-1",
         "source": "stored_score",
-        "settled_at": "2026-12-13T18:48:39",
+        "settled_at": "2026-12-13T18:50:41",
         "outcome": "平局",
         "tip": "客胜",
         "market": "had"
@@ -2770,7 +2770,7 @@
         "result": "HIT",
         "score": "3-3",
         "source": "stored_score",
-        "settled_at": "2026-12-13T18:48:39",
+        "settled_at": "2026-12-13T18:50:41",
         "outcome": "平局",
         "tip": "客胜/防平",
         "market": "had"
@@ -3099,7 +3099,7 @@
         "result": "HIT",
         "score": "1-1",
         "source": "stored_score",
-        "settled_at": "2026-12-13T18:48:39",
+        "settled_at": "2026-12-13T18:50:41",
         "outcome": "平局",
         "tip": "主胜/防平",
         "market": "had"
@@ -3409,7 +3409,7 @@
         "result": "HIT",
         "score": "2-1",
         "source": "stored_score",
-        "settled_at": "2026-12-13T18:48:39",
+        "settled_at": "2026-12-13T18:50:41",
         "outcome": "主胜",
         "tip": "主胜/防平",
         "market": "had"
@@ -3715,7 +3715,7 @@
         "result": "HIT",
         "score": "0-0",
         "source": "stored_score",
-        "settled_at": "2026-12-13T18:48:39",
+        "settled_at": "2026-12-13T18:50:41",
         "outcome": "平局",
         "tip": "客胜/防平",
         "market": "had"
@@ -4022,7 +4022,7 @@
         "result": "MISS",
         "score": "2-0",
         "source": "stored_score",
-        "settled_at": "2026-12-13T18:48:39",
+        "settled_at": "2026-12-13T18:50:41",
         "outcome": "主胜",
         "tip": "客胜/防平",
         "market": "had"
@@ -4355,7 +4355,7 @@
         "result": "MISS",
         "score": "1-1",
         "source": "stored_score",
-        "settled_at": "2026-12-13T18:48:39",
+        "settled_at": "2026-12-13T18:50:41",
         "outcome": "平局",
         "tip": "客胜",
         "market": "had"
@@ -4670,7 +4670,7 @@
         "result": "HIT",
         "score": "2-2",
         "source": "stored_score",
-        "settled_at": "2026-12-13T18:48:39",
+        "settled_at": "2026-12-13T18:50:41",
         "outcome": "平局",
         "tip": "客胜/防平",
         "market": "had"
@@ -4985,7 +4985,7 @@
         "result": "MISS",
         "score": "4-0",
         "source": "stored_score",
-        "settled_at": "2026-12-13T18:48:39",
+        "settled_at": "2026-12-13T18:50:41",
         "outcome": "主胜",
         "tip": "客胜/防平",
         "market": "had"
@@ -5298,7 +5298,7 @@
         "result": "MISS",
         "score": "0-1",
         "source": "stored_score",
-        "settled_at": "2026-12-13T18:48:39",
+        "settled_at": "2026-12-13T18:50:41",
         "outcome": "客胜",
         "tip": "主胜/防平",
         "market": "had"
@@ -5631,7 +5631,7 @@
         "result": "MISS",
         "score": "1-2",
         "source": "stored_score",
-        "settled_at": "2026-12-13T18:48:39",
+        "settled_at": "2026-12-13T18:50:41",
         "outcome": "客胜",
         "tip": "主胜",
         "market": "had"
@@ -5965,7 +5965,7 @@
         "result": "MISS",
         "score": "2-1",
         "source": "stored_score",
-        "settled_at": "2026-12-13T18:48:39",
+        "settled_at": "2026-12-13T18:50:41",
         "outcome": "主胜",
         "tip": "客胜/防平",
         "market": "had"
@@ -6297,7 +6297,7 @@
         "result": "MISS",
         "score": "1-1",
         "source": "stored_score",
-        "settled_at": "2026-12-13T18:48:39",
+        "settled_at": "2026-12-13T18:50:41",
         "outcome": "平局",
         "tip": "主胜",
         "market": "had"
@@ -6605,7 +6605,7 @@
         "result": "HIT",
         "score": "1-1",
         "source": "stored_score",
-        "settled_at": "2026-12-13T18:48:39",
+        "settled_at": "2026-12-13T18:50:41",
         "outcome": "平局",
         "tip": "主胜/防平",
         "market": "had"
@@ -6918,7 +6918,7 @@
         "result": "MISS",
         "score": "2-2",
         "source": "stored_score",
-        "settled_at": "2026-12-13T18:48:39",
+        "settled_at": "2026-12-13T18:50:41",
         "outcome": "平局",
         "tip": "客胜",
         "market": "had"
@@ -7226,7 +7226,7 @@
         "result": "HIT",
         "score": "1-4",
         "source": "stored_score",
-        "settled_at": "2026-12-13T18:48:39",
+        "settled_at": "2026-12-13T18:50:41",
         "outcome": "客胜",
         "tip": "客胜/防平",
         "market": "had"
@@ -7534,7 +7534,7 @@
         "result": "HIT",
         "score": "1-0",
         "source": "stored_score",
-        "settled_at": "2026-12-13T18:48:39",
+        "settled_at": "2026-12-13T18:50:41",
         "outcome": "主胜",
         "tip": "主胜",
         "market": "had"
@@ -7848,7 +7848,7 @@
         "result": "HIT",
         "score": "2-1",
         "source": "stored_score",
-        "settled_at": "2026-12-13T18:48:39",
+        "settled_at": "2026-12-13T18:50:41",
         "outcome": "主胜",
         "tip": "主胜",
         "market": "had"
@@ -8157,7 +8157,7 @@
         "result": "HIT",
         "score": "3-0",
         "source": "stored_score",
-        "settled_at": "2026-12-13T18:48:39",
+        "settled_at": "2026-12-13T18:50:41",
         "outcome": "主胜",
         "tip": "主胜",
         "market": "had"
@@ -8462,7 +8462,7 @@
         "result": "HIT",
         "score": "2-2",
         "source": "stored_score",
-        "settled_at": "2026-12-13T18:48:39",
+        "settled_at": "2026-12-13T18:50:41",
         "outcome": "平局",
         "tip": "主胜/防平",
         "market": "had"
@@ -8768,7 +8768,7 @@
         "result": "HIT",
         "score": "4-0",
         "source": "stored_score",
-        "settled_at": "2026-12-13T18:48:39",
+        "settled_at": "2026-12-13T18:50:41",
         "outcome": "主胜",
         "tip": "主胜",
         "market": "had"
@@ -9059,7 +9059,7 @@
         "result": "HIT",
         "score": "2-3",
         "source": "stored_score",
-        "settled_at": "2026-12-13T18:48:39",
+        "settled_at": "2026-12-13T18:50:41",
         "outcome": "让负",
         "tip": "让负/防让平",
         "market": "hhad"
@@ -9368,7 +9368,7 @@
         "result": "MISS",
         "score": "2-0",
         "source": "stored_score",
-        "settled_at": "2026-12-13T18:48:39",
+        "settled_at": "2026-12-13T18:50:41",
         "outcome": "主胜",
         "tip": "客胜/防平",
         "market": "had"
@@ -9676,7 +9676,7 @@
         "result": "MISS",
         "score": "0-1",
         "source": "stored_score",
-        "settled_at": "2026-12-13T18:48:39",
+        "settled_at": "2026-12-13T18:50:41",
         "outcome": "客胜",
         "tip": "主胜/防平",
         "market": "had"
@@ -10008,7 +10008,7 @@
         "result": "HIT",
         "score": "0-1",
         "source": "stored_score",
-        "settled_at": "2026-12-13T18:48:39",
+        "settled_at": "2026-12-13T18:50:41",
         "outcome": "客胜",
         "tip": "客胜/防平",
         "market": "had"
@@ -10340,7 +10340,7 @@
         "result": "MISS",
         "score": "1-1",
         "source": "stored_score",
-        "settled_at": "2026-12-13T18:48:39",
+        "settled_at": "2026-12-13T18:50:41",
         "outcome": "平局",
         "tip": "主胜",
         "market": "had"
@@ -10628,7 +10628,7 @@
         "smart_type": "DOUBLE",
         "quant_detail_note": "历史赔率邻域频率仅作独立参考；非相同赔率、非本场命中率，不替代本场玩法研判。"
       },
-      "stats_ts": "2026-12-13 18:48:44",
+      "stats_ts": "2026-12-13 18:50:45",
       "locked": true,
       "prediction_snapshot": {
         "tip": "主胜/防平",
@@ -10673,7 +10673,7 @@
         "result": "MISS",
         "score": "1-3",
         "source": "stored_score",
-        "settled_at": "2026-12-13T18:48:39",
+        "settled_at": "2026-12-13T18:50:41",
         "outcome": "客胜",
         "tip": "主胜/防平",
         "market": "had"
@@ -10960,7 +10960,7 @@
         "smart_type": "DOUBLE",
         "quant_detail_note": "历史赔率邻域频率仅作独立参考；非相同赔率、非本场命中率，不替代本场玩法研判。"
       },
-      "stats_ts": "2026-12-13 18:48:44",
+      "stats_ts": "2026-12-13 18:50:45",
       "locked": true,
       "prediction_snapshot": {
         "tip": "客胜/防平",
@@ -11005,7 +11005,7 @@
         "result": "HIT",
         "score": "2-3",
         "source": "stored_score",
-        "settled_at": "2026-12-13T18:48:39",
+        "settled_at": "2026-12-13T18:50:41",
         "outcome": "客胜",
         "tip": "客胜/防平",
         "market": "had"
@@ -11293,7 +11293,7 @@
         "smart_type": "SINGLE",
         "quant_detail_note": "历史赔率邻域频率仅作独立参考；非相同赔率、非本场命中率，不替代本场玩法研判。"
       },
-      "stats_ts": "2026-12-13 18:48:44",
+      "stats_ts": "2026-12-13 18:50:45",
       "locked": true,
       "prediction_snapshot": {
         "tip": "客胜",
@@ -11338,7 +11338,7 @@
         "result": "MISS",
         "score": "1-1",
         "source": "stored_score",
-        "settled_at": "2026-12-13T18:48:39",
+        "settled_at": "2026-12-13T18:50:41",
         "outcome": "平局",
         "tip": "客胜",
         "market": "had"
@@ -11648,7 +11648,7 @@
         "result": "MISS",
         "score": "1-0",
         "source": "stored_score",
-        "settled_at": "2026-12-13T18:48:39",
+        "settled_at": "2026-12-13T18:50:41",
         "outcome": "主胜",
         "tip": "客胜/防平",
         "market": "had"
@@ -11934,7 +11934,7 @@
         "smart_type": "SINGLE",
         "quant_detail_note": "历史赔率邻域频率仅作独立参考；非相同赔率、非本场命中率，不替代本场玩法研判。"
       },
-      "stats_ts": "2026-12-13 18:48:44",
+      "stats_ts": "2026-12-13 18:50:45",
       "locked": true,
       "prediction_snapshot": {
         "tip": "客胜/防平",
@@ -11983,7 +11983,7 @@
         "result": "HIT",
         "score": "0-0",
         "source": "stored_score",
-        "settled_at": "2026-12-13T18:48:39",
+        "settled_at": "2026-12-13T18:50:41",
         "outcome": "平局",
         "tip": "客胜/防平",
         "market": "had"
@@ -12317,7 +12317,7 @@
         "result": "MISS",
         "score": "3-2",
         "source": "stored_score",
-        "settled_at": "2026-12-13T18:48:39",
+        "settled_at": "2026-12-13T18:50:41",
         "outcome": "主胜",
         "tip": "客胜/防平",
         "market": "had"
@@ -12656,7 +12656,7 @@
         "result": "HIT",
         "score": "0-1",
         "source": "stored_score",
-        "settled_at": "2026-12-13T18:48:39",
+        "settled_at": "2026-12-13T18:50:41",
         "outcome": "客胜",
         "tip": "客胜/防平",
         "market": "had"
@@ -12978,7 +12978,7 @@
         "result": "HIT",
         "score": "1-0",
         "source": "stored_score",
-        "settled_at": "2026-12-13T18:48:39",
+        "settled_at": "2026-12-13T18:50:41",
         "outcome": "主胜",
         "tip": "主胜/防平",
         "market": "had"
@@ -13311,7 +13311,7 @@
         "result": "HIT",
         "score": "2-1",
         "source": "stored_score",
-        "settled_at": "2026-12-13T18:48:39",
+        "settled_at": "2026-12-13T18:50:41",
         "outcome": "主胜",
         "tip": "主胜",
         "market": "had"
@@ -13645,7 +13645,7 @@
         "result": "MISS",
         "score": "1-0",
         "source": "stored_score",
-        "settled_at": "2026-12-13T18:48:39",
+        "settled_at": "2026-12-13T18:50:41",
         "outcome": "主胜",
         "tip": "客胜/防平",
         "market": "had"
@@ -13932,7 +13932,7 @@
         "smart_type": "DOUBLE",
         "quant_detail_note": "历史赔率邻域频率仅作独立参考；非相同赔率、非本场命中率，不替代本场玩法研判。"
       },
-      "stats_ts": "2026-12-13 18:48:44",
+      "stats_ts": "2026-12-13 18:50:45",
       "prediction_snapshot": {
         "tip": "主胜/防平",
         "predicted_scores": [
@@ -13977,7 +13977,7 @@
         "result": "HIT",
         "score": "3-3",
         "source": "stored_score",
-        "settled_at": "2026-12-13T18:48:39",
+        "settled_at": "2026-12-13T18:50:41",
         "outcome": "平局",
         "tip": "主胜/防平",
         "market": "had"
@@ -14259,7 +14259,7 @@
         "smart_type": "DOUBLE",
         "quant_detail_note": "历史赔率邻域频率仅作独立参考；非相同赔率、非本场命中率，不替代本场玩法研判。"
       },
-      "stats_ts": "2026-12-13 18:48:44",
+      "stats_ts": "2026-12-13 18:50:45",
       "prediction_snapshot": {
         "tip": "客胜/防平",
         "predicted_scores": [
@@ -14304,7 +14304,7 @@
         "result": "HIT",
         "score": "0-0",
         "source": "stored_score",
-        "settled_at": "2026-12-13T18:48:39",
+        "settled_at": "2026-12-13T18:50:41",
         "outcome": "平局",
         "tip": "客胜/防平",
         "market": "had"
@@ -14593,7 +14593,7 @@
         "smart_type": "SINGLE",
         "quant_detail_note": "历史赔率邻域频率仅作独立参考；非相同赔率、非本场命中率，不替代本场玩法研判。"
       },
-      "stats_ts": "2026-12-13 18:48:44",
+      "stats_ts": "2026-12-13 18:50:45",
       "prediction_snapshot": {
         "tip": "主胜",
         "predicted_scores": [
@@ -14638,7 +14638,7 @@
         "result": "HIT",
         "score": "4-2",
         "source": "stored_score",
-        "settled_at": "2026-12-13T18:48:39",
+        "settled_at": "2026-12-13T18:50:41",
         "outcome": "主胜",
         "tip": "主胜",
         "market": "had"
@@ -14921,7 +14921,7 @@
         "smart_type": "DOUBLE",
         "quant_detail_note": "历史赔率邻域频率仅作独立参考；非相同赔率、非本场命中率，不替代本场玩法研判。"
       },
-      "stats_ts": "2026-12-13 18:48:44",
+      "stats_ts": "2026-12-13 18:50:45",
       "prediction_snapshot": {
         "tip": "主胜/防平",
         "predicted_scores": [
@@ -14966,7 +14966,7 @@
         "result": "MISS",
         "score": "1-4",
         "source": "stored_score",
-        "settled_at": "2026-12-13T18:48:39",
+        "settled_at": "2026-12-13T18:50:41",
         "outcome": "客胜",
         "tip": "主胜/防平",
         "market": "had"
@@ -15253,7 +15253,7 @@
         "smart_type": "DOUBLE",
         "quant_detail_note": "历史赔率邻域频率仅作独立参考；非相同赔率、非本场命中率，不替代本场玩法研判。"
       },
-      "stats_ts": "2026-12-13 18:48:44",
+      "stats_ts": "2026-12-13 18:50:45",
       "prediction_snapshot": {
         "tip": "客胜/防平",
         "predicted_scores": [
@@ -15297,7 +15297,7 @@
         "result": "HIT",
         "score": "0-3",
         "source": "stored_score",
-        "settled_at": "2026-12-13T18:48:39",
+        "settled_at": "2026-12-13T18:50:41",
         "outcome": "客胜",
         "tip": "客胜/防平",
         "market": "had"
@@ -15585,7 +15585,7 @@
         "smart_type": "DOUBLE",
         "quant_detail_note": "历史赔率邻域频率仅作独立参考；非相同赔率、非本场命中率，不替代本场玩法研判。"
       },
-      "stats_ts": "2026-12-13 18:48:44",
+      "stats_ts": "2026-12-13 18:50:45",
       "prediction_snapshot": {
         "tip": "客胜/防平",
         "predicted_scores": [
@@ -15630,7 +15630,7 @@
         "result": "HIT",
         "score": "0-2",
         "source": "stored_score",
-        "settled_at": "2026-12-13T18:48:39",
+        "settled_at": "2026-12-13T18:50:41",
         "outcome": "客胜",
         "tip": "客胜/防平",
         "market": "had"
@@ -15918,7 +15918,7 @@
         "smart_type": "DOUBLE",
         "quant_detail_note": "历史赔率邻域频率仅作独立参考；非相同赔率、非本场命中率，不替代本场玩法研判。"
       },
-      "stats_ts": "2026-12-13 18:48:44",
+      "stats_ts": "2026-12-13 18:50:45",
       "prediction_snapshot": {
         "tip": "主胜/防平",
         "predicted_scores": [
@@ -15962,7 +15962,7 @@
         "result": "HIT",
         "score": "0-0",
         "source": "stored_score",
-        "settled_at": "2026-12-13T18:48:39",
+        "settled_at": "2026-12-13T18:50:41",
         "outcome": "平局",
         "tip": "主胜/防平",
         "market": "had"
@@ -16226,7 +16226,7 @@
         "smart_type": "SINGLE",
         "quant_detail_note": "历史赔率邻域频率仅作独立参考；非相同赔率、非本场命中率，不替代本场玩法研判。"
       },
-      "stats_ts": "2026-12-13 18:48:44",
+      "stats_ts": "2026-12-13 18:50:45",
       "locked": true,
       "prediction_snapshot": {
         "tip": "主胜",
@@ -16271,7 +16271,7 @@
         "result": "HIT",
         "score": "2-0",
         "source": "stored_score",
-        "settled_at": "2026-12-13T18:48:39",
+        "settled_at": "2026-12-13T18:50:41",
         "outcome": "主胜",
         "tip": "主胜",
         "market": "had"
@@ -16578,7 +16578,7 @@
         "result": "MISS",
         "score": "0-0",
         "source": "stored_score",
-        "settled_at": "2026-12-13T18:48:39",
+        "settled_at": "2026-12-13T18:50:41",
         "outcome": "平局",
         "tip": "主胜",
         "market": "had"
@@ -16866,7 +16866,7 @@
         "smart_type": "SINGLE",
         "quant_detail_note": "历史赔率邻域频率仅作独立参考；非相同赔率、非本场命中率，不替代本场玩法研判。"
       },
-      "stats_ts": "2026-12-13 18:48:44",
+      "stats_ts": "2026-12-13 18:50:45",
       "locked": true,
       "prediction_snapshot": {
         "tip": "主胜",
@@ -16911,7 +16911,7 @@
         "result": "MISS",
         "score": "3-3",
         "source": "stored_score",
-        "settled_at": "2026-12-13T18:48:39",
+        "settled_at": "2026-12-13T18:50:41",
         "outcome": "平局",
         "tip": "主胜",
         "market": "had"
@@ -17199,7 +17199,7 @@
         "smart_type": "DOUBLE",
         "quant_detail_note": "历史赔率邻域频率仅作独立参考；非相同赔率、非本场命中率，不替代本场玩法研判。"
       },
-      "stats_ts": "2026-12-13 18:48:44",
+      "stats_ts": "2026-12-13 18:50:45",
       "locked": true,
       "prediction_snapshot": {
         "tip": "客胜/防平",
@@ -17244,7 +17244,7 @@
         "result": "HIT",
         "score": "2-2",
         "source": "stored_score",
-        "settled_at": "2026-12-13T18:48:39",
+        "settled_at": "2026-12-13T18:50:41",
         "outcome": "平局",
         "tip": "客胜/防平",
         "market": "had"
@@ -17578,7 +17578,7 @@
         "result": "HIT",
         "score": "3-0",
         "source": "stored_score",
-        "settled_at": "2026-12-13T18:48:39",
+        "settled_at": "2026-12-13T18:50:41",
         "outcome": "主胜",
         "tip": "主胜",
         "market": "had"
@@ -17862,7 +17862,7 @@
         "smart_type": "SINGLE",
         "quant_detail_note": "历史赔率邻域频率仅作独立参考；非相同赔率、非本场命中率，不替代本场玩法研判。"
       },
-      "stats_ts": "2026-12-13 18:48:44",
+      "stats_ts": "2026-12-13 18:50:45",
       "locked": true,
       "prediction_snapshot": {
         "tip": "主胜",
@@ -17907,7 +17907,7 @@
         "result": "HIT",
         "score": "2-1",
         "source": "stored_score",
-        "settled_at": "2026-12-13T18:48:39",
+        "settled_at": "2026-12-13T18:50:41",
         "outcome": "主胜",
         "tip": "主胜",
         "market": "had"
@@ -18239,7 +18239,7 @@
         "result": "HIT",
         "score": "0-4",
         "source": "stored_score",
-        "settled_at": "2026-12-13T18:48:39",
+        "settled_at": "2026-12-13T18:50:41",
         "outcome": "客胜",
         "tip": "客胜",
         "market": "had"
@@ -18560,7 +18560,7 @@
         "result": "HIT",
         "score": "2-0",
         "source": "stored_score",
-        "settled_at": "2026-12-13T18:48:39",
+        "settled_at": "2026-12-13T18:50:41",
         "outcome": "主胜",
         "tip": "主胜/防平",
         "market": "had"
@@ -18892,7 +18892,7 @@
         "result": "HIT",
         "score": "3-1",
         "source": "stored_score",
-        "settled_at": "2026-12-13T18:48:39",
+        "settled_at": "2026-12-13T18:50:41",
         "outcome": "主胜",
         "tip": "主胜/防平",
         "market": "had"
@@ -19199,7 +19199,7 @@
         "result": "MISS",
         "score": "0-6",
         "source": "stored_score",
-        "settled_at": "2026-12-13T18:48:39",
+        "settled_at": "2026-12-13T18:50:41",
         "outcome": "客胜",
         "tip": "主胜/防平",
         "market": "had"
@@ -19530,7 +19530,7 @@
         "result": "MISS",
         "score": "0-3",
         "source": "stored_score",
-        "settled_at": "2026-12-13T18:48:39",
+        "settled_at": "2026-12-13T18:50:41",
         "outcome": "客胜",
         "tip": "主胜/防平",
         "market": "had"
@@ -19863,7 +19863,7 @@
         "result": "MISS",
         "score": "1-6",
         "source": "stored_score",
-        "settled_at": "2026-12-13T18:48:39",
+        "settled_at": "2026-12-13T18:50:41",
         "outcome": "客胜",
         "tip": "主胜",
         "market": "had"
@@ -20150,7 +20150,7 @@
         "smart_type": "DOUBLE",
         "quant_detail_note": "历史赔率邻域频率仅作独立参考；非相同赔率、非本场命中率，不替代本场玩法研判。"
       },
-      "stats_ts": "2026-12-13 18:49:17",
+      "stats_ts": "2026-12-13 18:51:19",
       "odds_official": [
         "2.91",
         "3.30",
@@ -20441,7 +20441,7 @@
         "smart_type": "SINGLE",
         "quant_detail_note": "历史赔率邻域频率仅作独立参考；非相同赔率、非本场命中率，不替代本场玩法研判。"
       },
-      "stats_ts": "2026-12-13 18:49:17",
+      "stats_ts": "2026-12-13 18:51:19",
       "odds_official": [
         "1.22",
         "4.90",
@@ -20732,7 +20732,7 @@
         "smart_type": "DOUBLE",
         "quant_detail_note": "历史赔率邻域频率仅作独立参考；非相同赔率、非本场命中率，不替代本场玩法研判。"
       },
-      "stats_ts": "2026-12-13 18:49:17",
+      "stats_ts": "2026-12-13 18:51:19",
       "odds_official": [
         "3.35",
         "3.85",
@@ -21022,7 +21022,7 @@
         "smart_type": "SINGLE",
         "quant_detail_note": "历史赔率邻域频率仅作独立参考；非相同赔率、非本场命中率，不替代本场玩法研判。"
       },
-      "stats_ts": "2026-12-13 18:49:17",
+      "stats_ts": "2026-12-13 18:51:19",
       "odds_official": [
         "1.41",
         "3.95",
@@ -21309,7 +21309,7 @@
         "smart_type": "DOUBLE",
         "quant_detail_note": "历史赔率邻域频率仅作独立参考；非相同赔率、非本场命中率，不替代本场玩法研判。"
       },
-      "stats_ts": "2026-12-13 18:49:17",
+      "stats_ts": "2026-12-13 18:51:19",
       "odds_official": [
         "3.90",
         "2.74",
@@ -21343,9 +21343,9 @@
         "L"
       ],
       "odds": [
-        "3.00",
+        "3.14",
         "2.90",
-        "2.17"
+        "2.10"
       ],
       "is_only_rq": false,
       "rang": "+1",
@@ -21355,7 +21355,7 @@
         "4.85"
       ],
       "consensus": "客胜/防平",
-      "consensus_ratio": 70.7,
+      "consensus_ratio": 72.1,
       "consensus_breakdown": null,
       "tip": "客胜/防平",
       "predicted_scores": [
@@ -21365,13 +21365,13 @@
       ],
       "score": "--",
       "result": "PENDING",
-      "analysis": "去水胜平负 29.3%/30.3%/40.5%，泊松期望进球 0.92:1.14，首选【客胜】+次选【防平】（覆盖率 70.7%）。",
+      "analysis": "去水胜平负 27.9%/30.3%/41.8%，泊松期望进球 0.88:1.16，首选【客胜】+次选【防平】（覆盖率 72.1%）。",
       "dossier": {
         "fundamental": "洛里昂近10场 4胜3平3负，场均进1.00失0.90（截至2026-12-06）；里尔近10场 4胜3平3负，场均进1.10失1.10（截至2026-12-10）。",
-        "tactical_conflict": "泊松进攻期望参数：主队 λ=0.92、客队 λ=1.14（按本场胜平负官方SP反推拟合，拟合残差 0.22 个百分点）。结合主客攻防效率，本场总进球核心落点集中于 1、2 球区间。",
-        "market_attitude": "体彩官方胜平负 SP 开出 3.00 / 2.90 / 2.17，去水后真实隐含概率分别为 主胜 29.3% / 平局 30.3% / 客胜 40.5%。盘面赔付结构清晰，去水优势项指向明确。",
-        "decision_guide": "实战方案指引：【首选客胜】（去水概率最高主力项），次选【防平】（防冷对冲保护）。所选方案去水隐含覆盖率合计 70.7%。矩阵精算比分依次参考 0-1、0-2、1-1（对应总进球 1、2 球）。",
-        "summary": "去水胜平负 29.3%/30.3%/40.5%，泊松期望进球 0.92:1.14，首选【客胜】+次选【防平】（覆盖率 70.7%）。"
+        "tactical_conflict": "泊松进攻期望参数：主队 λ=0.88、客队 λ=1.16（按本场胜平负官方SP反推拟合，拟合残差 0.42 个百分点）。结合主客攻防效率，本场总进球核心落点集中于 1、2 球区间。",
+        "market_attitude": "体彩官方胜平负 SP 开出 3.14 / 2.90 / 2.10，去水后真实隐含概率分别为 主胜 27.9% / 平局 30.3% / 客胜 41.8%。盘面赔付结构清晰，去水优势项指向明确。",
+        "decision_guide": "实战方案指引：【首选客胜】（去水概率最高主力项），次选【防平】（防冷对冲保护）。所选方案去水隐含覆盖率合计 72.1%。矩阵精算比分依次参考 0-1、0-2、1-1（对应总进球 1、2 球）。",
+        "summary": "去水胜平负 27.9%/30.3%/41.8%，泊松期望进球 0.88:1.16，首选【客胜】+次选【防平】（覆盖率 72.1%）。"
       },
       "sale_closed": false,
       "detail_original": {
@@ -21400,21 +21400,21 @@
       },
       "prediction_market": "had",
       "detail_market_odds": [
-        "3.00",
+        "3.14",
         "2.90",
-        "2.17"
+        "2.10"
       ],
       "detail_model": {
-        "lambda_h": 0.92,
-        "lambda_a": 1.14,
-        "fit_error_pp": 0.22,
+        "lambda_h": 0.88,
+        "lambda_a": 1.16,
+        "fit_error_pp": 0.42,
         "method": "independent_poisson_odds_fit",
         "rang": 0
       },
       "detail_pure": [
-        29.2657,
-        30.2748,
-        40.4595
+        27.9486,
+        30.2616,
+        41.7898
       ],
       "predicted_goals": [
         "1",
@@ -21578,15 +21578,15 @@
       "detail_schema": 2,
       "quant_factors": {
         "market": "had",
-        "samples": 2124,
-        "win_rate": 29.0,
+        "samples": 1557,
+        "win_rate": 28.3,
         "draw_rate": 30.4,
-        "loss_rate": 40.6,
-        "ev_home": -0.13,
-        "ev_draw": -0.118,
-        "ev_away": -0.119,
-        "lambda_h": 0.92,
-        "lambda_a": 1.14,
+        "loss_rate": 41.2,
+        "ev_home": -0.111,
+        "ev_draw": -0.117,
+        "ev_away": -0.134,
+        "lambda_h": 0.88,
+        "lambda_a": 1.16,
         "golden_scores": [
           "0-1",
           "0-2",
@@ -21600,7 +21600,7 @@
         "smart_type": "DOUBLE",
         "quant_detail_note": "历史赔率邻域频率仅作独立参考；非相同赔率、非本场命中率，不替代本场玩法研判。"
       },
-      "stats_ts": "2026-12-13 18:49:17",
+      "stats_ts": "2026-12-13 18:51:19",
       "odds_official": [
         "3.00",
         "2.90",
@@ -21890,7 +21890,7 @@
         "smart_type": "DOUBLE",
         "quant_detail_note": "历史赔率邻域频率仅作独立参考；非相同赔率、非本场命中率，不替代本场玩法研判。"
       },
-      "stats_ts": "2026-12-13 18:49:17",
+      "stats_ts": "2026-12-13 18:51:19",
       "odds_official": [
         "2.39",
         "3.29",
@@ -22178,7 +22178,7 @@
         "smart_type": "DOUBLE",
         "quant_detail_note": "历史赔率邻域频率仅作独立参考；非相同赔率、非本场命中率，不替代本场玩法研判。"
       },
-      "stats_ts": "2026-12-13 18:49:17",
+      "stats_ts": "2026-12-13 18:51:19",
       "odds_official": [
         "3.48",
         "3.10",
@@ -22213,8 +22213,8 @@
       ],
       "odds": [
         "2.03",
-        "2.95",
-        "3.25"
+        "2.87",
+        "3.35"
       ],
       "is_only_rq": false,
       "rang": "-1",
@@ -22224,23 +22224,23 @@
         "1.58"
       ],
       "consensus": "主胜/防平",
-      "consensus_ratio": 73.0,
+      "consensus_ratio": 73.8,
       "consensus_breakdown": null,
       "tip": "主胜/防平",
       "predicted_scores": [
         "1-0",
         "2-0",
-        "1-1"
+        "0-0"
       ],
       "score": "--",
       "result": "PENDING",
-      "analysis": "去水胜平负 43.2%/29.8%/27.0%，泊松期望进球 1.2:0.88，首选【主胜】+次选【防平】（覆盖率 73.0%）。",
+      "analysis": "去水胜平负 43.2%/30.6%/26.2%，泊松期望进球 1.14:0.82，首选【主胜】+次选【防平】（覆盖率 73.8%）。",
       "dossier": {
         "fundamental": "卡萨皮亚近10场 3胜3平4负，场均进1.00失1.30（截至2026-12-06）；葡国民近10场 3胜0平7负，场均进0.70失1.90（截至2026-12-05）。",
-        "tactical_conflict": "泊松进攻期望参数：主队 λ=1.2、客队 λ=0.88（按本场胜平负官方SP反推拟合，拟合残差 0.16 个百分点）。结合主客攻防效率，本场总进球核心落点集中于 1、2 球区间。",
-        "market_attitude": "体彩官方胜平负 SP 开出 2.03 / 2.95 / 3.25，去水后真实隐含概率分别为 主胜 43.2% / 平局 29.8% / 客胜 27.0%。盘面赔付结构清晰，去水优势项指向明确。",
-        "decision_guide": "实战方案指引：【首选主胜】（去水概率最高主力项），次选【防平】（防冷对冲保护）。所选方案去水隐含覆盖率合计 73.0%。矩阵精算比分依次参考 1-0、2-0、1-1（对应总进球 1、2 球）。",
-        "summary": "去水胜平负 43.2%/29.8%/27.0%，泊松期望进球 1.2:0.88，首选【主胜】+次选【防平】（覆盖率 73.0%）。"
+        "tactical_conflict": "泊松进攻期望参数：主队 λ=1.14、客队 λ=0.82（按本场胜平负官方SP反推拟合，拟合残差 0.16 个百分点）。结合主客攻防效率，本场总进球核心落点集中于 0、1、2 球区间。",
+        "market_attitude": "体彩官方胜平负 SP 开出 2.03 / 2.87 / 3.35，去水后真实隐含概率分别为 主胜 43.2% / 平局 30.6% / 客胜 26.2%。盘面赔付结构清晰，去水优势项指向明确。",
+        "decision_guide": "实战方案指引：【首选主胜】（去水概率最高主力项），次选【防平】（防冷对冲保护）。所选方案去水隐含覆盖率合计 73.8%。矩阵精算比分依次参考 1-0、2-0、0-0（对应总进球 0、1、2 球）。",
+        "summary": "去水胜平负 43.2%/30.6%/26.2%，泊松期望进球 1.14:0.82，首选【主胜】+次选【防平】（覆盖率 73.8%）。"
       },
       "sale_closed": false,
       "detail_original": {
@@ -22270,22 +22270,23 @@
       "prediction_market": "had",
       "detail_market_odds": [
         "2.03",
-        "2.95",
-        "3.25"
+        "2.87",
+        "3.35"
       ],
       "detail_model": {
-        "lambda_h": 1.2,
-        "lambda_a": 0.88,
+        "lambda_h": 1.14,
+        "lambda_a": 0.82,
         "fit_error_pp": 0.16,
         "method": "independent_poisson_odds_fit",
         "rang": 0
       },
       "detail_pure": [
-        43.2386,
-        29.754,
-        27.0075
+        43.2285,
+        30.5763,
+        26.1952
       ],
       "predicted_goals": [
+        "0",
         "1",
         "2"
       ],
@@ -22301,7 +22302,7 @@
           "desc": "优势延伸主力比分"
         },
         {
-          "score": "1-1",
+          "score": "0-0",
           "role": "对冲",
           "desc": "平局对冲防冷"
         }
@@ -22436,19 +22437,19 @@
       "detail_schema": 2,
       "quant_factors": {
         "market": "had",
-        "samples": 5867,
-        "win_rate": 43.4,
-        "draw_rate": 29.3,
-        "loss_rate": 27.3,
-        "ev_home": -0.119,
-        "ev_draw": -0.135,
-        "ev_away": -0.113,
-        "lambda_h": 1.2,
-        "lambda_a": 0.88,
+        "samples": 4357,
+        "win_rate": 43.1,
+        "draw_rate": 29.7,
+        "loss_rate": 27.2,
+        "ev_home": -0.125,
+        "ev_draw": -0.148,
+        "ev_away": -0.088,
+        "lambda_h": 1.14,
+        "lambda_a": 0.82,
         "golden_scores": [
           "1-0",
           "2-0",
-          "1-1"
+          "0-0"
         ],
         "trap_level": "NORMAL",
         "trap_warning": "盘面处于正常期望区间",
@@ -22458,7 +22459,7 @@
         "smart_type": "DOUBLE",
         "quant_detail_note": "历史赔率邻域频率仅作独立参考；非相同赔率、非本场命中率，不替代本场玩法研判。"
       },
-      "stats_ts": "2026-12-13 18:49:17",
+      "stats_ts": "2026-12-13 18:51:19",
       "odds_official": [
         "2.03",
         "2.95",
@@ -22492,8 +22493,8 @@
         "L"
       ],
       "odds": [
-        "2.66",
-        "3.40",
+        "2.75",
+        "3.26",
         "2.13"
       ],
       "is_only_rq": false,
@@ -22504,7 +22505,7 @@
         "4.60"
       ],
       "consensus": "客胜/防平",
-      "consensus_ratio": 67.0,
+      "consensus_ratio": 68.1,
       "consensus_breakdown": null,
       "tip": "客胜/防平",
       "predicted_scores": [
@@ -22514,13 +22515,13 @@
       ],
       "score": "--",
       "result": "PENDING",
-      "analysis": "去水胜平负 33.0%/25.8%/41.2%，泊松期望进球 1.24:1.42，首选【客胜】+次选【防平】（覆盖率 67.0%）。",
+      "analysis": "去水胜平负 31.9%/26.9%/41.2%，泊松期望进球 1.14:1.35，首选【客胜】+次选【防平】（覆盖率 68.1%）。",
       "dossier": {
         "fundamental": "利勒斯特近10场 6胜2平2负，场均进1.60失1.30（截至2026-12-11）；特罗姆瑟近10场 4胜3平3负，场均进1.90失1.90（截至2026-12-07）。",
-        "tactical_conflict": "泊松进攻期望参数：主队 λ=1.24、客队 λ=1.42（按本场胜平负官方SP反推拟合，拟合残差 0.12 个百分点）。结合主客攻防效率，本场总进球核心落点集中于 1、2、3 球区间。",
-        "market_attitude": "体彩官方胜平负 SP 开出 2.66 / 3.40 / 2.13，去水后真实隐含概率分别为 主胜 33.0% / 平局 25.8% / 客胜 41.2%。盘面赔付结构清晰，去水优势项指向明确。",
-        "decision_guide": "实战方案指引：【首选客胜】（去水概率最高主力项），次选【防平】（防冷对冲保护）。所选方案去水隐含覆盖率合计 67.0%。矩阵精算比分依次参考 0-1、1-2、1-1（对应总进球 1、2、3 球）。",
-        "summary": "去水胜平负 33.0%/25.8%/41.2%，泊松期望进球 1.24:1.42，首选【客胜】+次选【防平】（覆盖率 67.0%）。"
+        "tactical_conflict": "泊松进攻期望参数：主队 λ=1.14、客队 λ=1.35（按本场胜平负官方SP反推拟合，拟合残差 0.37 个百分点）。结合主客攻防效率，本场总进球核心落点集中于 1、2、3 球区间。",
+        "market_attitude": "体彩官方胜平负 SP 开出 2.75 / 3.26 / 2.13，去水后真实隐含概率分别为 主胜 31.9% / 平局 26.9% / 客胜 41.2%。盘面赔付结构清晰，去水优势项指向明确。",
+        "decision_guide": "实战方案指引：【首选客胜】（去水概率最高主力项），次选【防平】（防冷对冲保护）。所选方案去水隐含覆盖率合计 68.1%。矩阵精算比分依次参考 0-1、1-2、1-1（对应总进球 1、2、3 球）。",
+        "summary": "去水胜平负 31.9%/26.9%/41.2%，泊松期望进球 1.14:1.35，首选【客胜】+次选【防平】（覆盖率 68.1%）。"
       },
       "sale_closed": false,
       "detail_original": {
@@ -22549,21 +22550,21 @@
       },
       "prediction_market": "had",
       "detail_market_odds": [
-        "2.66",
-        "3.40",
+        "2.75",
+        "3.26",
         "2.13"
       ],
       "detail_model": {
-        "lambda_h": 1.24,
-        "lambda_a": 1.42,
-        "fit_error_pp": 0.12,
+        "lambda_h": 1.14,
+        "lambda_a": 1.35,
+        "fit_error_pp": 0.37,
         "method": "independent_poisson_odds_fit",
         "rang": 0
       },
       "detail_pure": [
-        32.9905,
-        25.8102,
-        41.1994
+        31.9016,
+        26.9109,
+        41.1875
       ],
       "predicted_goals": [
         "1",
@@ -22727,15 +22728,15 @@
       "detail_schema": 2,
       "quant_factors": {
         "market": "had",
-        "samples": 3402,
-        "win_rate": 31.8,
+        "samples": 4243,
+        "win_rate": 31.7,
         "draw_rate": 27.1,
-        "loss_rate": 41.1,
-        "ev_home": -0.154,
-        "ev_draw": -0.079,
-        "ev_away": -0.125,
-        "lambda_h": 1.24,
-        "lambda_a": 1.42,
+        "loss_rate": 41.2,
+        "ev_home": -0.127,
+        "ev_draw": -0.118,
+        "ev_away": -0.122,
+        "lambda_h": 1.14,
+        "lambda_a": 1.35,
         "golden_scores": [
           "0-1",
           "1-2",
@@ -22749,7 +22750,7 @@
         "smart_type": "DOUBLE",
         "quant_detail_note": "历史赔率邻域频率仅作独立参考；非相同赔率、非本场命中率，不替代本场玩法研判。"
       },
-      "stats_ts": "2026-12-13 18:49:17",
+      "stats_ts": "2026-12-13 18:51:19",
       "odds_official": [
         "2.55",
         "3.40",
@@ -23017,7 +23018,7 @@
         "smart_type": "DOUBLE",
         "quant_detail_note": "历史赔率邻域频率仅作独立参考；非相同赔率、非本场命中率，不替代本场玩法研判。"
       },
-      "stats_ts": "2026-12-13 18:49:17",
+      "stats_ts": "2026-12-13 18:51:19",
       "odds_official": [
         "3.92",
         "3.70",
@@ -23307,7 +23308,7 @@
         "smart_type": "SINGLE",
         "quant_detail_note": "历史赔率邻域频率仅作独立参考；非相同赔率、非本场命中率，不替代本场玩法研判。"
       },
-      "stats_ts": "2026-12-13 18:49:17",
+      "stats_ts": "2026-12-13 18:51:19",
       "odds_official": [
         "3.60",
         "4.15",
@@ -23599,7 +23600,7 @@
         "smart_type": "SINGLE",
         "quant_detail_note": "历史赔率邻域频率仅作独立参考；非相同赔率、非本场命中率，不替代本场玩法研判。"
       },
-      "stats_ts": "2026-12-13 18:49:17",
+      "stats_ts": "2026-12-13 18:51:19",
       "odds_official": [
         "4.80",
         "3.85",
@@ -23889,7 +23890,7 @@
         "smart_type": "DOUBLE",
         "quant_detail_note": "历史赔率邻域频率仅作独立参考；非相同赔率、非本场命中率，不替代本场玩法研判。"
       },
-      "stats_ts": "2026-12-13 18:49:17",
+      "stats_ts": "2026-12-13 18:51:19",
       "odds_official": [
         "3.00",
         "3.50",
@@ -24180,7 +24181,7 @@
         "smart_type": "DOUBLE",
         "quant_detail_note": "历史赔率邻域频率仅作独立参考；非相同赔率、非本场命中率，不替代本场玩法研判。"
       },
-      "stats_ts": "2026-12-13 18:49:17",
+      "stats_ts": "2026-12-13 18:51:19",
       "odds_official": [
         "2.10",
         "3.15",
@@ -24483,7 +24484,7 @@
         "smart_type": "DOUBLE",
         "quant_detail_note": "历史赔率邻域频率仅作独立参考；非相同赔率、非本场命中率，不替代本场玩法研判。"
       },
-      "stats_ts": "2026-12-13 18:49:17",
+      "stats_ts": "2026-12-13 18:51:19",
       "odds_official": [
         "1.96",
         "3.26",
@@ -24775,7 +24776,7 @@
         "smart_type": "SINGLE",
         "quant_detail_note": "历史赔率邻域频率仅作独立参考；非相同赔率、非本场命中率，不替代本场玩法研判。"
       },
-      "stats_ts": "2026-12-13 18:49:17",
+      "stats_ts": "2026-12-13 18:51:19",
       "odds_official": [
         "1.24",
         "4.80",
@@ -25040,7 +25041,7 @@
         "smart_type": "DOUBLE",
         "quant_detail_note": "历史赔率邻域频率仅作独立参考；非相同赔率、非本场命中率，不替代本场玩法研判。"
       },
-      "stats_ts": "2026-12-13 18:49:17",
+      "stats_ts": "2026-12-13 18:51:19",
       "odds_official": [
         "3.60",
         "3.20",
@@ -25331,7 +25332,7 @@
         "smart_type": "SINGLE",
         "quant_detail_note": "历史赔率邻域频率仅作独立参考；非相同赔率、非本场命中率，不替代本场玩法研判。"
       },
-      "stats_ts": "2026-12-13 18:49:17",
+      "stats_ts": "2026-12-13 18:51:19",
       "odds_official": [
         "4.65",
         "3.60",
@@ -25621,7 +25622,7 @@
         "smart_type": "DOUBLE",
         "quant_detail_note": "历史赔率邻域频率仅作独立参考；非相同赔率、非本场命中率，不替代本场玩法研判。"
       },
-      "stats_ts": "2026-12-13 18:49:17",
+      "stats_ts": "2026-12-13 18:51:19",
       "odds_official": [
         "2.52",
         "2.95",
@@ -25912,7 +25913,7 @@
         "smart_type": "SINGLE",
         "quant_detail_note": "历史赔率邻域频率仅作独立参考；非相同赔率、非本场命中率，不替代本场玩法研判。"
       },
-      "stats_ts": "2026-12-13 18:49:17",
+      "stats_ts": "2026-12-13 18:51:19",
       "odds_official": [
         "1.28",
         "4.70",
@@ -25922,5 +25923,5 @@
       "odds_source": "sporttery_official"
     }
   ],
-  "version": 1797158923
+  "version": 1797159045
 }
