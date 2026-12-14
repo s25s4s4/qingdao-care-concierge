@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-14 21:28:26",
+  "updated_at": "2026-12-14 22:32:41",
   "total_tips": 6,
   "live_feed": [
     {
@@ -16,6 +16,21 @@
       "original": "🎯 ACCA TIPS - 14-12-2026 Juventus vs Monza Italy: Serie A Prediction: Home (1.43) 🔗 View Details Ararat-Armenia vs Ararat Armenia: Premier League Prediction: Ho",
       "translated": true,
       "channel_weight": 1.0
+    },
+    {
+      "id": 22687,
+      "channel": "betistry",
+      "time": "2026-12-14 21:45",
+      "code": "周一002",
+      "key": "20261215_周一002",
+      "league": "意甲",
+      "category": "推单·已开赛",
+      "is_tip": true,
+      "match": "尤文图斯 VS 蒙扎",
+      "chinese": "本场意甲对决 (尤文图斯)主场应战 (蒙扎)，机构给出主胜（1）盘口，推荐主胜方向，暂无伤停与阵容变动，资金流向未见明显异动。",
+      "original": "Betistry Football Tips (14-12-26) 06:00 PM | 🇭🇷 Croatia: Lok. Zagreb vs Din. Zagreb — Tip: 2 06:00 PM | 🇨🇾 Cyprus: Pafos vs Karmiotissa — Tip: 1 07:00 PM | 🇨🇿 C",
+      "translated": true,
+      "channel_weight": 0.5
     },
     {
       "id": 22665,
@@ -44,21 +59,6 @@
       "match": "尤文图斯 VS 蒙扎",
       "chinese": "尤文图斯（尤文图斯）主场迎战蒙扎（蒙扎），目前盘口未显示明确胜负倾向，无主要伤停或阵容变动，资金动向暂无明显异动，本场为意甲焦点对决。",
       "original": "⚽ Soccer #Tipsters selections for #today : 💲 ✅ Tipster: Heinz R. - Deutsch tipper Kick-off: 14 12 2026, 16:00, Ghana , Division One League GAME: Tamale City - S",
-      "translated": true,
-      "channel_weight": 0.5
-    },
-    {
-      "id": 22588,
-      "channel": "olimpbet",
-      "time": "2026-12-14 15:05",
-      "code": "周一002",
-      "key": "20261215_周一002",
-      "league": "意甲",
-      "category": "赛前军情",
-      "is_tip": false,
-      "match": "尤文图斯 VS 蒙扎",
-      "chinese": "周一意甲尤文图斯对蒙扎。尤文近三连胜轰入十一球，势头正猛。机构开主胜，大球两点五赔一九四，看好主队。蒙扎防守漏洞多，首选尤文图斯主胜，大球两点五可跟。",
-      "original": "🙏 ВЕЧЕР ПОНЕДЕЛЬНИКА СПАСЁТ НХЛ И ФУТБОЛ 👉 У «Оттавы» 4 победы в 5 встречах. Обыграет и «Баффало» за 2.02? 👉 «Ювентус» выдал 3-матчевый винстрик с 11 голами. Из",
       "translated": true,
       "channel_weight": 0.5
     },
@@ -94,6 +94,21 @@
     }
   ],
   "archived": [
+    {
+      "id": 22588,
+      "channel": "olimpbet",
+      "time": "2026-12-14 15:05",
+      "code": "周一002",
+      "key": "20261215_周一002",
+      "league": "意甲",
+      "category": "赛前军情",
+      "is_tip": false,
+      "match": "尤文图斯 VS 蒙扎",
+      "chinese": "周一意甲尤文图斯对蒙扎。尤文近三连胜轰入十一球，势头正猛。机构开主胜，大球两点五赔一九四，看好主队。蒙扎防守漏洞多，首选尤文图斯主胜，大球两点五可跟。",
+      "original": "🙏 ВЕЧЕР ПОНЕДЕЛЬНИКА СПАСЁТ НХЛ И ФУТБОЛ 👉 У «Оттавы» 4 победы в 5 встречах. Обыграет и «Баффало» за 2.02? 👉 «Ювентус» выдал 3-матчевый винстрик с 11 голами. Из",
+      "translated": true,
+      "channel_weight": 0.5
+    },
     {
       "id": 22421,
       "channel": "forepitch_tips",
@@ -3078,27 +3093,12 @@
       "original": "⚽ BET OF THE DAY 🏴󠁧󠁢󠁥󠁮󠁧󠁿 Premier League 🆚 Hull City vs Nottingham Forest 🕐 Wed, 2 Dec · 19:30 UTC 💡 Asian Handicap: Away -0.25 📊 Odds: 1.30 ✅ Confidence: 77% 📌 ",
       "translated": true,
       "channel_weight": 0.5
-    },
-    {
-      "id": 18460,
-      "channel": "matchplug",
-      "time": "2026-12-02 15:19",
-      "code": "周三004",
-      "key": "20261203_周三004",
-      "league": "英超",
-      "category": "赛前军情",
-      "is_tip": false,
-      "match": "赫尔城 VS 诺丁汉",
-      "chinese": "这场英超（赫尔城对诺丁汉），那边给的盘口是双方进球，也就是两队都能破门，水位一点七五。伤停、首发、资金异动原文都没提，我不瞎编。就冲这个一点七五的双方进球，我倾向两队都进。",
-      "original": "Hull City vs Nottingham Forest Premier League · 19:30 UTC Market: BTTS/GG Pick: GG Odds: 1.75",
-      "translated": true,
-      "channel_weight": 0.5
     }
   ],
   "health": {
     "stale": false,
-    "last_updated": "2026-12-14 21:28:26",
-    "last_nonempty_at": "2026-12-14 21:28:26",
+    "last_updated": "2026-12-14 22:32:41",
+    "last_nonempty_at": "2026-12-14 22:32:41",
     "live_count": 6,
     "archived_count": 200,
     "active_matches": 7,
@@ -3107,6 +3107,6 @@
       "openrouter"
     ],
     "fuzzy_index": true,
-    "checked_at": "2026-12-14 21:28:26"
+    "checked_at": "2026-12-14 22:32:41"
   }
 }
