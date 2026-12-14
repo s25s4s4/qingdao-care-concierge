@@ -1,7 +1,22 @@
 {
-  "updated_at": "2026-12-15 01:26:59",
-  "total_tips": 8,
+  "updated_at": "2026-12-15 02:52:07",
+  "total_tips": 9,
   "live_feed": [
+    {
+      "id": 22702,
+      "channel": "feedinco",
+      "time": "2026-12-14 23:05",
+      "code": "周二001",
+      "key": "20261215_周二001",
+      "league": "澳超",
+      "category": "赛前军情",
+      "is_tip": false,
+      "match": "阿德莱德 VS 布里斯班",
+      "chinese": "周二001澳超，阿德莱德主场战布里斯班，外盘机构铁定大球，大1.5高水派彩。两队攻强守弱无核心伤停，盘口稳如泰山无异动，跟上机构脚步，胆拖大球防平，别想复杂了。",
+      "original": "FEEDINCO.com Tips for Tuesday, 15 December 1X - Bologna - Palermo FC 1X - Man City - Bradford City FC O1.5 - Adelaide United FC - Brisbane Roar FC O1.5 - Omonia",
+      "translated": true,
+      "channel_weight": 0.7931
+    },
     {
       "id": 22722,
       "channel": "football_predictions_ai",
@@ -3127,9 +3142,9 @@
   ],
   "health": {
     "stale": false,
-    "last_updated": "2026-12-15 01:26:59",
-    "last_nonempty_at": "2026-12-15 01:26:59",
-    "live_count": 8,
+    "last_updated": "2026-12-15 02:52:07",
+    "last_nonempty_at": "2026-12-15 02:52:07",
+    "live_count": 9,
     "archived_count": 200,
     "active_matches": 7,
     "llm_providers": [
@@ -3137,6 +3152,6 @@
       "openrouter"
     ],
     "fuzzy_index": true,
-    "checked_at": "2026-12-15 01:26:59"
+    "checked_at": "2026-12-15 02:52:07"
   }
 }
