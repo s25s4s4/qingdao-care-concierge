@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-14 19:49:08",
-  "total_tips": 5,
+  "updated_at": "2026-12-14 21:28:26",
+  "total_tips": 6,
   "live_feed": [
     {
       "id": 22589,
@@ -16,6 +16,21 @@
       "original": "🎯 ACCA TIPS - 14-12-2026 Juventus vs Monza Italy: Serie A Prediction: Home (1.43) 🔗 View Details Ararat-Armenia vs Ararat Armenia: Premier League Prediction: Ho",
       "translated": true,
       "channel_weight": 1.0
+    },
+    {
+      "id": 22665,
+      "channel": "FabrizioRomano",
+      "time": "2026-12-14 20:43",
+      "code": "周一002",
+      "key": "20261215_周一002",
+      "league": "意甲",
+      "category": "赛前军情",
+      "is_tip": false,
+      "match": "尤文图斯 VS 蒙扎",
+      "chinese": "老板们注意了！周一002尤文主战蒙扎，核心利好：伊尔迪兹伤愈回归大名单，锋线轮换有保障，配合弗拉霍维奇冲击力上升。机构初盘让步到位，次盘未见退守，主胜方向稳，防平半全胜博胆。伤停端仅道格拉斯·路易斯缺阵，主力框架齐整。跟上！",
+      "original": "🚨 ⚪️ ⚫️ Kenan Yildiz, back in Juventus squad after long injury.",
+      "translated": true,
+      "channel_weight": 0.5
     },
     {
       "id": 22616,
@@ -3082,9 +3097,9 @@
   ],
   "health": {
     "stale": false,
-    "last_updated": "2026-12-14 19:49:08",
-    "last_nonempty_at": "2026-12-14 19:49:08",
-    "live_count": 5,
+    "last_updated": "2026-12-14 21:28:26",
+    "last_nonempty_at": "2026-12-14 21:28:26",
+    "live_count": 6,
     "archived_count": 200,
     "active_matches": 7,
     "llm_providers": [
@@ -3092,6 +3107,6 @@
       "openrouter"
     ],
     "fuzzy_index": true,
-    "checked_at": "2026-12-14 19:49:08"
+    "checked_at": "2026-12-14 21:28:26"
   }
 }
