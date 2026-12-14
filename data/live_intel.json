@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-14 18:49:37",
-  "total_tips": 4,
+  "updated_at": "2026-12-14 19:49:08",
+  "total_tips": 5,
   "live_feed": [
     {
       "id": 22589,
@@ -16,6 +16,21 @@
       "original": "🎯 ACCA TIPS - 14-12-2026 Juventus vs Monza Italy: Serie A Prediction: Home (1.43) 🔗 View Details Ararat-Armenia vs Ararat Armenia: Premier League Prediction: Ho",
       "translated": true,
       "channel_weight": 1.0
+    },
+    {
+      "id": 22616,
+      "channel": "todaysoccertips",
+      "time": "2026-12-14 17:26",
+      "code": "周一002",
+      "key": "20261215_周一002",
+      "league": "意甲",
+      "category": "推单",
+      "is_tip": true,
+      "match": "尤文图斯 VS 蒙扎",
+      "chinese": "尤文图斯（尤文图斯）主场迎战蒙扎（蒙扎），目前盘口未显示明确胜负倾向，无主要伤停或阵容变动，资金动向暂无明显异动，本场为意甲焦点对决。",
+      "original": "⚽ Soccer #Tipsters selections for #today : 💲 ✅ Tipster: Heinz R. - Deutsch tipper Kick-off: 14 12 2026, 16:00, Ghana , Division One League GAME: Tamale City - S",
+      "translated": true,
+      "channel_weight": 0.5
     },
     {
       "id": 22588,
@@ -3067,9 +3082,9 @@
   ],
   "health": {
     "stale": false,
-    "last_updated": "2026-12-14 18:49:37",
-    "last_nonempty_at": "2026-12-14 18:49:37",
-    "live_count": 4,
+    "last_updated": "2026-12-14 19:49:08",
+    "last_nonempty_at": "2026-12-14 19:49:08",
+    "live_count": 5,
     "archived_count": 200,
     "active_matches": 7,
     "llm_providers": [
@@ -3077,6 +3092,6 @@
       "openrouter"
     ],
     "fuzzy_index": true,
-    "checked_at": "2026-12-14 18:49:37"
+    "checked_at": "2026-12-14 19:49:08"
   }
 }
