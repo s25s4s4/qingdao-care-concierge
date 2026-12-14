@@ -1,7 +1,39 @@
 {
-  "updated_at": "2026-12-15 05:49:41",
-  "total_tips": 11,
+  "updated_at": "2026-12-15 06:12:14",
+  "total_tips": 2,
   "live_feed": [
+    {
+      "id": 22702,
+      "channel": "feedinco",
+      "time": "2026-12-14 23:05",
+      "code": "周二001",
+      "key": "20261215_周二001",
+      "league": "澳超",
+      "category": "赛前军情",
+      "is_tip": false,
+      "match": "阿德莱德 VS 布里斯班",
+      "chinese": "周二001澳超，阿德莱德主场战布里斯班，外盘机构铁定大球，大1.5高水派彩。两队攻强守弱无核心伤停，盘口稳如泰山无异动，跟上机构脚步，胆拖大球防平，别想复杂了。",
+      "original": "FEEDINCO.com Tips for Tuesday, 15 December 1X - Bologna - Palermo FC 1X - Man City - Bradford City FC O1.5 - Adelaide United FC - Brisbane Roar FC O1.5 - Omonia",
+      "translated": true,
+      "channel_weight": 0.7931
+    },
+    {
+      "id": 22722,
+      "channel": "football_predictions_ai",
+      "time": "2026-12-15 01:00",
+      "code": "周一006",
+      "key": "20261215_周一006",
+      "league": "葡超",
+      "category": "赛前军情",
+      "is_tip": false,
+      "match": "本菲卡 VS 布拉加",
+      "chinese": "周一006葡超：本菲卡主战布拉加。外盘热单主胜1.31，信心68%。鹰队点球全中攻坚利器，布拉加零封率35%后防存疑。盘口利好主队未深防，机构看衰客队，主胜防平稳胆。",
+      "original": "🔥 HOT PICK 🇵🇹 Primeira Liga 🆚 Benfica vs SC Braga 🕐 Mon, 14 Dec · 20:15 UTC 💡 Match Result: Home Win 📊 Odds: 1.31 ✅ Confidence: 68% 📌 Match Facts • Primeira Lig",
+      "translated": true,
+      "channel_weight": 0.5
+    }
+  ],
+  "archived": [
     {
       "id": 22819,
       "channel": "ibettingxx",
@@ -123,36 +155,6 @@
       "channel_weight": 0.5
     },
     {
-      "id": 22702,
-      "channel": "feedinco",
-      "time": "2026-12-14 23:05",
-      "code": "周二001",
-      "key": "20261215_周二001",
-      "league": "澳超",
-      "category": "赛前军情",
-      "is_tip": false,
-      "match": "阿德莱德 VS 布里斯班",
-      "chinese": "周二001澳超，阿德莱德主场战布里斯班，外盘机构铁定大球，大1.5高水派彩。两队攻强守弱无核心伤停，盘口稳如泰山无异动，跟上机构脚步，胆拖大球防平，别想复杂了。",
-      "original": "FEEDINCO.com Tips for Tuesday, 15 December 1X - Bologna - Palermo FC 1X - Man City - Bradford City FC O1.5 - Adelaide United FC - Brisbane Roar FC O1.5 - Omonia",
-      "translated": true,
-      "channel_weight": 0.7931
-    },
-    {
-      "id": 22722,
-      "channel": "football_predictions_ai",
-      "time": "2026-12-15 01:00",
-      "code": "周一006",
-      "key": "20261215_周一006",
-      "league": "葡超",
-      "category": "赛前军情",
-      "is_tip": false,
-      "match": "本菲卡 VS 布拉加",
-      "chinese": "周一006葡超：本菲卡主战布拉加。外盘热单主胜1.31，信心68%。鹰队点球全中攻坚利器，布拉加零封率35%后防存疑。盘口利好主队未深防，机构看衰客队，主胜防平稳胆。",
-      "original": "🔥 HOT PICK 🇵🇹 Primeira Liga 🆚 Benfica vs SC Braga 🕐 Mon, 14 Dec · 20:15 UTC 💡 Match Result: Home Win 📊 Odds: 1.31 ✅ Confidence: 68% 📌 Match Facts • Primeira Lig",
-      "translated": true,
-      "channel_weight": 0.5
-    },
-    {
       "id": 22344,
       "channel": "betopickglobal",
       "time": "2026-12-13 22:55",
@@ -166,9 +168,7 @@
       "original": "Monday, December 14 — 2 Sure Odds ⚽ 🎾 🏀 ⚽ France. Ligue 2 (France) 19:45 1. Sochaux-Montbeliard vs Montpellier - Asian Handicap 2(+1) ¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯",
       "translated": true,
       "channel_weight": 0.5
-    }
-  ],
-  "archived": [
+    },
     {
       "id": 22616,
       "channel": "todaysoccertips",
@@ -3033,155 +3033,20 @@
       "original": "🚨 BREAKING: Manchester United and Jason Wilcox part ways, decision made — it’s over. Director under scrutiny for several weeks and now leaving his role with imm",
       "translated": true,
       "channel_weight": 0.5
-    },
-    {
-      "id": 18461,
-      "channel": "matchplug",
-      "time": "2026-12-02 15:20",
-      "code": "周三010",
-      "key": "20261203_周三010",
-      "league": "英超",
-      "category": "赛前军情",
-      "is_tip": false,
-      "match": "纽卡斯尔 VS 曼联",
-      "chinese": "老客们，周三这场纽卡斯尔对曼联，盘口只给双方进球，水位一点五一，方向就是两队都能破门。伤停资金暗流没消息，我不编，临场再看盘。",
-      "original": "Newcastle vs Manchester United Premier League · 20:15 UTC Market: BTTS/GG Pick: GG Odds: 1.51",
-      "translated": true,
-      "channel_weight": 0.5
-    },
-    {
-      "id": 18642,
-      "channel": "forepitch_tips",
-      "time": "2026-12-03 01:45",
-      "code": "周三008",
-      "key": "20261203_周三008",
-      "league": "英超",
-      "category": "赛前军情",
-      "is_tip": false,
-      "match": "维拉 VS 埃弗顿",
-      "chinese": "维拉主场迎埃弗顿，模型力挺小球，小于三球半约六成七。主胜四成五、平两成九、客胜两成六，主队不败七成四，双方破门六成，最可能二比一。伤停暂无风吹草动，临开赛前盘口或有异动，盯紧水位再下手。",
-      "original": "⚽ Premier League · 2 December, 20:15 UTC Aston Villa — Everton The model sees a clear edge. 🎯 Main pick: Under 3.5 goals · 67% Home 45% · Draw 29% · Away 26% · ",
-      "translated": true,
-      "channel_weight": 0.5
-    },
-    {
-      "id": 18574,
-      "channel": "TipstrrTips",
-      "time": "2026-12-02 20:55",
-      "code": "周三008",
-      "key": "20261203_周三008",
-      "league": "英超",
-      "category": "推单·已开赛",
-      "is_tip": true,
-      "match": "维拉 VS 埃弗顿",
-      "chinese": "周三凌晨这场英超，维拉主场迎战埃弗顿。外盘把主胜开到一点九五，方向很正，主队拿三分。这价不算低，主胜有价值。这场就一个方向，别上头，小注跟主队，稳一点。",
-      "original": "Wednesday's free football tip comes from the Premier League, where The Banker Bet recommends the value offered by Aston Villa to pick up all three points from t",
-      "translated": true,
-      "channel_weight": 0.5
-    },
-    {
-      "id": 18489,
-      "channel": "football_predictions_ai",
-      "time": "2026-12-02 17:00",
-      "code": "周三009",
-      "key": "20261203_周三009",
-      "league": "英超",
-      "category": "推单",
-      "is_tip": true,
-      "match": "布伦特 VS 阿森纳",
-      "chinese": "周三009英超，布伦特(布伦特福德)主场迎战阿森纳(阿森纳)，客让0.25，赔率1.30，胜率77%，枪手近5连胜且保持50%净胜，盘口稳，值得押客。",
-      "original": "🔥 HOT PICK 🏴󠁧󠁢󠁥󠁮󠁧󠁿 Premier League 🆚 Brentford vs Arsenal 🕐 Wed, 2 Dec · 20:15 UTC 💡 Asian Handicap: Away -0.25 📊 Odds: 1.30 ✅ Confidence: 77% 📌 Match Facts • Pr",
-      "translated": true,
-      "channel_weight": 0.5
-    },
-    {
-      "id": 18466,
-      "channel": "olimpbet",
-      "time": "2026-12-02 15:04",
-      "code": "周三009",
-      "key": "20261203_周三009",
-      "league": "英超",
-      "category": "赛前军情",
-      "is_tip": false,
-      "match": "布伦特 VS 阿森纳",
-      "chinese": "周三009英超，布伦特福德（布伦特）主场对阿森纳（阿森纳）。外盘主胜3.73，机构看衰主队，客胜更稳。本赛季布伦特已斩曼联、切尔西、热刺，主场有爆冷底气。伤停、资金异动暂无，临场再看。",
-      "original": "🔥 МОЩНЕЙШИЙ ВЕЧЕР ВПЕРЕДИ! 👉 У «Динамо» три победы подряд в гостях. Обыграют и «Локо» за 2.04? 👉 OLIMPBET-дерби будет жарким — в прошлый раз ЦСКА и «Северсталь»",
-      "translated": true,
-      "channel_weight": 0.5
-    },
-    {
-      "id": 18446,
-      "channel": "sure2scoreprediction",
-      "time": "2026-12-02 13:20",
-      "code": "周三009",
-      "key": "20261203_周三009",
-      "league": "英超",
-      "category": "推单",
-      "is_tip": true,
-      "match": "布伦特 VS 阿森纳",
-      "chinese": "周三英超（布伦特）主场迎战（阿森纳），盘口设大球1.5，机构坚挺看好高分，外盘明显偏大，比赛4:15开踢，预计进球2.5，无伤情报，首发未变。",
-      "original": "🚀 🚀 🚀 FREE FOOTBALL TIPS 🚀 🚀 🚀 📅 02/12/2026 ⚽ Spain: La Liga 🏳️ Real Sociedad vs Real Madrid ✅ Prediction: Away win ⚽ England Premier League 🏳️ Brentford vs Ars",
-      "translated": true,
-      "channel_weight": 0.5
-    },
-    {
-      "id": 18655,
-      "channel": "forepitch_tips",
-      "time": "2026-12-03 02:59",
-      "code": "周三007",
-      "key": "20261203_周三007",
-      "league": "德国杯",
-      "category": "推单·已开赛",
-      "is_tip": true,
-      "match": "法兰克福 VS 多特蒙德",
-      "chinese": "模型倾向多特不败，客胜概率五五开，大球两队进球各半。盘口暂无异动，伤停待官方名单，防平局收割。",
-      "original": "⚽ DFBPOKAL · 2 December, 19:45 UTC Eintracht Frankfurt — Borussia Dortmund A confident lean, not a certainty. 🎯 Main pick: Borussia Dortmund win or draw · 71% H",
-      "translated": true,
-      "channel_weight": 0.5
-    },
-    {
-      "id": 18610,
-      "channel": "betistry",
-      "time": "2026-12-02 23:32",
-      "code": "周三007",
-      "key": "20261203_周三007",
-      "league": "德国杯",
-      "category": "赛前军情",
-      "is_tip": false,
-      "match": "法兰克福 VS 多特蒙德",
-      "chinese": "周三007德国杯，法兰克福对多特蒙德。外盘只给个双方进球的方向，两边都能有球。没提伤停，也没晒盘口",
-      "original": "🔥 WEDNESDAY NIGHT FOOTBALL! ⚽ Three exciting fixtures, one prediction market! 🎯 Our focus: BTTS YES ✅ 📌 Bournemouth vs Brighton 📌 Real Sociedad vs Real Madrid 📌",
-      "translated": true,
-      "channel_weight": 0.5
-    },
-    {
-      "id": 18589,
-      "channel": "golazzoofficial",
-      "time": "2026-12-02 22:01",
-      "code": "周三004",
-      "key": "20261203_周三004",
-      "league": "英超",
-      "category": "推单·已开赛",
-      "is_tip": true,
-      "match": "赫尔城 VS 诺丁汉",
-      "chinese": "周三英超，赫尔城主场六战不败，客队诺丁汉森林近六场客场仅一胜且近两场零进，盘口给赫尔三点四主胜，价值明显，机构偏向客队但价格高，建议主胜。",
-      "original": "⚽ BET OF THE DAY — December 2, 2026 1️⃣ Arosa vs Celta Vigo ⚽ Bet: Match Winner: Celta Vigo (at Arosa, Copa del Rey) Odds: ~1.31 Copa del Rey | 20:00 Risk: Low ",
-      "translated": true,
-      "channel_weight": 0.5
     }
   ],
   "health": {
     "stale": false,
-    "last_updated": "2026-12-15 05:49:41",
-    "last_nonempty_at": "2026-12-15 05:49:41",
-    "live_count": 11,
+    "last_updated": "2026-12-15 06:12:14",
+    "last_nonempty_at": "2026-12-15 06:12:14",
+    "live_count": 2,
     "archived_count": 200,
-    "active_matches": 6,
+    "active_matches": 2,
     "llm_providers": [
       "local",
       "openrouter"
     ],
     "fuzzy_index": true,
-    "checked_at": "2026-12-15 05:49:41"
+    "checked_at": "2026-12-15 06:12:14"
   }
 }
