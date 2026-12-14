@@ -1,7 +1,67 @@
 {
-  "updated_at": "2026-12-15 02:52:07",
+  "updated_at": "2026-12-15 04:18:51",
   "total_tips": 9,
   "live_feed": [
+    {
+      "id": 22589,
+      "channel": "focuspredict",
+      "time": "2026-12-14 16:00",
+      "code": "周一002",
+      "key": "20261215_周一002",
+      "league": "意甲",
+      "category": "推单",
+      "is_tip": true,
+      "match": "尤文图斯 VS 蒙扎",
+      "chinese": "周一002意甲，尤文图斯坐镇迎战蒙扎。外盘主胜1.43，机构力挺主队，看主胜。没伤停，也没盘口异动，就按这水位稳稳拿主胜。",
+      "original": "🎯 ACCA TIPS - 14-12-2026 Juventus vs Monza Italy: Serie A Prediction: Home (1.43) 🔗 View Details Ararat-Armenia vs Ararat Armenia: Premier League Prediction: Ho",
+      "translated": true,
+      "channel_weight": 1.0
+    },
+    {
+      "id": 22730,
+      "channel": "forepitch_tips",
+      "time": "2026-12-15 01:19",
+      "code": "周一002",
+      "key": "20261215_周一002",
+      "league": "意甲",
+      "category": "推单·已开赛",
+      "is_tip": true,
+      "match": "尤文图斯 VS 蒙扎",
+      "chinese": "意甲周一尤文对蒙扎，模型坚定看主，主胜近七成，平两成，客胜一成二。大小球两五偏大，双方进球四八开。暂无伤停与盘口异动，临场留意变盘。",
+      "original": "⚽ Serie A · 14 December, 19:45 UTC Juventus — Monza The odds lean one way. 🎯 Main pick: Juventus to win · 68% Home 68% · Draw 21% · Away 12% · 1X 88% Over 2.5 5",
+      "translated": true,
+      "channel_weight": 0.5
+    },
+    {
+      "id": 22687,
+      "channel": "betistry",
+      "time": "2026-12-14 21:45",
+      "code": "周一002",
+      "key": "20261215_周一002",
+      "league": "意甲",
+      "category": "推单·已开赛",
+      "is_tip": true,
+      "match": "尤文图斯 VS 蒙扎",
+      "chinese": "本场意甲对决 (尤文图斯)主场应战 (蒙扎)，机构给出主胜（1）盘口，推荐主胜方向，暂无伤停与阵容变动，资金流向未见明显异动。",
+      "original": "Betistry Football Tips (14-12-26) 06:00 PM | 🇭🇷 Croatia: Lok. Zagreb vs Din. Zagreb — Tip: 2 06:00 PM | 🇨🇾 Cyprus: Pafos vs Karmiotissa — Tip: 1 07:00 PM | 🇨🇿 C",
+      "translated": true,
+      "channel_weight": 0.5
+    },
+    {
+      "id": 22665,
+      "channel": "FabrizioRomano",
+      "time": "2026-12-14 20:43",
+      "code": "周一002",
+      "key": "20261215_周一002",
+      "league": "意甲",
+      "category": "赛前军情",
+      "is_tip": false,
+      "match": "尤文图斯 VS 蒙扎",
+      "chinese": "老板们注意了！周一002尤文主战蒙扎，核心利好：伊尔迪兹伤愈回归大名单，锋线轮换有保障，配合弗拉霍维奇冲击力上升。机构初盘让步到位，次盘未见退守，主胜方向稳，防平半全胜博胆。伤停端仅道格拉斯·路易斯缺阵，主力框架齐整。跟上！",
+      "original": "🚨 ⚪️ ⚫️ Kenan Yildiz, back in Juventus squad after long injury.",
+      "translated": true,
+      "channel_weight": 0.5
+    },
     {
       "id": 22702,
       "channel": "feedinco",
@@ -63,66 +123,6 @@
       "channel_weight": 0.5
     },
     {
-      "id": 22589,
-      "channel": "focuspredict",
-      "time": "2026-12-14 16:00",
-      "code": "周一002",
-      "key": "20261215_周一002",
-      "league": "意甲",
-      "category": "推单",
-      "is_tip": true,
-      "match": "尤文图斯 VS 蒙扎",
-      "chinese": "周一002意甲，尤文图斯坐镇迎战蒙扎。外盘主胜1.43，机构力挺主队，看主胜。没伤停，也没盘口异动，就按这水位稳稳拿主胜。",
-      "original": "🎯 ACCA TIPS - 14-12-2026 Juventus vs Monza Italy: Serie A Prediction: Home (1.43) 🔗 View Details Ararat-Armenia vs Ararat Armenia: Premier League Prediction: Ho",
-      "translated": true,
-      "channel_weight": 1.0
-    },
-    {
-      "id": 22687,
-      "channel": "betistry",
-      "time": "2026-12-14 21:45",
-      "code": "周一002",
-      "key": "20261215_周一002",
-      "league": "意甲",
-      "category": "推单·已开赛",
-      "is_tip": true,
-      "match": "尤文图斯 VS 蒙扎",
-      "chinese": "本场意甲对决 (尤文图斯)主场应战 (蒙扎)，机构给出主胜（1）盘口，推荐主胜方向，暂无伤停与阵容变动，资金流向未见明显异动。",
-      "original": "Betistry Football Tips (14-12-26) 06:00 PM | 🇭🇷 Croatia: Lok. Zagreb vs Din. Zagreb — Tip: 2 06:00 PM | 🇨🇾 Cyprus: Pafos vs Karmiotissa — Tip: 1 07:00 PM | 🇨🇿 C",
-      "translated": true,
-      "channel_weight": 0.5
-    },
-    {
-      "id": 22665,
-      "channel": "FabrizioRomano",
-      "time": "2026-12-14 20:43",
-      "code": "周一002",
-      "key": "20261215_周一002",
-      "league": "意甲",
-      "category": "赛前军情",
-      "is_tip": false,
-      "match": "尤文图斯 VS 蒙扎",
-      "chinese": "老板们注意了！周一002尤文主战蒙扎，核心利好：伊尔迪兹伤愈回归大名单，锋线轮换有保障，配合弗拉霍维奇冲击力上升。机构初盘让步到位，次盘未见退守，主胜方向稳，防平半全胜博胆。伤停端仅道格拉斯·路易斯缺阵，主力框架齐整。跟上！",
-      "original": "🚨 ⚪️ ⚫️ Kenan Yildiz, back in Juventus squad after long injury.",
-      "translated": true,
-      "channel_weight": 0.5
-    },
-    {
-      "id": 22616,
-      "channel": "todaysoccertips",
-      "time": "2026-12-14 17:26",
-      "code": "周一002",
-      "key": "20261215_周一002",
-      "league": "意甲",
-      "category": "推单",
-      "is_tip": true,
-      "match": "尤文图斯 VS 蒙扎",
-      "chinese": "尤文图斯（尤文图斯）主场迎战蒙扎（蒙扎），目前盘口未显示明确胜负倾向，无主要伤停或阵容变动，资金动向暂无明显异动，本场为意甲焦点对决。",
-      "original": "⚽ Soccer #Tipsters selections for #today : 💲 ✅ Tipster: Heinz R. - Deutsch tipper Kick-off: 14 12 2026, 16:00, Ghana , Division One League GAME: Tamale City - S",
-      "translated": true,
-      "channel_weight": 0.5
-    },
-    {
       "id": 22344,
       "channel": "betopickglobal",
       "time": "2026-12-13 22:55",
@@ -139,6 +139,21 @@
     }
   ],
   "archived": [
+    {
+      "id": 22616,
+      "channel": "todaysoccertips",
+      "time": "2026-12-14 17:26",
+      "code": "周一002",
+      "key": "20261215_周一002",
+      "league": "意甲",
+      "category": "推单",
+      "is_tip": true,
+      "match": "尤文图斯 VS 蒙扎",
+      "chinese": "尤文图斯（尤文图斯）主场迎战蒙扎（蒙扎），目前盘口未显示明确胜负倾向，无主要伤停或阵容变动，资金动向暂无明显异动，本场为意甲焦点对决。",
+      "original": "⚽ Soccer #Tipsters selections for #today : 💲 ✅ Tipster: Heinz R. - Deutsch tipper Kick-off: 14 12 2026, 16:00, Ghana , Division One League GAME: Tamale City - S",
+      "translated": true,
+      "channel_weight": 0.5
+    },
     {
       "id": 22588,
       "channel": "olimpbet",
@@ -3123,27 +3138,12 @@
       "original": "⚽ BET OF THE DAY — December 2, 2026 1️⃣ Arosa vs Celta Vigo ⚽ Bet: Match Winner: Celta Vigo (at Arosa, Copa del Rey) Odds: ~1.31 Copa del Rey | 20:00 Risk: Low ",
       "translated": true,
       "channel_weight": 0.5
-    },
-    {
-      "id": 18472,
-      "channel": "football_predictions_ai",
-      "time": "2026-12-02 16:00",
-      "code": "周三004",
-      "key": "20261203_周三004",
-      "league": "英超",
-      "category": "推单",
-      "is_tip": true,
-      "match": "赫尔城 VS 诺丁汉",
-      "chinese": "英超赫尔城对诺丁汉，机构开客让平半，水1.30，力挺客队。诺丁汉虽近四连败且多场零封，但盘口未退，外盘态度坚定。看好客队不败，重点关注客让平半。",
-      "original": "⚽ BET OF THE DAY 🏴󠁧󠁢󠁥󠁮󠁧󠁿 Premier League 🆚 Hull City vs Nottingham Forest 🕐 Wed, 2 Dec · 19:30 UTC 💡 Asian Handicap: Away -0.25 📊 Odds: 1.30 ✅ Confidence: 77% 📌 ",
-      "translated": true,
-      "channel_weight": 0.5
     }
   ],
   "health": {
     "stale": false,
-    "last_updated": "2026-12-15 02:52:07",
-    "last_nonempty_at": "2026-12-15 02:52:07",
+    "last_updated": "2026-12-15 04:18:51",
+    "last_nonempty_at": "2026-12-15 04:18:51",
     "live_count": 9,
     "archived_count": 200,
     "active_matches": 7,
@@ -3152,6 +3152,6 @@
       "openrouter"
     ],
     "fuzzy_index": true,
-    "checked_at": "2026-12-15 02:52:07"
+    "checked_at": "2026-12-15 04:18:51"
   }
 }
