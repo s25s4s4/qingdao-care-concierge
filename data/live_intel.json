@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-15 06:12:14",
-  "total_tips": 2,
+  "updated_at": "2026-12-15 06:32:33",
+  "total_tips": 1,
   "live_feed": [
     {
       "id": 22702,
@@ -16,7 +16,9 @@
       "original": "FEEDINCO.com Tips for Tuesday, 15 December 1X - Bologna - Palermo FC 1X - Man City - Bradford City FC O1.5 - Adelaide United FC - Brisbane Roar FC O1.5 - Omonia",
       "translated": true,
       "channel_weight": 0.7931
-    },
+    }
+  ],
+  "archived": [
     {
       "id": 22722,
       "channel": "football_predictions_ai",
@@ -31,9 +33,7 @@
       "original": "🔥 HOT PICK 🇵🇹 Primeira Liga 🆚 Benfica vs SC Braga 🕐 Mon, 14 Dec · 20:15 UTC 💡 Match Result: Home Win 📊 Odds: 1.31 ✅ Confidence: 68% 📌 Match Facts • Primeira Lig",
       "translated": true,
       "channel_weight": 0.5
-    }
-  ],
-  "archived": [
+    },
     {
       "id": 22819,
       "channel": "ibettingxx",
@@ -3018,35 +3018,20 @@
       "original": "🏴󠁧󠁢󠁥󠁮󠁧󠁿 PREMIER LEAGUE TREBLE —————————————— [Treble] - - - - - - - 🏟 Liverpool v Sunderland 📝 LIVERPOOL TO WIN 📝 LIVERPOOL OVER 3 CORNERS 🏴󠁧󠁢󠁥󠁮󠁧󠁿 England Premi",
       "translated": true,
       "channel_weight": 0.5
-    },
-    {
-      "id": 18258,
-      "channel": "FabrizioRomano",
-      "time": "2026-12-01 20:18",
-      "code": "周三010",
-      "key": "20261203_周三010",
-      "league": "英超",
-      "category": "推单",
-      "is_tip": true,
-      "match": "纽卡斯尔 VS 曼联",
-      "chinese": "曼联一名技术总监即刻离任，高层动荡还没压住，消息面偏空。客战纽卡斯尔，客胜信心受挫，临场别硬追，优先防平，让球盘口谨慎，阵容暂无更多，先看临场。",
-      "original": "🚨 BREAKING: Manchester United and Jason Wilcox part ways, decision made — it’s over. Director under scrutiny for several weeks and now leaving his role with imm",
-      "translated": true,
-      "channel_weight": 0.5
     }
   ],
   "health": {
     "stale": false,
-    "last_updated": "2026-12-15 06:12:14",
-    "last_nonempty_at": "2026-12-15 06:12:14",
-    "live_count": 2,
+    "last_updated": "2026-12-15 06:32:33",
+    "last_nonempty_at": "2026-12-15 06:32:33",
+    "live_count": 1,
     "archived_count": 200,
-    "active_matches": 2,
+    "active_matches": 1,
     "llm_providers": [
       "local",
       "openrouter"
     ],
     "fuzzy_index": true,
-    "checked_at": "2026-12-15 06:12:14"
+    "checked_at": "2026-12-15 06:32:33"
   }
 }
