@@ -1,7 +1,67 @@
 {
-  "updated_at": "2026-12-15 04:18:51",
-  "total_tips": 9,
+  "updated_at": "2026-12-15 05:49:41",
+  "total_tips": 11,
   "live_feed": [
+    {
+      "id": 22819,
+      "channel": "ibettingxx",
+      "time": "2026-12-15 05:24",
+      "code": "周一005",
+      "key": "20261215_周一005",
+      "league": "西甲",
+      "category": "赛前军情",
+      "is_tip": false,
+      "match": "西班牙人 VS 塞尔塔",
+      "chinese": "周一005西甲，(西班牙人)主场应战(塞尔塔)，盘口偏向主胜，外盘压低，机构持积极态度，无明显伤病，首发保持不变，推荐主胜。",
+      "original": "🔴 LIVE SIGNAL · ⚡ VALUE 🏆 Spain - LaLiga ▰▰▰▰▰▰▰▰▰▰▰▰▰▰ 🆚 Espanyol vs Celta Vigo ⏱ 64' · ⚽ 1-0 · 📶 Pressure 76% ⚡ BTTS No · .62 📊 Model 67% · Market 58% · Edge ",
+      "translated": true,
+      "channel_weight": 0.5
+    },
+    {
+      "id": 22661,
+      "channel": "TipstrrTips",
+      "time": "2026-12-14 20:55",
+      "code": "周一004",
+      "key": "20261215_周一004",
+      "league": "英超",
+      "category": "推单·已开赛",
+      "is_tip": true,
+      "match": "赫尔城 VS 热刺",
+      "chinese": "周一(赫尔城)对阵(热刺)主胜或平局，盘口1.91。书家低估(",
+      "original": "Our first free tip of the new week comes from Iverius , who believes that while the bookies continue to underestimate Hull City, they look overpriced at just sh",
+      "translated": true,
+      "channel_weight": 0.5
+    },
+    {
+      "id": 22658,
+      "channel": "matchplug",
+      "time": "2026-12-14 20:12",
+      "code": "周一004",
+      "key": "20261215_周一004",
+      "league": "英超",
+      "category": "赛前军情",
+      "is_tip": false,
+      "match": "赫尔城 VS 热刺",
+      "chinese": "赫尔城迎战热刺，外盘双方进球，水1.8，方向给双方都有球。原文只带了这盘口，伤停和资金流向没提，我不瞎编。两队都爱开攻，进球数有看头。谨慎小注，别重仓。",
+      "original": "Hull City vs Tottenham Premier League · 20:00 UTC Market: BTTS/GG Pick: GG Odds: 1.8",
+      "translated": true,
+      "channel_weight": 0.5
+    },
+    {
+      "id": 22617,
+      "channel": "forepitch_tips",
+      "time": "2026-12-14 17:04",
+      "code": "周一004",
+      "key": "20261215_周一004",
+      "league": "英超",
+      "category": "赛前军情",
+      "is_tip": false,
+      "match": "赫尔城 VS 热刺",
+      "chinese": "周一004英超（赫尔城）主场迎战（热刺），模型显示客胜概率最高（四成），预计进球数偏低（1.1至1.4），机构倾向客胜，暂无伤情与阵容变动，盘口相对稳定。",
+      "original": "⭐ Match of the day Hull City — Tottenham Hotspur Premier League, 20:00 UTC Model: 1 24% · X 32% · 2 44% Most likely score: 0:1 Expected goals: 1.1–1.4 Form (las",
+      "translated": true,
+      "channel_weight": 0.5
+    },
     {
       "id": 22589,
       "channel": "focuspredict",
@@ -89,36 +149,6 @@
       "match": "本菲卡 VS 布拉加",
       "chinese": "周一006葡超：本菲卡主战布拉加。外盘热单主胜1.31，信心68%。鹰队点球全中攻坚利器，布拉加零封率35%后防存疑。盘口利好主队未深防，机构看衰客队，主胜防平稳胆。",
       "original": "🔥 HOT PICK 🇵🇹 Primeira Liga 🆚 Benfica vs SC Braga 🕐 Mon, 14 Dec · 20:15 UTC 💡 Match Result: Home Win 📊 Odds: 1.31 ✅ Confidence: 68% 📌 Match Facts • Primeira Lig",
-      "translated": true,
-      "channel_weight": 0.5
-    },
-    {
-      "id": 22658,
-      "channel": "matchplug",
-      "time": "2026-12-14 20:12",
-      "code": "周一004",
-      "key": "20261215_周一004",
-      "league": "英超",
-      "category": "赛前军情",
-      "is_tip": false,
-      "match": "赫尔城 VS 热刺",
-      "chinese": "赫尔城迎战热刺，外盘双方进球，水1.8，方向给双方都有球。原文只带了这盘口，伤停和资金流向没提，我不瞎编。两队都爱开攻，进球数有看头。谨慎小注，别重仓。",
-      "original": "Hull City vs Tottenham Premier League · 20:00 UTC Market: BTTS/GG Pick: GG Odds: 1.8",
-      "translated": true,
-      "channel_weight": 0.5
-    },
-    {
-      "id": 22617,
-      "channel": "forepitch_tips",
-      "time": "2026-12-14 17:04",
-      "code": "周一004",
-      "key": "20261215_周一004",
-      "league": "英超",
-      "category": "赛前军情",
-      "is_tip": false,
-      "match": "赫尔城 VS 热刺",
-      "chinese": "周一004英超（赫尔城）主场迎战（热刺），模型显示客胜概率最高（四成），预计进球数偏低（1.1至1.4），机构倾向客胜，暂无伤情与阵容变动，盘口相对稳定。",
-      "original": "⭐ Match of the day Hull City — Tottenham Hotspur Premier League, 20:00 UTC Model: 1 24% · X 32% · 2 44% Most likely score: 0:1 Expected goals: 1.1–1.4 Form (las",
       "translated": true,
       "channel_weight": 0.5
     },
@@ -3142,16 +3172,16 @@
   ],
   "health": {
     "stale": false,
-    "last_updated": "2026-12-15 04:18:51",
-    "last_nonempty_at": "2026-12-15 04:18:51",
-    "live_count": 9,
+    "last_updated": "2026-12-15 05:49:41",
+    "last_nonempty_at": "2026-12-15 05:49:41",
+    "live_count": 11,
     "archived_count": 200,
-    "active_matches": 7,
+    "active_matches": 6,
     "llm_providers": [
       "local",
       "openrouter"
     ],
     "fuzzy_index": true,
-    "checked_at": "2026-12-15 04:18:51"
+    "checked_at": "2026-12-15 05:49:41"
   }
 }
