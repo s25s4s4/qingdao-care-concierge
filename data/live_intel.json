@@ -1,7 +1,37 @@
 {
-  "updated_at": "2026-12-14 06:01:33",
-  "total_tips": 1,
+  "updated_at": "2026-12-14 18:20:23",
+  "total_tips": 3,
   "live_feed": [
+    {
+      "id": 22617,
+      "channel": "forepitch_tips",
+      "time": "2026-12-14 17:04",
+      "code": "周一004",
+      "key": "20261215_周一004",
+      "league": "英超",
+      "category": "赛前军情",
+      "is_tip": false,
+      "match": "赫尔城 VS 热刺",
+      "chinese": "周一004英超（赫尔城）主场迎战（热刺），模型显示客胜概率最高（四成），预计进球数偏低（1.1至1.4），机构倾向客胜，暂无伤情与阵容变动，盘口相对稳定。",
+      "original": "⭐ Match of the day Hull City — Tottenham Hotspur Premier League, 20:00 UTC Model: 1 24% · X 32% · 2 44% Most likely score: 0:1 Expected goals: 1.1–1.4 Form (las",
+      "translated": true,
+      "channel_weight": 0.5
+    },
+    {
+      "id": 22588,
+      "channel": "olimpbet",
+      "time": "2026-12-14 15:05",
+      "code": "周一002",
+      "key": "20261215_周一002",
+      "league": "意甲",
+      "category": "赛前军情",
+      "is_tip": false,
+      "match": "尤文图斯 VS 蒙扎",
+      "chinese": "周一意甲尤文图斯对蒙扎。尤文近三连胜轰入十一球，势头正猛。机构开主胜，大球两点五赔一九四，看好主队。蒙扎防守漏洞多，首选尤文图斯主胜，大球两点五可跟。",
+      "original": "🙏 ВЕЧЕР ПОНЕДЕЛЬНИКА СПАСЁТ НХЛ И ФУТБОЛ 👉 У «Оттавы» 4 победы в 5 встречах. Обыграет и «Баффало» за 2.02? 👉 «Ювентус» выдал 3-матчевый винстрик с 11 голами. Из",
+      "translated": true,
+      "channel_weight": 0.5
+    },
     {
       "id": 22344,
       "channel": "betopickglobal",
@@ -3022,16 +3052,16 @@
   ],
   "health": {
     "stale": false,
-    "last_updated": "2026-12-14 06:01:33",
-    "last_nonempty_at": "2026-12-14 06:01:33",
-    "live_count": 1,
+    "last_updated": "2026-12-14 18:20:23",
+    "last_nonempty_at": "2026-12-14 18:20:23",
+    "live_count": 3,
     "archived_count": 200,
-    "active_matches": 5,
+    "active_matches": 7,
     "llm_providers": [
       "local",
       "openrouter"
     ],
     "fuzzy_index": true,
-    "checked_at": "2026-12-14 06:01:33"
+    "checked_at": "2026-12-14 18:20:23"
   }
 }
