@@ -1,7 +1,8 @@
 {
-  "updated_at": "2026-12-15 06:32:33",
-  "total_tips": 1,
-  "live_feed": [
+  "updated_at": "2026-12-15 19:07:01",
+  "total_tips": 0,
+  "live_feed": [],
+  "archived": [
     {
       "id": 22702,
       "channel": "feedinco",
@@ -16,9 +17,7 @@
       "original": "FEEDINCO.com Tips for Tuesday, 15 December 1X - Bologna - Palermo FC 1X - Man City - Bradford City FC O1.5 - Adelaide United FC - Brisbane Roar FC O1.5 - Omonia",
       "translated": true,
       "channel_weight": 0.7931
-    }
-  ],
-  "archived": [
+    },
     {
       "id": 22722,
       "channel": "football_predictions_ai",
@@ -3003,35 +3002,20 @@
       "original": "FEEDINCO.com Tips for Wednesday, 02 December 1X - Liverpool - Sunderland O1.5 - Newcastle - Man Utd O1.5 - Rangers - Dundee Utd X2 - FC Dundee - Celtic 🔥 All up",
       "translated": true,
       "channel_weight": 0.7931
-    },
-    {
-      "id": 18608,
-      "channel": "Upper90TipsFree",
-      "time": "2026-12-02 23:40",
-      "code": "周三010",
-      "key": "20261203_周三010",
-      "league": "英超",
-      "category": "推单·已开赛",
-      "is_tip": true,
-      "match": "纽卡斯尔 VS 曼联",
-      "chinese": "这场纽卡斯尔对曼联，情报就一条：双方都能进球，走大球方向。伤停、首发一概没提，盘口水位也没露。剩下的全是三串一注单和拉会员的废话，不看。",
-      "original": "🏴󠁧󠁢󠁥󠁮󠁧󠁿 PREMIER LEAGUE TREBLE —————————————— [Treble] - - - - - - - 🏟 Liverpool v Sunderland 📝 LIVERPOOL TO WIN 📝 LIVERPOOL OVER 3 CORNERS 🏴󠁧󠁢󠁥󠁮󠁧󠁿 England Premi",
-      "translated": true,
-      "channel_weight": 0.5
     }
   ],
   "health": {
     "stale": false,
-    "last_updated": "2026-12-15 06:32:33",
-    "last_nonempty_at": "2026-12-15 06:32:33",
-    "live_count": 1,
+    "last_updated": "2026-12-15 19:07:01",
+    "last_nonempty_at": "2026-12-15 18:34:10",
+    "live_count": 0,
     "archived_count": 200,
-    "active_matches": 1,
+    "active_matches": 5,
     "llm_providers": [
       "local",
       "openrouter"
     ],
     "fuzzy_index": true,
-    "checked_at": "2026-12-15 06:32:33"
+    "checked_at": "2026-12-15 19:07:01"
   }
 }
