@@ -1,7 +1,23 @@
 {
-  "updated_at": "2026-12-16 03:04:35",
-  "total_tips": 0,
-  "live_feed": [],
+  "updated_at": "2026-12-16 04:04:18",
+  "total_tips": 1,
+  "live_feed": [
+    {
+      "id": 22990,
+      "channel": "feedinco",
+      "time": "2026-12-15 23:05",
+      "code": "周三006",
+      "key": "20261217_周三006",
+      "league": "意大利杯",
+      "category": "赛前军情",
+      "is_tip": false,
+      "match": "那不勒斯 VS 佛罗伦萨",
+      "chinese": "外盘推荐网_FEEDINCO_看好那不勒斯主场不败_1X_方向。伤停暂无核心缺阵消息。盘口主让一球高水未动，机构防平意图明显。建议防平博主胜，比分看2:1、1:1。",
+      "original": "FEEDINCO.com Tips for Wednesday, 16 December 1X - Napoli - Fiorentina 1X - PSG - Mamelodi Sundowns O1.5 - Inter Milano - Arsenal WFC O1.5 - Oud-Heverlee Leuven ",
+      "translated": true,
+      "channel_weight": 0.7931
+    }
+  ],
   "archived": [
     {
       "id": 22702,
@@ -3005,10 +3021,10 @@
     }
   ],
   "health": {
-    "stale": true,
-    "last_updated": "2026-12-16 03:04:35",
-    "last_nonempty_at": "2026-12-15 18:34:10",
-    "live_count": 0,
+    "stale": false,
+    "last_updated": "2026-12-16 04:04:18",
+    "last_nonempty_at": "2026-12-16 04:04:18",
+    "live_count": 1,
     "archived_count": 200,
     "active_matches": 5,
     "llm_providers": [
@@ -3016,6 +3032,6 @@
       "openrouter"
     ],
     "fuzzy_index": true,
-    "checked_at": "2026-12-16 03:04:35"
+    "checked_at": "2026-12-16 04:04:18"
   }
 }
