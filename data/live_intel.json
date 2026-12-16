@@ -1,7 +1,22 @@
 {
-  "updated_at": "2026-12-16 17:00:58",
-  "total_tips": 2,
+  "updated_at": "2026-12-16 18:46:20",
+  "total_tips": 3,
   "live_feed": [
+    {
+      "id": 23234,
+      "channel": "forepitch_tips",
+      "time": "2026-12-16 17:04",
+      "code": "周三005",
+      "key": "20261217_周三005",
+      "league": "英联赛杯",
+      "category": "赛前军情",
+      "is_tip": false,
+      "match": "利物浦 VS 伯恩茅斯",
+      "chinese": "周三联赛杯，利物浦主场迎伯恩茅斯。模型主胜四六成，平两六，客胜二八，最看二比一，总进球偏小。两队近况都一般，红军主场占优。原文未提伤停，也无盘口水位，仅供参考。",
+      "original": "⭐ Match of the day Liverpool — AFC Bournemouth EFLCUP, 20:00 UTC Model: 1 46% · X 26% · 2 28% Most likely score: 2:1 Expected goals: 1.6–1.2 Form (last 5): Live",
+      "translated": true,
+      "channel_weight": 0.5
+    },
     {
       "id": 23199,
       "channel": "forepitch_tips",
@@ -3037,9 +3052,9 @@
   ],
   "health": {
     "stale": false,
-    "last_updated": "2026-12-16 17:00:58",
-    "last_nonempty_at": "2026-12-16 17:00:58",
-    "live_count": 2,
+    "last_updated": "2026-12-16 18:46:20",
+    "last_nonempty_at": "2026-12-16 18:46:20",
+    "live_count": 3,
     "archived_count": 200,
     "active_matches": 7,
     "llm_providers": [
@@ -3047,6 +3062,6 @@
       "openrouter"
     ],
     "fuzzy_index": true,
-    "checked_at": "2026-12-16 17:00:58"
+    "checked_at": "2026-12-16 18:46:20"
   }
 }
