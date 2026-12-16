@@ -1,7 +1,22 @@
 {
-  "updated_at": "2026-12-16 04:04:18",
-  "total_tips": 1,
+  "updated_at": "2026-12-16 17:00:58",
+  "total_tips": 2,
   "live_feed": [
+    {
+      "id": 23199,
+      "channel": "forepitch_tips",
+      "time": "2026-12-16 15:30",
+      "code": "周三002",
+      "key": "20261216_周三002",
+      "league": "日职",
+      "category": "推单",
+      "is_tip": true,
+      "match": "鹿岛鹿角 VS 町田泽维",
+      "chinese": "周三002日职，鹿岛主场战町田。模型主胜平六六概率防主不败，预期进球一三对一二，大球不足半数、双方进球五五开，跑出二比零小球路。盘口主让半一机构护主，外盘平稳无异动，两队主力齐整无核心缺阵。老规矩：稳胆主胜平防平，博胆二比零、一比零守小球。",
+      "original": "⚽ JPN · 16 December, 10:00 UTC Kashima Antlers — Machida Zelvia A confident lean, not a certainty. 🎯 Main pick: Kashima Antlers win or draw · 66% Home 37% · Dra",
+      "translated": true,
+      "channel_weight": 0.5
+    },
     {
       "id": 22990,
       "channel": "feedinco",
@@ -3022,16 +3037,16 @@
   ],
   "health": {
     "stale": false,
-    "last_updated": "2026-12-16 04:04:18",
-    "last_nonempty_at": "2026-12-16 04:04:18",
-    "live_count": 1,
+    "last_updated": "2026-12-16 17:00:58",
+    "last_nonempty_at": "2026-12-16 17:00:58",
+    "live_count": 2,
     "archived_count": 200,
-    "active_matches": 5,
+    "active_matches": 7,
     "llm_providers": [
       "local",
       "openrouter"
     ],
     "fuzzy_index": true,
-    "checked_at": "2026-12-16 04:04:18"
+    "checked_at": "2026-12-16 17:00:58"
   }
 }
