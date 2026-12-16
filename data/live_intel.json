@@ -1,7 +1,22 @@
 {
-  "updated_at": "2026-12-16 21:18:20",
-  "total_tips": 3,
+  "updated_at": "2026-12-16 21:41:38",
+  "total_tips": 4,
   "live_feed": [
+    {
+      "id": 23187,
+      "channel": "victorspredict",
+      "time": "2026-12-16 16:00",
+      "code": "周三006",
+      "key": "20261217_周三006",
+      "league": "意大利杯",
+      "category": "推单",
+      "is_tip": true,
+      "match": "那不勒斯 VS 佛罗伦萨",
+      "chinese": "兄弟们，意杯那不勒斯对佛罗伦萨，主攻大球2.5，水1.65，机构看好大球。原文未提伤停轮换与盘口异动，仅供参考，谨慎下注。",
+      "original": "⭐ SUPER SINGLE TIP - 16-12-2026 Napoli vs Fiorentina Italy: Coppa Italia Prediction: Over 2.5 (1.65) 🔗 View Details ⚠️ All predictions are informative only. No ",
+      "translated": true,
+      "channel_weight": 1.0
+    },
     {
       "id": 22990,
       "channel": "feedinco",
@@ -3052,9 +3067,9 @@
   ],
   "health": {
     "stale": false,
-    "last_updated": "2026-12-16 21:18:20",
-    "last_nonempty_at": "2026-12-16 21:18:20",
-    "live_count": 3,
+    "last_updated": "2026-12-16 21:41:38",
+    "last_nonempty_at": "2026-12-16 21:41:38",
+    "live_count": 4,
     "archived_count": 200,
     "active_matches": 5,
     "llm_providers": [
@@ -3062,6 +3077,6 @@
       "openrouter"
     ],
     "fuzzy_index": true,
-    "checked_at": "2026-12-16 21:18:20"
+    "checked_at": "2026-12-16 21:41:38"
   }
 }
