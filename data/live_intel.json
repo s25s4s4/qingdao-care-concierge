@@ -1,7 +1,37 @@
 {
-  "updated_at": "2026-12-17 02:50:51",
-  "total_tips": 6,
+  "updated_at": "2026-12-17 05:34:12",
+  "total_tips": 8,
   "live_feed": [
+    {
+      "id": 23437,
+      "channel": "football_betting",
+      "time": "2026-12-17 04:12",
+      "code": "周三004",
+      "key": "20261217_周三004",
+      "league": "英联赛杯",
+      "category": "赛前军情",
+      "is_tip": false,
+      "match": "水晶宫 VS 桑德兰",
+      "chinese": "周三联赛杯，水晶宫主场碰桑德兰。外盘看水晶宫进球数大于0.5，主队有球。暂无伤停与盘口异动，单看这方向，主队破门机会大。",
+      "original": "🏴󠁧󠁢󠁥󠁮󠁧󠁿 LIVE BET ON LEAGUE CUP 🏴󠁧󠁢󠁥󠁮󠁧󠁿 👉 Crystal Palace Over 0.5",
+      "translated": true,
+      "channel_weight": 0.5
+    },
+    {
+      "id": 23180,
+      "channel": "olimpbet",
+      "time": "2026-12-16 14:59",
+      "code": "周三005",
+      "key": "20261217_周三005",
+      "league": "英联赛杯",
+      "category": "赛前军情",
+      "is_tip": false,
+      "match": "利物浦 VS 伯恩茅斯",
+      "chinese": "周三005英联赛杯，利物浦（利物浦）主场应战伯恩茅斯（伯恩茅斯），机构与外盘均给出1.92的主胜赔率，显示强烈看好利物浦取胜，暂无伤停与阵容变动。",
+      "original": "❤️ ХОККЕЙ + ФУТБОЛ = ИДЕАЛЬНЫЙ ВЕЧЕР 👉 В трёх последних матчах минчан забивала лишь одна команда. Продолжение серии в игре с «Северсталью» отдаём за 5.65 👉 «Лив",
+      "translated": true,
+      "channel_weight": 0.5
+    },
     {
       "id": 23281,
       "channel": "TipstrrTips",
@@ -3097,9 +3127,9 @@
   ],
   "health": {
     "stale": false,
-    "last_updated": "2026-12-17 02:50:51",
-    "last_nonempty_at": "2026-12-17 02:50:51",
-    "live_count": 6,
+    "last_updated": "2026-12-17 05:34:12",
+    "last_nonempty_at": "2026-12-17 05:34:12",
+    "live_count": 8,
     "archived_count": 200,
     "active_matches": 4,
     "llm_providers": [
@@ -3107,6 +3137,6 @@
       "openrouter"
     ],
     "fuzzy_index": true,
-    "checked_at": "2026-12-17 02:50:51"
+    "checked_at": "2026-12-17 05:34:12"
   }
 }
