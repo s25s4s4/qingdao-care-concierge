@@ -1,7 +1,8 @@
 {
-  "updated_at": "2026-12-17 06:00:45",
-  "total_tips": 7,
-  "live_feed": [
+  "updated_at": "2026-12-17 06:30:42",
+  "total_tips": 0,
+  "live_feed": [],
+  "archived": [
     {
       "id": 23180,
       "channel": "olimpbet",
@@ -106,9 +107,7 @@
       "original": "Jackpot Acca · 7 legs 1. Paris Saint Germain vs Mamelodi Sundowns 1 @ 1.18 · FIFA Intercontinental Cup · 16:00 UTC 2. Crystal Palace vs Sunderland 1x @ 1.35 · L",
       "translated": true,
       "channel_weight": 0.5
-    }
-  ],
-  "archived": [
+    },
     {
       "id": 23437,
       "channel": "football_betting",
@@ -3003,125 +3002,20 @@
       "original": "Juventus vs Sassuolo Coppa Italia · 20:00 UTC Market: Free Expert Tips Pick: Over 2.5 gls Odds: 1.55",
       "translated": true,
       "channel_weight": 0.5
-    },
-    {
-      "id": 18951,
-      "channel": "football_predictions_ai",
-      "time": "2026-12-04 01:00",
-      "code": "周四002",
-      "key": "20261204_周四002",
-      "league": "英超",
-      "category": "赛前军情",
-      "is_tip": false,
-      "match": "热刺 VS 富勒姆",
-      "chinese": "热刺近五连败，38场吃四红，乱套了；富勒姆五点球全进，也四连败。赔2.42，信心才四成，机构不敢下注。主胜水位虚，建议防平。",
-      "original": "🔥 HOT PICK 🏴󠁧󠁢󠁥󠁮󠁧󠁿 Premier League 🆚 Tottenham vs Fulham 🕐 Thu, 3 Dec · 20:00 UTC 💡 CS: 5:4 📊 Odds: 2.42 ✅ Confidence: 41% 📌 Match Facts • Tottenham have had a l",
-      "translated": true,
-      "channel_weight": 0.5
-    },
-    {
-      "id": 18873,
-      "channel": "forepitch_tips",
-      "time": "2026-12-03 17:02",
-      "code": "周四002",
-      "key": "20261204_周四002",
-      "league": "英超",
-      "category": "赛前军情",
-      "is_tip": false,
-      "match": "热刺 VS 富勒姆",
-      "chinese": "周四002英超，热刺主场对富勒姆。模型看好主胜，概率近五成，最可能2比1，进球期望1.6比1.1，略偏大球。热刺近五场四胜一负状态火，富勒姆五场不胜、三平两负。伤停与资金暂无消息。",
-      "original": "⭐ Match of the day Tottenham Hotspur — Fulham Premier League, 20:00 UTC Model: 1 48% · X 28% · 2 24% Most likely score: 2:1 Expected goals: 1.6–1.1 Form (last 5",
-      "translated": true,
-      "channel_weight": 0.5
-    },
-    {
-      "id": 18809,
-      "channel": "sure2scoreprediction",
-      "time": "2026-12-03 13:22",
-      "code": "周四002",
-      "key": "20261204_周四002",
-      "league": "英超",
-      "category": "推单",
-      "is_tip": true,
-      "match": "热刺 VS 富勒姆",
-      "chinese": "周四002，热刺主场迎战富勒姆。外盘就透出个大1.5球的方向，奔着进球数去，双方都得出货。伤停、资金暗流这回全没提，没别的料。就这一条方向，自己拿捏，别上头。",
-      "original": "🚀 🚀 🚀 FREE FOOTBALL TIPS 🚀 🚀 🚀 📅 03/12/2026 ⚽ Cyprus 1. Division 🏳️ Aris vs Omonia 29is Maiou ✅ Prediction: Home win ⚽ England Premier League 🏳️ Tottenham vs Fu",
-      "translated": true,
-      "channel_weight": 0.5
-    },
-    {
-      "id": 18805,
-      "channel": "pionbetofficial",
-      "time": "2026-12-03 13:22",
-      "code": "周四001",
-      "key": "20261203_周四001",
-      "league": "亚洲冠军乙级联赛",
-      "category": "赛前军情",
-      "is_tip": false,
-      "match": "阿德莱德 VS 巴吞联",
-      "chinese": "周四001亚冠乙，阿德莱德主场迎战巴吞联，18点开球，目前没有核心伤员缺阵，双方主力如常出战，盘口暂无大幅波动，投注请审慎",
-      "original": "⚽ 🔥 JADWAL AFC CHAMPIONS LEAGUE TWO – KAMIS, 3 DESEMBER 2026! 🔥 ⚽ Saatnya kembali menyaksikan persaingan seru di panggung Asia! 🏆 Enam pertandingan menarik siap",
-      "translated": true,
-      "channel_weight": 0.5
-    },
-    {
-      "id": 18505,
-      "channel": "calciomercato",
-      "time": "2026-12-02 17:02",
-      "code": "周四002",
-      "key": "20261204_周四002",
-      "league": "英超",
-      "category": "赛前军情",
-      "is_tip": false,
-      "match": "热刺 VS 富勒姆",
-      "chinese": "周四（热刺）对阵（富勒姆），关键前锋里查尔金森可能离队被曼联提议，这会削弱主场火力，预计客胜或大比分，主队缺少核心，阵容轮换加快，机构关注曼联意向，盘口可能上浮。",
-      "original": "🔴 Richarlison potrebbe lasciare il Tottenham : l’attaccante brasiliano è stato offerto al Manchester United . ⚽️",
-      "translated": true,
-      "channel_weight": 0.5
-    },
-    {
-      "id": 18584,
-      "channel": "komboanalysisandprediction",
-      "time": "2026-12-02 21:16",
-      "code": "周三011",
-      "key": "20261203_周三011",
-      "league": "西甲",
-      "category": "赛前军情",
-      "is_tip": false,
-      "match": "巴萨 VS 马竞",
-      "chinese": "巴塞罗那（巴萨）主胜在即，马竞（马竞）胜率不足38%，盘口未大幅波动，机构倾向主胜，让球盘口稳定，无显著伤病与轮换报告。",
-      "original": "Atletico Madrid will not get up to 38% against Barcelona today",
-      "translated": true,
-      "channel_weight": 0.5
-    },
-    {
-      "id": 18507,
-      "channel": "forepitch_tips",
-      "time": "2026-12-02 17:02",
-      "code": "周三011",
-      "key": "20261203_周三011",
-      "league": "西甲",
-      "category": "赛前军情",
-      "is_tip": false,
-      "match": "巴萨 VS 马竞",
-      "chinese": "西甲这场，巴塞罗那主场迎战马德里竞技。外盘模型主胜七成多，看好2比1，总进球偏大。巴萨近五场全胜，马竞近两战连输。方向主胜，防平，进球数2到3球。",
-      "original": "⭐ Match of the day Barcelona — Atlético Madrid LaLiga, 20:30 UTC Model: 1 72% · X 18% · 2 10% Most likely score: 2:1 Expected goals: 2.5–1.1 Form (last 5): Barc",
-      "translated": true,
-      "channel_weight": 0.5
     }
   ],
   "health": {
     "stale": false,
-    "last_updated": "2026-12-17 06:00:45",
+    "last_updated": "2026-12-17 06:30:42",
     "last_nonempty_at": "2026-12-17 06:00:45",
-    "live_count": 7,
+    "live_count": 0,
     "archived_count": 200,
-    "active_matches": 2,
+    "active_matches": 42,
     "llm_providers": [
       "local",
       "openrouter"
     ],
     "fuzzy_index": true,
-    "checked_at": "2026-12-17 06:00:45"
+    "checked_at": "2026-12-17 06:30:42"
   }
 }
