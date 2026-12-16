@@ -1,22 +1,7 @@
 {
-  "updated_at": "2026-12-17 01:44:31",
-  "total_tips": 7,
+  "updated_at": "2026-12-17 02:50:51",
+  "total_tips": 6,
   "live_feed": [
-    {
-      "id": 23335,
-      "channel": "matchplug",
-      "time": "2026-12-17 00:22",
-      "code": "周三003",
-      "key": "20261217_周三003",
-      "league": "杯赛",
-      "category": "赛前军情",
-      "is_tip": false,
-      "match": "巴黎圣曼 VS 马姆洛迪",
-      "chinese": "巴黎圣曼对马姆洛迪，半场进球数看大0.5，水1.5。开场22分钟还是0-0，滚球盘口跳得飞快，机构在给进球定价。想下半场大球的，赶紧看价，犹豫就没了。",
-      "original": "🔴 LIVE 22' 0-0 Paris Saint Germain vs Mamelodi Sundowns FIFA Intercontinental Cup · 16:00 UTC Market: Goal First Half Pick: Over 0.5 Goals HT Odds: 1.5 at 22' L",
-      "translated": true,
-      "channel_weight": 0.5
-    },
     {
       "id": 23281,
       "channel": "TipstrrTips",
@@ -109,6 +94,21 @@
     }
   ],
   "archived": [
+    {
+      "id": 23335,
+      "channel": "matchplug",
+      "time": "2026-12-17 00:22",
+      "code": "周三003",
+      "key": "20261217_周三003",
+      "league": "杯赛",
+      "category": "赛前军情",
+      "is_tip": false,
+      "match": "巴黎圣曼 VS 马姆洛迪",
+      "chinese": "巴黎圣曼对马姆洛迪，半场进球数看大0.5，水1.5。开场22分钟还是0-0，滚球盘口跳得飞快，机构在给进球定价。想下半场大球的，赶紧看价，犹豫就没了。",
+      "original": "🔴 LIVE 22' 0-0 Paris Saint Germain vs Mamelodi Sundowns FIFA Intercontinental Cup · 16:00 UTC Market: Goal First Half Pick: Over 0.5 Goals HT Odds: 1.5 at 22' L",
+      "translated": true,
+      "channel_weight": 0.5
+    },
     {
       "id": 23199,
       "channel": "forepitch_tips",
@@ -3093,35 +3093,20 @@
       "original": "These two just can’t be stopped 🤯 Yamal and Raphinha have as many La Liga goals combined as Atlético Madrid! 😮‍💨 📲 Follow your favourite club in our Tribuna bot",
       "translated": true,
       "channel_weight": 0.5
-    },
-    {
-      "id": 18003,
-      "channel": "FabrizioRomano",
-      "time": "2026-11-30 19:53",
-      "code": "周三011",
-      "key": "20261203_周三011",
-      "league": "西甲",
-      "category": "赛前军情",
-      "is_tip": false,
-      "match": "巴萨 VS 马竞",
-      "chinese": "巴尔德伤愈合练大概率出战，巴萨左路攻防回血强力利好主胜。马竞客场硬仗防平为主，核心复出支撑主让盘信心，首选主胜防平。",
-      "original": "🚨 Alejandro Balde returns to team training, working to be available this week for Barça.",
-      "translated": true,
-      "channel_weight": 0.5
     }
   ],
   "health": {
     "stale": false,
-    "last_updated": "2026-12-17 01:44:31",
-    "last_nonempty_at": "2026-12-17 01:44:31",
-    "live_count": 7,
+    "last_updated": "2026-12-17 02:50:51",
+    "last_nonempty_at": "2026-12-17 02:50:51",
+    "live_count": 6,
     "archived_count": 200,
-    "active_matches": 5,
+    "active_matches": 4,
     "llm_providers": [
       "local",
       "openrouter"
     ],
     "fuzzy_index": true,
-    "checked_at": "2026-12-17 01:44:31"
+    "checked_at": "2026-12-17 02:50:51"
   }
 }
