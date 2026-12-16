@@ -1,7 +1,52 @@
 {
-  "updated_at": "2026-12-17 01:15:23",
-  "total_tips": 5,
+  "updated_at": "2026-12-17 01:44:31",
+  "total_tips": 7,
   "live_feed": [
+    {
+      "id": 23335,
+      "channel": "matchplug",
+      "time": "2026-12-17 00:22",
+      "code": "周三003",
+      "key": "20261217_周三003",
+      "league": "杯赛",
+      "category": "赛前军情",
+      "is_tip": false,
+      "match": "巴黎圣曼 VS 马姆洛迪",
+      "chinese": "巴黎圣曼对马姆洛迪，半场进球数看大0.5，水1.5。开场22分钟还是0-0，滚球盘口跳得飞快，机构在给进球定价。想下半场大球的，赶紧看价，犹豫就没了。",
+      "original": "🔴 LIVE 22' 0-0 Paris Saint Germain vs Mamelodi Sundowns FIFA Intercontinental Cup · 16:00 UTC Market: Goal First Half Pick: Over 0.5 Goals HT Odds: 1.5 at 22' L",
+      "translated": true,
+      "channel_weight": 0.5
+    },
+    {
+      "id": 23281,
+      "channel": "TipstrrTips",
+      "time": "2026-12-16 20:55",
+      "code": "周三005",
+      "key": "20261217_周三005",
+      "league": "英联赛杯",
+      "category": "推单·已开赛",
+      "is_tip": true,
+      "match": "利物浦 VS 伯恩茅斯",
+      "chinese": "周三005英联赛杯，(利物浦)主场对(伯恩茅斯)，主胜2.00欧赔，甚至钱方向，这波看主队主胜有口皆碑。伤停阵容暂无大碍，盘口无大异动，资金微倾主胜。",
+      "original": "Wednesday's free football tip comes from the Carabao League Cup, where Angelos recommends the even-money value offered by Liverpool to win their quarter-final a",
+      "translated": true,
+      "channel_weight": 0.5
+    },
+    {
+      "id": 23234,
+      "channel": "forepitch_tips",
+      "time": "2026-12-16 17:04",
+      "code": "周三005",
+      "key": "20261217_周三005",
+      "league": "英联赛杯",
+      "category": "赛前军情",
+      "is_tip": false,
+      "match": "利物浦 VS 伯恩茅斯",
+      "chinese": "周三联赛杯，利物浦主场迎伯恩茅斯。模型主胜四六成，平两六，客胜二八，最看二比一，总进球偏小。两队近况都一般，红军主场占优。原文未提伤停，也无盘口水位，仅供参考。",
+      "original": "⭐ Match of the day Liverpool — AFC Bournemouth EFLCUP, 20:00 UTC Model: 1 46% · X 26% · 2 28% Most likely score: 2:1 Expected goals: 1.6–1.2 Form (last 5): Live",
+      "translated": true,
+      "channel_weight": 0.5
+    },
     {
       "id": 23187,
       "channel": "victorspredict",
@@ -59,21 +104,6 @@
       "match": "那不勒斯 VS 佛罗伦萨",
       "chinese": "周三006意大利杯，那不勒斯主场迎战佛罗伦萨，盘口1.22主胜倾向，机构偏好主胜，资金流向主胜，比赛时间12-17 04:00。",
       "original": "Jackpot Acca · 7 legs 1. Paris Saint Germain vs Mamelodi Sundowns 1 @ 1.18 · FIFA Intercontinental Cup · 16:00 UTC 2. Crystal Palace vs Sunderland 1x @ 1.35 · L",
-      "translated": true,
-      "channel_weight": 0.5
-    },
-    {
-      "id": 23234,
-      "channel": "forepitch_tips",
-      "time": "2026-12-16 17:04",
-      "code": "周三005",
-      "key": "20261217_周三005",
-      "league": "英联赛杯",
-      "category": "赛前军情",
-      "is_tip": false,
-      "match": "利物浦 VS 伯恩茅斯",
-      "chinese": "周三联赛杯，利物浦主场迎伯恩茅斯。模型主胜四六成，平两六，客胜二八，最看二比一，总进球偏小。两队近况都一般，红军主场占优。原文未提伤停，也无盘口水位，仅供参考。",
-      "original": "⭐ Match of the day Liverpool — AFC Bournemouth EFLCUP, 20:00 UTC Model: 1 46% · X 26% · 2 28% Most likely score: 2:1 Expected goals: 1.6–1.2 Form (last 5): Live",
       "translated": true,
       "channel_weight": 0.5
     }
@@ -3082,9 +3112,9 @@
   ],
   "health": {
     "stale": false,
-    "last_updated": "2026-12-17 01:15:23",
-    "last_nonempty_at": "2026-12-17 01:15:23",
-    "live_count": 5,
+    "last_updated": "2026-12-17 01:44:31",
+    "last_nonempty_at": "2026-12-17 01:44:31",
+    "live_count": 7,
     "archived_count": 200,
     "active_matches": 5,
     "llm_providers": [
@@ -3092,6 +3122,6 @@
       "openrouter"
     ],
     "fuzzy_index": true,
-    "checked_at": "2026-12-17 01:15:23"
+    "checked_at": "2026-12-17 01:44:31"
   }
 }
