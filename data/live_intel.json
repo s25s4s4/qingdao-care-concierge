@@ -1,7 +1,37 @@
 {
-  "updated_at": "2026-12-16 18:46:20",
+  "updated_at": "2026-12-16 21:18:20",
   "total_tips": 3,
   "live_feed": [
+    {
+      "id": 22990,
+      "channel": "feedinco",
+      "time": "2026-12-15 23:05",
+      "code": "周三006",
+      "key": "20261217_周三006",
+      "league": "意大利杯",
+      "category": "赛前军情",
+      "is_tip": false,
+      "match": "那不勒斯 VS 佛罗伦萨",
+      "chinese": "外盘推荐网_FEEDINCO_看好那不勒斯主场不败_1X_方向。伤停暂无核心缺阵消息。盘口主让一球高水未动，机构防平意图明显。建议防平博主胜，比分看2:1、1:1。",
+      "original": "FEEDINCO.com Tips for Wednesday, 16 December 1X - Napoli - Fiorentina 1X - PSG - Mamelodi Sundowns O1.5 - Inter Milano - Arsenal WFC O1.5 - Oud-Heverlee Leuven ",
+      "translated": true,
+      "channel_weight": 0.7931
+    },
+    {
+      "id": 23258,
+      "channel": "matchplug",
+      "time": "2026-12-16 19:27",
+      "code": "周三006",
+      "key": "20261217_周三006",
+      "league": "意大利杯",
+      "category": "赛前军情",
+      "is_tip": false,
+      "match": "那不勒斯 VS 佛罗伦萨",
+      "chinese": "周三006意大利杯，那不勒斯主场迎战佛罗伦萨，盘口1.22主胜倾向，机构偏好主胜，资金流向主胜，比赛时间12-17 04:00。",
+      "original": "Jackpot Acca · 7 legs 1. Paris Saint Germain vs Mamelodi Sundowns 1 @ 1.18 · FIFA Intercontinental Cup · 16:00 UTC 2. Crystal Palace vs Sunderland 1x @ 1.35 · L",
+      "translated": true,
+      "channel_weight": 0.5
+    },
     {
       "id": 23234,
       "channel": "forepitch_tips",
@@ -16,7 +46,9 @@
       "original": "⭐ Match of the day Liverpool — AFC Bournemouth EFLCUP, 20:00 UTC Model: 1 46% · X 26% · 2 28% Most likely score: 2:1 Expected goals: 1.6–1.2 Form (last 5): Live",
       "translated": true,
       "channel_weight": 0.5
-    },
+    }
+  ],
+  "archived": [
     {
       "id": 23199,
       "channel": "forepitch_tips",
@@ -32,23 +64,6 @@
       "translated": true,
       "channel_weight": 0.5
     },
-    {
-      "id": 22990,
-      "channel": "feedinco",
-      "time": "2026-12-15 23:05",
-      "code": "周三006",
-      "key": "20261217_周三006",
-      "league": "意大利杯",
-      "category": "赛前军情",
-      "is_tip": false,
-      "match": "那不勒斯 VS 佛罗伦萨",
-      "chinese": "外盘推荐网_FEEDINCO_看好那不勒斯主场不败_1X_方向。伤停暂无核心缺阵消息。盘口主让一球高水未动，机构防平意图明显。建议防平博主胜，比分看2:1、1:1。",
-      "original": "FEEDINCO.com Tips for Wednesday, 16 December 1X - Napoli - Fiorentina 1X - PSG - Mamelodi Sundowns O1.5 - Inter Milano - Arsenal WFC O1.5 - Oud-Heverlee Leuven ",
-      "translated": true,
-      "channel_weight": 0.7931
-    }
-  ],
-  "archived": [
     {
       "id": 22702,
       "channel": "feedinco",
@@ -3033,35 +3048,20 @@
       "original": "🚨 Alejandro Balde returns to team training, working to be available this week for Barça.",
       "translated": true,
       "channel_weight": 0.5
-    },
-    {
-      "id": 18304,
-      "channel": "feedinco",
-      "time": "2026-12-01 23:05",
-      "code": "周三010",
-      "key": "20261203_周三010",
-      "league": "英超",
-      "category": "推单",
-      "is_tip": true,
-      "match": "纽卡斯尔 VS 曼联",
-      "chinese": "周三纽卡斯尔对曼联，主打小球，全场进球不超一球。两队近来都收着打，盘口开小1.5，水位稳，机构态度一致。没伤停消息，就按小球方向下，别贪大球。",
-      "original": "FEEDINCO.com Tips for Wednesday, 02 December 1X - Liverpool - Sunderland O1.5 - Newcastle - Man Utd O1.5 - Rangers - Dundee Utd X2 - FC Dundee - Celtic 🔥 All up",
-      "translated": true,
-      "channel_weight": 0.7931
     }
   ],
   "health": {
     "stale": false,
-    "last_updated": "2026-12-16 18:46:20",
-    "last_nonempty_at": "2026-12-16 18:46:20",
+    "last_updated": "2026-12-16 21:18:20",
+    "last_nonempty_at": "2026-12-16 21:18:20",
     "live_count": 3,
     "archived_count": 200,
-    "active_matches": 7,
+    "active_matches": 5,
     "llm_providers": [
       "local",
       "openrouter"
     ],
     "fuzzy_index": true,
-    "checked_at": "2026-12-16 18:46:20"
+    "checked_at": "2026-12-16 21:18:20"
   }
 }
