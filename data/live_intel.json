@@ -1,7 +1,22 @@
 {
-  "updated_at": "2026-12-18 04:59:38",
-  "total_tips": 6,
+  "updated_at": "2026-12-18 05:29:20",
+  "total_tips": 7,
   "live_feed": [
+    {
+      "id": 23745,
+      "channel": "calciomercato",
+      "time": "2026-12-18 04:45",
+      "code": "周四004",
+      "key": "20261218_周四004",
+      "league": "欧协联",
+      "category": "赛前军情",
+      "is_tip": false,
+      "match": "亚特兰大 VS 米亚尔比",
+      "chinese": "周四004欧协联，亚特兰大（主队）主场应战米亚尔比，机构给出主胜盘口，首发齐整，外盘热捧，机构态度坚定，预计全场主胜，大球在望。",
+      "original": "🇪🇺 UEFA CONFERENCE LEAGUE 🇪🇺 6ª Giornata GOAL ⚫ Atalanta 3-0 Mjällby 🇸🇪 ⚽️ Éderson ( Rigore ) 👟 - ⏱️ 43’ ⚽️",
+      "translated": true,
+      "channel_weight": 0.5
+    },
     {
       "id": 23639,
       "channel": "feedinco",
@@ -3097,9 +3112,9 @@
   ],
   "health": {
     "stale": false,
-    "last_updated": "2026-12-18 04:59:38",
-    "last_nonempty_at": "2026-12-18 04:59:38",
-    "live_count": 6,
+    "last_updated": "2026-12-18 05:29:20",
+    "last_nonempty_at": "2026-12-18 05:29:20",
+    "live_count": 7,
     "archived_count": 200,
     "active_matches": 16,
     "llm_providers": [
@@ -3107,6 +3122,6 @@
       "openrouter"
     ],
     "fuzzy_index": true,
-    "checked_at": "2026-12-18 04:59:38"
+    "checked_at": "2026-12-18 05:29:20"
   }
 }
