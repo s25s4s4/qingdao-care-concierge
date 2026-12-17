@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-17 16:07:42",
-  "total_tips": 2,
+  "updated_at": "2026-12-17 21:21:56",
+  "total_tips": 3,
   "live_feed": [
     {
       "id": 23526,
@@ -16,6 +16,21 @@
       "original": "🎯 ACCA TIPS - 17-12-2026 Qarabag vs Kapaz Azerbaijan: Premyer Liqa Prediction: Home (1.28) 🔗 View Details Twente vs Kairat Almaty World: UEFA Europa Conference ",
       "translated": true,
       "channel_weight": 1.0
+    },
+    {
+      "id": 23609,
+      "channel": "football_predictions_ai",
+      "time": "2026-12-17 21:00",
+      "code": "周四002",
+      "key": "20261218_周四002",
+      "league": "欧协联",
+      "category": "推单",
+      "is_tip": true,
+      "match": "特温特 VS 阿拉木图",
+      "chinese": "周四凌晨欧协联，特温特主场屠凯拉特。盘口主让两球退一球半，护主意图明显。特温特主场火力凶点球全中，凯拉特客场八连败零封靠运气。伤停无核心变动，外盘大2.5指数1.31持续走低，机构力挺大球。胆拧大2.5，博3-1、4-1防平。",
+      "original": "🔥 HOT PICK 🌍 UEFA Conference League 🆚 Twente vs Kairat Almaty 🕐 Thu, 17 Dec · 20:00 UTC 💡 Over/Under: Over 2.5 📊 Odds: 1.31 ✅ Confidence: 71% 📌 Match Facts • UE",
+      "translated": true,
+      "channel_weight": 0.5
     },
     {
       "id": 23514,
@@ -3037,9 +3052,9 @@
   ],
   "health": {
     "stale": false,
-    "last_updated": "2026-12-17 16:07:42",
-    "last_nonempty_at": "2026-12-17 16:07:42",
-    "live_count": 2,
+    "last_updated": "2026-12-17 21:21:56",
+    "last_nonempty_at": "2026-12-17 21:21:56",
+    "live_count": 3,
     "archived_count": 200,
     "active_matches": 16,
     "llm_providers": [
@@ -3047,6 +3062,6 @@
       "openrouter"
     ],
     "fuzzy_index": true,
-    "checked_at": "2026-12-17 16:07:42"
+    "checked_at": "2026-12-17 21:21:56"
   }
 }
