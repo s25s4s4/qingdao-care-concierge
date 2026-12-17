@@ -1,22 +1,7 @@
 {
-  "updated_at": "2026-12-18 05:29:20",
-  "total_tips": 7,
+  "updated_at": "2026-12-18 06:30:43",
+  "total_tips": 2,
   "live_feed": [
-    {
-      "id": 23745,
-      "channel": "calciomercato",
-      "time": "2026-12-18 04:45",
-      "code": "周四004",
-      "key": "20261218_周四004",
-      "league": "欧协联",
-      "category": "赛前军情",
-      "is_tip": false,
-      "match": "亚特兰大 VS 米亚尔比",
-      "chinese": "周四004欧协联，亚特兰大（主队）主场应战米亚尔比，机构给出主胜盘口，首发齐整，外盘热捧，机构态度坚定，预计全场主胜，大球在望。",
-      "original": "🇪🇺 UEFA CONFERENCE LEAGUE 🇪🇺 6ª Giornata GOAL ⚫ Atalanta 3-0 Mjällby 🇸🇪 ⚽️ Éderson ( Rigore ) 👟 - ⏱️ 43’ ⚽️",
-      "translated": true,
-      "channel_weight": 0.5
-    },
     {
       "id": 23639,
       "channel": "feedinco",
@@ -44,6 +29,23 @@
       "match": "弗洛西诺 VS 拉齐奥",
       "chinese": "弗洛西诺对拉齐奥，听好了。拉齐奥五大联赛唯一不败，十五场零败，加图索带队状态极佳。这场看客胜，拉齐奥让球方向，按这个下。",
       "original": "There is ONLY ONE unbeaten team left across Europe's top five leagues: Lazio 🇮🇹 15 matches. ZERO defeats. Gennaro Gattuso is doing an incredible job with this t",
+      "translated": true,
+      "channel_weight": 0.5
+    }
+  ],
+  "archived": [
+    {
+      "id": 23745,
+      "channel": "calciomercato",
+      "time": "2026-12-18 04:45",
+      "code": "周四004",
+      "key": "20261218_周四004",
+      "league": "欧协联",
+      "category": "赛前军情",
+      "is_tip": false,
+      "match": "亚特兰大 VS 米亚尔比",
+      "chinese": "周四004欧协联，亚特兰大（主队）主场应战米亚尔比，机构给出主胜盘口，首发齐整，外盘热捧，机构态度坚定，预计全场主胜，大球在望。",
+      "original": "🇪🇺 UEFA CONFERENCE LEAGUE 🇪🇺 6ª Giornata GOAL ⚫ Atalanta 3-0 Mjällby 🇸🇪 ⚽️ Éderson ( Rigore ) 👟 - ⏱️ 43’ ⚽️",
       "translated": true,
       "channel_weight": 0.5
     },
@@ -106,9 +108,7 @@
       "original": "🔥 Hot Football Picks for Today 🌍 UEFA Conference League CSKA Sofia vs Thun 🌍 UEFA Conference League Lugano vs Sint-Truidense 🌍 UEFA Conference League AS Monaco ",
       "translated": true,
       "channel_weight": 0.7931
-    }
-  ],
-  "archived": [
+    },
     {
       "id": 23180,
       "channel": "olimpbet",
@@ -3033,95 +3033,20 @@
       "original": "🎯 ACCA TIPS - 03-12-2026 Al-Hilal Saudi FC vs Al Diriyah Saudi-Arabia: Pro League Prediction: Over 2.5 (1.35) 🔗 View Details Tottenham vs Fulham England: Premie",
       "translated": true,
       "channel_weight": 1.0
-    },
-    {
-      "id": 18917,
-      "channel": "TipstrrTips",
-      "time": "2026-12-03 21:09",
-      "code": "周四002",
-      "key": "20261204_周四002",
-      "league": "英超",
-      "category": "推单·已开赛",
-      "is_tip": true,
-      "match": "热刺 VS 富勒姆",
-      "chinese": "周四英超热刺打富勒姆，情报方向是热刺让一球，水位2.40，赢一球走水、赢两球才全收。伤停和资金面暂无干货，想搏让球主胜的盯紧这个盘口。",
-      "original": "Thursday's free football tip comes from the Premier League, where Makenzy1 recommends Tottenham Hotspur to get the better of London neighbours Fulham, with the ",
-      "translated": true,
-      "channel_weight": 0.5
-    },
-    {
-      "id": 18834,
-      "channel": "olimpbet",
-      "time": "2026-12-03 15:04",
-      "code": "周四002",
-      "key": "20261204_周四002",
-      "league": "英超",
-      "category": "赛前军情",
-      "is_tip": false,
-      "match": "热刺 VS 富勒姆",
-      "chinese": "热刺近6场5胜状态正，电报圈传机构推1.80防平/不败盘口诱上，实盘主胜水位浅利好热刺。富勒姆客战乏力，核心无新伤，首选主胜博胆防平。",
-      "original": "🔥 МАЖОР, ХОККЕЙ И ВЕЛИКИЙ «ТОТТЕНХЭМ» 👉 Vitality на трёх поражениях. 5.28 на то, что Astralis отправят французов на 0:2 👉 Четыре овертайма подряд в личках у «Тр",
-      "translated": true,
-      "channel_weight": 0.5
-    },
-    {
-      "id": 18597,
-      "channel": "feedinco",
-      "time": "2026-12-02 23:05",
-      "code": "周四003",
-      "key": "20261204_周四003",
-      "league": "意大利杯",
-      "category": "赛前军情",
-      "is_tip": false,
-      "match": "尤文图斯 VS 萨索洛",
-      "chinese": "意甲杯周四003，尤文图斯（主）对阵萨索洛，盘口显示主胜或平局倾向，盘口未调整，无伤病与阵容变动，机构暂未出现明显资金波动。",
-      "original": "FEEDINCO.com Tips for Thursday, 03 December 1 - CR Flamengo RJ - Chapecoense SC 1X - AL Taawoun FC - Abha Club 1X - Cruzeiro EC MG - SC Internacional RS 1X - Ju",
-      "translated": true,
-      "channel_weight": 0.7931
-    },
-    {
-      "id": 18926,
-      "channel": "golazzoofficial",
-      "time": "2026-12-03 22:01",
-      "code": "周四003",
-      "key": "20261204_周四003",
-      "league": "意大利杯",
-      "category": "推单·已开赛",
-      "is_tip": true,
-      "match": "尤文图斯 VS 萨索洛",
-      "chinese": "主胜首选，尤文图斯1.35。杯赛十六强自08/09起十八次全过关，主场对萨索洛十三战场场破门共灌33球。萨索洛为周一保级战轮休主力，尤文虽刚0比3负科莫，主场晋级依旧稳。",
-      "original": "⚽ BET OF THE DAY — December 3, 2026 1️⃣ Juventus vs Sassuolo ⚽ Bet: Match Winner: Juventus Odds: ~1.35 Coppa Italia | 20:00 Risk: Low Juventus have progressed f",
-      "translated": true,
-      "channel_weight": 0.5
-    },
-    {
-      "id": 18845,
-      "channel": "matchplug",
-      "time": "2026-12-03 16:15",
-      "code": "周四003",
-      "key": "20261204_周四003",
-      "league": "意大利杯",
-      "category": "推单",
-      "is_tip": true,
-      "match": "尤文图斯 VS 萨索洛",
-      "chinese": "周四003意杯，尤文图斯打萨索洛。这场看好进球大战，直接奔着大球2.5个去，目前水位给得挺硬，机构态度很明确，就是要踢出进球数，大家盯着大球方向就行。",
-      "original": "Juventus vs Sassuolo Coppa Italia · 20:00 UTC Market: Free Expert Tips Pick: Over 2.5 gls Odds: 1.55",
-      "translated": true,
-      "channel_weight": 0.5
     }
   ],
   "health": {
     "stale": false,
-    "last_updated": "2026-12-18 05:29:20",
-    "last_nonempty_at": "2026-12-18 05:29:20",
-    "live_count": 7,
+    "last_updated": "2026-12-18 06:30:43",
+    "last_nonempty_at": "2026-12-18 06:30:43",
+    "live_count": 2,
     "archived_count": 200,
-    "active_matches": 16,
+    "active_matches": 8,
     "llm_providers": [
       "local",
       "openrouter"
     ],
     "fuzzy_index": true,
-    "checked_at": "2026-12-18 05:29:20"
+    "checked_at": "2026-12-18 06:30:43"
   }
 }
