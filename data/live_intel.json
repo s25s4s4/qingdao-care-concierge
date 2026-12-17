@@ -1,7 +1,22 @@
 {
-  "updated_at": "2026-12-17 21:21:56",
-  "total_tips": 3,
+  "updated_at": "2026-12-17 23:55:37",
+  "total_tips": 4,
   "live_feed": [
+    {
+      "id": 23639,
+      "channel": "feedinco",
+      "time": "2026-12-17 23:05",
+      "code": "周五004",
+      "key": "20261219_周五004",
+      "league": "意甲",
+      "category": "赛前军情",
+      "is_tip": false,
+      "match": "弗洛西诺 VS 拉齐奥",
+      "chinese": "外盘主流机构看好X2（客胜/平），拉齐奥客场硬气弗洛西诺守不住。两队主力框架齐整无新伤，盘口客让半一高水未退，机构态度明确防平挺客。单博客胜，防平收米。",
+      "original": "FEEDINCO.com Tips for Friday, 18 December 1X - Pen-y-Bont - FC Holywell Town O1.5 - Kasimpasa Istanbul - Fenerbahce Istanbul O1.5 - SC Telstar - Willem II Tilbu",
+      "translated": true,
+      "channel_weight": 0.7931
+    },
     {
       "id": 23526,
       "channel": "focuspredict",
@@ -3052,9 +3067,9 @@
   ],
   "health": {
     "stale": false,
-    "last_updated": "2026-12-17 21:21:56",
-    "last_nonempty_at": "2026-12-17 21:21:56",
-    "live_count": 3,
+    "last_updated": "2026-12-17 23:55:37",
+    "last_nonempty_at": "2026-12-17 23:55:37",
+    "live_count": 4,
     "archived_count": 200,
     "active_matches": 16,
     "llm_providers": [
@@ -3062,6 +3077,6 @@
       "openrouter"
     ],
     "fuzzy_index": true,
-    "checked_at": "2026-12-17 21:21:56"
+    "checked_at": "2026-12-17 23:55:37"
   }
 }
