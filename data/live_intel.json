@@ -1,22 +1,7 @@
 {
-  "updated_at": "2026-12-18 00:20:26",
-  "total_tips": 5,
+  "updated_at": "2026-12-18 04:59:38",
+  "total_tips": 6,
   "live_feed": [
-    {
-      "id": 23562,
-      "channel": "todaysoccertips",
-      "time": "2026-12-17 17:26",
-      "code": "周四003",
-      "key": "20261218_周四003",
-      "league": "欧协联",
-      "category": "推单·已开赛",
-      "is_tip": true,
-      "match": "中日德兰 VS 斯海杜克",
-      "chinese": "本场欧协联中日德兰对阵斯海杜克，21时开踢，多位专家分析后给出主胜客胜平局等投注方向，关注伤病与阵容变动，留意盘口波动与机构态度",
-      "original": "⚽ Soccer #Tipsters selections for #today : 💲 ✅ Tipster: Dirk van Foreest - Dutch player Kick-off: 17 12 2026, 18:00, Norway , Eliteserien GAME: Kongsvinger - Ha",
-      "translated": true,
-      "channel_weight": 0.5
-    },
     {
       "id": 23639,
       "channel": "feedinco",
@@ -31,6 +16,36 @@
       "original": "FEEDINCO.com Tips for Friday, 18 December 1X - Pen-y-Bont - FC Holywell Town O1.5 - Kasimpasa Istanbul - Fenerbahce Istanbul O1.5 - SC Telstar - Willem II Tilbu",
       "translated": true,
       "channel_weight": 0.7931
+    },
+    {
+      "id": 23670,
+      "channel": "tribuna_football",
+      "time": "2026-12-18 01:09",
+      "code": "周五004",
+      "key": "20261219_周五004",
+      "league": "意甲",
+      "category": "赛前军情",
+      "is_tip": false,
+      "match": "弗洛西诺 VS 拉齐奥",
+      "chinese": "弗洛西诺对拉齐奥，听好了。拉齐奥五大联赛唯一不败，十五场零败，加图索带队状态极佳。这场看客胜，拉齐奥让球方向，按这个下。",
+      "original": "There is ONLY ONE unbeaten team left across Europe's top five leagues: Lazio 🇮🇹 15 matches. ZERO defeats. Gennaro Gattuso is doing an incredible job with this t",
+      "translated": true,
+      "channel_weight": 0.5
+    },
+    {
+      "id": 23562,
+      "channel": "todaysoccertips",
+      "time": "2026-12-17 17:26",
+      "code": "周四003",
+      "key": "20261218_周四003",
+      "league": "欧协联",
+      "category": "推单·已开赛",
+      "is_tip": true,
+      "match": "中日德兰 VS 斯海杜克",
+      "chinese": "本场欧协联中日德兰对阵斯海杜克，21时开踢，多位专家分析后给出主胜客胜平局等投注方向，关注伤病与阵容变动，留意盘口波动与机构态度",
+      "original": "⚽ Soccer #Tipsters selections for #today : 💲 ✅ Tipster: Dirk van Foreest - Dutch player Kick-off: 17 12 2026, 18:00, Norway , Eliteserien GAME: Kongsvinger - Ha",
+      "translated": true,
+      "channel_weight": 0.5
     },
     {
       "id": 23526,
@@ -3082,9 +3097,9 @@
   ],
   "health": {
     "stale": false,
-    "last_updated": "2026-12-18 00:20:26",
-    "last_nonempty_at": "2026-12-18 00:20:26",
-    "live_count": 5,
+    "last_updated": "2026-12-18 04:59:38",
+    "last_nonempty_at": "2026-12-18 04:59:38",
+    "live_count": 6,
     "archived_count": 200,
     "active_matches": 16,
     "llm_providers": [
@@ -3092,6 +3107,6 @@
       "openrouter"
     ],
     "fuzzy_index": true,
-    "checked_at": "2026-12-18 00:20:26"
+    "checked_at": "2026-12-18 04:59:38"
   }
 }
