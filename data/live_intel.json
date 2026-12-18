@@ -1,37 +1,7 @@
 {
-  "updated_at": "2026-12-19 04:27:30",
+  "updated_at": "2026-12-19 04:53:53",
   "total_tips": 10,
   "live_feed": [
-    {
-      "id": 23967,
-      "channel": "feedinco",
-      "time": "2026-12-18 23:05",
-      "code": "周六016",
-      "key": "20261220_周六016",
-      "league": "英超",
-      "category": "赛前军情",
-      "is_tip": false,
-      "match": "利物浦 VS 热刺",
-      "chinese": "外盘机构看好利物浦（主）不败，开出1X防冷门。萨拉赫领衔红军锋线完整，热刺后防伤兵满营客战乏力。亚盘主让退守水位偏浅，机构不防主胜，欧赔平局派奖明显。方向：主胜博胆，防平稳健。",
-      "original": "FEEDINCO.com Tips for Saturday, 19 December 1X - Barcelona - Real Sociedad 1X - Galatasaray Istanbul - Alanyaspor 1X - Liverpool - Tottenham 1X - Middlesbrough ",
-      "translated": true,
-      "channel_weight": 0.7931
-    },
-    {
-      "id": 23982,
-      "channel": "matchpreviews",
-      "time": "2026-12-18 23:45",
-      "code": "周六016",
-      "key": "20261220_周六016",
-      "league": "英超",
-      "category": "推单",
-      "is_tip": true,
-      "match": "利物浦 VS 热刺",
-      "chinese": "本场英超利物浦（红军）主场应战热刺（热刺），红军近期主胜强势，热刺客场受挫，盘口暂无明显异动，暂无伤病核心缺阵，主胜倾向稍高。",
-      "original": "Liverpool vs Tottenham — Premier League ⚽️ Saturday night under the lights at Anfield! The last time Liverpool lifted the Premier League title, it was a 5–1 dem",
-      "translated": true,
-      "channel_weight": 0.5
-    },
     {
       "id": 23855,
       "channel": "victorspredict",
@@ -46,6 +16,21 @@
       "original": "🏆 BANKER TIPS - 18-12-2026 Bayern Munchen vs Werder Bremen Germany: Bundesliga Prediction: Over 2.5 (1.28) 🔗 View Details Lecce vs Inter Italy: Serie A Predicti",
       "translated": true,
       "channel_weight": 1.0
+    },
+    {
+      "id": 23953,
+      "channel": "freakbets",
+      "time": "2026-12-18 22:29",
+      "code": "周五006",
+      "key": "20261219_周五006",
+      "league": "德甲",
+      "category": "赛前军情",
+      "is_tip": false,
+      "match": "拜仁 VS 不来梅",
+      "chinese": "拜仁近4次交锋全胜进15球不失，不来梅上次客胜还在去年1月。双方均遭两连败，拜仁积分榜第四落后榜首4分，急需止颓护盘。机构初盘让步深、后市维持高水，防上盘诱上，实战看好拜仁小胜打穿，首选3-1、4-1防3-0。",
+      "original": "🚨 HEY FREAKS, TODAY'S TOP GAME 🇩🇪 Bayern v 🇩🇪 Werder Bremen · 21:30 (Bundesliga) 🇩🇪 📊 Did you know? Bayern have won the last 4 meetings with Werder, scoring 15 ",
+      "translated": true,
+      "channel_weight": 0.5
     },
     {
       "id": 23896,
@@ -78,17 +63,32 @@
       "channel_weight": 0.5
     },
     {
-      "id": 23859,
-      "channel": "matchplug",
-      "time": "2026-12-18 15:40",
-      "code": "周五006",
-      "key": "20261219_周五006",
-      "league": "德甲",
+      "id": 23967,
+      "channel": "feedinco",
+      "time": "2026-12-18 23:05",
+      "code": "周六016",
+      "key": "20261220_周六016",
+      "league": "英超",
       "category": "赛前军情",
       "is_tip": false,
-      "match": "拜仁 VS 不来梅",
-      "chinese": "周五006德甲拜仁战不来梅，外盘胆材给主胜1.4列入五串一。原文无伤停盘口信息，纯看机构倾向主胜防平，胆材思路跟上。",
-      "original": "Jackpot Acca · 5 legs 1. Pyramids FC vs Al Hilal Omdurman 1 @ 1.27 · CAF Champions League · 16:00 UTC 2. Kasımpaşa vs Fenerbahçe X2 @ 1.15 · Süper Lig · 17:00 U",
+      "match": "利物浦 VS 热刺",
+      "chinese": "外盘机构看好利物浦（主）不败，开出1X防冷门。萨拉赫领衔红军锋线完整，热刺后防伤兵满营客战乏力。亚盘主让退守水位偏浅，机构不防主胜，欧赔平局派奖明显。方向：主胜博胆，防平稳健。",
+      "original": "FEEDINCO.com Tips for Saturday, 19 December 1X - Barcelona - Real Sociedad 1X - Galatasaray Istanbul - Alanyaspor 1X - Liverpool - Tottenham 1X - Middlesbrough ",
+      "translated": true,
+      "channel_weight": 0.7931
+    },
+    {
+      "id": 23982,
+      "channel": "matchpreviews",
+      "time": "2026-12-18 23:45",
+      "code": "周六016",
+      "key": "20261220_周六016",
+      "league": "英超",
+      "category": "推单",
+      "is_tip": true,
+      "match": "利物浦 VS 热刺",
+      "chinese": "本场英超利物浦（红军）主场应战热刺（热刺），红军近期主胜强势，热刺客场受挫，盘口暂无明显异动，暂无伤病核心缺阵，主胜倾向稍高。",
+      "original": "Liverpool vs Tottenham — Premier League ⚽️ Saturday night under the lights at Anfield! The last time Liverpool lifted the Premier League title, it was a 5–1 dem",
       "translated": true,
       "channel_weight": 0.5
     },
@@ -154,6 +154,21 @@
     }
   ],
   "archived": [
+    {
+      "id": 23859,
+      "channel": "matchplug",
+      "time": "2026-12-18 15:40",
+      "code": "周五006",
+      "key": "20261219_周五006",
+      "league": "德甲",
+      "category": "赛前军情",
+      "is_tip": false,
+      "match": "拜仁 VS 不来梅",
+      "chinese": "周五006德甲拜仁战不来梅，外盘胆材给主胜1.4列入五串一。原文无伤停盘口信息，纯看机构倾向主胜防平，胆材思路跟上。",
+      "original": "Jackpot Acca · 5 legs 1. Pyramids FC vs Al Hilal Omdurman 1 @ 1.27 · CAF Champions League · 16:00 UTC 2. Kasımpaşa vs Fenerbahçe X2 @ 1.15 · Süper Lig · 17:00 U",
+      "translated": true,
+      "channel_weight": 0.5
+    },
     {
       "id": 23639,
       "channel": "feedinco",
@@ -3138,27 +3153,12 @@
       "original": "⚽ Bayern München – Paderborn Bundesliga · Germany · kick-off 19:30 UTC Home and away numbers for this season are on the card. Bullet's prediction for this match",
       "translated": true,
       "channel_weight": 0.5
-    },
-    {
-      "id": 19082,
-      "channel": "victorspredict",
-      "time": "2026-12-04 16:00",
-      "code": "周五008",
-      "key": "20261205_周五008",
-      "league": "法甲",
-      "category": "推单·已开赛",
-      "is_tip": true,
-      "match": "图卢兹 VS 巴黎圣曼",
-      "chinese": "周五008法甲，图卢兹（图卢兹）主场迎战巴黎圣曼（巴黎圣日耳曼）。外站只甩来一句：客胜，水位1.49。伤停、首发、资金异动只字没提，我不瞎编。方向就认客队，自己掂量。",
-      "original": "🏆 BANKER TIPS - 04-12-2026 Toulouse vs Paris Saint Germain France: Ligue 1 Prediction: Away (1.49) 🔗 View Details Al-Ahli Jeddah vs Al-Faisaly FC Saudi-Arabia: ",
-      "translated": true,
-      "channel_weight": 1.0
     }
   ],
   "health": {
     "stale": false,
-    "last_updated": "2026-12-19 04:27:30",
-    "last_nonempty_at": "2026-12-19 04:27:30",
+    "last_updated": "2026-12-19 04:53:53",
+    "last_nonempty_at": "2026-12-19 04:53:53",
     "live_count": 10,
     "archived_count": 200,
     "active_matches": 34,
@@ -3167,6 +3167,6 @@
       "openrouter"
     ],
     "fuzzy_index": true,
-    "checked_at": "2026-12-19 04:27:30"
+    "checked_at": "2026-12-19 04:53:53"
   }
 }
