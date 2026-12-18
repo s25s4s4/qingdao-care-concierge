@@ -1,7 +1,22 @@
 {
-  "updated_at": "2026-12-18 06:30:43",
-  "total_tips": 2,
+  "updated_at": "2026-12-18 08:33:54",
+  "total_tips": 3,
   "live_feed": [
+    {
+      "id": 23792,
+      "channel": "ibettingxx",
+      "time": "2026-12-18 08:06",
+      "code": "周五002",
+      "key": "20261219_周五002",
+      "league": "法国杯",
+      "category": "推单",
+      "is_tip": true,
+      "match": "尼斯 VS 图卢兹",
+      "chinese": "周五002法国杯，尼斯（尼斯）主场迎战图卢兹（图卢兹），双胜赔率1.36，模型78%支持，价值+9.2分，机构偏向不败，外盘资金流向双胜，暂无伤情与阵容变动。",
+      "original": "🎯 FREE CARD 📅 Fri 18 Dec ━━━━━━━━━━━━━━ 🔥 Banker single 🏆 Coupe de France - Round of 64 · 🕒 19:45 UTC ⭐ Bayonne vs Angers 🎯 Under 3.5 .33 📊 Model 81% · Value +1",
+      "translated": true,
+      "channel_weight": 0.5
+    },
     {
       "id": 23639,
       "channel": "feedinco",
@@ -3037,9 +3052,9 @@
   ],
   "health": {
     "stale": false,
-    "last_updated": "2026-12-18 06:30:43",
-    "last_nonempty_at": "2026-12-18 06:30:43",
-    "live_count": 2,
+    "last_updated": "2026-12-18 08:33:54",
+    "last_nonempty_at": "2026-12-18 08:33:54",
+    "live_count": 3,
     "archived_count": 200,
     "active_matches": 8,
     "llm_providers": [
@@ -3047,6 +3062,6 @@
       "openrouter"
     ],
     "fuzzy_index": true,
-    "checked_at": "2026-12-18 06:30:43"
+    "checked_at": "2026-12-18 08:33:54"
   }
 }
