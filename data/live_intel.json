@@ -1,7 +1,22 @@
 {
-  "updated_at": "2026-12-18 19:45:39",
-  "total_tips": 12,
+  "updated_at": "2026-12-18 21:22:02",
+  "total_tips": 13,
   "live_feed": [
+    {
+      "id": 23935,
+      "channel": "bad_man_betting_tips",
+      "time": "2026-12-18 20:58",
+      "code": "周五007",
+      "key": "20261219_周五007",
+      "league": "英冠",
+      "category": "赛前军情",
+      "is_tip": false,
+      "match": "西布罗姆 VS 谢菲联",
+      "chinese": "西布罗姆主场遇强必丢，谢菲联客场9连双方进球。盘口双方进球平水位，机构防大球，直指双方进球，博2-1 1-2。",
+      "original": "Mad Friday = Best Bet time. 🔗 Load: West Brom have scored in 18/21 league games, including 9/10 at home. However, they’ve conceded in 6/6 games against sides in",
+      "translated": true,
+      "channel_weight": 0.5
+    },
     {
       "id": 23896,
       "channel": "forepitch_tips",
@@ -3187,9 +3202,9 @@
   ],
   "health": {
     "stale": false,
-    "last_updated": "2026-12-18 19:45:39",
-    "last_nonempty_at": "2026-12-18 19:45:39",
-    "live_count": 12,
+    "last_updated": "2026-12-18 21:22:02",
+    "last_nonempty_at": "2026-12-18 21:22:02",
+    "live_count": 13,
     "archived_count": 200,
     "active_matches": 37,
     "llm_providers": [
@@ -3197,6 +3212,6 @@
       "openrouter"
     ],
     "fuzzy_index": true,
-    "checked_at": "2026-12-18 19:45:39"
+    "checked_at": "2026-12-18 21:22:02"
   }
 }
