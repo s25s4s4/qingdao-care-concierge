@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-19 05:43:36",
-  "total_tips": 7,
+  "updated_at": "2026-12-19 06:08:29",
+  "total_tips": 6,
   "live_feed": [
     {
       "id": 23878,
@@ -44,21 +44,6 @@
       "match": "利物浦 VS 热刺",
       "chinese": "本场英超利物浦（红军）主场应战热刺（热刺），红军近期主胜强势，热刺客场受挫，盘口暂无明显异动，暂无伤病核心缺阵，主胜倾向稍高。",
       "original": "Liverpool vs Tottenham — Premier League ⚽️ Saturday night under the lights at Anfield! The last time Liverpool lifted the Premier League title, it was a 5–1 dem",
-      "translated": true,
-      "channel_weight": 0.5
-    },
-    {
-      "id": 23935,
-      "channel": "bad_man_betting_tips",
-      "time": "2026-12-18 20:58",
-      "code": "周五007",
-      "key": "20261219_周五007",
-      "league": "英冠",
-      "category": "赛前军情",
-      "is_tip": false,
-      "match": "西布罗姆 VS 谢菲联",
-      "chinese": "西布罗姆主场遇强必丢，谢菲联客场9连双方进球。盘口双方进球平水位，机构防大球，直指双方进球，博2-1 1-2。",
-      "original": "Mad Friday = Best Bet time. 🔗 Load: West Brom have scored in 18/21 league games, including 9/10 at home. However, they’ve conceded in 6/6 games against sides in",
       "translated": true,
       "channel_weight": 0.5
     },
@@ -109,6 +94,21 @@
     }
   ],
   "archived": [
+    {
+      "id": 23935,
+      "channel": "bad_man_betting_tips",
+      "time": "2026-12-18 20:58",
+      "code": "周五007",
+      "key": "20261219_周五007",
+      "league": "英冠",
+      "category": "赛前军情",
+      "is_tip": false,
+      "match": "西布罗姆 VS 谢菲联",
+      "chinese": "西布罗姆主场遇强必丢，谢菲联客场9连双方进球。盘口双方进球平水位，机构防大球，直指双方进球，博2-1 1-2。",
+      "original": "Mad Friday = Best Bet time. 🔗 Load: West Brom have scored in 18/21 league games, including 9/10 at home. However, they’ve conceded in 6/6 games against sides in",
+      "translated": true,
+      "channel_weight": 0.5
+    },
     {
       "id": 23855,
       "channel": "victorspredict",
@@ -3093,35 +3093,20 @@
       "original": "📊 Betiper Elite Picks — Recent Results: 🔹 ST Johnstone vs ST Mirren (ST Mirren) — ✅ Won @ 3.20 🔹 Atletico Paranaense vs São Paulo (Atletico Paranaense) — ❌ Lost",
       "translated": true,
       "channel_weight": 0.5
-    },
-    {
-      "id": 18934,
-      "channel": "feedinco",
-      "time": "2026-12-03 23:05",
-      "code": "周五007",
-      "key": "20261205_周五007",
-      "league": "意甲",
-      "category": "赛前军情",
-      "is_tip": false,
-      "match": "博洛尼亚 VS 罗马",
-      "chinese": "老客们，周五007意甲博洛尼亚（博洛尼亚）对罗马（罗马），频道只报大一点五球，倾向进球偏多；伤停、首发和资金异动都没提，别自己脑补，临场看水位再下手。",
-      "original": "FEEDINCO.com Tips for Friday, 04 December O1.5 - Bayern Munich - SC Paderborn 07 O1.5 - Bologna - AS Roma X2 - AL Khaleej Saihat FC - Al Ittihad Jeddah X2 - Tou",
-      "translated": true,
-      "channel_weight": 0.7931
     }
   ],
   "health": {
     "stale": false,
-    "last_updated": "2026-12-19 05:43:36",
-    "last_nonempty_at": "2026-12-19 05:43:36",
-    "live_count": 7,
+    "last_updated": "2026-12-19 06:08:29",
+    "last_nonempty_at": "2026-12-19 06:08:29",
+    "live_count": 6,
     "archived_count": 200,
-    "active_matches": 32,
+    "active_matches": 31,
     "llm_providers": [
       "local",
       "openrouter"
     ],
     "fuzzy_index": true,
-    "checked_at": "2026-12-19 05:43:36"
+    "checked_at": "2026-12-19 06:08:29"
   }
 }
