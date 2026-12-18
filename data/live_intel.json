@@ -1,7 +1,22 @@
 {
-  "updated_at": "2026-12-18 11:38:34",
-  "total_tips": 5,
+  "updated_at": "2026-12-18 16:13:55",
+  "total_tips": 6,
   "live_feed": [
+    {
+      "id": 23844,
+      "channel": "football_predictions_ai",
+      "time": "2026-12-18 15:00",
+      "code": "周六017",
+      "key": "20261220_周六017",
+      "league": "德甲",
+      "category": "赛前军情",
+      "is_tip": false,
+      "match": "莱红牛 VS 多特蒙德",
+      "chinese": "周六017 莱红牛主场迎战多特，外盘串关单子死磕「双方进球」Yes，水位1.31压得很浅。两队后防近期都漏风，红牛主场火力全开，多特客场进球能力强，机构态度明确看好对攻大球，防平博三，重守2.5大。",
+      "original": "🎰 WEEKEND ACCUMULATOR 1. 🇩🇪 Bundesliga Bayer Leverkusen vs Eintracht Frankfurt · Sat 14:30 UTC 💡 BTTS: Yes @ 1.32 2. 🇳🇱 Eerste Divisie VVV Venlo vs Jong Utrecht",
+      "translated": true,
+      "channel_weight": 0.5
+    },
     {
       "id": 23660,
       "channel": "football_predictions_ai",
@@ -3082,9 +3097,9 @@
   ],
   "health": {
     "stale": false,
-    "last_updated": "2026-12-18 11:38:34",
-    "last_nonempty_at": "2026-12-18 11:38:34",
-    "live_count": 5,
+    "last_updated": "2026-12-18 16:13:55",
+    "last_nonempty_at": "2026-12-18 16:13:55",
+    "live_count": 6,
     "archived_count": 200,
     "active_matches": 38,
     "llm_providers": [
@@ -3092,6 +3107,6 @@
       "openrouter"
     ],
     "fuzzy_index": true,
-    "checked_at": "2026-12-18 11:38:34"
+    "checked_at": "2026-12-18 16:13:55"
   }
 }
