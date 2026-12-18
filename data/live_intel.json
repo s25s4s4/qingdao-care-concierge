@@ -1,7 +1,37 @@
 {
-  "updated_at": "2026-12-18 08:33:54",
-  "total_tips": 3,
+  "updated_at": "2026-12-18 11:38:34",
+  "total_tips": 5,
   "live_feed": [
+    {
+      "id": 23660,
+      "channel": "football_predictions_ai",
+      "time": "2026-12-18 01:00",
+      "code": "周六008",
+      "key": "20261219_周六008",
+      "league": "西甲",
+      "category": "推单",
+      "is_tip": true,
+      "match": "塞维利亚 VS 桑坦德",
+      "chinese": "周六塞维利亚主场迎战桑坦德，盘口显示大2.5球赔率1.45，概率65%，暗示高分概率。暂无伤停与阵容变动报告。机构偏好大2.5，外盘亦跟随。",
+      "original": "🏆 WEEKEND PREVIEW 🇪🇸 La Liga 📊 Season Trends (162 matches) ⚽ Avg goals/match: 3.06 · Over 2.5 in 57% 🏠 Home win 41% · Draw 27% · Away win 33% 🎯 BTTS Yes in 58% ",
+      "translated": true,
+      "channel_weight": 0.5
+    },
+    {
+      "id": 23535,
+      "channel": "football_injuries",
+      "time": "2026-12-17 15:54",
+      "code": "周日011",
+      "key": "20261220_周日011",
+      "league": "西甲",
+      "category": "赛前军情",
+      "is_tip": false,
+      "match": "塞尔塔 VS 马竞",
+      "chinese": "马竞伤兵满营出征维戈！胡尔曼德大腿重伤赛季报销，索尔洛特、卢克曼、巴埃纳三将确定缺阵，阿尔瓦雷斯带伤赶工成疑。锋线残阵客战硬骨头塞尔塔，机构客让退守，首选平局防主胜，博胆塞尔塔受让不败。",
+      "original": "🔴 ⚪️ Пополнение в лазарете «Атлетико» перед выездом к «Сельте» в воскресенье: 🤕 Morten Hjulmand получил мышечную травму левого бедра во втором тайме кубкового м",
+      "translated": true,
+      "channel_weight": 0.5
+    },
     {
       "id": 23792,
       "channel": "ibettingxx",
@@ -3052,16 +3082,16 @@
   ],
   "health": {
     "stale": false,
-    "last_updated": "2026-12-18 08:33:54",
-    "last_nonempty_at": "2026-12-18 08:33:54",
-    "live_count": 3,
+    "last_updated": "2026-12-18 11:38:34",
+    "last_nonempty_at": "2026-12-18 11:38:34",
+    "live_count": 5,
     "archived_count": 200,
-    "active_matches": 8,
+    "active_matches": 38,
     "llm_providers": [
       "local",
       "openrouter"
     ],
     "fuzzy_index": true,
-    "checked_at": "2026-12-18 08:33:54"
+    "checked_at": "2026-12-18 11:38:34"
   }
 }
