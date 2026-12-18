@@ -1,7 +1,67 @@
 {
-  "updated_at": "2026-12-18 18:37:00",
-  "total_tips": 9,
+  "updated_at": "2026-12-18 19:45:39",
+  "total_tips": 12,
   "live_feed": [
+    {
+      "id": 23896,
+      "channel": "forepitch_tips",
+      "time": "2026-12-18 17:03",
+      "code": "周五006",
+      "key": "20261219_周五006",
+      "league": "德甲",
+      "category": "赛前军情",
+      "is_tip": false,
+      "match": "拜仁 VS 不来梅",
+      "chinese": "老铁听令：周五006拜仁主场屠不来梅！模型主胜81%锁定4:1，预期大球3.0比0.9。红军两连败必反弹，绿军两连败难抵挡。盘口纹丝不动死守主胜，无伤停变数。单推主胜大球，博正确比分4:1、3:1。",
+      "original": "⭐ Match of the day Bayern München — Werder Bremen Bundesliga, 19:30 UTC Model: 1 81% · X 12% · 2 7% Most likely score: 4:1 Expected goals: 3.0–0.9 Form (last 5)",
+      "translated": true,
+      "channel_weight": 0.5
+    },
+    {
+      "id": 23869,
+      "channel": "sure2scoreprediction",
+      "time": "2026-12-18 15:49",
+      "code": "周五006",
+      "key": "20261219_周五006",
+      "league": "德甲",
+      "category": "推单",
+      "is_tip": true,
+      "match": "拜仁 VS 不来梅",
+      "chinese": "周五006德甲，拜仁(拜仁)主场应战不来梅(不来梅)，机构坚定看好主队，盘口维持主胜，目前盘口仍显主胜，无伤病影响，主胜为热门选择。",
+      "original": "🚀 🚀 🚀 FREE FOOTBALL TIPS 🚀 🚀 🚀 📅 18/12/2026 ⚽ Italian Serie A 🏳️ Lecce vs Inter Milan ✅ Prediction: Inter Milan win ⚽ Germany - Bundesliga 🏳️ Bayern Munich vs W",
+      "translated": true,
+      "channel_weight": 0.5
+    },
+    {
+      "id": 23859,
+      "channel": "matchplug",
+      "time": "2026-12-18 15:40",
+      "code": "周五006",
+      "key": "20261219_周五006",
+      "league": "德甲",
+      "category": "赛前军情",
+      "is_tip": false,
+      "match": "拜仁 VS 不来梅",
+      "chinese": "周五006德甲拜仁战不来梅，外盘胆材给主胜1.4列入五串一。原文无伤停盘口信息，纯看机构倾向主胜防平，胆材思路跟上。",
+      "original": "Jackpot Acca · 5 legs 1. Pyramids FC vs Al Hilal Omdurman 1 @ 1.27 · CAF Champions League · 16:00 UTC 2. Kasımpaşa vs Fenerbahçe X2 @ 1.15 · Süper Lig · 17:00 U",
+      "translated": true,
+      "channel_weight": 0.5
+    },
+    {
+      "id": 23854,
+      "channel": "olimpbet",
+      "time": "2026-12-18 15:25",
+      "code": "周五006",
+      "key": "20261219_周五006",
+      "league": "德甲",
+      "category": "赛前军情",
+      "is_tip": false,
+      "match": "拜仁 VS 不来梅",
+      "chinese": "拜仁连续两场失利，状态堪忧。外盘开到7.63高赔，机构明显在防不来梅爆冷。主队防守漏洞大，客队反击犀利。建议关注客胜或让球平，主胜单选风险大。谨慎下注。",
+      "original": "🔥 ТОП-ЛИГИ ВЕРНУЛИСЬ. СТАВИМ НА ФУТБОЛ И ХОККЕЙ 👉 «Лада» два года не обыгрывает «Северсталь». П2 за 1.69 👉 «Бавария» проиграла 2 матча подряд. 7.63 — сенсационн",
+      "translated": true,
+      "channel_weight": 0.5
+    },
     {
       "id": 23639,
       "channel": "feedinco",
@@ -59,21 +119,6 @@
       "match": "弗洛西诺 VS 拉齐奥",
       "chinese": "弗洛西诺对拉齐奥，听好了。拉齐奥五大联赛唯一不败，十五场零败，加图索带队状态极佳。这场看客胜，拉齐奥让球方向，按这个下。",
       "original": "There is ONLY ONE unbeaten team left across Europe's top five leagues: Lazio 🇮🇹 15 matches. ZERO defeats. Gennaro Gattuso is doing an incredible job with this t",
-      "translated": true,
-      "channel_weight": 0.5
-    },
-    {
-      "id": 23854,
-      "channel": "olimpbet",
-      "time": "2026-12-18 15:25",
-      "code": "周五006",
-      "key": "20261219_周五006",
-      "league": "德甲",
-      "category": "赛前军情",
-      "is_tip": false,
-      "match": "拜仁 VS 不来梅",
-      "chinese": "拜仁连续两场失利，状态堪忧。外盘开到7.63高赔，机构明显在防不来梅爆冷。主队防守漏洞大，客队反击犀利。建议关注客胜或让球平，主胜单选风险大。谨慎下注。",
-      "original": "🔥 ТОП-ЛИГИ ВЕРНУЛИСЬ. СТАВИМ НА ФУТБОЛ И ХОККЕЙ 👉 «Лада» два года не обыгрывает «Северсталь». П2 за 1.69 👉 «Бавария» проиграла 2 матча подряд. 7.63 — сенсационн",
       "translated": true,
       "channel_weight": 0.5
     },
@@ -3142,16 +3187,16 @@
   ],
   "health": {
     "stale": false,
-    "last_updated": "2026-12-18 18:37:00",
-    "last_nonempty_at": "2026-12-18 18:37:00",
-    "live_count": 9,
+    "last_updated": "2026-12-18 19:45:39",
+    "last_nonempty_at": "2026-12-18 19:45:39",
+    "live_count": 12,
     "archived_count": 200,
-    "active_matches": 38,
+    "active_matches": 37,
     "llm_providers": [
       "local",
       "openrouter"
     ],
     "fuzzy_index": true,
-    "checked_at": "2026-12-18 18:37:00"
+    "checked_at": "2026-12-18 19:45:39"
   }
 }
