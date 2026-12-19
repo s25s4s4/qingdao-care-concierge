@@ -1,7 +1,22 @@
 {
-  "updated_at": "2026-12-19 06:08:29",
-  "total_tips": 6,
+  "updated_at": "2026-12-19 12:15:31",
+  "total_tips": 7,
   "live_feed": [
+    {
+      "id": 24107,
+      "channel": "calciomercato",
+      "time": "2026-12-19 06:03",
+      "code": "周日015",
+      "key": "20261221_周日015",
+      "league": "意甲",
+      "category": "赛前军情",
+      "is_tip": false,
+      "match": "亚特兰大 VS 那不勒斯",
+      "chinese": "周日015意甲（亚特兰大）对阵（那不勒斯）前瞻：拉拉马尼（那不勒斯）与卢卡（那不勒斯）均缺阵，前者可能出售，盘口暂无明显变动，暂无明确胜负倾向。",
+      "original": "🚨 ULTIM’ORA: ❌ 🔵 Rrahmani e Lucca non sono presenti nel ritiro del Napoli : l’attaccante è totalmente fuori dal progetto mentre per il difensore il Napoli lo la",
+      "translated": true,
+      "channel_weight": 0.5
+    },
     {
       "id": 23878,
       "channel": "forepitch_tips",
@@ -3097,16 +3112,16 @@
   ],
   "health": {
     "stale": false,
-    "last_updated": "2026-12-19 06:08:29",
-    "last_nonempty_at": "2026-12-19 06:08:29",
-    "live_count": 6,
+    "last_updated": "2026-12-19 12:15:31",
+    "last_nonempty_at": "2026-12-19 12:15:31",
+    "live_count": 7,
     "archived_count": 200,
-    "active_matches": 31,
+    "active_matches": 40,
     "llm_providers": [
       "local",
       "openrouter"
     ],
     "fuzzy_index": true,
-    "checked_at": "2026-12-19 06:08:29"
+    "checked_at": "2026-12-19 12:15:31"
   }
 }
