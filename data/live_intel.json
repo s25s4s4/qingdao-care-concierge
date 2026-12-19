@@ -1,7 +1,22 @@
 {
-  "updated_at": "2026-12-19 20:52:54",
-  "total_tips": 17,
+  "updated_at": "2026-12-19 22:04:31",
+  "total_tips": 18,
   "live_feed": [
+    {
+      "id": 24285,
+      "channel": "forepitch_tips",
+      "time": "2026-12-19 20:34",
+      "code": "周六011",
+      "key": "20261219_周六011",
+      "league": "英超",
+      "category": "推单",
+      "is_tip": true,
+      "match": "伯恩茅斯 VS 考文垂",
+      "chinese": "老铁们听好，周六011英超伯恩茅斯主场迎战考文垂。模型数据摆这：主胜概率六成八，大两球半六成四，看好2比1拿下。伤停暂无核心缺阵，盘口暂无异常暗流，主胜防平，大球跟上，别犹豫！",
+      "original": "⚽ Premier League · 19 December, 15:00 UTC AFC Bournemouth — Coventry City The odds lean one way. 🎯 Main pick: AFC Bournemouth to win · 68% Home 68% · Draw 20% ·",
+      "translated": true,
+      "channel_weight": 0.5
+    },
     {
       "id": 24229,
       "channel": "ibettingxx",
@@ -3262,9 +3277,9 @@
   ],
   "health": {
     "stale": false,
-    "last_updated": "2026-12-19 20:52:54",
-    "last_nonempty_at": "2026-12-19 20:52:54",
-    "live_count": 17,
+    "last_updated": "2026-12-19 22:04:31",
+    "last_nonempty_at": "2026-12-19 22:04:31",
+    "live_count": 18,
     "archived_count": 200,
     "active_matches": 35,
     "llm_providers": [
@@ -3272,6 +3287,6 @@
       "openrouter"
     ],
     "fuzzy_index": true,
-    "checked_at": "2026-12-19 20:52:54"
+    "checked_at": "2026-12-19 22:04:31"
   }
 }
