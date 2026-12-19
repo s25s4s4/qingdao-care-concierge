@@ -1,19 +1,19 @@
 {
-  "updated_at": "2026-12-19 16:57:51",
-  "total_tips": 10,
+  "updated_at": "2026-12-19 17:24:10",
+  "total_tips": 11,
   "live_feed": [
     {
-      "id": 24199,
-      "channel": "sure2scoreprediction",
-      "time": "2026-12-19 16:03",
-      "code": "周六013",
-      "key": "20261219_周六013",
-      "league": "英超",
-      "category": "推单",
-      "is_tip": true,
-      "match": "曼城 VS 赫尔城",
-      "chinese": "周六013英超，曼城主场对赫尔城。外盘只给了个主胜方向，没开具体盘口水位，也没见资金异动。伤停首发没消息，按基本面曼城占优。建议小单试主胜，防平，别重注。",
-      "original": "🚀 🚀 🚀 FREE FOOTBALL TIPS 🚀 🚀 🚀 📅 19/12/2026 ⚽ Eredivisie Netherlands 🏳️ Excelsior vs AZ Alkmaar ✅ Prediction: AZ Alkmaar or Draw ⚽ England - Premier League 🏳️ M",
+      "id": 24200,
+      "channel": "betminesfootballpredictions",
+      "time": "2026-12-19 16:32",
+      "code": "周六015",
+      "key": "20261220_周六015",
+      "league": "意甲",
+      "category": "赛前军情",
+      "is_tip": false,
+      "match": "AC米兰 VS 科莫",
+      "chinese": "情报：机构看好米兰主场双方进球，重点防尼科-帕斯、普利西奇造点。伤停无新报，盘口水位平稳无异动，守住大球路数。",
+      "original": "BetMines Football Predictions pinned « 🔥 SATURDAY PREDICTIONS ⚽️ 🇮🇹 SASSUOLO – PARMA ● Half-time draw / Full-time draw 🤝 ● Esposito anytime goalscorer ⚽️ ● Bern",
       "translated": true,
       "channel_weight": 0.5
     },
@@ -29,6 +29,21 @@
       "match": "AC米兰 VS 科莫",
       "chinese": "老铁们听好了，周六015意甲米兰主场迎战科莫。阿莫林坐镇圣西罗近7轮联赛拿下6场，主场统治力杠杠的。机构开出主胜2.56、让球半高水，水位偏浅护主意图明显，外盘热度一面倒倾斜红黑军团。伤停方面米兰核心基本齐整，科莫客场软脚蟹属性不改。盘口未见异常震荡，机构稳胆防平。方向坚定：主胜博胆，防平单关，进球数看2-3球。",
       "original": "🔥 ОГНЕННЫЕ ВЫВЕСКИ В ТОП-ЛИГАХ 👉 «Ливерпуль» на «Энфилде» обыграл «Тоттенхэм» в 8 из 10 последних матчей. П1 — 1.90 👉 «Милан» Аморима дома забрал 6 из 7 матчей ",
+      "translated": true,
+      "channel_weight": 0.5
+    },
+    {
+      "id": 24199,
+      "channel": "sure2scoreprediction",
+      "time": "2026-12-19 16:03",
+      "code": "周六013",
+      "key": "20261219_周六013",
+      "league": "英超",
+      "category": "推单",
+      "is_tip": true,
+      "match": "曼城 VS 赫尔城",
+      "chinese": "周六013英超，曼城主场对赫尔城。外盘只给了个主胜方向，没开具体盘口水位，也没见资金异动。伤停首发没消息，按基本面曼城占优。建议小单试主胜，防平，别重注。",
+      "original": "🚀 🚀 🚀 FREE FOOTBALL TIPS 🚀 🚀 🚀 📅 19/12/2026 ⚽ Eredivisie Netherlands 🏳️ Excelsior vs AZ Alkmaar ✅ Prediction: AZ Alkmaar or Draw ⚽ England - Premier League 🏳️ M",
       "translated": true,
       "channel_weight": 0.5
     },
@@ -3157,16 +3172,16 @@
   ],
   "health": {
     "stale": false,
-    "last_updated": "2026-12-19 16:57:51",
-    "last_nonempty_at": "2026-12-19 16:57:51",
-    "live_count": 10,
+    "last_updated": "2026-12-19 17:24:10",
+    "last_nonempty_at": "2026-12-19 17:24:10",
+    "live_count": 11,
     "archived_count": 200,
-    "active_matches": 37,
+    "active_matches": 36,
     "llm_providers": [
       "local",
       "openrouter"
     ],
     "fuzzy_index": true,
-    "checked_at": "2026-12-19 16:57:51"
+    "checked_at": "2026-12-19 17:24:10"
   }
 }
