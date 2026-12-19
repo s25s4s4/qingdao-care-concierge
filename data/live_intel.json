@@ -1,7 +1,37 @@
 {
-  "updated_at": "2026-12-19 12:15:31",
-  "total_tips": 7,
+  "updated_at": "2026-12-19 15:46:08",
+  "total_tips": 9,
   "live_feed": [
+    {
+      "id": 24161,
+      "channel": "olimpbet",
+      "time": "2026-12-19 15:05",
+      "code": "周六015",
+      "key": "20261220_周六015",
+      "league": "意甲",
+      "category": "赛前军情",
+      "is_tip": false,
+      "match": "AC米兰 VS 科莫",
+      "chinese": "老铁们听好了，周六015意甲米兰主场迎战科莫。阿莫林坐镇圣西罗近7轮联赛拿下6场，主场统治力杠杠的。机构开出主胜2.56、让球半高水，水位偏浅护主意图明显，外盘热度一面倒倾斜红黑军团。伤停方面米兰核心基本齐整，科莫客场软脚蟹属性不改。盘口未见异常震荡，机构稳胆防平。方向坚定：主胜博胆，防平单关，进球数看2-3球。",
+      "original": "🔥 ОГНЕННЫЕ ВЫВЕСКИ В ТОП-ЛИГАХ 👉 «Ливерпуль» на «Энфилде» обыграл «Тоттенхэм» в 8 из 10 последних матчей. П1 — 1.90 👉 «Милан» Аморима дома забрал 6 из 7 матчей ",
+      "translated": true,
+      "channel_weight": 0.5
+    },
+    {
+      "id": 24085,
+      "channel": "betiper_official",
+      "time": "2026-12-19 05:16",
+      "code": "周六019",
+      "key": "20261220_周六019",
+      "league": "意甲",
+      "category": "推单",
+      "is_tip": true,
+      "match": "罗马 VS 尤文图斯",
+      "chinese": "兄弟们，周六凌晨罗马主场迎尤文。外盘高手Tó X力挺罗马主胜，欧赔2.00，收益率4%主打稳胆。原文未提伤停变阵，盘口层面暂无异动暗示。建议单选主胜，胆拖防3-1、2-1。",
+      "original": "📊 Betiper Elite Picks — Recent Results: 🔹 Borac Banja Luka vs Riga (Riga) — ✅ Won @ 3.38 Daily profit: +$238 (based on flat $100 stakes) 🌟 Betiper Elite Picks —",
+      "translated": true,
+      "channel_weight": 0.5
+    },
     {
       "id": 24107,
       "channel": "calciomercato",
@@ -3112,16 +3142,16 @@
   ],
   "health": {
     "stale": false,
-    "last_updated": "2026-12-19 12:15:31",
-    "last_nonempty_at": "2026-12-19 12:15:31",
-    "live_count": 7,
+    "last_updated": "2026-12-19 15:46:08",
+    "last_nonempty_at": "2026-12-19 15:46:08",
+    "live_count": 9,
     "archived_count": 200,
-    "active_matches": 40,
+    "active_matches": 38,
     "llm_providers": [
       "local",
       "openrouter"
     ],
     "fuzzy_index": true,
-    "checked_at": "2026-12-19 12:15:31"
+    "checked_at": "2026-12-19 15:46:08"
   }
 }
