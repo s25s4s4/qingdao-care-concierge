@@ -1,7 +1,22 @@
 {
-  "updated_at": "2026-12-19 15:46:08",
-  "total_tips": 9,
+  "updated_at": "2026-12-19 16:57:51",
+  "total_tips": 10,
   "live_feed": [
+    {
+      "id": 24199,
+      "channel": "sure2scoreprediction",
+      "time": "2026-12-19 16:03",
+      "code": "周六013",
+      "key": "20261219_周六013",
+      "league": "英超",
+      "category": "推单",
+      "is_tip": true,
+      "match": "曼城 VS 赫尔城",
+      "chinese": "周六013英超，曼城主场对赫尔城。外盘只给了个主胜方向，没开具体盘口水位，也没见资金异动。伤停首发没消息，按基本面曼城占优。建议小单试主胜，防平，别重注。",
+      "original": "🚀 🚀 🚀 FREE FOOTBALL TIPS 🚀 🚀 🚀 📅 19/12/2026 ⚽ Eredivisie Netherlands 🏳️ Excelsior vs AZ Alkmaar ✅ Prediction: AZ Alkmaar or Draw ⚽ England - Premier League 🏳️ M",
+      "translated": true,
+      "channel_weight": 0.5
+    },
     {
       "id": 24161,
       "channel": "olimpbet",
@@ -3142,16 +3157,16 @@
   ],
   "health": {
     "stale": false,
-    "last_updated": "2026-12-19 15:46:08",
-    "last_nonempty_at": "2026-12-19 15:46:08",
-    "live_count": 9,
+    "last_updated": "2026-12-19 16:57:51",
+    "last_nonempty_at": "2026-12-19 16:57:51",
+    "live_count": 10,
     "archived_count": 200,
-    "active_matches": 38,
+    "active_matches": 37,
     "llm_providers": [
       "local",
       "openrouter"
     ],
     "fuzzy_index": true,
-    "checked_at": "2026-12-19 15:46:08"
+    "checked_at": "2026-12-19 16:57:51"
   }
 }
