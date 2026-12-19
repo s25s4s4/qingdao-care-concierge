@@ -1,7 +1,22 @@
 {
-  "updated_at": "2026-12-19 18:23:12",
-  "total_tips": 13,
+  "updated_at": "2026-12-19 19:33:38",
+  "total_tips": 14,
   "live_feed": [
+    {
+      "id": 24230,
+      "channel": "Upper90TipsFree",
+      "time": "2026-12-19 18:47",
+      "code": "周六012",
+      "key": "20261219_周六012",
+      "league": "英超",
+      "category": "赛前军情",
+      "is_tip": false,
+      "match": "利兹联 VS 富勒姆",
+      "chinese": "外盘三串一锁定利兹联让平退，主队不败方向。利物浦热刺必大球陪跑，伯恩茅斯做胆。盘口2.75赔付，机构防利兹联不败意图明显，伤停无新报，跟上防平即可。",
+      "original": "🏴󠁧󠁢󠁥󠁮󠁧󠁿 PREMIER LEAGUE TREBLE —————————————— [Treble] - - - - - - - 🏟 Bournemouth v Coventry 📝 BOURNEMOUTH TO WIN 🏴󠁧󠁢󠁥󠁮󠁧󠁿 England Premier League ➕ 🏟 Leeds v Ful",
+      "translated": true,
+      "channel_weight": 0.5
+    },
     {
       "id": 23967,
       "channel": "feedinco",
@@ -3202,16 +3217,16 @@
   ],
   "health": {
     "stale": false,
-    "last_updated": "2026-12-19 18:23:12",
-    "last_nonempty_at": "2026-12-19 18:23:12",
-    "live_count": 13,
+    "last_updated": "2026-12-19 19:33:38",
+    "last_nonempty_at": "2026-12-19 19:33:38",
+    "live_count": 14,
     "archived_count": 200,
-    "active_matches": 36,
+    "active_matches": 35,
     "llm_providers": [
       "local",
       "openrouter"
     ],
     "fuzzy_index": true,
-    "checked_at": "2026-12-19 18:23:12"
+    "checked_at": "2026-12-19 19:33:38"
   }
 }
