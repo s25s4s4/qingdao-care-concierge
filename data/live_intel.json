@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-19 22:04:31",
-  "total_tips": 18,
+  "updated_at": "2026-12-19 23:24:55",
+  "total_tips": 16,
   "live_feed": [
     {
       "id": 24285,
@@ -213,21 +213,6 @@
       "channel_weight": 0.5
     },
     {
-      "id": 23878,
-      "channel": "forepitch_tips",
-      "time": "2026-12-18 16:03",
-      "code": "周六006",
-      "key": "20261219_周六006",
-      "league": "英超",
-      "category": "赛前军情",
-      "is_tip": false,
-      "match": "布伦特 VS 纽卡斯尔",
-      "chinese": "布伦特（布伦特福德）主胜50% 客胜22% 平局28%，盘口偏主胜，无伤停阵容变动，机构偏向布伦特，建议稍微支持主队，把握机会下注。",
-      "original": "📋 Round preview 1 · X · 2 Premier League Brentford — Newcastle United: 50% · 28% · 22% AFC Bournemouth — Coventry City: 68% · 20% · 12% Leeds United — Fulham: 4",
-      "translated": true,
-      "channel_weight": 0.5
-    },
-    {
       "id": 23844,
       "channel": "football_predictions_ai",
       "time": "2026-12-18 15:00",
@@ -239,21 +224,6 @@
       "match": "莱红牛 VS 多特蒙德",
       "chinese": "周六017 莱红牛主场迎战多特，外盘串关单子死磕「双方进球」Yes，水位1.31压得很浅。两队后防近期都漏风，红牛主场火力全开，多特客场进球能力强，机构态度明确看好对攻大球，防平博三，重守2.5大。",
       "original": "🎰 WEEKEND ACCUMULATOR 1. 🇩🇪 Bundesliga Bayer Leverkusen vs Eintracht Frankfurt · Sat 14:30 UTC 💡 BTTS: Yes @ 1.32 2. 🇳🇱 Eerste Divisie VVV Venlo vs Jong Utrecht",
-      "translated": true,
-      "channel_weight": 0.5
-    },
-    {
-      "id": 23660,
-      "channel": "football_predictions_ai",
-      "time": "2026-12-18 01:00",
-      "code": "周六008",
-      "key": "20261219_周六008",
-      "league": "西甲",
-      "category": "推单",
-      "is_tip": true,
-      "match": "塞维利亚 VS 桑坦德",
-      "chinese": "周六塞维利亚主场迎战桑坦德，盘口显示大2.5球赔率1.45，概率65%，暗示高分概率。暂无伤停与阵容变动报告。机构偏好大2.5，外盘亦跟随。",
-      "original": "🏆 WEEKEND PREVIEW 🇪🇸 La Liga 📊 Season Trends (162 matches) ⚽ Avg goals/match: 3.06 · Over 2.5 in 57% 🏠 Home win 41% · Draw 27% · Away win 33% 🎯 BTTS Yes in 58% ",
       "translated": true,
       "channel_weight": 0.5
     },
@@ -274,6 +244,36 @@
     }
   ],
   "archived": [
+    {
+      "id": 23878,
+      "channel": "forepitch_tips",
+      "time": "2026-12-18 16:03",
+      "code": "周六006",
+      "key": "20261219_周六006",
+      "league": "英超",
+      "category": "赛前军情",
+      "is_tip": false,
+      "match": "布伦特 VS 纽卡斯尔",
+      "chinese": "布伦特（布伦特福德）主胜50% 客胜22% 平局28%，盘口偏主胜，无伤停阵容变动，机构偏向布伦特，建议稍微支持主队，把握机会下注。",
+      "original": "📋 Round preview 1 · X · 2 Premier League Brentford — Newcastle United: 50% · 28% · 22% AFC Bournemouth — Coventry City: 68% · 20% · 12% Leeds United — Fulham: 4",
+      "translated": true,
+      "channel_weight": 0.5
+    },
+    {
+      "id": 23660,
+      "channel": "football_predictions_ai",
+      "time": "2026-12-18 01:00",
+      "code": "周六008",
+      "key": "20261219_周六008",
+      "league": "西甲",
+      "category": "推单",
+      "is_tip": true,
+      "match": "塞维利亚 VS 桑坦德",
+      "chinese": "周六塞维利亚主场迎战桑坦德，盘口显示大2.5球赔率1.45，概率65%，暗示高分概率。暂无伤停与阵容变动报告。机构偏好大2.5，外盘亦跟随。",
+      "original": "🏆 WEEKEND PREVIEW 🇪🇸 La Liga 📊 Season Trends (162 matches) ⚽ Avg goals/match: 3.06 · Over 2.5 in 57% 🏠 Home win 41% · Draw 27% · Away win 33% 🎯 BTTS Yes in 58% ",
+      "translated": true,
+      "channel_weight": 0.5
+    },
     {
       "id": 23935,
       "channel": "bad_man_betting_tips",
@@ -3243,50 +3243,20 @@
       "original": "🤩 🤩 🤩 🤩 🤩 МНОГО КРУТОГО ФУТБОЛА 👉 Но стартанём с раннего матча в КХЛ: СКА был близок к победе над «Магниткой». 2.84 на то, что исправятся и поднимутся в зону пл",
       "translated": true,
       "channel_weight": 0.5
-    },
-    {
-      "id": 19175,
-      "channel": "TipstrrTips",
-      "time": "2026-12-04 20:56",
-      "code": "周五010",
-      "key": "20261205_周五010",
-      "league": "西甲",
-      "category": "推单",
-      "is_tip": true,
-      "match": "阿拉维斯 VS 西班牙人",
-      "chinese": "老铁们，周五010西甲，阿拉维斯主场迎战西班牙人。外盘贴士直指客队不败，西班牙人胜平开1.91水位偏浅防上。巴萨杜近期客场硬气，阿拉维斯主场乏力，盘口未见力挺主队，心态稳胆西班牙人不败，博胆30防平10。",
-      "original": "Our first free football tip of the weekend comes from Javier Rey , who is recommending Espanyol at close to even money to get at least a point from Friday night",
-      "translated": true,
-      "channel_weight": 0.5
-    },
-    {
-      "id": 19016,
-      "channel": "betiper_official",
-      "time": "2026-12-04 05:13",
-      "code": "周五010",
-      "key": "20261205_周五010",
-      "league": "西甲",
-      "category": "推单",
-      "is_tip": true,
-      "match": "阿拉维斯 VS 西班牙人",
-      "chinese": "这场我只认一个方向：主胜，阿拉维斯，推荐赔率两点零零。伤停、轮换、资金异动都没给实消息，别自己加戏。老规矩，临场看水位再下手，别重注，也别追高，稳着来。",
-      "original": "📊 Betiper Elite Picks — Recent Results: 🔹 ST Johnstone vs ST Mirren (ST Mirren) — ✅ Won @ 3.20 🔹 Atletico Paranaense vs São Paulo (Atletico Paranaense) — ❌ Lost",
-      "translated": true,
-      "channel_weight": 0.5
     }
   ],
   "health": {
     "stale": false,
-    "last_updated": "2026-12-19 22:04:31",
-    "last_nonempty_at": "2026-12-19 22:04:31",
-    "live_count": 18,
+    "last_updated": "2026-12-19 23:24:55",
+    "last_nonempty_at": "2026-12-19 23:24:55",
+    "live_count": 16,
     "archived_count": 200,
-    "active_matches": 35,
+    "active_matches": 32,
     "llm_providers": [
       "local",
       "openrouter"
     ],
     "fuzzy_index": true,
-    "checked_at": "2026-12-19 22:04:31"
+    "checked_at": "2026-12-19 23:24:55"
   }
 }
