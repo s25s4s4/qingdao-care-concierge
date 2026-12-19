@@ -1,7 +1,37 @@
 {
-  "updated_at": "2026-12-20 04:58:08",
-  "total_tips": 4,
+  "updated_at": "2026-12-20 05:52:01",
+  "total_tips": 5,
   "live_feed": [
+    {
+      "id": 24473,
+      "channel": "calciomercato",
+      "time": "2026-12-20 05:24",
+      "code": "周六019",
+      "key": "20261220_周六019",
+      "league": "意甲",
+      "category": "赛前军情",
+      "is_tip": false,
+      "match": "罗马 VS 尤文图斯",
+      "chinese": "周六19意甲，罗马（罗马）主场迎战尤文（尤文图斯），客队尤文图斯客场取三分，形势明显客胜，盘口已向客队倾斜，无伤病报告影响首发。",
+      "original": "🏆 SERIE A 🏆 16ª Giornata GOAL 🟡 Roma 0-3 Juventus ⚪ ⚽️ F. Conceicao 👟 - ⏱️ 79’ ⚽️",
+      "translated": true,
+      "channel_weight": 0.5
+    },
+    {
+      "id": 24085,
+      "channel": "betiper_official",
+      "time": "2026-12-19 05:16",
+      "code": "周六019",
+      "key": "20261220_周六019",
+      "league": "意甲",
+      "category": "推单",
+      "is_tip": true,
+      "match": "罗马 VS 尤文图斯",
+      "chinese": "兄弟们，周六凌晨罗马主场迎尤文。外盘高手Tó X力挺罗马主胜，欧赔2.00，收益率4%主打稳胆。原文未提伤停变阵，盘口层面暂无异动暗示。建议单选主胜，胆拖防3-1、2-1。",
+      "original": "📊 Betiper Elite Picks — Recent Results: 🔹 Borac Banja Luka vs Riga (Riga) — ✅ Won @ 3.38 Daily profit: +$238 (based on flat $100 stakes) 🌟 Betiper Elite Picks —",
+      "translated": true,
+      "channel_weight": 0.5
+    },
     {
       "id": 23981,
       "channel": "calciomercato",
@@ -29,21 +59,6 @@
       "match": "亚特兰大 VS 那不勒斯",
       "chinese": "周日015意甲（亚特兰大）对阵（那不勒斯）前瞻：拉拉马尼（那不勒斯）与卢卡（那不勒斯）均缺阵，前者可能出售，盘口暂无明显变动，暂无明确胜负倾向。",
       "original": "🚨 ULTIM’ORA: ❌ 🔵 Rrahmani e Lucca non sono presenti nel ritiro del Napoli : l’attaccante è totalmente fuori dal progetto mentre per il difensore il Napoli lo la",
-      "translated": true,
-      "channel_weight": 0.5
-    },
-    {
-      "id": 24085,
-      "channel": "betiper_official",
-      "time": "2026-12-19 05:16",
-      "code": "周六019",
-      "key": "20261220_周六019",
-      "league": "意甲",
-      "category": "推单",
-      "is_tip": true,
-      "match": "罗马 VS 尤文图斯",
-      "chinese": "兄弟们，周六凌晨罗马主场迎尤文。外盘高手Tó X力挺罗马主胜，欧赔2.00，收益率4%主打稳胆。原文未提伤停变阵，盘口层面暂无异动暗示。建议单选主胜，胆拖防3-1、2-1。",
-      "original": "📊 Betiper Elite Picks — Recent Results: 🔹 Borac Banja Luka vs Riga (Riga) — ✅ Won @ 3.38 Daily profit: +$238 (based on flat $100 stakes) 🌟 Betiper Elite Picks —",
       "translated": true,
       "channel_weight": 0.5
     },
@@ -3067,9 +3082,9 @@
   ],
   "health": {
     "stale": false,
-    "last_updated": "2026-12-20 04:58:08",
-    "last_nonempty_at": "2026-12-20 04:58:08",
-    "live_count": 4,
+    "last_updated": "2026-12-20 05:52:01",
+    "last_nonempty_at": "2026-12-20 05:52:01",
+    "live_count": 5,
     "archived_count": 200,
     "active_matches": 22,
     "llm_providers": [
@@ -3077,6 +3092,6 @@
       "openrouter"
     ],
     "fuzzy_index": true,
-    "checked_at": "2026-12-20 04:58:08"
+    "checked_at": "2026-12-20 05:52:01"
   }
 }
