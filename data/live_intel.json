@@ -1,22 +1,7 @@
 {
-  "updated_at": "2026-12-20 02:29:03",
-  "total_tips": 12,
+  "updated_at": "2026-12-20 04:58:08",
+  "total_tips": 4,
   "live_feed": [
-    {
-      "id": 24229,
-      "channel": "ibettingxx",
-      "time": "2026-12-19 18:45",
-      "code": "周六018",
-      "key": "20261220_周六018",
-      "league": "西甲",
-      "category": "赛前军情",
-      "is_tip": false,
-      "match": "奥萨苏纳 VS 比利亚雷",
-      "chinese": "电报推单：奥萨苏纳主场防平，看好黄潜不败（让平半低水），双重机会X/2稳胆。伤停盘口无内参，外盘流向客队，防冷门博客胜单关。",
-      "original": "🎯 FREE CARD 📅 Sat 19 Dec ━━━━━━━━━━━━━━ 🔥 Banker single 🏆 Spain - LaLiga · 🕒 17:30 UTC ⭐ Osasuna vs Villarreal 🎯 DC X/2 .33 📊 Win chance 76% ━━━━━━━━━━━━━━ 🎟️ D",
-      "translated": true,
-      "channel_weight": 0.5
-    },
     {
       "id": 23981,
       "channel": "calciomercato",
@@ -44,6 +29,53 @@
       "match": "亚特兰大 VS 那不勒斯",
       "chinese": "周日015意甲（亚特兰大）对阵（那不勒斯）前瞻：拉拉马尼（那不勒斯）与卢卡（那不勒斯）均缺阵，前者可能出售，盘口暂无明显变动，暂无明确胜负倾向。",
       "original": "🚨 ULTIM’ORA: ❌ 🔵 Rrahmani e Lucca non sono presenti nel ritiro del Napoli : l’attaccante è totalmente fuori dal progetto mentre per il difensore il Napoli lo la",
+      "translated": true,
+      "channel_weight": 0.5
+    },
+    {
+      "id": 24085,
+      "channel": "betiper_official",
+      "time": "2026-12-19 05:16",
+      "code": "周六019",
+      "key": "20261220_周六019",
+      "league": "意甲",
+      "category": "推单",
+      "is_tip": true,
+      "match": "罗马 VS 尤文图斯",
+      "chinese": "兄弟们，周六凌晨罗马主场迎尤文。外盘高手Tó X力挺罗马主胜，欧赔2.00，收益率4%主打稳胆。原文未提伤停变阵，盘口层面暂无异动暗示。建议单选主胜，胆拖防3-1、2-1。",
+      "original": "📊 Betiper Elite Picks — Recent Results: 🔹 Borac Banja Luka vs Riga (Riga) — ✅ Won @ 3.38 Daily profit: +$238 (based on flat $100 stakes) 🌟 Betiper Elite Picks —",
+      "translated": true,
+      "channel_weight": 0.5
+    },
+    {
+      "id": 23535,
+      "channel": "football_injuries",
+      "time": "2026-12-17 15:54",
+      "code": "周日011",
+      "key": "20261220_周日011",
+      "league": "西甲",
+      "category": "赛前军情",
+      "is_tip": false,
+      "match": "塞尔塔 VS 马竞",
+      "chinese": "马竞伤兵满营出征维戈！胡尔曼德大腿重伤赛季报销，索尔洛特、卢克曼、巴埃纳三将确定缺阵，阿尔瓦雷斯带伤赶工成疑。锋线残阵客战硬骨头塞尔塔，机构客让退守，首选平局防主胜，博胆塞尔塔受让不败。",
+      "original": "🔴 ⚪️ Пополнение в лазарете «Атлетико» перед выездом к «Сельте» в воскресенье: 🤕 Morten Hjulmand получил мышечную травму левого бедра во втором тайме кубкового м",
+      "translated": true,
+      "channel_weight": 0.5
+    }
+  ],
+  "archived": [
+    {
+      "id": 24229,
+      "channel": "ibettingxx",
+      "time": "2026-12-19 18:45",
+      "code": "周六018",
+      "key": "20261220_周六018",
+      "league": "西甲",
+      "category": "赛前军情",
+      "is_tip": false,
+      "match": "奥萨苏纳 VS 比利亚雷",
+      "chinese": "电报推单：奥萨苏纳主场防平，看好黄潜不败（让平半低水），双重机会X/2稳胆。伤停盘口无内参，外盘流向客队，防冷门博客胜单关。",
+      "original": "🎯 FREE CARD 📅 Sat 19 Dec ━━━━━━━━━━━━━━ 🔥 Banker single 🏆 Spain - LaLiga · 🕒 17:30 UTC ⭐ Osasuna vs Villarreal 🎯 DC X/2 .33 📊 Win chance 76% ━━━━━━━━━━━━━━ 🎟️ D",
       "translated": true,
       "channel_weight": 0.5
     },
@@ -138,21 +170,6 @@
       "channel_weight": 0.5
     },
     {
-      "id": 24085,
-      "channel": "betiper_official",
-      "time": "2026-12-19 05:16",
-      "code": "周六019",
-      "key": "20261220_周六019",
-      "league": "意甲",
-      "category": "推单",
-      "is_tip": true,
-      "match": "罗马 VS 尤文图斯",
-      "chinese": "兄弟们，周六凌晨罗马主场迎尤文。外盘高手Tó X力挺罗马主胜，欧赔2.00，收益率4%主打稳胆。原文未提伤停变阵，盘口层面暂无异动暗示。建议单选主胜，胆拖防3-1、2-1。",
-      "original": "📊 Betiper Elite Picks — Recent Results: 🔹 Borac Banja Luka vs Riga (Riga) — ✅ Won @ 3.38 Daily profit: +$238 (based on flat $100 stakes) 🌟 Betiper Elite Picks —",
-      "translated": true,
-      "channel_weight": 0.5
-    },
-    {
       "id": 23844,
       "channel": "football_predictions_ai",
       "time": "2026-12-18 15:00",
@@ -167,23 +184,6 @@
       "translated": true,
       "channel_weight": 0.5
     },
-    {
-      "id": 23535,
-      "channel": "football_injuries",
-      "time": "2026-12-17 15:54",
-      "code": "周日011",
-      "key": "20261220_周日011",
-      "league": "西甲",
-      "category": "赛前军情",
-      "is_tip": false,
-      "match": "塞尔塔 VS 马竞",
-      "chinese": "马竞伤兵满营出征维戈！胡尔曼德大腿重伤赛季报销，索尔洛特、卢克曼、巴埃纳三将确定缺阵，阿尔瓦雷斯带伤赶工成疑。锋线残阵客战硬骨头塞尔塔，机构客让退守，首选平局防主胜，博胆塞尔塔受让不败。",
-      "original": "🔴 ⚪️ Пополнение в лазарете «Атлетико» перед выездом к «Сельте» в воскресенье: 🤕 Morten Hjulmand получил мышечную травму левого бедра во втором тайме кубкового м",
-      "translated": true,
-      "channel_weight": 0.5
-    }
-  ],
-  "archived": [
     {
       "id": 24285,
       "channel": "forepitch_tips",
@@ -3063,140 +3063,20 @@
       "original": "🏆 BANKER TIPS - 05-12-2026 Bayer Leverkusen vs Borussia Monchengladbach Germany: Bundesliga Prediction: Home (1.34) 🔗 View Details Aalesund vs Bodo/Glimt Norway",
       "translated": true,
       "channel_weight": 1.0
-    },
-    {
-      "id": 19432,
-      "channel": "Upper90TipsFree",
-      "time": "2026-12-05 18:49",
-      "code": "周六008",
-      "key": "20261205_周六008",
-      "league": "德甲",
-      "category": "赛前军情",
-      "is_tip": false,
-      "match": "莱红牛 VS 美因茨",
-      "chinese": "周六008德甲（莱红牛）主胜且两队均有得分，赔率2.60，投注3元，回报7.8元（+4.8），机构偏好（莱红牛），（美因茨）暂无伤情与阵容变动。",
-      "original": "🎅 12 BETS OF XMAS - BET 2 —————————————— [Single] - - - - - - - 🏟 RB Leipzig v Mainz 📝 RB LEIPZIG TO WIN & BTTS 🇩🇪 Germany Bundesliga - - - - - - - 📊 Odds - 2.6",
-      "translated": true,
-      "channel_weight": 0.5
-    },
-    {
-      "id": 19351,
-      "channel": "pionbetofficial",
-      "time": "2026-12-05 14:21",
-      "code": "周六008",
-      "key": "20261205_周六008",
-      "league": "德甲",
-      "category": "赛前军情",
-      "is_tip": false,
-      "match": "莱红牛 VS 美因茨",
-      "chinese": "周六008德甲（莱红牛）主场迎战（美因茨），比赛定于12月5日22时30分开踢，目前未见盘口波动及伤病变动，请自行斟酌下注。本场盘口暂无明显倾向，建议关注赛前最新资讯。",
-      "original": "⚽ 🔥 JADWAL BUNDESLIGA JERMAN 2026! 🇩🇪 Siapkan diri untuk menyaksikan pertandingan seru Bundesliga pada Sabtu, 5 Desember & Minggu, 6 Desember 2026! 🏆 JADWAL PER",
-      "translated": true,
-      "channel_weight": 0.5
-    },
-    {
-      "id": 19067,
-      "channel": "football_predictions_ai",
-      "time": "2026-12-04 15:00",
-      "code": "周六008",
-      "key": "20261205_周六008",
-      "league": "德甲",
-      "category": "推单",
-      "is_tip": true,
-      "match": "莱红牛 VS 美因茨",
-      "chinese": "老客们，周六008莱红牛对美因茨，外盘串关头炮就一个方向：大球，两点五以上，水位一点三零，机构给得挺稳。伤停名单没提，首发也没动静，就这一句大球倾向，剩下两场跟咱没关系。",
-      "original": "🎰 WEEKEND ACCUMULATOR 1. 🇩🇪 Bundesliga RB Leipzig vs FSV Mainz 05 · Sat 14:30 UTC 💡 Over/Under: Over 2.5 @ 1.30 2. 🇳🇱 Eredivisie Willem II vs Feyenoord · Sat 15",
-      "translated": true,
-      "channel_weight": 0.5
-    },
-    {
-      "id": 19368,
-      "channel": "focuspredict",
-      "time": "2026-12-05 16:00",
-      "code": "周六012",
-      "key": "20261205_周六012",
-      "league": "英超",
-      "category": "推单",
-      "is_tip": true,
-      "match": "利兹联 VS 伊普斯",
-      "chinese": "周六012英超，利兹联对伊普斯，消息只给大球一点五，水位一点二四；伤停、首发、资金异动都没提，本场情报就这么多，别硬追，理性参考。",
-      "original": "🎯 ACCA TIPS - 05-12-2026 Bournemouth vs Hull City England: Premier League Prediction: Home (1.43) 🔗 View Details Leeds vs Ipswich England: Premier League Predic",
-      "translated": true,
-      "channel_weight": 1.0
-    },
-    {
-      "id": 19208,
-      "channel": "feedinco",
-      "time": "2026-12-04 23:05",
-      "code": "周六007",
-      "key": "20261205_周六007",
-      "league": "意甲",
-      "category": "赛前军情",
-      "is_tip": false,
-      "match": "蒙扎 VS 科莫",
-      "chinese": "这场（蒙扎）对（科莫），消息只给平局或客胜方向，没提伤停、轮换和资金异动，盘口也没亮。老店提醒：赛前别追热，别上头，别重注，小注防平，客不败思路更稳当，临场再看水位。",
-      "original": "FEEDINCO.com Tips for Saturday, 05 December 1X - Aston Villa - Crystal Palace 1X - Leeds - Ipswich 1X - Monaco - Angers X2 - AC Monza - Como",
-      "translated": true,
-      "channel_weight": 0.7931
-    },
-    {
-      "id": 19460,
-      "channel": "forepitch_tips",
-      "time": "2026-12-05 19:39",
-      "code": "周六007",
-      "key": "20261205_周六007",
-      "league": "意甲",
-      "category": "推单",
-      "is_tip": true,
-      "match": "蒙扎 VS 科莫",
-      "chinese": "意甲周六，蒙扎对科莫。模型偏客，科莫胜率69%，看好客胜或不败，大球2.5可关注。主胜仅11%，平局20%。纯算法预测，无伤停和实盘盘口，仅供参考。",
-      "original": "⚽ Serie A · 5 December, 14:00 UTC Monza — Como A confident lean, not a certainty. 🎯 Main pick: Como to win · 69% Home 11% · Draw 20% · Away 69% · X2 89% Over 2.",
-      "translated": true,
-      "channel_weight": 0.5
-    },
-    {
-      "id": 19350,
-      "channel": "pionbetofficial",
-      "time": "2026-12-05 14:20",
-      "code": "周六006",
-      "key": "20261205_周六006",
-      "league": "西甲",
-      "category": "赛前军情",
-      "is_tip": false,
-      "match": "桑坦德 VS 拉科",
-      "chinese": "周六006西甲，桑坦德（拉科）12-05 21:00开赛，盘口暂无明确倾向，伤情暂无报告，资金动向不明，老探提醒谨慎下注，抓住机会。",
-      "original": "⚽ 🔥 JADWAL PERTANDINGAN LA LIGA & BUNDESLIGA! 🔥 ⚽ Siapkan waktumu! Saksikan pertandingan seru dari klub-klub terbaik Eropa pada 5–6 Desember 2026! 🏆 🇪🇸 LA LIGA ",
-      "translated": true,
-      "channel_weight": 0.5
-    },
-    {
-      "id": 19234,
-      "channel": "betopickglobal",
-      "time": "2026-12-05 00:09",
-      "code": "周六006",
-      "key": "20261205_周六006",
-      "league": "西甲",
-      "category": "推单",
-      "is_tip": true,
-      "match": "桑坦德 VS 拉科",
-      "chinese": "周六006西甲，桑坦德主场迎战拉科。外盘那边就漏出一句风向：主胜或平、主队不败，没敢单挑主胜。伤停、首发一概没提，盘口水位跟机构态度全闷着。就冲这一句——主队不败，别贪深盘，稳着来。",
-      "original": "Saturday, December 5 — 2 Sure Odds ⚽ 🎾 🏀 ⚽ Spain - LaLiga (Spain - LaLiga) 14:00 1. Racing Santander vs Dep. A Coruna - 1X ¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯ 🎾",
-      "translated": true,
-      "channel_weight": 0.5
     }
   ],
   "health": {
     "stale": false,
-    "last_updated": "2026-12-20 02:29:03",
-    "last_nonempty_at": "2026-12-20 02:29:03",
-    "live_count": 12,
+    "last_updated": "2026-12-20 04:58:08",
+    "last_nonempty_at": "2026-12-20 04:58:08",
+    "live_count": 4,
     "archived_count": 200,
-    "active_matches": 26,
+    "active_matches": 22,
     "llm_providers": [
       "local",
       "openrouter"
     ],
     "fuzzy_index": true,
-    "checked_at": "2026-12-20 02:29:03"
+    "checked_at": "2026-12-20 04:58:08"
   }
 }
