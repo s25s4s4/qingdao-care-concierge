@@ -1,7 +1,82 @@
 {
-  "updated_at": "2026-12-19 19:33:38",
-  "total_tips": 14,
+  "updated_at": "2026-12-19 20:52:54",
+  "total_tips": 17,
   "live_feed": [
+    {
+      "id": 24229,
+      "channel": "ibettingxx",
+      "time": "2026-12-19 18:45",
+      "code": "周六018",
+      "key": "20261220_周六018",
+      "league": "西甲",
+      "category": "赛前军情",
+      "is_tip": false,
+      "match": "奥萨苏纳 VS 比利亚雷",
+      "chinese": "电报推单：奥萨苏纳主场防平，看好黄潜不败（让平半低水），双重机会X/2稳胆。伤停盘口无内参，外盘流向客队，防冷门博客胜单关。",
+      "original": "🎯 FREE CARD 📅 Sat 19 Dec ━━━━━━━━━━━━━━ 🔥 Banker single 🏆 Spain - LaLiga · 🕒 17:30 UTC ⭐ Osasuna vs Villarreal 🎯 DC X/2 .33 📊 Win chance 76% ━━━━━━━━━━━━━━ 🎟️ D",
+      "translated": true,
+      "channel_weight": 0.5
+    },
+    {
+      "id": 24179,
+      "channel": "focuspredict",
+      "time": "2026-12-19 16:00",
+      "code": "周六013",
+      "key": "20261219_周六013",
+      "league": "英超",
+      "category": "推单",
+      "is_tip": true,
+      "match": "曼城 VS 赫尔城",
+      "chinese": "各位老友，今周六英超曼城对阵赫尔城（12-19 23:00）开赛。盘口1.26主胜倾向，主队曼城阵容基本稳，暂无伤停消息。机构只作预测，外盘稍微偏客队，建议买主胜。",
+      "original": "🎯 ACCA TIPS - 19-12-2026 Manchester City vs Hull City England: Premier League Prediction: Home (1.26) 🔗 View Details Worthing vs Gateshead England: National Lea",
+      "translated": true,
+      "channel_weight": 1.0
+    },
+    {
+      "id": 24199,
+      "channel": "sure2scoreprediction",
+      "time": "2026-12-19 16:03",
+      "code": "周六013",
+      "key": "20261219_周六013",
+      "league": "英超",
+      "category": "推单",
+      "is_tip": true,
+      "match": "曼城 VS 赫尔城",
+      "chinese": "周六013英超，曼城主场对赫尔城。外盘只给了个主胜方向，没开具体盘口水位，也没见资金异动。伤停首发没消息，按基本面曼城占优。建议小单试主胜，防平，别重注。",
+      "original": "🚀 🚀 🚀 FREE FOOTBALL TIPS 🚀 🚀 🚀 📅 19/12/2026 ⚽ Eredivisie Netherlands 🏳️ Excelsior vs AZ Alkmaar ✅ Prediction: AZ Alkmaar or Draw ⚽ England - Premier League 🏳️ M",
+      "translated": true,
+      "channel_weight": 0.5
+    },
+    {
+      "id": 23981,
+      "channel": "calciomercato",
+      "time": "2026-12-19 00:02",
+      "code": "周日015",
+      "key": "20261221_周日015",
+      "league": "意甲",
+      "category": "赛前军情",
+      "is_tip": false,
+      "match": "亚特兰大 VS 那不勒斯",
+      "chinese": "那不勒斯锋线焦瓦内大腿重度撕裂缺阵两三月，客战战力大打折扣。盘口利好主队亚特兰大，水位下调防热，首选主胜防平，小心客队摆大巴偷袭。",
+      "original": "🚑 🔵 Giovane ha rimediato una lesione di alto grado del bicipite femorale destro. ❌ L’attaccante del Napoli rischia 2-3 mesi di stop. ⚽️",
+      "translated": true,
+      "channel_weight": 0.5
+    },
+    {
+      "id": 24107,
+      "channel": "calciomercato",
+      "time": "2026-12-19 06:03",
+      "code": "周日015",
+      "key": "20261221_周日015",
+      "league": "意甲",
+      "category": "赛前军情",
+      "is_tip": false,
+      "match": "亚特兰大 VS 那不勒斯",
+      "chinese": "周日015意甲（亚特兰大）对阵（那不勒斯）前瞻：拉拉马尼（那不勒斯）与卢卡（那不勒斯）均缺阵，前者可能出售，盘口暂无明显变动，暂无明确胜负倾向。",
+      "original": "🚨 ULTIM’ORA: ❌ 🔵 Rrahmani e Lucca non sono presenti nel ritiro del Napoli : l’attaccante è totalmente fuori dal progetto mentre per il difensore il Napoli lo la",
+      "translated": true,
+      "channel_weight": 0.5
+    },
     {
       "id": 24230,
       "channel": "Upper90TipsFree",
@@ -108,21 +183,6 @@
       "channel_weight": 0.5
     },
     {
-      "id": 24199,
-      "channel": "sure2scoreprediction",
-      "time": "2026-12-19 16:03",
-      "code": "周六013",
-      "key": "20261219_周六013",
-      "league": "英超",
-      "category": "推单",
-      "is_tip": true,
-      "match": "曼城 VS 赫尔城",
-      "chinese": "周六013英超，曼城主场对赫尔城。外盘只给了个主胜方向，没开具体盘口水位，也没见资金异动。伤停首发没消息，按基本面曼城占优。建议小单试主胜，防平，别重注。",
-      "original": "🚀 🚀 🚀 FREE FOOTBALL TIPS 🚀 🚀 🚀 📅 19/12/2026 ⚽ Eredivisie Netherlands 🏳️ Excelsior vs AZ Alkmaar ✅ Prediction: AZ Alkmaar or Draw ⚽ England - Premier League 🏳️ M",
-      "translated": true,
-      "channel_weight": 0.5
-    },
-    {
       "id": 24085,
       "channel": "betiper_official",
       "time": "2026-12-19 05:16",
@@ -134,21 +194,6 @@
       "match": "罗马 VS 尤文图斯",
       "chinese": "兄弟们，周六凌晨罗马主场迎尤文。外盘高手Tó X力挺罗马主胜，欧赔2.00，收益率4%主打稳胆。原文未提伤停变阵，盘口层面暂无异动暗示。建议单选主胜，胆拖防3-1、2-1。",
       "original": "📊 Betiper Elite Picks — Recent Results: 🔹 Borac Banja Luka vs Riga (Riga) — ✅ Won @ 3.38 Daily profit: +$238 (based on flat $100 stakes) 🌟 Betiper Elite Picks —",
-      "translated": true,
-      "channel_weight": 0.5
-    },
-    {
-      "id": 24107,
-      "channel": "calciomercato",
-      "time": "2026-12-19 06:03",
-      "code": "周日015",
-      "key": "20261221_周日015",
-      "league": "意甲",
-      "category": "赛前军情",
-      "is_tip": false,
-      "match": "亚特兰大 VS 那不勒斯",
-      "chinese": "周日015意甲（亚特兰大）对阵（那不勒斯）前瞻：拉拉马尼（那不勒斯）与卢卡（那不勒斯）均缺阵，前者可能出售，盘口暂无明显变动，暂无明确胜负倾向。",
-      "original": "🚨 ULTIM’ORA: ❌ 🔵 Rrahmani e Lucca non sono presenti nel ritiro del Napoli : l’attaccante è totalmente fuori dal progetto mentre per il difensore il Napoli lo la",
       "translated": true,
       "channel_weight": 0.5
     },
@@ -3217,9 +3262,9 @@
   ],
   "health": {
     "stale": false,
-    "last_updated": "2026-12-19 19:33:38",
-    "last_nonempty_at": "2026-12-19 19:33:38",
-    "live_count": 14,
+    "last_updated": "2026-12-19 20:52:54",
+    "last_nonempty_at": "2026-12-19 20:52:54",
+    "live_count": 17,
     "archived_count": 200,
     "active_matches": 35,
     "llm_providers": [
@@ -3227,6 +3272,6 @@
       "openrouter"
     ],
     "fuzzy_index": true,
-    "checked_at": "2026-12-19 19:33:38"
+    "checked_at": "2026-12-19 20:52:54"
   }
 }
