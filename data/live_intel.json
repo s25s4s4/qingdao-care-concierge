@@ -1,37 +1,7 @@
 {
-  "updated_at": "2026-12-20 05:52:01",
-  "total_tips": 5,
+  "updated_at": "2026-12-20 06:12:04",
+  "total_tips": 3,
   "live_feed": [
-    {
-      "id": 24473,
-      "channel": "calciomercato",
-      "time": "2026-12-20 05:24",
-      "code": "周六019",
-      "key": "20261220_周六019",
-      "league": "意甲",
-      "category": "赛前军情",
-      "is_tip": false,
-      "match": "罗马 VS 尤文图斯",
-      "chinese": "周六19意甲，罗马（罗马）主场迎战尤文（尤文图斯），客队尤文图斯客场取三分，形势明显客胜，盘口已向客队倾斜，无伤病报告影响首发。",
-      "original": "🏆 SERIE A 🏆 16ª Giornata GOAL 🟡 Roma 0-3 Juventus ⚪ ⚽️ F. Conceicao 👟 - ⏱️ 79’ ⚽️",
-      "translated": true,
-      "channel_weight": 0.5
-    },
-    {
-      "id": 24085,
-      "channel": "betiper_official",
-      "time": "2026-12-19 05:16",
-      "code": "周六019",
-      "key": "20261220_周六019",
-      "league": "意甲",
-      "category": "推单",
-      "is_tip": true,
-      "match": "罗马 VS 尤文图斯",
-      "chinese": "兄弟们，周六凌晨罗马主场迎尤文。外盘高手Tó X力挺罗马主胜，欧赔2.00，收益率4%主打稳胆。原文未提伤停变阵，盘口层面暂无异动暗示。建议单选主胜，胆拖防3-1、2-1。",
-      "original": "📊 Betiper Elite Picks — Recent Results: 🔹 Borac Banja Luka vs Riga (Riga) — ✅ Won @ 3.38 Daily profit: +$238 (based on flat $100 stakes) 🌟 Betiper Elite Picks —",
-      "translated": true,
-      "channel_weight": 0.5
-    },
     {
       "id": 23981,
       "channel": "calciomercato",
@@ -79,6 +49,36 @@
     }
   ],
   "archived": [
+    {
+      "id": 24473,
+      "channel": "calciomercato",
+      "time": "2026-12-20 05:24",
+      "code": "周六019",
+      "key": "20261220_周六019",
+      "league": "意甲",
+      "category": "赛前军情",
+      "is_tip": false,
+      "match": "罗马 VS 尤文图斯",
+      "chinese": "周六19意甲，罗马（罗马）主场迎战尤文（尤文图斯），客队尤文图斯客场取三分，形势明显客胜，盘口已向客队倾斜，无伤病报告影响首发。",
+      "original": "🏆 SERIE A 🏆 16ª Giornata GOAL 🟡 Roma 0-3 Juventus ⚪ ⚽️ F. Conceicao 👟 - ⏱️ 79’ ⚽️",
+      "translated": true,
+      "channel_weight": 0.5
+    },
+    {
+      "id": 24085,
+      "channel": "betiper_official",
+      "time": "2026-12-19 05:16",
+      "code": "周六019",
+      "key": "20261220_周六019",
+      "league": "意甲",
+      "category": "推单",
+      "is_tip": true,
+      "match": "罗马 VS 尤文图斯",
+      "chinese": "兄弟们，周六凌晨罗马主场迎尤文。外盘高手Tó X力挺罗马主胜，欧赔2.00，收益率4%主打稳胆。原文未提伤停变阵，盘口层面暂无异动暗示。建议单选主胜，胆拖防3-1、2-1。",
+      "original": "📊 Betiper Elite Picks — Recent Results: 🔹 Borac Banja Luka vs Riga (Riga) — ✅ Won @ 3.38 Daily profit: +$238 (based on flat $100 stakes) 🌟 Betiper Elite Picks —",
+      "translated": true,
+      "channel_weight": 0.5
+    },
     {
       "id": 24229,
       "channel": "ibettingxx",
@@ -3048,50 +3048,20 @@
       "original": "🚨 🚨 🚨 🚨 🚨 🚨 Bournemouth -1 Handicap 🏴󠁧󠁢󠁥󠁮󠁧󠁿",
       "translated": true,
       "channel_weight": 0.5
-    },
-    {
-      "id": 19487,
-      "channel": "matchplug",
-      "time": "2026-12-05 21:06",
-      "code": "周六014",
-      "key": "20261205_周六014",
-      "league": "英超",
-      "category": "赛前军情",
-      "is_tip": false,
-      "match": "伯恩茅斯 VS 赫尔城",
-      "chinese": "伯恩茅斯主场迎赫尔城，机构开主胜1.42低水，力挺主队拿三分。没看到伤停消息，就不瞎编。盘口就是主胜赔偏低，机构态度明确，主胜方向，低水防平，谨慎跟。",
-      "original": "Bournemouth vs Hull City Premier League · 15:00 UTC Market: 1X2 - Win Draw Win Pick: 1 Odds: 1.42",
-      "translated": true,
-      "channel_weight": 0.5
-    },
-    {
-      "id": 19367,
-      "channel": "victorspredict",
-      "time": "2026-12-05 16:00",
-      "code": "周六016",
-      "key": "20261205_周六016",
-      "league": "挪超",
-      "category": "推单",
-      "is_tip": true,
-      "match": "奥勒松 VS 博德闪耀",
-      "chinese": "周六016挪超，奥勒松主场迎战博德闪耀。外盘直接给客胜，博德闪耀水位压到1.22，机构态度很明确，就是看好客队拿下。伤停阵容这边没信儿，资金面也平静没异动，方向就一个——客胜，照这个走。",
-      "original": "🏆 BANKER TIPS - 05-12-2026 Bayer Leverkusen vs Borussia Monchengladbach Germany: Bundesliga Prediction: Home (1.34) 🔗 View Details Aalesund vs Bodo/Glimt Norway",
-      "translated": true,
-      "channel_weight": 1.0
     }
   ],
   "health": {
     "stale": false,
-    "last_updated": "2026-12-20 05:52:01",
-    "last_nonempty_at": "2026-12-20 05:52:01",
-    "live_count": 5,
+    "last_updated": "2026-12-20 06:12:04",
+    "last_nonempty_at": "2026-12-20 06:12:04",
+    "live_count": 3,
     "archived_count": 200,
-    "active_matches": 22,
+    "active_matches": 21,
     "llm_providers": [
       "local",
       "openrouter"
     ],
     "fuzzy_index": true,
-    "checked_at": "2026-12-20 05:52:01"
+    "checked_at": "2026-12-20 06:12:04"
   }
 }
