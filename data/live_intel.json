@@ -1,7 +1,67 @@
 {
-  "updated_at": "2026-12-19 17:24:10",
-  "total_tips": 11,
+  "updated_at": "2026-12-19 18:23:12",
+  "total_tips": 13,
   "live_feed": [
+    {
+      "id": 23967,
+      "channel": "feedinco",
+      "time": "2026-12-18 23:05",
+      "code": "周六016",
+      "key": "20261220_周六016",
+      "league": "英超",
+      "category": "赛前军情",
+      "is_tip": false,
+      "match": "利物浦 VS 热刺",
+      "chinese": "外盘机构看好利物浦（主）不败，开出1X防冷门。萨拉赫领衔红军锋线完整，热刺后防伤兵满营客战乏力。亚盘主让退守水位偏浅，机构不防主胜，欧赔平局派奖明显。方向：主胜博胆，防平稳健。",
+      "original": "FEEDINCO.com Tips for Saturday, 19 December 1X - Barcelona - Real Sociedad 1X - Galatasaray Istanbul - Alanyaspor 1X - Liverpool - Tottenham 1X - Middlesbrough ",
+      "translated": true,
+      "channel_weight": 0.7931
+    },
+    {
+      "id": 24214,
+      "channel": "forepitch_tips",
+      "time": "2026-12-19 17:03",
+      "code": "周六016",
+      "key": "20261220_周六016",
+      "league": "英超",
+      "category": "赛前军情",
+      "is_tip": false,
+      "match": "利物浦 VS 热刺",
+      "chinese": "本周六016英超（利物浦）主场应战（热刺），模型倾向主胜，预计2:1，盘口水位偏高，机构坚定看好主队，外盘偏向主胜，时间12-20。",
+      "original": "⭐ Match of the day Liverpool — Tottenham Hotspur Premier League, 17:30 UTC Model: 1 57% · X 25% · 2 18% Most likely score: 2:1 Expected goals: 2.0–1.1 Form (las",
+      "translated": true,
+      "channel_weight": 0.5
+    },
+    {
+      "id": 23982,
+      "channel": "matchpreviews",
+      "time": "2026-12-18 23:45",
+      "code": "周六016",
+      "key": "20261220_周六016",
+      "league": "英超",
+      "category": "推单",
+      "is_tip": true,
+      "match": "利物浦 VS 热刺",
+      "chinese": "本场英超利物浦（红军）主场应战热刺（热刺），红军近期主胜强势，热刺客场受挫，盘口暂无明显异动，暂无伤病核心缺阵，主胜倾向稍高。",
+      "original": "Liverpool vs Tottenham — Premier League ⚽️ Saturday night under the lights at Anfield! The last time Liverpool lifted the Premier League title, it was a 5–1 dem",
+      "translated": true,
+      "channel_weight": 0.5
+    },
+    {
+      "id": 24154,
+      "channel": "betminesfootballpredictions",
+      "time": "2026-12-19 15:05",
+      "code": "周六015",
+      "key": "20261220_周六015",
+      "league": "意甲",
+      "category": "赛前军情",
+      "is_tip": false,
+      "match": "AC米兰 VS 科莫",
+      "chinese": "电报情报：米兰后防不稳，主推双方进球。帕斯、普利西奇状态正热，帕夫洛维奇定位球威胁大。原文无伤停盘口内幕，防平博胆。",
+      "original": "🔥 SATURDAY PREDICTIONS ⚽️ 🇮🇹 SASSUOLO – PARMA ● Half-time draw / Full-time draw 🤝 ● Esposito anytime goalscorer ⚽️ ● Bernabé to score or assist 🎯 🇮🇹 MILAN – COM",
+      "translated": true,
+      "channel_weight": 0.5
+    },
     {
       "id": 24200,
       "channel": "betminesfootballpredictions",
@@ -89,36 +149,6 @@
       "match": "布伦特 VS 纽卡斯尔",
       "chinese": "布伦特（布伦特福德）主胜50% 客胜22% 平局28%，盘口偏主胜，无伤停阵容变动，机构偏向布伦特，建议稍微支持主队，把握机会下注。",
       "original": "📋 Round preview 1 · X · 2 Premier League Brentford — Newcastle United: 50% · 28% · 22% AFC Bournemouth — Coventry City: 68% · 20% · 12% Leeds United — Fulham: 4",
-      "translated": true,
-      "channel_weight": 0.5
-    },
-    {
-      "id": 23967,
-      "channel": "feedinco",
-      "time": "2026-12-18 23:05",
-      "code": "周六016",
-      "key": "20261220_周六016",
-      "league": "英超",
-      "category": "赛前军情",
-      "is_tip": false,
-      "match": "利物浦 VS 热刺",
-      "chinese": "外盘机构看好利物浦（主）不败，开出1X防冷门。萨拉赫领衔红军锋线完整，热刺后防伤兵满营客战乏力。亚盘主让退守水位偏浅，机构不防主胜，欧赔平局派奖明显。方向：主胜博胆，防平稳健。",
-      "original": "FEEDINCO.com Tips for Saturday, 19 December 1X - Barcelona - Real Sociedad 1X - Galatasaray Istanbul - Alanyaspor 1X - Liverpool - Tottenham 1X - Middlesbrough ",
-      "translated": true,
-      "channel_weight": 0.7931
-    },
-    {
-      "id": 23982,
-      "channel": "matchpreviews",
-      "time": "2026-12-18 23:45",
-      "code": "周六016",
-      "key": "20261220_周六016",
-      "league": "英超",
-      "category": "推单",
-      "is_tip": true,
-      "match": "利物浦 VS 热刺",
-      "chinese": "本场英超利物浦（红军）主场应战热刺（热刺），红军近期主胜强势，热刺客场受挫，盘口暂无明显异动，暂无伤病核心缺阵，主胜倾向稍高。",
-      "original": "Liverpool vs Tottenham — Premier League ⚽️ Saturday night under the lights at Anfield! The last time Liverpool lifted the Premier League title, it was a 5–1 dem",
       "translated": true,
       "channel_weight": 0.5
     },
@@ -3172,9 +3202,9 @@
   ],
   "health": {
     "stale": false,
-    "last_updated": "2026-12-19 17:24:10",
-    "last_nonempty_at": "2026-12-19 17:24:10",
-    "live_count": 11,
+    "last_updated": "2026-12-19 18:23:12",
+    "last_nonempty_at": "2026-12-19 18:23:12",
+    "live_count": 13,
     "archived_count": 200,
     "active_matches": 36,
     "llm_providers": [
@@ -3182,6 +3212,6 @@
       "openrouter"
     ],
     "fuzzy_index": true,
-    "checked_at": "2026-12-19 17:24:10"
+    "checked_at": "2026-12-19 18:23:12"
   }
 }
