@@ -1,7 +1,37 @@
 {
-  "updated_at": "2026-12-20 06:12:04",
-  "total_tips": 3,
+  "updated_at": "2026-12-20 16:17:21",
+  "total_tips": 4,
   "live_feed": [
+    {
+      "id": 24539,
+      "channel": "football_predictions_ai",
+      "time": "2026-12-20 16:00",
+      "code": "周日011",
+      "key": "20261220_周日011",
+      "league": "西甲",
+      "category": "推单",
+      "is_tip": true,
+      "match": "塞尔塔 VS 马竞",
+      "chinese": "周日西甲，塞尔塔对马竞。外盘客让0.25，水1.32低，机构力挺马竞客场不败。马竞六连胜势头正猛，塞尔塔八点球全进但后防漏。看客队让球，防平局走盘。",
+      "original": "⚽ BET OF THE DAY 🇪🇸 La Liga 🆚 Celta Vigo vs Atletico Madrid 🕐 Sun, 20 Dec · 15:15 UTC 💡 Asian Handicap: Away -0.25 📊 Odds: 1.32 ✅ Confidence: 76% 📌 Match Facts ",
+      "translated": true,
+      "channel_weight": 0.5
+    },
+    {
+      "id": 23535,
+      "channel": "football_injuries",
+      "time": "2026-12-17 15:54",
+      "code": "周日011",
+      "key": "20261220_周日011",
+      "league": "西甲",
+      "category": "赛前军情",
+      "is_tip": false,
+      "match": "塞尔塔 VS 马竞",
+      "chinese": "马竞伤兵满营出征维戈！胡尔曼德大腿重伤赛季报销，索尔洛特、卢克曼、巴埃纳三将确定缺阵，阿尔瓦雷斯带伤赶工成疑。锋线残阵客战硬骨头塞尔塔，机构客让退守，首选平局防主胜，博胆塞尔塔受让不败。",
+      "original": "🔴 ⚪️ Пополнение в лазарете «Атлетико» перед выездом к «Сельте» в воскресенье: 🤕 Morten Hjulmand получил мышечную травму левого бедра во втором тайме кубкового м",
+      "translated": true,
+      "channel_weight": 0.5
+    },
     {
       "id": 23981,
       "channel": "calciomercato",
@@ -29,21 +59,6 @@
       "match": "亚特兰大 VS 那不勒斯",
       "chinese": "周日015意甲（亚特兰大）对阵（那不勒斯）前瞻：拉拉马尼（那不勒斯）与卢卡（那不勒斯）均缺阵，前者可能出售，盘口暂无明显变动，暂无明确胜负倾向。",
       "original": "🚨 ULTIM’ORA: ❌ 🔵 Rrahmani e Lucca non sono presenti nel ritiro del Napoli : l’attaccante è totalmente fuori dal progetto mentre per il difensore il Napoli lo la",
-      "translated": true,
-      "channel_weight": 0.5
-    },
-    {
-      "id": 23535,
-      "channel": "football_injuries",
-      "time": "2026-12-17 15:54",
-      "code": "周日011",
-      "key": "20261220_周日011",
-      "league": "西甲",
-      "category": "赛前军情",
-      "is_tip": false,
-      "match": "塞尔塔 VS 马竞",
-      "chinese": "马竞伤兵满营出征维戈！胡尔曼德大腿重伤赛季报销，索尔洛特、卢克曼、巴埃纳三将确定缺阵，阿尔瓦雷斯带伤赶工成疑。锋线残阵客战硬骨头塞尔塔，机构客让退守，首选平局防主胜，博胆塞尔塔受让不败。",
-      "original": "🔴 ⚪️ Пополнение в лазарете «Атлетико» перед выездом к «Сельте» в воскресенье: 🤕 Morten Hjulmand получил мышечную травму левого бедра во втором тайме кубкового м",
       "translated": true,
       "channel_weight": 0.5
     }
@@ -3052,16 +3067,16 @@
   ],
   "health": {
     "stale": false,
-    "last_updated": "2026-12-20 06:12:04",
-    "last_nonempty_at": "2026-12-20 06:12:04",
-    "live_count": 3,
+    "last_updated": "2026-12-20 16:17:21",
+    "last_nonempty_at": "2026-12-20 16:17:21",
+    "live_count": 4,
     "archived_count": 200,
-    "active_matches": 21,
+    "active_matches": 20,
     "llm_providers": [
       "local",
       "openrouter"
     ],
     "fuzzy_index": true,
-    "checked_at": "2026-12-20 06:12:04"
+    "checked_at": "2026-12-20 16:17:21"
   }
 }
