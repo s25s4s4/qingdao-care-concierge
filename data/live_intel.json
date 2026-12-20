@@ -1,21 +1,21 @@
 {
-  "updated_at": "2026-12-21 03:09:11",
-  "total_tips": 3,
+  "updated_at": "2026-12-21 04:50:03",
+  "total_tips": 4,
   "live_feed": [
     {
-      "id": 24696,
-      "channel": "feedinco",
-      "time": "2026-12-20 23:05",
-      "code": "周一003",
-      "key": "20261222_周一003",
-      "league": "英超",
+      "id": 24825,
+      "channel": "ibettingxx",
+      "time": "2026-12-21 04:08",
+      "code": "周日015",
+      "key": "20261221_周日015",
+      "league": "意甲",
       "category": "赛前军情",
       "is_tip": false,
-      "match": "切尔西 VS 维拉",
-      "chinese": "切尔西主场面对阿斯顿维拉，主胜或平局倾向，伤停无核心缺阵，首发基本不变，盘口微升显示机构偏好主队，投注宜稳住主胜或平局。",
-      "original": "FEEDINCO.com Tips for Monday, 21 December 1X - Trabzonspor - Kocaelispor 1X - U. Craiova - ASC Otelul Galati 2 - Rio Ave - Benfica O1.5 - Chelsea - Aston Villa ",
+      "match": "亚特兰大 VS 那不勒斯",
+      "chinese": "本场周日015意甲阿特兰大（阿特兰大）对阵（那不勒斯），开盘压力25%，盘口尚未公布，无明确胜负倾向，伤停与阵容未知，机构暂未显示资金动向，本场比赛预计激烈。",
+      "original": "🔴 LIVE WINDOW · 🔒 VIP ONLY 🏆 Italy - Serie A ▰▰▰▰▰▰▰▰▰▰▰▰▰▰ 🆚 Atalanta vs Napoli ⏱ 21' · ⚽ 0-1 · 📶 Pressure 25% 🔒 A live value window just opened. VIP members a",
       "translated": true,
-      "channel_weight": 0.7931
+      "channel_weight": 0.5
     },
     {
       "id": 23981,
@@ -46,6 +46,21 @@
       "original": "🚨 ULTIM’ORA: ❌ 🔵 Rrahmani e Lucca non sono presenti nel ritiro del Napoli : l’attaccante è totalmente fuori dal progetto mentre per il difensore il Napoli lo la",
       "translated": true,
       "channel_weight": 0.5
+    },
+    {
+      "id": 24696,
+      "channel": "feedinco",
+      "time": "2026-12-20 23:05",
+      "code": "周一003",
+      "key": "20261222_周一003",
+      "league": "英超",
+      "category": "赛前军情",
+      "is_tip": false,
+      "match": "切尔西 VS 维拉",
+      "chinese": "切尔西主场面对阿斯顿维拉，主胜或平局倾向，伤停无核心缺阵，首发基本不变，盘口微升显示机构偏好主队，投注宜稳住主胜或平局。",
+      "original": "FEEDINCO.com Tips for Monday, 21 December 1X - Trabzonspor - Kocaelispor 1X - U. Craiova - ASC Otelul Galati 2 - Rio Ave - Benfica O1.5 - Chelsea - Aston Villa ",
+      "translated": true,
+      "channel_weight": 0.7931
     }
   ],
   "archived": [
@@ -3052,16 +3067,16 @@
   ],
   "health": {
     "stale": false,
-    "last_updated": "2026-12-21 03:09:11",
-    "last_nonempty_at": "2026-12-21 03:09:11",
-    "live_count": 3,
+    "last_updated": "2026-12-21 04:50:03",
+    "last_nonempty_at": "2026-12-21 04:50:03",
+    "live_count": 4,
     "archived_count": 200,
-    "active_matches": 7,
+    "active_matches": 6,
     "llm_providers": [
       "local",
       "openrouter"
     ],
     "fuzzy_index": true,
-    "checked_at": "2026-12-21 03:09:11"
+    "checked_at": "2026-12-21 04:50:03"
   }
 }
