@@ -1,7 +1,54 @@
 {
-  "updated_at": "2026-12-21 02:33:26",
-  "total_tips": 7,
+  "updated_at": "2026-12-21 03:09:11",
+  "total_tips": 3,
   "live_feed": [
+    {
+      "id": 24696,
+      "channel": "feedinco",
+      "time": "2026-12-20 23:05",
+      "code": "周一003",
+      "key": "20261222_周一003",
+      "league": "英超",
+      "category": "赛前军情",
+      "is_tip": false,
+      "match": "切尔西 VS 维拉",
+      "chinese": "切尔西主场面对阿斯顿维拉，主胜或平局倾向，伤停无核心缺阵，首发基本不变，盘口微升显示机构偏好主队，投注宜稳住主胜或平局。",
+      "original": "FEEDINCO.com Tips for Monday, 21 December 1X - Trabzonspor - Kocaelispor 1X - U. Craiova - ASC Otelul Galati 2 - Rio Ave - Benfica O1.5 - Chelsea - Aston Villa ",
+      "translated": true,
+      "channel_weight": 0.7931
+    },
+    {
+      "id": 23981,
+      "channel": "calciomercato",
+      "time": "2026-12-19 00:02",
+      "code": "周日015",
+      "key": "20261221_周日015",
+      "league": "意甲",
+      "category": "赛前军情",
+      "is_tip": false,
+      "match": "亚特兰大 VS 那不勒斯",
+      "chinese": "那不勒斯锋线焦瓦内大腿重度撕裂缺阵两三月，客战战力大打折扣。盘口利好主队亚特兰大，水位下调防热，首选主胜防平，小心客队摆大巴偷袭。",
+      "original": "🚑 🔵 Giovane ha rimediato una lesione di alto grado del bicipite femorale destro. ❌ L’attaccante del Napoli rischia 2-3 mesi di stop. ⚽️",
+      "translated": true,
+      "channel_weight": 0.5
+    },
+    {
+      "id": 24107,
+      "channel": "calciomercato",
+      "time": "2026-12-19 06:03",
+      "code": "周日015",
+      "key": "20261221_周日015",
+      "league": "意甲",
+      "category": "赛前军情",
+      "is_tip": false,
+      "match": "亚特兰大 VS 那不勒斯",
+      "chinese": "周日015意甲（亚特兰大）对阵（那不勒斯）前瞻：拉拉马尼（那不勒斯）与卢卡（那不勒斯）均缺阵，前者可能出售，盘口暂无明显变动，暂无明确胜负倾向。",
+      "original": "🚨 ULTIM’ORA: ❌ 🔵 Rrahmani e Lucca non sono presenti nel ritiro del Napoli : l’attaccante è totalmente fuori dal progetto mentre per il difensore il Napoli lo la",
+      "translated": true,
+      "channel_weight": 0.5
+    }
+  ],
+  "archived": [
     {
       "id": 24565,
       "channel": "eaglepredict",
@@ -62,53 +109,6 @@
       "translated": true,
       "channel_weight": 0.5
     },
-    {
-      "id": 24696,
-      "channel": "feedinco",
-      "time": "2026-12-20 23:05",
-      "code": "周一003",
-      "key": "20261222_周一003",
-      "league": "英超",
-      "category": "赛前军情",
-      "is_tip": false,
-      "match": "切尔西 VS 维拉",
-      "chinese": "切尔西主场面对阿斯顿维拉，主胜或平局倾向，伤停无核心缺阵，首发基本不变，盘口微升显示机构偏好主队，投注宜稳住主胜或平局。",
-      "original": "FEEDINCO.com Tips for Monday, 21 December 1X - Trabzonspor - Kocaelispor 1X - U. Craiova - ASC Otelul Galati 2 - Rio Ave - Benfica O1.5 - Chelsea - Aston Villa ",
-      "translated": true,
-      "channel_weight": 0.7931
-    },
-    {
-      "id": 23981,
-      "channel": "calciomercato",
-      "time": "2026-12-19 00:02",
-      "code": "周日015",
-      "key": "20261221_周日015",
-      "league": "意甲",
-      "category": "赛前军情",
-      "is_tip": false,
-      "match": "亚特兰大 VS 那不勒斯",
-      "chinese": "那不勒斯锋线焦瓦内大腿重度撕裂缺阵两三月，客战战力大打折扣。盘口利好主队亚特兰大，水位下调防热，首选主胜防平，小心客队摆大巴偷袭。",
-      "original": "🚑 🔵 Giovane ha rimediato una lesione di alto grado del bicipite femorale destro. ❌ L’attaccante del Napoli rischia 2-3 mesi di stop. ⚽️",
-      "translated": true,
-      "channel_weight": 0.5
-    },
-    {
-      "id": 24107,
-      "channel": "calciomercato",
-      "time": "2026-12-19 06:03",
-      "code": "周日015",
-      "key": "20261221_周日015",
-      "league": "意甲",
-      "category": "赛前军情",
-      "is_tip": false,
-      "match": "亚特兰大 VS 那不勒斯",
-      "chinese": "周日015意甲（亚特兰大）对阵（那不勒斯）前瞻：拉拉马尼（那不勒斯）与卢卡（那不勒斯）均缺阵，前者可能出售，盘口暂无明显变动，暂无明确胜负倾向。",
-      "original": "🚨 ULTIM’ORA: ❌ 🔵 Rrahmani e Lucca non sono presenti nel ritiro del Napoli : l’attaccante è totalmente fuori dal progetto mentre per il difensore il Napoli lo la",
-      "translated": true,
-      "channel_weight": 0.5
-    }
-  ],
-  "archived": [
     {
       "id": 24539,
       "channel": "football_predictions_ai",
@@ -3048,80 +3048,20 @@
       "original": "🏆 SERIE A 🏆 14ª Giornata GOAL 🔴 Genoa 0-1 Torino 🟤 ⚽️ C. Casadei 👟 P. Comuzzo ⏱️ 13’ ⚽️",
       "translated": true,
       "channel_weight": 0.5
-    },
-    {
-      "id": 19730,
-      "channel": "betminesfootballpredictions",
-      "time": "2026-12-06 15:10",
-      "code": "周日006",
-      "key": "20261206_周日006",
-      "league": "意甲",
-      "category": "推单",
-      "is_tip": true,
-      "match": "热那亚 VS 都灵",
-      "chinese": "本场热那亚（热那亚）与都灵（都灵）预计全场和半场均为平局，关键球员可能破门，盘口维持平局倾向，机构态度稳健，无明显伤停与阵容变动。",
-      "original": "⚽ 🔥 TODAY’S FOOTBALL PREDICTIONS 🔥 ⚽ 🇮🇹 GENOA – TORINO 🎯 Half-time draw (X) 🎯 Full-time draw (X) ⚽ Osmanic to score ⚽ Simeone to score 🟨 Ellertsson to be booked",
-      "translated": true,
-      "channel_weight": 0.5
-    },
-    {
-      "id": 19377,
-      "channel": "freakbets",
-      "time": "2026-12-05 16:14",
-      "code": "周六023",
-      "key": "20261206_周六023",
-      "league": "英超",
-      "category": "赛前军情",
-      "is_tip": false,
-      "match": "布伦特 VS 曼城",
-      "chinese": "布伦特（布伦特）主场迎战曼城（曼城），周六凌晨4点开球，盘口暂无明显波动，目前没有伤病报告，首发阵容未知，投注请审慎，请把握时机。",
-      "original": "SATURDAY MENU IS SERVED 🔥 Wake up, Freaks. Today we don't watch football, we cash it. 💸 🏴󠁧󠁢󠁥󠁮󠁧󠁿 Chelsea 🆚 Liverpool 🔥 🇩🇪 Leverkusen 🆚 Gladbach 🏴󠁧󠁢󠁥󠁮󠁧󠁿 Man Unite",
-      "translated": true,
-      "channel_weight": 0.5
-    },
-    {
-      "id": 19529,
-      "channel": "prognozy",
-      "time": "2026-12-05 22:45",
-      "code": "周六023",
-      "key": "20261206_周六023",
-      "league": "英超",
-      "category": "赛前军情",
-      "is_tip": false,
-      "match": "布伦特 VS 曼城",
-      "chinese": "预测布伦特(布伦特)与曼城(曼城)战平且总进球超过1.5球，机构倾向平局大球，盘口水位稳定，目前无伤停报告，首发阵容保持不变，投注把握。",
-      "original": "⚡️ ПРОГНОЗ ПО ЛИНИИ #2 ⚽️ Брентфорд - Манчестер Сити ⚽️ ➡️ Прогноз на матч: Второй, Результат + Тотал. 2Х и ТБ (1.5) - Да 👍 Ставим тут: 🎫 Промокод: BANK Промоко",
-      "translated": true,
-      "channel_weight": 0.5
-    },
-    {
-      "id": 19519,
-      "channel": "stavki",
-      "time": "2026-12-05 22:45",
-      "code": "周六023",
-      "key": "20261206_周六023",
-      "league": "英超",
-      "category": "赛前军情",
-      "is_tip": false,
-      "match": "布伦特 VS 曼城",
-      "chinese": "周六023英超，布伦特福德主场迎战曼彻斯特城。情报就一条：看好客队不败，双选客胜带平；进球数走大，一点五球起步稳过。伤停没提，盘口也没见异动，光给个倾向，老哥们自个儿掂量。",
-      "original": "⚡️ ПРОГНОЗ ПО ЛИНИИ #2 ⚽️ Брентфорд - Манчестер Сити ⚽️ ➡️ Прогноз на матч: Второй, Результат + Тотал. 2Х и ТБ (1.5) - Да 👍 Ставим тут: 🎫 Промокод: BANK Промоко",
-      "translated": true,
-      "channel_weight": 0.5
     }
   ],
   "health": {
     "stale": false,
-    "last_updated": "2026-12-21 02:33:26",
-    "last_nonempty_at": "2026-12-21 02:33:26",
-    "live_count": 7,
+    "last_updated": "2026-12-21 03:09:11",
+    "last_nonempty_at": "2026-12-21 03:09:11",
+    "live_count": 3,
     "archived_count": 200,
-    "active_matches": 9,
+    "active_matches": 7,
     "llm_providers": [
       "local",
       "openrouter"
     ],
     "fuzzy_index": true,
-    "checked_at": "2026-12-21 02:33:26"
+    "checked_at": "2026-12-21 03:09:11"
   }
 }
