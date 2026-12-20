@@ -1,22 +1,7 @@
 {
-  "updated_at": "2026-12-20 23:42:07",
-  "total_tips": 9,
+  "updated_at": "2026-12-21 01:26:55",
+  "total_tips": 8,
   "live_feed": [
-    {
-      "id": 24690,
-      "channel": "calciomercato",
-      "time": "2026-12-20 22:30",
-      "code": "周日008",
-      "key": "20261220_周日008",
-      "league": "意甲",
-      "category": "赛前军情",
-      "is_tip": false,
-      "match": "威尼斯 VS 蒙扎",
-      "chinese": "周日008意甲威尼斯主场迎战蒙扎，比赛定于22:00开踢，当前盘口显示平局倾向，1-1战平，暂无伤停与阵容变动，机构态度稳健，盘口无明显异动。",
-      "original": "🏆 SERIE A 🏆 16ª Giornata GOAL 🟠 Venezia 1-1 Monza ⚪ ⚽️ E. Akinsanmiro 👟 M. Pessina ⏱️ 28’ ⚽️",
-      "translated": true,
-      "channel_weight": 0.5
-    },
     {
       "id": 24565,
       "channel": "eaglepredict",
@@ -139,6 +124,21 @@
     }
   ],
   "archived": [
+    {
+      "id": 24690,
+      "channel": "calciomercato",
+      "time": "2026-12-20 22:30",
+      "code": "周日008",
+      "key": "20261220_周日008",
+      "league": "意甲",
+      "category": "赛前军情",
+      "is_tip": false,
+      "match": "威尼斯 VS 蒙扎",
+      "chinese": "周日008意甲威尼斯主场迎战蒙扎，比赛定于22:00开踢，当前盘口显示平局倾向，1-1战平，暂无伤停与阵容变动，机构态度稳健，盘口无明显异动。",
+      "original": "🏆 SERIE A 🏆 16ª Giornata GOAL 🟠 Venezia 1-1 Monza ⚪ ⚽️ E. Akinsanmiro 👟 M. Pessina ⏱️ 28’ ⚽️",
+      "translated": true,
+      "channel_weight": 0.5
+    },
     {
       "id": 24628,
       "channel": "calciomercato",
@@ -3123,35 +3123,20 @@
       "original": "⭐ SUPER SINGLE TIP - 05-12-2026 Manchester United vs Coventry England: Premier League Prediction: Home (1.57) 🔗 View Details ⚠️ All predictions are informative ",
       "translated": true,
       "channel_weight": 1.0
-    },
-    {
-      "id": 19479,
-      "channel": "olimpbet",
-      "time": "2026-12-05 20:54",
-      "code": "周六013",
-      "key": "20261205_周六013",
-      "league": "英超",
-      "category": "赛前军情",
-      "is_tip": false,
-      "match": "曼联 VS 考文垂",
-      "chinese": "曼联坐镇老特拉福德迎战考文垂，球迷阻止团体巴士，比赛两小时后开打，目前暂无明确盘口倾向，伤病与轮换暂无消息，资金动向不明。",
-      "original": "😳 ФАНАТЫ «МЮ» НЕ ВЫПУСКАЮТ КОМАНДНЫЙ АВТОБУС С БАЗЫ Игроки и персонал до сих пор в Каррингтоне, а цель болельщиков — не пустить команду на «Олд Траффорд» 🫣 Пере",
-      "translated": true,
-      "channel_weight": 0.5
     }
   ],
   "health": {
     "stale": false,
-    "last_updated": "2026-12-20 23:42:07",
-    "last_nonempty_at": "2026-12-20 23:42:07",
-    "live_count": 9,
+    "last_updated": "2026-12-21 01:26:55",
+    "last_nonempty_at": "2026-12-21 01:26:55",
+    "live_count": 8,
     "archived_count": 200,
-    "active_matches": 17,
+    "active_matches": 11,
     "llm_providers": [
       "local",
       "openrouter"
     ],
     "fuzzy_index": true,
-    "checked_at": "2026-12-20 23:42:07"
+    "checked_at": "2026-12-21 01:26:55"
   }
 }
