@@ -1,7 +1,52 @@
 {
-  "updated_at": "2026-12-21 16:42:13",
-  "total_tips": 5,
+  "updated_at": "2026-12-21 17:14:46",
+  "total_tips": 7,
   "live_feed": [
+    {
+      "id": 24970,
+      "channel": "football_predictions_ai",
+      "time": "2026-12-21 17:00",
+      "code": "周一002",
+      "key": "20261222_周一002",
+      "league": "葡超",
+      "category": "赛前军情",
+      "is_tip": false,
+      "match": "里奥阿维 VS 本菲卡",
+      "chinese": "周一002葡超 本场比赛 里奥阿维（里奥阿维）主场迎战本菲卡（本菲卡），盘口1.41偏向主胜，但半场全场客胜概率高，客胜倾向明显，两队红牌风险皆在中上水平，机构对客胜信心强，建议关注客胜让球。",
+      "original": "🔥 HOT PICK 🇵🇹 Primeira Liga 🆚 Rio Ave vs Benfica 🕐 Mon, 21 Dec · 18:45 UTC 💡 Half Time / Full Time: Away/Away 📊 Odds: 1.41 ✅ Confidence: 71% 📌 Match Facts • Rio",
+      "translated": true,
+      "channel_weight": 0.5
+    },
+    {
+      "id": 24969,
+      "channel": "sure2scoreprediction",
+      "time": "2026-12-21 16:11",
+      "code": "周一004",
+      "key": "20261222_周一004",
+      "league": "西甲",
+      "category": "推单",
+      "is_tip": true,
+      "match": "毕尔巴鄂 VS 贝蒂斯",
+      "chinese": "本场西甲(毕尔巴鄂)主场应战(贝蒂斯)，盘口暂无明显动向，机构未明确倾向，暂无伤病与轮换信息，主胜或客胜未明，暂无让球大小球参考，投注把握请审慎。",
+      "original": "🚀 🚀 🚀 FREE FOOTBALL TIPS 🚀 🚀 🚀 📅 21/12/2026 ⚽ Spain - LaLiga 🏳️ Ath Bilbao vs Real Betis ✅ Prediction: Ath Bilbao or Real Betis ⚽ Azerbaijan: Premyer Liqa 🏳️ Im",
+      "translated": true,
+      "channel_weight": 0.5
+    },
+    {
+      "id": 24853,
+      "channel": "betiper_official",
+      "time": "2026-12-21 05:17",
+      "code": "周一004",
+      "key": "20261222_周一004",
+      "league": "西甲",
+      "category": "推单",
+      "is_tip": true,
+      "match": "毕尔巴鄂 VS 贝蒂斯",
+      "chinese": "毕尔巴鄂主场对贝蒂斯，外盘看好主队赢球，水2.16。周一西甲这场，机构态度偏主胜，方",
+      "original": "📊 Betiper Elite Picks — Recent Results: 🔹 Alverca vs GIL Vicente (GIL Vicente) — ✅ Won @ 2.76 🔹 Roma vs Juventus (Roma) — ❌ Lost @ 2.00 🔹 Cambuur vs Groningen (",
+      "translated": true,
+      "channel_weight": 0.5
+    },
     {
       "id": 24927,
       "channel": "feedinco",
@@ -61,21 +106,6 @@
       "original": "🎯 ACCA TIPS - 21-12-2026 Famalicao vs FC Porto Portugal: Primeira Liga Prediction: Away (1.47) 🔗 View Details Universitatea Craiova vs Otelul Romania: Liga I Pr",
       "translated": true,
       "channel_weight": 1.0
-    },
-    {
-      "id": 24853,
-      "channel": "betiper_official",
-      "time": "2026-12-21 05:17",
-      "code": "周一004",
-      "key": "20261222_周一004",
-      "league": "西甲",
-      "category": "推单",
-      "is_tip": true,
-      "match": "毕尔巴鄂 VS 贝蒂斯",
-      "chinese": "毕尔巴鄂主场对贝蒂斯，外盘看好主队赢球，水2.16。周一西甲这场，机构态度偏主胜，方",
-      "original": "📊 Betiper Elite Picks — Recent Results: 🔹 Alverca vs GIL Vicente (GIL Vicente) — ✅ Won @ 2.76 🔹 Roma vs Juventus (Roma) — ❌ Lost @ 2.00 🔹 Cambuur vs Groningen (",
-      "translated": true,
-      "channel_weight": 0.5
     }
   ],
   "archived": [
@@ -3082,9 +3112,9 @@
   ],
   "health": {
     "stale": false,
-    "last_updated": "2026-12-21 16:42:13",
-    "last_nonempty_at": "2026-12-21 16:42:13",
-    "live_count": 5,
+    "last_updated": "2026-12-21 17:14:46",
+    "last_nonempty_at": "2026-12-21 17:14:46",
+    "live_count": 7,
     "archived_count": 200,
     "active_matches": 5,
     "llm_providers": [
@@ -3092,6 +3122,6 @@
       "openrouter"
     ],
     "fuzzy_index": true,
-    "checked_at": "2026-12-21 16:42:13"
+    "checked_at": "2026-12-21 17:14:46"
   }
 }
