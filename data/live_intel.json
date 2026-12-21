@@ -1,7 +1,22 @@
 {
-  "updated_at": "2026-12-21 15:45:21",
-  "total_tips": 3,
+  "updated_at": "2026-12-21 16:06:52",
+  "total_tips": 4,
   "live_feed": [
+    {
+      "id": 24940,
+      "channel": "focuspredict",
+      "time": "2026-12-21 16:00",
+      "code": "周一005",
+      "key": "20261222_周一005",
+      "league": "葡超",
+      "category": "推单",
+      "is_tip": true,
+      "match": "法马利康 VS 波尔图",
+      "chinese": "本场葡超法马利康（法马利康）主场迎战波尔图（波尔图），机构给出客胜赔率1.47，盘口明显倾向客队，外盘资金流向客胜，伤停与阵容暂无报告。",
+      "original": "🎯 ACCA TIPS - 21-12-2026 Famalicao vs FC Porto Portugal: Primeira Liga Prediction: Away (1.47) 🔗 View Details Universitatea Craiova vs Otelul Romania: Liga I Pr",
+      "translated": true,
+      "channel_weight": 1.0
+    },
     {
       "id": 24696,
       "channel": "feedinco",
@@ -3052,9 +3067,9 @@
   ],
   "health": {
     "stale": false,
-    "last_updated": "2026-12-21 15:45:21",
-    "last_nonempty_at": "2026-12-21 15:45:21",
-    "live_count": 3,
+    "last_updated": "2026-12-21 16:06:52",
+    "last_nonempty_at": "2026-12-21 16:06:52",
+    "live_count": 4,
     "archived_count": 200,
     "active_matches": 5,
     "llm_providers": [
@@ -3062,6 +3077,6 @@
       "openrouter"
     ],
     "fuzzy_index": true,
-    "checked_at": "2026-12-21 15:45:21"
+    "checked_at": "2026-12-21 16:06:52"
   }
 }
