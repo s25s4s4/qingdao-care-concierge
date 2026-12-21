@@ -1,7 +1,22 @@
 {
-  "updated_at": "2026-12-22 00:06:48",
-  "total_tips": 9,
+  "updated_at": "2026-12-22 01:54:14",
+  "total_tips": 10,
   "live_feed": [
+    {
+      "id": 25089,
+      "channel": "forepitch_tips",
+      "time": "2026-12-22 00:20",
+      "code": "周一002",
+      "key": "20261222_周一002",
+      "league": "葡超",
+      "category": "赛前军情",
+      "is_tip": false,
+      "match": "里奥阿维 VS 本菲卡",
+      "chinese": "周一002葡超里奥阿维（本菲卡）客胜，预计全场进球数不超过4.5球，两队均有进球概率高达48%，机构倾向客胜且让球水位偏低。",
+      "original": "⚽ Primeira Liga · 21 December, 18:45 UTC Rio Ave — Benfica The model sees a clear edge. 🎯 Main pick: Under 4.5 goals · 65% Home 5% · Draw 12% · Away 83% · X2 95",
+      "translated": true,
+      "channel_weight": 0.5
+    },
     {
       "id": 25056,
       "channel": "bulletbetpredictions",
@@ -3142,9 +3157,9 @@
   ],
   "health": {
     "stale": false,
-    "last_updated": "2026-12-22 00:06:48",
-    "last_nonempty_at": "2026-12-22 00:06:48",
-    "live_count": 9,
+    "last_updated": "2026-12-22 01:54:14",
+    "last_nonempty_at": "2026-12-22 01:54:14",
+    "live_count": 10,
     "archived_count": 200,
     "active_matches": 4,
     "llm_providers": [
@@ -3152,6 +3167,6 @@
       "openrouter"
     ],
     "fuzzy_index": true,
-    "checked_at": "2026-12-22 00:06:48"
+    "checked_at": "2026-12-22 01:54:14"
   }
 }
