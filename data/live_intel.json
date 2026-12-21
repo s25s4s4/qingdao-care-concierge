@@ -1,21 +1,21 @@
 {
-  "updated_at": "2026-12-21 16:06:52",
-  "total_tips": 4,
+  "updated_at": "2026-12-21 16:42:13",
+  "total_tips": 5,
   "live_feed": [
     {
-      "id": 24940,
-      "channel": "focuspredict",
-      "time": "2026-12-21 16:00",
-      "code": "周一005",
-      "key": "20261222_周一005",
-      "league": "葡超",
-      "category": "推单",
-      "is_tip": true,
-      "match": "法马利康 VS 波尔图",
-      "chinese": "本场葡超法马利康（法马利康）主场迎战波尔图（波尔图），机构给出客胜赔率1.47，盘口明显倾向客队，外盘资金流向客胜，伤停与阵容暂无报告。",
-      "original": "🎯 ACCA TIPS - 21-12-2026 Famalicao vs FC Porto Portugal: Primeira Liga Prediction: Away (1.47) 🔗 View Details Universitatea Craiova vs Otelul Romania: Liga I Pr",
+      "id": 24927,
+      "channel": "feedinco",
+      "time": "2026-12-21 15:05",
+      "code": "周一003",
+      "key": "20261222_周一003",
+      "league": "英超",
+      "category": "赛前军情",
+      "is_tip": false,
+      "match": "切尔西 VS 维拉",
+      "chinese": "周一003英超（04:00开球）切尔西（蓝军）对维拉（维拉），盘口暂无明确走向，无伤停与阵容变动，机构暂无资金倾向，本场焦点对决本场比赛。",
+      "original": "🔥 Hot Football Picks for Today 🇵🇹 Portugal. Primeira Liga Rio Ave vs Benfica 🇹🇷 Turkey. SuperLiga Trabzonspor vs Kocaelispor 🇬🇧 England. Premier League Chelsea ",
       "translated": true,
-      "channel_weight": 1.0
+      "channel_weight": 0.7931
     },
     {
       "id": 24696,
@@ -46,6 +46,21 @@
       "original": "⚽ 🔥 JADWAL PERTANDINGAN SEPAK BOLA TERBARU! Siapkan dirimu untuk menyaksikan pertandingan seru dari liga-liga top dunia! 🏆 📅 SENIN, 21 DESEMBER 2026 🇮🇩 Isenmula",
       "translated": true,
       "channel_weight": 0.5
+    },
+    {
+      "id": 24940,
+      "channel": "focuspredict",
+      "time": "2026-12-21 16:00",
+      "code": "周一005",
+      "key": "20261222_周一005",
+      "league": "葡超",
+      "category": "推单",
+      "is_tip": true,
+      "match": "法马利康 VS 波尔图",
+      "chinese": "本场葡超法马利康（法马利康）主场迎战波尔图（波尔图），机构给出客胜赔率1.47，盘口明显倾向客队，外盘资金流向客胜，伤停与阵容暂无报告。",
+      "original": "🎯 ACCA TIPS - 21-12-2026 Famalicao vs FC Porto Portugal: Primeira Liga Prediction: Away (1.47) 🔗 View Details Universitatea Craiova vs Otelul Romania: Liga I Pr",
+      "translated": true,
+      "channel_weight": 1.0
     },
     {
       "id": 24853,
@@ -3067,9 +3082,9 @@
   ],
   "health": {
     "stale": false,
-    "last_updated": "2026-12-21 16:06:52",
-    "last_nonempty_at": "2026-12-21 16:06:52",
-    "live_count": 4,
+    "last_updated": "2026-12-21 16:42:13",
+    "last_nonempty_at": "2026-12-21 16:42:13",
+    "live_count": 5,
     "archived_count": 200,
     "active_matches": 5,
     "llm_providers": [
@@ -3077,6 +3092,6 @@
       "openrouter"
     ],
     "fuzzy_index": true,
-    "checked_at": "2026-12-21 16:06:52"
+    "checked_at": "2026-12-21 16:42:13"
   }
 }
