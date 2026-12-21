@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-21 06:04:18",
-  "total_tips": 1,
+  "updated_at": "2026-12-21 15:45:21",
+  "total_tips": 3,
   "live_feed": [
     {
       "id": 24696,
@@ -16,6 +16,36 @@
       "original": "FEEDINCO.com Tips for Monday, 21 December 1X - Trabzonspor - Kocaelispor 1X - U. Craiova - ASC Otelul Galati 2 - Rio Ave - Benfica O1.5 - Chelsea - Aston Villa ",
       "translated": true,
       "channel_weight": 0.7931
+    },
+    {
+      "id": 24907,
+      "channel": "pionbetofficial",
+      "time": "2026-12-21 12:59",
+      "code": "周一003",
+      "key": "20261222_周一003",
+      "league": "英超",
+      "category": "赛前军情",
+      "is_tip": false,
+      "match": "切尔西 VS 维拉",
+      "chinese": "周一04:00开球，切尔西（蓝军）对阵维拉（维拉），目前没有给出胜负方向，伤停名单和首发变动未提及，盘口与机构态度亦未透露。",
+      "original": "⚽ 🔥 JADWAL PERTANDINGAN SEPAK BOLA TERBARU! Siapkan dirimu untuk menyaksikan pertandingan seru dari liga-liga top dunia! 🏆 📅 SENIN, 21 DESEMBER 2026 🇮🇩 Isenmula",
+      "translated": true,
+      "channel_weight": 0.5
+    },
+    {
+      "id": 24853,
+      "channel": "betiper_official",
+      "time": "2026-12-21 05:17",
+      "code": "周一004",
+      "key": "20261222_周一004",
+      "league": "西甲",
+      "category": "推单",
+      "is_tip": true,
+      "match": "毕尔巴鄂 VS 贝蒂斯",
+      "chinese": "毕尔巴鄂主场对贝蒂斯，外盘看好主队赢球，水2.16。周一西甲这场，机构态度偏主胜，方",
+      "original": "📊 Betiper Elite Picks — Recent Results: 🔹 Alverca vs GIL Vicente (GIL Vicente) — ✅ Won @ 2.76 🔹 Roma vs Juventus (Roma) — ❌ Lost @ 2.00 🔹 Cambuur vs Groningen (",
+      "translated": true,
+      "channel_weight": 0.5
     }
   ],
   "archived": [
@@ -3022,9 +3052,9 @@
   ],
   "health": {
     "stale": false,
-    "last_updated": "2026-12-21 06:04:18",
-    "last_nonempty_at": "2026-12-21 06:04:18",
-    "live_count": 1,
+    "last_updated": "2026-12-21 15:45:21",
+    "last_nonempty_at": "2026-12-21 15:45:21",
+    "live_count": 3,
     "archived_count": 200,
     "active_matches": 5,
     "llm_providers": [
@@ -3032,6 +3062,6 @@
       "openrouter"
     ],
     "fuzzy_index": true,
-    "checked_at": "2026-12-21 06:04:18"
+    "checked_at": "2026-12-21 15:45:21"
   }
 }
