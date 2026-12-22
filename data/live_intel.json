@@ -1,7 +1,22 @@
 {
-  "updated_at": "2026-12-22 21:21:41",
-  "total_tips": 5,
+  "updated_at": "2026-12-23 03:18:54",
+  "total_tips": 6,
   "live_feed": [
+    {
+      "id": 25407,
+      "channel": "forepitch_tips",
+      "time": "2026-12-23 01:33",
+      "code": "周二002",
+      "key": "20261223_周二002",
+      "league": "意超杯",
+      "category": "推单·已开赛",
+      "is_tip": true,
+      "match": "国际米兰 VS 拉齐奥",
+      "chinese": "兄弟们，意超杯国米对拉齐奥，外盘模型明显偏国米不败，主胜概率大，看好小球2.5以下，比分2比1。暂无伤停消息，机构态度倾向主队，盘口随时可能变动，临场再定。",
+      "original": "⚽ SUPITA · 22 December, 20:00 UTC Inter — Lazio The odds lean one way. 🎯 Main pick: Inter under 2.5 goals · 67% Home 59% · Draw 23% · Away 19% · 1X 81% Over 2.5",
+      "translated": true,
+      "channel_weight": 0.5
+    },
     {
       "id": 25328,
       "channel": "TipstrrTips",
@@ -3082,9 +3097,9 @@
   ],
   "health": {
     "stale": false,
-    "last_updated": "2026-12-22 21:21:41",
-    "last_nonempty_at": "2026-12-22 21:21:41",
-    "live_count": 5,
+    "last_updated": "2026-12-23 03:18:54",
+    "last_nonempty_at": "2026-12-23 03:18:54",
+    "live_count": 6,
     "archived_count": 200,
     "active_matches": 3,
     "llm_providers": [
@@ -3092,6 +3107,6 @@
       "openrouter"
     ],
     "fuzzy_index": true,
-    "checked_at": "2026-12-22 21:21:41"
+    "checked_at": "2026-12-23 03:18:54"
   }
 }
