@@ -1,7 +1,23 @@
 {
-  "updated_at": "2026-12-22 10:00:46",
-  "total_tips": 0,
-  "live_feed": [],
+  "updated_at": "2026-12-22 12:02:54",
+  "total_tips": 1,
+  "live_feed": [
+    {
+      "id": 25070,
+      "channel": "feedinco",
+      "time": "2026-12-21 23:05",
+      "code": "周二001",
+      "key": "20261223_周二001",
+      "league": "葡超",
+      "category": "赛前军情",
+      "is_tip": false,
+      "match": "布拉加 VS 维塞乌",
+      "chinese": "外盘网站FEEDINCO推荐布拉加主场不败（1X），双选防平方向。原文未提伤停水位及资金流向，纯机构观点参考，杯赛单场谨防冷门，建议主胜博胆防平。",
+      "original": "FEEDINCO.com Tips for Tuesday, 22 December 1X - National Bank - El Qanah FC 1X - SC Braga - Academico de Viseu FC O1.5 - Goa - Mohun Bagan U3.5 - Abo Qair Semad",
+      "translated": true,
+      "channel_weight": 0.7931
+    }
+  ],
   "archived": [
     {
       "id": 24927,
@@ -3006,16 +3022,16 @@
   ],
   "health": {
     "stale": false,
-    "last_updated": "2026-12-22 10:00:46",
-    "last_nonempty_at": "2026-12-22 09:30:46",
-    "live_count": 0,
+    "last_updated": "2026-12-22 12:02:54",
+    "last_nonempty_at": "2026-12-22 12:02:54",
+    "live_count": 1,
     "archived_count": 200,
-    "active_matches": 55,
+    "active_matches": 3,
     "llm_providers": [
       "local",
       "openrouter"
     ],
     "fuzzy_index": true,
-    "checked_at": "2026-12-22 10:00:46"
+    "checked_at": "2026-12-22 12:02:54"
   }
 }
