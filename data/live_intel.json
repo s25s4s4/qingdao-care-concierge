@@ -1,7 +1,52 @@
 {
-  "updated_at": "2026-12-23 03:18:54",
-  "total_tips": 6,
+  "updated_at": "2026-12-23 04:18:06",
+  "total_tips": 7,
   "live_feed": [
+    {
+      "id": 25257,
+      "channel": "focuspredict",
+      "time": "2026-12-22 16:00",
+      "code": "周二001",
+      "key": "20261223_周二001",
+      "league": "葡超",
+      "category": "推单",
+      "is_tip": true,
+      "match": "布拉加 VS 维塞乌",
+      "chinese": "店里老客听好了，周二葡超布拉加主场迎维塞乌。机构开主胜1.44，水位偏低，力挺主队。阵容未见重大变动，布拉加主场强势，看主胜，小心防平。",
+      "original": "🎯 ACCA TIPS - 22-12-2026 SC Braga vs Academico Viseu Portugal: Primeira Liga Prediction: Home (1.44) 🔗 View Details ES Tunis vs ES Zarzis Tunisia: Ligue 1 Predi",
+      "translated": true,
+      "channel_weight": 1.0
+    },
+    {
+      "id": 25070,
+      "channel": "feedinco",
+      "time": "2026-12-21 23:05",
+      "code": "周二001",
+      "key": "20261223_周二001",
+      "league": "葡超",
+      "category": "赛前军情",
+      "is_tip": false,
+      "match": "布拉加 VS 维塞乌",
+      "chinese": "外盘网站FEEDINCO推荐布拉加主场不败（1X），双选防平方向。原文未提伤停水位及资金流向，纯机构观点参考，杯赛单场谨防冷门，建议主胜博胆防平。",
+      "original": "FEEDINCO.com Tips for Tuesday, 22 December 1X - National Bank - El Qanah FC 1X - SC Braga - Academico de Viseu FC O1.5 - Goa - Mohun Bagan U3.5 - Abo Qair Semad",
+      "translated": true,
+      "channel_weight": 0.7931
+    },
+    {
+      "id": 25380,
+      "channel": "football_predictions_ai",
+      "time": "2026-12-23 01:00",
+      "code": "周二001",
+      "key": "20261223_周二001",
+      "league": "葡超",
+      "category": "赛前军情",
+      "is_tip": false,
+      "match": "布拉加 VS 维塞乌",
+      "chinese": "机构开1.35挺主胜，布拉加点球全中零封强，维塞乌红牌王不稳。无伤停变阵内幕，盘口平稳无异动，单博主胜防平。",
+      "original": "🔥 HOT PICK 🇵🇹 Primeira Liga 🆚 SC Braga vs Academico Viseu 🕐 Tue, 22 Dec · 18:45 UTC 💡 Match Result: Home Win 📊 Odds: 1.35 ✅ Confidence: 66% 📌 Match Facts • Prim",
+      "translated": true,
+      "channel_weight": 0.5
+    },
     {
       "id": 25407,
       "channel": "forepitch_tips",
@@ -61,36 +106,6 @@
       "original": "🏆 ITALIAN SUPER CUP – PREDICTIONS 🏆 🔥 A big clash between the Nerazzurri and the Biancocelesti, with the final trophy of 2026 up for grabs! 🎯 OUR PREDICTIONS: 🏆",
       "translated": true,
       "channel_weight": 0.5
-    },
-    {
-      "id": 25257,
-      "channel": "focuspredict",
-      "time": "2026-12-22 16:00",
-      "code": "周二001",
-      "key": "20261223_周二001",
-      "league": "葡超",
-      "category": "推单",
-      "is_tip": true,
-      "match": "布拉加 VS 维塞乌",
-      "chinese": "店里老客听好了，周二葡超布拉加主场迎维塞乌。机构开主胜1.44，水位偏低，力挺主队。阵容未见重大变动，布拉加主场强势，看主胜，小心防平。",
-      "original": "🎯 ACCA TIPS - 22-12-2026 SC Braga vs Academico Viseu Portugal: Primeira Liga Prediction: Home (1.44) 🔗 View Details ES Tunis vs ES Zarzis Tunisia: Ligue 1 Predi",
-      "translated": true,
-      "channel_weight": 1.0
-    },
-    {
-      "id": 25070,
-      "channel": "feedinco",
-      "time": "2026-12-21 23:05",
-      "code": "周二001",
-      "key": "20261223_周二001",
-      "league": "葡超",
-      "category": "赛前军情",
-      "is_tip": false,
-      "match": "布拉加 VS 维塞乌",
-      "chinese": "外盘网站FEEDINCO推荐布拉加主场不败（1X），双选防平方向。原文未提伤停水位及资金流向，纯机构观点参考，杯赛单场谨防冷门，建议主胜博胆防平。",
-      "original": "FEEDINCO.com Tips for Tuesday, 22 December 1X - National Bank - El Qanah FC 1X - SC Braga - Academico de Viseu FC O1.5 - Goa - Mohun Bagan U3.5 - Abo Qair Semad",
-      "translated": true,
-      "channel_weight": 0.7931
     }
   ],
   "archived": [
@@ -3097,9 +3112,9 @@
   ],
   "health": {
     "stale": false,
-    "last_updated": "2026-12-23 03:18:54",
-    "last_nonempty_at": "2026-12-23 03:18:54",
-    "live_count": 6,
+    "last_updated": "2026-12-23 04:18:06",
+    "last_nonempty_at": "2026-12-23 04:18:06",
+    "live_count": 7,
     "archived_count": 200,
     "active_matches": 3,
     "llm_providers": [
@@ -3107,6 +3122,6 @@
       "openrouter"
     ],
     "fuzzy_index": true,
-    "checked_at": "2026-12-23 03:18:54"
+    "checked_at": "2026-12-23 04:18:06"
   }
 }
