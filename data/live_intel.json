@@ -1,49 +1,19 @@
 {
-  "updated_at": "2026-12-23 04:18:06",
+  "updated_at": "2026-12-23 05:06:16",
   "total_tips": 7,
   "live_feed": [
     {
-      "id": 25257,
-      "channel": "focuspredict",
-      "time": "2026-12-22 16:00",
-      "code": "周二001",
-      "key": "20261223_周二001",
-      "league": "葡超",
-      "category": "推单",
-      "is_tip": true,
-      "match": "布拉加 VS 维塞乌",
-      "chinese": "店里老客听好了，周二葡超布拉加主场迎维塞乌。机构开主胜1.44，水位偏低，力挺主队。阵容未见重大变动，布拉加主场强势，看主胜，小心防平。",
-      "original": "🎯 ACCA TIPS - 22-12-2026 SC Braga vs Academico Viseu Portugal: Primeira Liga Prediction: Home (1.44) 🔗 View Details ES Tunis vs ES Zarzis Tunisia: Ligue 1 Predi",
-      "translated": true,
-      "channel_weight": 1.0
-    },
-    {
-      "id": 25070,
-      "channel": "feedinco",
-      "time": "2026-12-21 23:05",
-      "code": "周二001",
-      "key": "20261223_周二001",
-      "league": "葡超",
+      "id": 25435,
+      "channel": "ibettingxx",
+      "time": "2026-12-23 04:29",
+      "code": "周二002",
+      "key": "20261223_周二002",
+      "league": "意超杯",
       "category": "赛前军情",
       "is_tip": false,
-      "match": "布拉加 VS 维塞乌",
-      "chinese": "外盘网站FEEDINCO推荐布拉加主场不败（1X），双选防平方向。原文未提伤停水位及资金流向，纯机构观点参考，杯赛单场谨防冷门，建议主胜博胆防平。",
-      "original": "FEEDINCO.com Tips for Tuesday, 22 December 1X - National Bank - El Qanah FC 1X - SC Braga - Academico de Viseu FC O1.5 - Goa - Mohun Bagan U3.5 - Abo Qair Semad",
-      "translated": true,
-      "channel_weight": 0.7931
-    },
-    {
-      "id": 25380,
-      "channel": "football_predictions_ai",
-      "time": "2026-12-23 01:00",
-      "code": "周二001",
-      "key": "20261223_周二001",
-      "league": "葡超",
-      "category": "赛前军情",
-      "is_tip": false,
-      "match": "布拉加 VS 维塞乌",
-      "chinese": "机构开1.35挺主胜，布拉加点球全中零封强，维塞乌红牌王不稳。无伤停变阵内幕，盘口平稳无异动，单博主胜防平。",
-      "original": "🔥 HOT PICK 🇵🇹 Primeira Liga 🆚 SC Braga vs Academico Viseu 🕐 Tue, 22 Dec · 18:45 UTC 💡 Match Result: Home Win 📊 Odds: 1.35 ✅ Confidence: 66% 📌 Match Facts • Prim",
+      "match": "国际米兰 VS 拉齐奥",
+      "chinese": "周二002意超杯（国际米兰）对（拉齐奥），开赛最新四点零零。盘口暂无明确水位，专属窗口新开，机构偏向，暂无伤停与首发变动。",
+      "original": "🔴 LIVE WINDOW · 🔒 VIP ONLY 🏆 Italy - Supercoppa Italiana - Final ▰▰▰▰▰▰▰▰▰▰▰▰▰▰ 🆚 Inter Milan vs Lazio ⏱ 22' · ⚽ 0-0 · 📶 Pressure 24% 🔒 A live value window just",
       "translated": true,
       "channel_weight": 0.5
     },
@@ -93,6 +63,53 @@
       "channel_weight": 0.5
     },
     {
+      "id": 25257,
+      "channel": "focuspredict",
+      "time": "2026-12-22 16:00",
+      "code": "周二001",
+      "key": "20261223_周二001",
+      "league": "葡超",
+      "category": "推单",
+      "is_tip": true,
+      "match": "布拉加 VS 维塞乌",
+      "chinese": "店里老客听好了，周二葡超布拉加主场迎维塞乌。机构开主胜1.44，水位偏低，力挺主队。阵容未见重大变动，布拉加主场强势，看主胜，小心防平。",
+      "original": "🎯 ACCA TIPS - 22-12-2026 SC Braga vs Academico Viseu Portugal: Primeira Liga Prediction: Home (1.44) 🔗 View Details ES Tunis vs ES Zarzis Tunisia: Ligue 1 Predi",
+      "translated": true,
+      "channel_weight": 1.0
+    },
+    {
+      "id": 25070,
+      "channel": "feedinco",
+      "time": "2026-12-21 23:05",
+      "code": "周二001",
+      "key": "20261223_周二001",
+      "league": "葡超",
+      "category": "赛前军情",
+      "is_tip": false,
+      "match": "布拉加 VS 维塞乌",
+      "chinese": "外盘网站FEEDINCO推荐布拉加主场不败（1X），双选防平方向。原文未提伤停水位及资金流向，纯机构观点参考，杯赛单场谨防冷门，建议主胜博胆防平。",
+      "original": "FEEDINCO.com Tips for Tuesday, 22 December 1X - National Bank - El Qanah FC 1X - SC Braga - Academico de Viseu FC O1.5 - Goa - Mohun Bagan U3.5 - Abo Qair Semad",
+      "translated": true,
+      "channel_weight": 0.7931
+    },
+    {
+      "id": 25380,
+      "channel": "football_predictions_ai",
+      "time": "2026-12-23 01:00",
+      "code": "周二001",
+      "key": "20261223_周二001",
+      "league": "葡超",
+      "category": "赛前军情",
+      "is_tip": false,
+      "match": "布拉加 VS 维塞乌",
+      "chinese": "机构开1.35挺主胜，布拉加点球全中零封强，维塞乌红牌王不稳。无伤停变阵内幕，盘口平稳无异动，单博主胜防平。",
+      "original": "🔥 HOT PICK 🇵🇹 Primeira Liga 🆚 SC Braga vs Academico Viseu 🕐 Tue, 22 Dec · 18:45 UTC 💡 Match Result: Home Win 📊 Odds: 1.35 ✅ Confidence: 66% 📌 Match Facts • Prim",
+      "translated": true,
+      "channel_weight": 0.5
+    }
+  ],
+  "archived": [
+    {
       "id": 25254,
       "channel": "betminesfootballpredictions",
       "time": "2026-12-22 15:35",
@@ -106,9 +123,7 @@
       "original": "🏆 ITALIAN SUPER CUP – PREDICTIONS 🏆 🔥 A big clash between the Nerazzurri and the Biancocelesti, with the final trophy of 2026 up for grabs! 🎯 OUR PREDICTIONS: 🏆",
       "translated": true,
       "channel_weight": 0.5
-    }
-  ],
-  "archived": [
+    },
     {
       "id": 24927,
       "channel": "feedinco",
@@ -3093,27 +3108,12 @@
       "original": "‌ 💡 ¡Nueva Apuesta! 💡 LaLiga EA Sports/LaLiga Hypermotion: At. Madrid – Betis / Girona – Valladolid Tipster: Jon_Astu_86",
       "translated": true,
       "channel_weight": 0.5
-    },
-    {
-      "id": 19733,
-      "channel": "victorspredict",
-      "time": "2026-12-06 16:00",
-      "code": "周日020",
-      "key": "20261207_周日020",
-      "league": "意甲",
-      "category": "推单·已开赛",
-      "is_tip": true,
-      "match": "AC米兰 VS 帕尔马",
-      "chinese": "周日零二零意甲AC米兰对帕尔马，情报只给大小球方向：全场大于二点五球，参考水位一点六二。伤停与资金面暂无实料，别硬跟，临场再看盘口。",
-      "original": "⭐ SUPER SINGLE TIP - 06-12-2026 AC Milan vs Parma Italy: Serie A Prediction: Over 2.5 (1.62) 🔗 View Details ⚠️ All predictions are informative only. No guarante",
-      "translated": true,
-      "channel_weight": 1.0
     }
   ],
   "health": {
     "stale": false,
-    "last_updated": "2026-12-23 04:18:06",
-    "last_nonempty_at": "2026-12-23 04:18:06",
+    "last_updated": "2026-12-23 05:06:16",
+    "last_nonempty_at": "2026-12-23 05:06:16",
     "live_count": 7,
     "archived_count": 200,
     "active_matches": 3,
@@ -3122,6 +3122,6 @@
       "openrouter"
     ],
     "fuzzy_index": true,
-    "checked_at": "2026-12-23 04:18:06"
+    "checked_at": "2026-12-23 05:06:16"
   }
 }
