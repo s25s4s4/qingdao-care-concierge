@@ -1,7 +1,37 @@
 {
-  "updated_at": "2026-12-22 16:07:54",
-  "total_tips": 3,
+  "updated_at": "2026-12-22 17:28:10",
+  "total_tips": 4,
   "live_feed": [
+    {
+      "id": 25253,
+      "channel": "olimpbet",
+      "time": "2026-12-22 15:04",
+      "code": "周二002",
+      "key": "20261223_周二002",
+      "league": "意超杯",
+      "category": "赛前军情",
+      "is_tip": false,
+      "match": "国际米兰 VS 拉齐奥",
+      "chinese": "意超杯国米对拉齐奥，加图索执教六年无冠，拉齐奥却正值巅峰。外盘开4.58高赔，机构不看好客队。看好拉齐奥客胜，防平。",
+      "original": "😎 ХОККЕЙ, БАСКЕТ И СУПЕРКУБОК ИТАЛИИ — СЕГОДНЯ ГРУЗИМ НА ЭТО! 👉 В двух прошлых зарубах «Торпедо» и СКА пробивался ТБ (5.5). 2.13 на ещё один голевой матч 👉 ЦСКА",
+      "translated": true,
+      "channel_weight": 0.5
+    },
+    {
+      "id": 25254,
+      "channel": "betminesfootballpredictions",
+      "time": "2026-12-22 15:35",
+      "code": "周二002",
+      "key": "20261223_周二002",
+      "league": "意超杯",
+      "category": "推单",
+      "is_tip": true,
+      "match": "国际米兰 VS 拉齐奥",
+      "chinese": "意超杯，国际米兰碰拉齐奥。看国际米兰赢，主胜方向稳。双方进球，别看小球。劳塔罗、弗拉泰西进球预期高，可重点关注。让球首选国米。",
+      "original": "🏆 ITALIAN SUPER CUP – PREDICTIONS 🏆 🔥 A big clash between the Nerazzurri and the Biancocelesti, with the final trophy of 2026 up for grabs! 🎯 OUR PREDICTIONS: 🏆",
+      "translated": true,
+      "channel_weight": 0.5
+    },
     {
       "id": 25257,
       "channel": "focuspredict",
@@ -31,21 +61,6 @@
       "original": "FEEDINCO.com Tips for Tuesday, 22 December 1X - National Bank - El Qanah FC 1X - SC Braga - Academico de Viseu FC O1.5 - Goa - Mohun Bagan U3.5 - Abo Qair Semad",
       "translated": true,
       "channel_weight": 0.7931
-    },
-    {
-      "id": 25254,
-      "channel": "betminesfootballpredictions",
-      "time": "2026-12-22 15:35",
-      "code": "周二002",
-      "key": "20261223_周二002",
-      "league": "意超杯",
-      "category": "推单",
-      "is_tip": true,
-      "match": "国际米兰 VS 拉齐奥",
-      "chinese": "意超杯，国际米兰碰拉齐奥。看国际米兰赢，主胜方向稳。双方进球，别看小球。劳塔罗、弗拉泰西进球预期高，可重点关注。让球首选国米。",
-      "original": "🏆 ITALIAN SUPER CUP – PREDICTIONS 🏆 🔥 A big clash between the Nerazzurri and the Biancocelesti, with the final trophy of 2026 up for grabs! 🎯 OUR PREDICTIONS: 🏆",
-      "translated": true,
-      "channel_weight": 0.5
     }
   ],
   "archived": [
@@ -3052,9 +3067,9 @@
   ],
   "health": {
     "stale": false,
-    "last_updated": "2026-12-22 16:07:54",
-    "last_nonempty_at": "2026-12-22 16:07:54",
-    "live_count": 3,
+    "last_updated": "2026-12-22 17:28:10",
+    "last_nonempty_at": "2026-12-22 17:28:10",
+    "live_count": 4,
     "archived_count": 200,
     "active_matches": 3,
     "llm_providers": [
@@ -3062,6 +3077,6 @@
       "openrouter"
     ],
     "fuzzy_index": true,
-    "checked_at": "2026-12-22 16:07:54"
+    "checked_at": "2026-12-22 17:28:10"
   }
 }
