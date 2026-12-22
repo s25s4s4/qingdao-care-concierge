@@ -1,7 +1,22 @@
 {
-  "updated_at": "2026-12-22 17:28:10",
-  "total_tips": 4,
+  "updated_at": "2026-12-22 21:21:41",
+  "total_tips": 5,
   "live_feed": [
+    {
+      "id": 25328,
+      "channel": "TipstrrTips",
+      "time": "2026-12-22 20:56",
+      "code": "周二002",
+      "key": "20261223_周二002",
+      "league": "意超杯",
+      "category": "推单",
+      "is_tip": true,
+      "match": "国际米兰 VS 拉齐奥",
+      "chinese": "意超杯，国米对拉齐奥。外盘把拉齐奥当冷门，客胜平2.00高水，机构偏国米。拉齐奥意甲领头羊，国米近况平平，看客队不败，至少拖进加时。方向：客队不败，防平局。",
+      "original": "Tuesday's free football tip comes from Iverius , who believes Serie A league leaders Lazio are overpriced outsiders to at least take their Italian Super Cup cla",
+      "translated": true,
+      "channel_weight": 0.5
+    },
     {
       "id": 25253,
       "channel": "olimpbet",
@@ -3067,9 +3082,9 @@
   ],
   "health": {
     "stale": false,
-    "last_updated": "2026-12-22 17:28:10",
-    "last_nonempty_at": "2026-12-22 17:28:10",
-    "live_count": 4,
+    "last_updated": "2026-12-22 21:21:41",
+    "last_nonempty_at": "2026-12-22 21:21:41",
+    "live_count": 5,
     "archived_count": 200,
     "active_matches": 3,
     "llm_providers": [
@@ -3077,6 +3092,6 @@
       "openrouter"
     ],
     "fuzzy_index": true,
-    "checked_at": "2026-12-22 17:28:10"
+    "checked_at": "2026-12-22 21:21:41"
   }
 }
