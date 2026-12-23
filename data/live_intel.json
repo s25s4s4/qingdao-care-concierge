@@ -1,7 +1,8 @@
 {
-  "updated_at": "2026-12-23 05:06:16",
-  "total_tips": 7,
-  "live_feed": [
+  "updated_at": "2026-12-23 10:00:46",
+  "total_tips": 0,
+  "live_feed": [],
+  "archived": [
     {
       "id": 25435,
       "channel": "ibettingxx",
@@ -106,9 +107,7 @@
       "original": "🔥 HOT PICK 🇵🇹 Primeira Liga 🆚 SC Braga vs Academico Viseu 🕐 Tue, 22 Dec · 18:45 UTC 💡 Match Result: Home Win 📊 Odds: 1.35 ✅ Confidence: 66% 📌 Match Facts • Prim",
       "translated": true,
       "channel_weight": 0.5
-    }
-  ],
-  "archived": [
+    },
     {
       "id": 25254,
       "channel": "betminesfootballpredictions",
@@ -3003,125 +3002,20 @@
       "original": "Our first free tip of the new week comes from EV Data Picks , who expects goals at both ends in Monday night's La Liga clash between Sevilla and Malaga. Monday'",
       "translated": true,
       "channel_weight": 0.5
-    },
-    {
-      "id": 20086,
-      "channel": "sure2scoreprediction",
-      "time": "2026-12-07 15:57",
-      "code": "周一004",
-      "key": "20261208_周一004",
-      "league": "西甲",
-      "category": "推单",
-      "is_tip": true,
-      "match": "塞维利亚 VS 马拉加",
-      "chinese": "本场西甲（塞维利亚）主场迎战（马拉加），机构倾向主胜，盘口水位偏高，无伤停报告，无明显轮换，资金明显倾向主胜，投注推荐主胜。",
-      "original": "🚀 🚀 🚀 FREE FOOTBALL TIPS 🚀 🚀 🚀 📅 07/12/2026 ⚽ La Liga Spain 🏳️ Sevilla vs Malaga ✅ Prediction. Sevilla win ⚽ Eerste Divisie Netherlands 🏳️ Jong Utrecht vs Almer",
-      "translated": true,
-      "channel_weight": 0.5
-    },
-    {
-      "id": 20105,
-      "channel": "forepitch_tips",
-      "time": "2026-12-07 17:00",
-      "code": "周一002",
-      "key": "20261208_周一002",
-      "league": "意甲",
-      "category": "赛前军情",
-      "is_tip": false,
-      "match": "佛罗伦萨 VS 卡利亚里",
-      "chinese": "模型给佛罗伦萨（主）64%胜率，最像2:1，预期球1.9比0.9。紫百合近况1胜2平2负，卡利亚里（客）1胜4负状态烂。数据面单向主胜，实盘看盘口敢不敢开深，防平博主胜。",
-      "original": "⭐ Match of the day Fiorentina — Cagliari Serie A, 19:45 UTC Model: 1 64% · X 22% · 2 14% Most likely score: 2:1 Expected goals: 1.9–0.9 Form (last 5): Fiorentin",
-      "translated": true,
-      "channel_weight": 0.5
-    },
-    {
-      "id": 19680,
-      "channel": "matchplug",
-      "time": "2026-12-06 06:25",
-      "code": "周一002",
-      "key": "20261208_周一002",
-      "league": "意甲",
-      "category": "赛前军情",
-      "is_tip": false,
-      "match": "佛罗伦萨 VS 卡利亚里",
-      "chinese": "周一002意甲佛罗伦萨对卡利亚里，主胜倾向，盘口显示总角球超过5.5，赔率1.74，机构倾向高角线，资金流向外盘，本场角球形势明显。",
-      "original": "Aston Villa vs Crystal Palace Premier League · 15:00 UTC Market: Accumulator Bet Pick: 1 over 5.5 corners Odds: 1.74",
-      "translated": true,
-      "channel_weight": 0.5
-    },
-    {
-      "id": 20269,
-      "channel": "calciomercato",
-      "time": "2026-12-08 02:37",
-      "code": "周一001",
-      "key": "20261208_周一001",
-      "league": "意甲",
-      "category": "赛前军情",
-      "is_tip": false,
-      "match": "威尼斯 VS 萨索洛",
-      "chinese": "周一001意甲，(威尼斯)主场迎战(萨索洛)，比赛已进入第二半时，(萨索洛)1-0领先，鲍伊第11分钟建功，第18分钟再建，客胜倾向明显。",
-      "original": "🏆 SERIE A 🏆 14ª Giornata INIZIO SECONDO TEMPO 🟠 Venezia 0-1 Sassuolo ⚫ 11' K. Bowie (D. Berardi ) (0-1) 🟥 18’ K. Bowie ⚽️",
-      "translated": true,
-      "channel_weight": 0.5
-    },
-    {
-      "id": 20255,
-      "channel": "calciomercato",
-      "time": "2026-12-08 01:42",
-      "code": "周一001",
-      "key": "20261208_周一001",
-      "league": "意甲",
-      "category": "赛前军情",
-      "is_tip": false,
-      "match": "威尼斯 VS 萨索洛",
-      "chinese": "周一001意甲（威尼斯）0-1（萨索洛），12-08 01:30开踢，第11分钟首开纪录，客队取三分，盘口稳居，资金倾斜客队，暂无伤停。",
-      "original": "🏆 SERIE A 🏆 14ª Giornata GOAL 🟠 Venezia 0-1 Sassuolo ⚫ ⚽️ K. Bowie 👟 D. Berardi ⏱️ 11' ⚽️",
-      "translated": true,
-      "channel_weight": 0.5
-    },
-    {
-      "id": 20253,
-      "channel": "calciomercato",
-      "time": "2026-12-08 01:00",
-      "code": "周一001",
-      "key": "20261208_周一001",
-      "league": "意甲",
-      "category": "赛前军情",
-      "is_tip": false,
-      "match": "威尼斯 VS 萨索洛",
-      "chinese": "周一001意甲（威尼斯）主场迎战（萨索洛），官方公布首发，无核心伤缺，18:30开球，盘口暂无波动，机构中立，外盘未倾向。",
-      "original": "📄 LE FORMAZIONI UFFICIALI DI 🟠 Venezia 🆚️ Sassuolo ⚫ 🏆 Serie A 🕒 18:30 📺 DAZN 🏟 Stadio Pierluigi Penzo 👮‍♂️ Daniele Doveri ⚽️",
-      "translated": true,
-      "channel_weight": 0.5
-    },
-    {
-      "id": 19515,
-      "channel": "pensadordeapuestas",
-      "time": "2026-12-05 22:55",
-      "code": "周日022",
-      "key": "20261207_周日022",
-      "league": "西甲",
-      "category": "赛前军情",
-      "is_tip": false,
-      "match": "马竞 VS 贝蒂斯",
-      "chinese": "本周日马竞（马竞）主场迎战贝蒂斯（贝蒂斯），新投注热度升温，专家提示暂无明确方向，盘口未显异动，伤情暂无公开，资金动向不明。",
-      "original": "‌ 💡 ¡Nueva Apuesta! 💡 LaLiga EA Sports/LaLiga Hypermotion: At. Madrid – Betis / Girona – Valladolid Tipster: Jon_Astu_86",
-      "translated": true,
-      "channel_weight": 0.5
     }
   ],
   "health": {
     "stale": false,
-    "last_updated": "2026-12-23 05:06:16",
-    "last_nonempty_at": "2026-12-23 05:06:16",
-    "live_count": 7,
+    "last_updated": "2026-12-23 10:00:46",
+    "last_nonempty_at": "2026-12-23 09:30:45",
+    "live_count": 0,
     "archived_count": 200,
-    "active_matches": 3,
+    "active_matches": 49,
     "llm_providers": [
       "local",
       "openrouter"
     ],
     "fuzzy_index": true,
-    "checked_at": "2026-12-23 05:06:16"
+    "checked_at": "2026-12-23 10:00:46"
   }
 }
