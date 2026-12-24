@@ -1,7 +1,23 @@
 {
-  "updated_at": "2026-12-24 15:34:33",
-  "total_tips": 0,
-  "live_feed": [],
+  "updated_at": "2026-12-24 17:03:19",
+  "total_tips": 1,
+  "live_feed": [
+    {
+      "id": 25572,
+      "channel": "betminesfootballpredictions",
+      "time": "2026-12-23 20:53",
+      "code": "周六016",
+      "key": "20261227_周六016",
+      "league": "英超",
+      "category": "赛前军情",
+      "is_tip": false,
+      "match": "赫尔城 VS 利物浦",
+      "chinese": "周六英超，利物浦（利物浦）客场强势，赫尔城（赫尔城）主场不败，机构盘口明显倾向红军取胜，资金流向外围支持客胜，伤缺暂无影响。",
+      "original": "🎄 ⚽ Premier League – Boxing Day Predictions Liverpool are the biggest favourites on Boxing Day, but Hull City are still unbeaten at home this season. 👀 Can the ",
+      "translated": true,
+      "channel_weight": 0.5
+    }
+  ],
   "archived": [
     {
       "id": 25435,
@@ -3005,10 +3021,10 @@
     }
   ],
   "health": {
-    "stale": true,
-    "last_updated": "2026-12-24 15:34:33",
-    "last_nonempty_at": "2026-12-23 09:30:45",
-    "live_count": 0,
+    "stale": false,
+    "last_updated": "2026-12-24 17:03:19",
+    "last_nonempty_at": "2026-12-24 17:03:19",
+    "live_count": 1,
     "archived_count": 200,
     "active_matches": 6,
     "llm_providers": [
@@ -3016,6 +3032,6 @@
       "openrouter"
     ],
     "fuzzy_index": true,
-    "checked_at": "2026-12-24 15:34:33"
+    "checked_at": "2026-12-24 17:03:19"
   }
 }
