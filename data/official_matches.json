@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26 05:07:08",
+  "updated_at": "2026-12-26 05:08:08",
   "total": 20,
   "matches": [
     {
@@ -326,7 +326,7 @@
         "result": "HIT",
         "score": "2-5",
         "source": "stored_score",
-        "settled_at": "2026-12-26T05:07:08",
+        "settled_at": "2026-12-26T05:08:07",
         "outcome": "让负",
         "tip": "让负/防让平",
         "market": "hhad"
@@ -634,7 +634,7 @@
         "smart_type": "DOUBLE",
         "quant_detail_note": "历史赔率邻域频率仅作独立参考；非相同赔率、非本场命中率，不替代本场玩法研判。"
       },
-      "stats_ts": "2026-12-26 05:07:09",
+      "stats_ts": "2026-12-26 05:08:08",
       "locked": true,
       "prediction_snapshot": {
         "tip": "主胜/防平",
@@ -678,7 +678,7 @@
         "result": "MISS",
         "score": "0-2",
         "source": "stored_score",
-        "settled_at": "2026-12-26T05:07:08",
+        "settled_at": "2026-12-26T05:08:07",
         "outcome": "客胜",
         "tip": "主胜/防平",
         "market": "had"
@@ -983,7 +983,7 @@
         "smart_type": "DOUBLE",
         "quant_detail_note": "历史赔率邻域频率仅作独立参考；非相同赔率、非本场命中率，不替代本场玩法研判。"
       },
-      "stats_ts": "2026-12-26 05:07:09",
+      "stats_ts": "2026-12-26 05:08:08",
       "locked": true,
       "prediction_snapshot": {
         "tip": "主胜/防平",
@@ -1028,7 +1028,7 @@
         "result": "HIT",
         "score": "2-1",
         "source": "stored_score",
-        "settled_at": "2026-12-26T05:07:08",
+        "settled_at": "2026-12-26T05:08:07",
         "outcome": "主胜",
         "tip": "主胜/防平",
         "market": "had"
@@ -1380,7 +1380,7 @@
         "result": "HIT",
         "score": "3-4",
         "source": "stored_score",
-        "settled_at": "2026-12-26T05:07:08",
+        "settled_at": "2026-12-26T05:08:07",
         "outcome": "客胜",
         "tip": "客胜",
         "market": "had"
@@ -1722,7 +1722,7 @@
         "result": "HIT",
         "score": "3-2",
         "source": "stored_score",
-        "settled_at": "2026-12-26T05:07:08",
+        "settled_at": "2026-12-26T05:08:07",
         "outcome": "主胜",
         "tip": "主胜",
         "market": "had"
@@ -2076,7 +2076,7 @@
         "result": "MISS",
         "score": "1-2",
         "source": "stored_score",
-        "settled_at": "2026-12-26T05:07:08",
+        "settled_at": "2026-12-26T05:08:07",
         "outcome": "客胜",
         "tip": "主胜",
         "market": "had"
@@ -2408,7 +2408,7 @@
         "result": "HIT",
         "score": "3-1",
         "source": "stored_score",
-        "settled_at": "2026-12-26T05:07:08",
+        "settled_at": "2026-12-26T05:08:07",
         "outcome": "让平",
         "tip": "让胜/防让平",
         "market": "hhad"
@@ -2592,7 +2592,7 @@
           },
           "total": 10,
           "last_date": "2026-12-19",
-          "stale_days": 6
+          "stale_days": 7
         },
         "away": {
           "name": "纽喷气机",
@@ -2642,7 +2642,7 @@
           },
           "total": 10,
           "last_date": "2026-12-20",
-          "stale_days": 5
+          "stale_days": 6
         },
         "h2h": {
           "n": 8,
@@ -2703,7 +2703,7 @@
         "smart_type": "SINGLE",
         "quant_detail_note": "历史赔率邻域频率仅作独立参考；非相同赔率、非本场命中率，不替代本场玩法研判。"
       },
-      "stats_ts": "2026-12-26 05:07:09"
+      "stats_ts": "2026-12-26 05:08:16"
     },
     {
       "code": "周六002",
@@ -2881,7 +2881,7 @@
           },
           "total": 10,
           "last_date": "2026-12-22",
-          "stale_days": 3
+          "stale_days": 4
         },
         "away": {
           "name": "利兹联",
@@ -2932,7 +2932,7 @@
           },
           "total": 10,
           "last_date": "2026-12-19",
-          "stale_days": 6
+          "stale_days": 7
         },
         "h2h": {
           "n": 8,
@@ -2993,7 +2993,7 @@
         "smart_type": "DOUBLE",
         "quant_detail_note": "历史赔率邻域频率仅作独立参考；非相同赔率、非本场命中率，不替代本场玩法研判。"
       },
-      "stats_ts": "2026-12-26 05:07:09",
+      "stats_ts": "2026-12-26 05:08:16",
       "odds_conflict": {
         "local": [
           "1",
@@ -3185,7 +3185,7 @@
           },
           "total": 10,
           "last_date": "2026-12-20",
-          "stale_days": 5
+          "stale_days": 6
         },
         "away": {
           "name": "桑德兰",
@@ -3236,7 +3236,7 @@
           },
           "total": 10,
           "last_date": "2026-12-20",
-          "stale_days": 5
+          "stale_days": 6
         },
         "h2h": {
           "n": 8,
@@ -3310,7 +3310,7 @@
         "smart_type": "SINGLE",
         "quant_detail_note": "历史赔率邻域频率仅作独立参考；非相同赔率、非本场命中率，不替代本场玩法研判。"
       },
-      "stats_ts": "2026-12-26 05:07:09"
+      "stats_ts": "2026-12-26 05:08:16"
     },
     {
       "code": "周六006",
@@ -3490,7 +3490,7 @@
           },
           "total": 10,
           "last_date": "2026-12-20",
-          "stale_days": 5
+          "stale_days": 6
         },
         "away": {
           "name": "伯恩茅斯",
@@ -3541,7 +3541,7 @@
           },
           "total": 10,
           "last_date": "2026-12-19",
-          "stale_days": 6
+          "stale_days": 7
         },
         "h2h": {
           "n": 8,
@@ -3615,7 +3615,7 @@
         "smart_type": "DOUBLE",
         "quant_detail_note": "历史赔率邻域频率仅作独立参考；非相同赔率、非本场命中率，不替代本场玩法研判。"
       },
-      "stats_ts": "2026-12-26 05:07:09"
+      "stats_ts": "2026-12-26 05:08:16"
     },
     {
       "code": "周六007",
@@ -3794,7 +3794,7 @@
           },
           "total": 10,
           "last_date": "2026-12-20",
-          "stale_days": 5
+          "stale_days": 6
         },
         "away": {
           "name": "布伦特",
@@ -3845,7 +3845,7 @@
           },
           "total": 10,
           "last_date": "2026-12-19",
-          "stale_days": 6
+          "stale_days": 7
         },
         "h2h": {
           "n": 8,
@@ -3919,7 +3919,7 @@
         "smart_type": "SINGLE",
         "quant_detail_note": "历史赔率邻域频率仅作独立参考；非相同赔率、非本场命中率，不替代本场玩法研判。"
       },
-      "stats_ts": "2026-12-26 05:07:09"
+      "stats_ts": "2026-12-26 05:08:16"
     },
     {
       "code": "周六016",
@@ -4099,7 +4099,7 @@
           },
           "total": 10,
           "last_date": "2026-12-19",
-          "stale_days": 6
+          "stale_days": 7
         },
         "away": {
           "name": "利物浦",
@@ -4149,7 +4149,7 @@
           },
           "total": 10,
           "last_date": "2026-12-20",
-          "stale_days": 5
+          "stale_days": 6
         },
         "h2h": {
           "n": 4,
@@ -4223,7 +4223,7 @@
         "smart_type": "SINGLE",
         "quant_detail_note": "历史赔率邻域频率仅作独立参考；非相同赔率、非本场命中率，不替代本场玩法研判。"
       },
-      "stats_ts": "2026-12-26 05:07:09"
+      "stats_ts": "2026-12-26 05:08:16"
     },
     {
       "code": "周六017",
@@ -4402,7 +4402,7 @@
           },
           "total": 10,
           "last_date": "2026-12-19",
-          "stale_days": 6
+          "stale_days": 7
         },
         "away": {
           "name": "曼城",
@@ -4452,7 +4452,7 @@
           },
           "total": 10,
           "last_date": "2026-12-19",
-          "stale_days": 6
+          "stale_days": 7
         },
         "h2h": {
           "n": 8,
@@ -4526,7 +4526,7 @@
         "smart_type": "DOUBLE",
         "quant_detail_note": "历史赔率邻域频率仅作独立参考；非相同赔率、非本场命中率，不替代本场玩法研判。"
       },
-      "stats_ts": "2026-12-26 05:07:09"
+      "stats_ts": "2026-12-26 05:08:16"
     },
     {
       "code": "周日001",
@@ -4704,7 +4704,7 @@
           },
           "total": 10,
           "last_date": "2026-12-19",
-          "stale_days": 6
+          "stale_days": 7
         },
         "away": {
           "name": "奥克兰FC",
@@ -4755,7 +4755,7 @@
           },
           "total": 10,
           "last_date": "2026-12-19",
-          "stale_days": 6
+          "stale_days": 7
         },
         "h2h": {
           "n": 3,
@@ -4829,7 +4829,7 @@
         "smart_type": "DOUBLE",
         "quant_detail_note": "历史赔率邻域频率仅作独立参考；非相同赔率、非本场命中率，不替代本场玩法研判。"
       },
-      "stats_ts": "2026-12-26 05:07:09"
+      "stats_ts": "2026-12-26 05:08:16"
     },
     {
       "code": "周日002",
@@ -5009,7 +5009,7 @@
           },
           "total": 10,
           "last_date": "2026-12-20",
-          "stale_days": 5
+          "stale_days": 6
         },
         "away": {
           "name": "中央海岸",
@@ -5060,7 +5060,7 @@
           },
           "total": 10,
           "last_date": "2026-12-21",
-          "stale_days": 4
+          "stale_days": 5
         },
         "h2h": {
           "n": 8,
@@ -5134,7 +5134,7 @@
         "smart_type": "SINGLE",
         "quant_detail_note": "历史赔率邻域频率仅作独立参考；非相同赔率、非本场命中率，不替代本场玩法研判。"
       },
-      "stats_ts": "2026-12-26 05:07:09"
+      "stats_ts": "2026-12-26 05:08:16"
     },
     {
       "code": "周日003",
@@ -5314,7 +5314,7 @@
           },
           "total": 10,
           "last_date": "2026-12-19",
-          "stale_days": 6
+          "stale_days": 7
         },
         "away": {
           "name": "切尔西",
@@ -5364,7 +5364,7 @@
           },
           "total": 10,
           "last_date": "2026-12-22",
-          "stale_days": 3
+          "stale_days": 4
         },
         "h2h": null,
         "source": "500网即时战绩直连"
@@ -5414,7 +5414,7 @@
         "smart_type": "DOUBLE",
         "quant_detail_note": "历史赔率邻域频率仅作独立参考；非相同赔率、非本场命中率，不替代本场玩法研判。"
       },
-      "stats_ts": "2026-12-26 05:07:09"
+      "stats_ts": "2026-12-26 05:08:16"
     },
     {
       "code": "周日004",
@@ -5592,7 +5592,7 @@
           },
           "total": 10,
           "last_date": "2026-12-21",
-          "stale_days": 4
+          "stale_days": 5
         },
         "away": {
           "name": "阿马多拉",
@@ -5643,7 +5643,7 @@
           },
           "total": 10,
           "last_date": "2026-12-21",
-          "stale_days": 4
+          "stale_days": 5
         },
         "h2h": null,
         "source": "500网即时战绩直连"
@@ -5693,7 +5693,7 @@
         "smart_type": "DOUBLE",
         "quant_detail_note": "历史赔率邻域频率仅作独立参考；非相同赔率、非本场命中率，不替代本场玩法研判。"
       },
-      "stats_ts": "2026-12-26 05:07:09"
+      "stats_ts": "2026-12-26 05:08:16"
     },
     {
       "code": "周日005",
@@ -5873,7 +5873,7 @@
           },
           "total": 10,
           "last_date": "2026-12-21",
-          "stale_days": 4
+          "stale_days": 5
         },
         "away": {
           "name": "诺丁汉",
@@ -5924,7 +5924,7 @@
           },
           "total": 10,
           "last_date": "2026-12-20",
-          "stale_days": 5
+          "stale_days": 6
         },
         "h2h": {
           "n": 7,
@@ -5998,7 +5998,7 @@
         "smart_type": "DOUBLE",
         "quant_detail_note": "历史赔率邻域频率仅作独立参考；非相同赔率、非本场命中率，不替代本场玩法研判。"
       },
-      "stats_ts": "2026-12-26 05:07:09"
+      "stats_ts": "2026-12-26 05:08:16"
     },
     {
       "code": "周日006",
@@ -6178,7 +6178,7 @@
           },
           "total": 10,
           "last_date": "2026-12-20",
-          "stale_days": 5
+          "stale_days": 6
         },
         "away": {
           "name": "阿森纳",
@@ -6228,7 +6228,7 @@
           },
           "total": 10,
           "last_date": "2026-12-21",
-          "stale_days": 4
+          "stale_days": 5
         },
         "h2h": {
           "n": 8,
@@ -6302,8 +6302,8 @@
         "smart_type": "SINGLE",
         "quant_detail_note": "历史赔率邻域频率仅作独立参考；非相同赔率、非本场命中率，不替代本场玩法研判。"
       },
-      "stats_ts": "2026-12-26 05:07:09"
+      "stats_ts": "2026-12-26 05:08:16"
     }
   ],
-  "version": 1798232828
+  "version": 1798232888
 }
