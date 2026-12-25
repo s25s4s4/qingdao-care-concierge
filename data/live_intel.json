@@ -1,7 +1,22 @@
 {
-  "updated_at": "2026-12-24 17:03:19",
-  "total_tips": 1,
+  "updated_at": "2026-12-25 17:09:01",
+  "total_tips": 2,
   "live_feed": [
+    {
+      "id": 25986,
+      "channel": "forepitch_tips",
+      "time": "2026-12-25 16:03",
+      "code": "周六002",
+      "key": "20261226_周六002",
+      "league": "英超",
+      "category": "赛前军情",
+      "is_tip": false,
+      "match": "维拉 VS 利兹联",
+      "chinese": "维拉对利兹联，模型主胜38、平30、客胜32，三开差不多，偏主队不出平。原文没提伤停和盘口异动，只能按这概率参考，建议防平，别轻易单选。",
+      "original": "📋 Round preview · 26–27 December 🏟 Match of the round: Newcastle United — Manchester City · Manchester City 50% 🔒 Surest call: Crystal Palace — Arsenal · Arsena",
+      "translated": true,
+      "channel_weight": 0.5
+    },
     {
       "id": 25572,
       "channel": "betminesfootballpredictions",
@@ -3022,16 +3037,16 @@
   ],
   "health": {
     "stale": false,
-    "last_updated": "2026-12-24 17:03:19",
-    "last_nonempty_at": "2026-12-24 17:03:19",
-    "live_count": 1,
+    "last_updated": "2026-12-25 17:09:01",
+    "last_nonempty_at": "2026-12-25 17:09:01",
+    "live_count": 2,
     "archived_count": 200,
-    "active_matches": 6,
+    "active_matches": 13,
     "llm_providers": [
       "local",
       "openrouter"
     ],
     "fuzzy_index": true,
-    "checked_at": "2026-12-24 17:03:19"
+    "checked_at": "2026-12-25 17:09:01"
   }
 }
