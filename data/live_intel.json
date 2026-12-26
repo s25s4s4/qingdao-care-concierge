@@ -1,7 +1,37 @@
 {
-  "updated_at": "2026-12-26 20:45:03",
-  "total_tips": 6,
+  "updated_at": "2026-12-26 22:20:05",
+  "total_tips": 8,
   "live_feed": [
+    {
+      "id": 26244,
+      "channel": "forepitch_tips",
+      "time": "2026-12-26 20:39",
+      "code": "周六011",
+      "key": "20261226_周六011",
+      "league": "英冠",
+      "category": "赛前军情",
+      "is_tip": false,
+      "match": "伍尔弗汉普顿 VS 斯旺西",
+      "chinese": "狼队主场打斯旺西，模型方向明确：主胜六成二，平局两成三，客胜一成五，主队不败八成五。进球看小，三球半以下六成六，双方进球五成二，比分倾向二比一，预期进球二比零点九。数据是中午的，临场还会动，下注前盯盘口。",
+      "original": "⚽ Championship · 26 December, 15:00 UTC Wolverhampton Wanderers — Swansea City The model sees a clear edge. 🎯 Main pick: Under 3.5 goals · 66% Home 62% · Draw 2",
+      "translated": true,
+      "channel_weight": 0.5
+    },
+    {
+      "id": 26208,
+      "channel": "Upper90TipsFree",
+      "time": "2026-12-26 19:05",
+      "code": "周六017",
+      "key": "20261227_周六017",
+      "league": "英超",
+      "category": "赛前军情",
+      "is_tip": false,
+      "match": "纽卡斯尔 VS 曼城",
+      "chinese": "老铁们，周六（纽卡斯尔）对（曼城），外盘看双方进球，两边都有球进。曼城客场不好办，（纽卡斯尔）主场硬碰硬，进球数大概率都有。组合赔2.30，单场双方进球值得重点关注。",
+      "original": "🏴󠁧󠁢󠁥󠁮󠁧󠁿 PL BET OF THE DAY (26th Dec) —————————————— [Double] - - - - - - - 🏟 Hull v Liverpool 📝 LIVERPOOL OVER 2 CORNERS IN 1ST HALF* 🏴󠁧󠁢󠁥󠁮󠁧󠁿 England Premier Le",
+      "translated": true,
+      "channel_weight": 0.5
+    },
     {
       "id": 26187,
       "channel": "forepitch_tips",
@@ -3097,9 +3127,9 @@
   ],
   "health": {
     "stale": false,
-    "last_updated": "2026-12-26 20:45:03",
-    "last_nonempty_at": "2026-12-26 20:45:03",
-    "live_count": 6,
+    "last_updated": "2026-12-26 22:20:05",
+    "last_nonempty_at": "2026-12-26 22:20:05",
+    "live_count": 8,
     "archived_count": 200,
     "active_matches": 27,
     "llm_providers": [
@@ -3107,6 +3137,6 @@
       "openrouter"
     ],
     "fuzzy_index": true,
-    "checked_at": "2026-12-26 20:45:03"
+    "checked_at": "2026-12-26 22:20:05"
   }
 }
