@@ -1,7 +1,52 @@
 {
-  "updated_at": "2026-12-26 16:56:11",
-  "total_tips": 3,
+  "updated_at": "2026-12-26 18:48:24",
+  "total_tips": 5,
   "live_feed": [
+    {
+      "id": 26144,
+      "channel": "football_predictions_ai",
+      "time": "2026-12-26 16:00",
+      "code": "周六013",
+      "key": "20261226_周六013",
+      "league": "英冠",
+      "category": "推单",
+      "is_tip": true,
+      "match": "布莱克本 VS 伯明翰",
+      "chinese": "本场英冠（布莱克本）主场弱，客队（伯明翰）近29%客胜，盘口客让-0.25，赔率1.36，置信度74%，暂无伤停与阵容变动，机构偏向客胜。",
+      "original": "⚽ BET OF THE DAY 🏴󠁧󠁢󠁥󠁮󠁧󠁿 Championship 🆚 Blackburn vs Birmingham 🕐 Sat, 26 Dec · 15:00 UTC 💡 Asian Handicap: Away -0.25 📊 Odds: 1.36 ✅ Confidence: 74% 📌 Match Fa",
+      "translated": true,
+      "channel_weight": 0.5
+    },
+    {
+      "id": 25895,
+      "channel": "football_predictions_ai",
+      "time": "2026-12-25 01:00",
+      "code": "周六016",
+      "key": "20261227_周六016",
+      "league": "英超",
+      "category": "推单",
+      "is_tip": true,
+      "match": "赫尔城 VS 利物浦",
+      "chinese": "周六赫尔城对利物浦，外盘开客胜1.41，机构看好红军客胜。未见伤停情报，只能看资金流向。利物浦客场信心在，主攻客胜，防平局偷袭。",
+      "original": "🏆 WEEKEND PREVIEW 🏴󠁧󠁢󠁥󠁮󠁧󠁿 Premier League 📊 Season Trends (160 matches) ⚽ Avg goals/match: 2.83 · Over 2.5 in 52% 🏠 Home win 43% · Draw 29% · Away win 28% 🎯 BTTS",
+      "translated": true,
+      "channel_weight": 0.5
+    },
+    {
+      "id": 25572,
+      "channel": "betminesfootballpredictions",
+      "time": "2026-12-23 20:53",
+      "code": "周六016",
+      "key": "20261227_周六016",
+      "league": "英超",
+      "category": "赛前军情",
+      "is_tip": false,
+      "match": "赫尔城 VS 利物浦",
+      "chinese": "周六英超，利物浦（利物浦）客场强势，赫尔城（赫尔城）主场不败，机构盘口明显倾向红军取胜，资金流向外围支持客胜，伤缺暂无影响。",
+      "original": "🎄 ⚽ Premier League – Boxing Day Predictions Liverpool are the biggest favourites on Boxing Day, but Hull City are still unbeaten at home this season. 👀 Can the ",
+      "translated": true,
+      "channel_weight": 0.5
+    },
     {
       "id": 26141,
       "channel": "freakbets",
@@ -29,21 +74,6 @@
       "match": "维拉 VS 利兹联",
       "chinese": "维拉对利兹联，模型主胜38、平30、客胜32，三开差不多，偏主队不出平。原文没提伤停和盘口异动，只能按这概率参考，建议防平，别轻易单选。",
       "original": "📋 Round preview · 26–27 December 🏟 Match of the round: Newcastle United — Manchester City · Manchester City 50% 🔒 Surest call: Crystal Palace — Arsenal · Arsena",
-      "translated": true,
-      "channel_weight": 0.5
-    },
-    {
-      "id": 25572,
-      "channel": "betminesfootballpredictions",
-      "time": "2026-12-23 20:53",
-      "code": "周六016",
-      "key": "20261227_周六016",
-      "league": "英超",
-      "category": "赛前军情",
-      "is_tip": false,
-      "match": "赫尔城 VS 利物浦",
-      "chinese": "周六英超，利物浦（利物浦）客场强势，赫尔城（赫尔城）主场不败，机构盘口明显倾向红军取胜，资金流向外围支持客胜，伤缺暂无影响。",
-      "original": "🎄 ⚽ Premier League – Boxing Day Predictions Liverpool are the biggest favourites on Boxing Day, but Hull City are still unbeaten at home this season. 👀 Can the ",
       "translated": true,
       "channel_weight": 0.5
     }
@@ -3052,9 +3082,9 @@
   ],
   "health": {
     "stale": false,
-    "last_updated": "2026-12-26 16:56:11",
-    "last_nonempty_at": "2026-12-26 16:56:11",
-    "live_count": 3,
+    "last_updated": "2026-12-26 18:48:24",
+    "last_nonempty_at": "2026-12-26 18:48:24",
+    "live_count": 5,
     "archived_count": 200,
     "active_matches": 27,
     "llm_providers": [
@@ -3062,6 +3092,6 @@
       "openrouter"
     ],
     "fuzzy_index": true,
-    "checked_at": "2026-12-26 16:56:11"
+    "checked_at": "2026-12-26 18:48:24"
   }
 }
