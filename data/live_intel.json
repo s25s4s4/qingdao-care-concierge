@@ -1,7 +1,67 @@
 {
-  "updated_at": "2026-12-27 00:02:44",
-  "total_tips": 9,
+  "updated_at": "2026-12-27 01:05:27",
+  "total_tips": 11,
   "live_feed": [
+    {
+      "id": 26238,
+      "channel": "forepitch_tips",
+      "time": "2026-12-26 20:32",
+      "code": "周六012",
+      "key": "20261226_周六012",
+      "league": "英冠",
+      "category": "赛前军情",
+      "is_tip": false,
+      "match": "加的夫城 VS 米尔沃尔",
+      "chinese": "周六012英冠加的夫城对米尔沃尔，模型看大球：超2.5球65%，双方进球69%，主胜41%、平27%、客32%，主队不败68%，预测3比1。伤停资金暂无风声，临场或有变动，大球可小注。",
+      "original": "⚽ Championship · 26 December, 15:00 UTC Cardiff City — Millwall The model sees a clear edge. 🎯 Main pick: Over 2.5 goals · 65% Home 41% · Draw 27% · Away 32% · ",
+      "translated": true,
+      "channel_weight": 0.5
+    },
+    {
+      "id": 26227,
+      "channel": "daily_football_tips",
+      "time": "2026-12-26 20:25",
+      "code": "周六017",
+      "key": "20261227_周六017",
+      "league": "英超",
+      "category": "推单·已开赛",
+      "is_tip": true,
+      "match": "纽卡斯尔 VS 曼城",
+      "chinese": "本场纽卡 (纽卡斯尔) 对阵曼城 (曼城)，两队本赛季状态火热，两强相争，盘口暂无明显倾向，伤停暂无大幅变动，资金动向尚待观察。",
+      "original": "🔥 PREMIER LEAGUE SHOWDOWN ⚽️ NEWCASTLE UNITED 🆚 MANCHESTER CITY A massive clash awaits as Newcastle take on the Citizens in an exciting Premier League battle! 💥",
+      "translated": true,
+      "channel_weight": 0.5
+    },
+    {
+      "id": 26208,
+      "channel": "Upper90TipsFree",
+      "time": "2026-12-26 19:05",
+      "code": "周六017",
+      "key": "20261227_周六017",
+      "league": "英超",
+      "category": "赛前军情",
+      "is_tip": false,
+      "match": "纽卡斯尔 VS 曼城",
+      "chinese": "老铁们，周六（纽卡斯尔）对（曼城），外盘看双方进球，两边都有球进。曼城客场不好办，（纽卡斯尔）主场硬碰硬，进球数大概率都有。组合赔2.30，单场双方进球值得重点关注。",
+      "original": "🏴󠁧󠁢󠁥󠁮󠁧󠁿 PL BET OF THE DAY (26th Dec) —————————————— [Double] - - - - - - - 🏟 Hull v Liverpool 📝 LIVERPOOL OVER 2 CORNERS IN 1ST HALF* 🏴󠁧󠁢󠁥󠁮󠁧󠁿 England Premier Le",
+      "translated": true,
+      "channel_weight": 0.5
+    },
+    {
+      "id": 26187,
+      "channel": "forepitch_tips",
+      "time": "2026-12-26 17:05",
+      "code": "周六017",
+      "key": "20261227_周六017",
+      "league": "英超",
+      "category": "赛前军情",
+      "is_tip": false,
+      "match": "纽卡斯尔 VS 曼城",
+      "chinese": "纽卡主场碰曼城，模型给客胜五成，最可能1:2，预期进球1.3到1.8，小球味儿浓。我看曼城客胜可期，进球数防小，别轻易碰主队。",
+      "original": "⭐ Match of the day Newcastle United — Manchester City Premier League, 20:00 UTC Model: 1 22% · X 28% · 2 50% Most likely score: 1:2 Expected goals: 1.3–1.8 Form",
+      "translated": true,
+      "channel_weight": 0.5
+    },
     {
       "id": 26276,
       "channel": "TipstrrTips",
@@ -59,36 +119,6 @@
       "match": "伍尔弗汉普顿 VS 斯旺西",
       "chinese": "狼队主场打斯旺西，模型方向明确：主胜六成二，平局两成三，客胜一成五，主队不败八成五。进球看小，三球半以下六成六，双方进球五成二，比分倾向二比一，预期进球二比零点九。数据是中午的，临场还会动，下注前盯盘口。",
       "original": "⚽ Championship · 26 December, 15:00 UTC Wolverhampton Wanderers — Swansea City The model sees a clear edge. 🎯 Main pick: Under 3.5 goals · 66% Home 62% · Draw 2",
-      "translated": true,
-      "channel_weight": 0.5
-    },
-    {
-      "id": 26208,
-      "channel": "Upper90TipsFree",
-      "time": "2026-12-26 19:05",
-      "code": "周六017",
-      "key": "20261227_周六017",
-      "league": "英超",
-      "category": "赛前军情",
-      "is_tip": false,
-      "match": "纽卡斯尔 VS 曼城",
-      "chinese": "老铁们，周六（纽卡斯尔）对（曼城），外盘看双方进球，两边都有球进。曼城客场不好办，（纽卡斯尔）主场硬碰硬，进球数大概率都有。组合赔2.30，单场双方进球值得重点关注。",
-      "original": "🏴󠁧󠁢󠁥󠁮󠁧󠁿 PL BET OF THE DAY (26th Dec) —————————————— [Double] - - - - - - - 🏟 Hull v Liverpool 📝 LIVERPOOL OVER 2 CORNERS IN 1ST HALF* 🏴󠁧󠁢󠁥󠁮󠁧󠁿 England Premier Le",
-      "translated": true,
-      "channel_weight": 0.5
-    },
-    {
-      "id": 26187,
-      "channel": "forepitch_tips",
-      "time": "2026-12-26 17:05",
-      "code": "周六017",
-      "key": "20261227_周六017",
-      "league": "英超",
-      "category": "赛前军情",
-      "is_tip": false,
-      "match": "纽卡斯尔 VS 曼城",
-      "chinese": "纽卡主场碰曼城，模型给客胜五成，最可能1:2，预期进球1.3到1.8，小球味儿浓。我看曼城客胜可期，进球数防小，别轻易碰主队。",
-      "original": "⭐ Match of the day Newcastle United — Manchester City Premier League, 20:00 UTC Model: 1 22% · X 28% · 2 50% Most likely score: 1:2 Expected goals: 1.3–1.8 Form",
       "translated": true,
       "channel_weight": 0.5
     },
@@ -3142,9 +3172,9 @@
   ],
   "health": {
     "stale": false,
-    "last_updated": "2026-12-27 00:02:44",
-    "last_nonempty_at": "2026-12-27 00:02:44",
-    "live_count": 9,
+    "last_updated": "2026-12-27 01:05:27",
+    "last_nonempty_at": "2026-12-27 01:05:27",
+    "live_count": 11,
     "archived_count": 200,
     "active_matches": 27,
     "llm_providers": [
@@ -3152,6 +3182,6 @@
       "openrouter"
     ],
     "fuzzy_index": true,
-    "checked_at": "2026-12-27 00:02:44"
+    "checked_at": "2026-12-27 01:05:27"
   }
 }
