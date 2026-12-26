@@ -1,7 +1,22 @@
 {
-  "updated_at": "2026-12-25 17:09:01",
-  "total_tips": 2,
+  "updated_at": "2026-12-26 16:56:11",
+  "total_tips": 3,
   "live_feed": [
+    {
+      "id": 26141,
+      "channel": "freakbets",
+      "time": "2026-12-26 15:55",
+      "code": "周六002",
+      "key": "20261226_周六002",
+      "league": "英超",
+      "category": "推单",
+      "is_tip": true,
+      "match": "维拉 VS 利兹联",
+      "chinese": "周六维拉(维拉)主场对利兹联(利兹联)，盘口显示1.75、1.55等多元玄机，暂无伤停与阵容变动，资金流向不明，谨慎把握。",
+      "original": "BOXING DAY. GLOVES ON 🥊 Christmas was for unwrapping wins 🎁 😈 Main Channel 2/2 ✅ ✅ 1.75 Bet Of The Day ✅ 1.55 Night Bet 📲 Elite VIP 3/4 ✅ ✅ 1.88 ✅ 1.83 ✅ 1.75 ❌",
+      "translated": true,
+      "channel_weight": 0.5
+    },
     {
       "id": 25986,
       "channel": "forepitch_tips",
@@ -3037,16 +3052,16 @@
   ],
   "health": {
     "stale": false,
-    "last_updated": "2026-12-25 17:09:01",
-    "last_nonempty_at": "2026-12-25 17:09:01",
-    "live_count": 2,
+    "last_updated": "2026-12-26 16:56:11",
+    "last_nonempty_at": "2026-12-26 16:56:11",
+    "live_count": 3,
     "archived_count": 200,
-    "active_matches": 13,
+    "active_matches": 27,
     "llm_providers": [
       "local",
       "openrouter"
     ],
     "fuzzy_index": true,
-    "checked_at": "2026-12-25 17:09:01"
+    "checked_at": "2026-12-26 16:56:11"
   }
 }
