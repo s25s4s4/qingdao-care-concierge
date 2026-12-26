@@ -1,7 +1,22 @@
 {
-  "updated_at": "2026-12-27 01:05:27",
-  "total_tips": 11,
+  "updated_at": "2026-12-27 01:46:19",
+  "total_tips": 12,
   "live_feed": [
+    {
+      "id": 26279,
+      "channel": "football_injuries",
+      "time": "2026-12-26 22:52",
+      "code": "周日005",
+      "key": "20261228_周日005",
+      "league": "英超",
+      "category": "赛前军情",
+      "is_tip": false,
+      "match": "曼联 VS 诺丁汉",
+      "chinese": "周日005英超（曼联）主场迎战（诺丁汉森林），防线重创：马丁内斯与德利格确定缺阵，巴雷巴、施罗克长期缺阵，乌加尔康复，中卫空缺加深危机。",
+      "original": "🔴 ⚪️ Кадровая сводка «Манчестер Юнайтед» от Mauricio Pochettino перед матчем против «Ноттингем Форест»: ✅ Bryan Mbeumo вернулся к тренировкам в общей группе, ра",
+      "translated": true,
+      "channel_weight": 0.5
+    },
     {
       "id": 26238,
       "channel": "forepitch_tips",
@@ -3172,9 +3187,9 @@
   ],
   "health": {
     "stale": false,
-    "last_updated": "2026-12-27 01:05:27",
-    "last_nonempty_at": "2026-12-27 01:05:27",
-    "live_count": 11,
+    "last_updated": "2026-12-27 01:46:19",
+    "last_nonempty_at": "2026-12-27 01:46:19",
+    "live_count": 12,
     "archived_count": 200,
     "active_matches": 27,
     "llm_providers": [
@@ -3182,6 +3197,6 @@
       "openrouter"
     ],
     "fuzzy_index": true,
-    "checked_at": "2026-12-27 01:05:27"
+    "checked_at": "2026-12-27 01:46:19"
   }
 }
