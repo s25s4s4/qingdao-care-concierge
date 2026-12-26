@@ -1,7 +1,52 @@
 {
-  "updated_at": "2026-12-26 22:20:05",
-  "total_tips": 8,
+  "updated_at": "2026-12-27 00:02:44",
+  "total_tips": 9,
   "live_feed": [
+    {
+      "id": 26276,
+      "channel": "TipstrrTips",
+      "time": "2026-12-26 22:52",
+      "code": "周六016",
+      "key": "20261227_周六016",
+      "league": "英超",
+      "category": "推单·已开赛",
+      "is_tip": true,
+      "match": "赫尔城 VS 利物浦",
+      "chinese": "周六016英超，赫尔城（主队）对阵利物浦（客队），开球01:30。机构给出2.50倍，提示赫尔城赢或平局，性价比高，暂无伤情或阵容变动，外盘倾向赫尔城，值得关注。",
+      "original": "Our free Boxing Day football tip is provided by Chicken Dinner , who believes that Hull City continue to be underestimated and overpriced, making them good valu",
+      "translated": true,
+      "channel_weight": 0.5
+    },
+    {
+      "id": 25895,
+      "channel": "football_predictions_ai",
+      "time": "2026-12-25 01:00",
+      "code": "周六016",
+      "key": "20261227_周六016",
+      "league": "英超",
+      "category": "推单",
+      "is_tip": true,
+      "match": "赫尔城 VS 利物浦",
+      "chinese": "周六赫尔城对利物浦，外盘开客胜1.41，机构看好红军客胜。未见伤停情报，只能看资金流向。利物浦客场信心在，主攻客胜，防平局偷袭。",
+      "original": "🏆 WEEKEND PREVIEW 🏴󠁧󠁢󠁥󠁮󠁧󠁿 Premier League 📊 Season Trends (160 matches) ⚽ Avg goals/match: 2.83 · Over 2.5 in 52% 🏠 Home win 43% · Draw 29% · Away win 28% 🎯 BTTS",
+      "translated": true,
+      "channel_weight": 0.5
+    },
+    {
+      "id": 25572,
+      "channel": "betminesfootballpredictions",
+      "time": "2026-12-23 20:53",
+      "code": "周六016",
+      "key": "20261227_周六016",
+      "league": "英超",
+      "category": "赛前军情",
+      "is_tip": false,
+      "match": "赫尔城 VS 利物浦",
+      "chinese": "周六英超，利物浦（利物浦）客场强势，赫尔城（赫尔城）主场不败，机构盘口明显倾向红军取胜，资金流向外围支持客胜，伤缺暂无影响。",
+      "original": "🎄 ⚽ Premier League – Boxing Day Predictions Liverpool are the biggest favourites on Boxing Day, but Hull City are still unbeaten at home this season. 👀 Can the ",
+      "translated": true,
+      "channel_weight": 0.5
+    },
     {
       "id": 26244,
       "channel": "forepitch_tips",
@@ -59,36 +104,6 @@
       "match": "布莱克本 VS 伯明翰",
       "chinese": "本场英冠（布莱克本）主场弱，客队（伯明翰）近29%客胜，盘口客让-0.25，赔率1.36，置信度74%，暂无伤停与阵容变动，机构偏向客胜。",
       "original": "⚽ BET OF THE DAY 🏴󠁧󠁢󠁥󠁮󠁧󠁿 Championship 🆚 Blackburn vs Birmingham 🕐 Sat, 26 Dec · 15:00 UTC 💡 Asian Handicap: Away -0.25 📊 Odds: 1.36 ✅ Confidence: 74% 📌 Match Fa",
-      "translated": true,
-      "channel_weight": 0.5
-    },
-    {
-      "id": 25895,
-      "channel": "football_predictions_ai",
-      "time": "2026-12-25 01:00",
-      "code": "周六016",
-      "key": "20261227_周六016",
-      "league": "英超",
-      "category": "推单",
-      "is_tip": true,
-      "match": "赫尔城 VS 利物浦",
-      "chinese": "周六赫尔城对利物浦，外盘开客胜1.41，机构看好红军客胜。未见伤停情报，只能看资金流向。利物浦客场信心在，主攻客胜，防平局偷袭。",
-      "original": "🏆 WEEKEND PREVIEW 🏴󠁧󠁢󠁥󠁮󠁧󠁿 Premier League 📊 Season Trends (160 matches) ⚽ Avg goals/match: 2.83 · Over 2.5 in 52% 🏠 Home win 43% · Draw 29% · Away win 28% 🎯 BTTS",
-      "translated": true,
-      "channel_weight": 0.5
-    },
-    {
-      "id": 25572,
-      "channel": "betminesfootballpredictions",
-      "time": "2026-12-23 20:53",
-      "code": "周六016",
-      "key": "20261227_周六016",
-      "league": "英超",
-      "category": "赛前军情",
-      "is_tip": false,
-      "match": "赫尔城 VS 利物浦",
-      "chinese": "周六英超，利物浦（利物浦）客场强势，赫尔城（赫尔城）主场不败，机构盘口明显倾向红军取胜，资金流向外围支持客胜，伤缺暂无影响。",
-      "original": "🎄 ⚽ Premier League – Boxing Day Predictions Liverpool are the biggest favourites on Boxing Day, but Hull City are still unbeaten at home this season. 👀 Can the ",
       "translated": true,
       "channel_weight": 0.5
     },
@@ -3127,9 +3142,9 @@
   ],
   "health": {
     "stale": false,
-    "last_updated": "2026-12-26 22:20:05",
-    "last_nonempty_at": "2026-12-26 22:20:05",
-    "live_count": 8,
+    "last_updated": "2026-12-27 00:02:44",
+    "last_nonempty_at": "2026-12-27 00:02:44",
+    "live_count": 9,
     "archived_count": 200,
     "active_matches": 27,
     "llm_providers": [
@@ -3137,6 +3152,6 @@
       "openrouter"
     ],
     "fuzzy_index": true,
-    "checked_at": "2026-12-26 22:20:05"
+    "checked_at": "2026-12-27 00:02:44"
   }
 }
