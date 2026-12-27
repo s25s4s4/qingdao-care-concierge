@@ -1,7 +1,22 @@
 {
-  "updated_at": "2026-12-28 00:53:27",
-  "total_tips": 8,
+  "updated_at": "2026-12-28 03:05:48",
+  "total_tips": 9,
   "live_feed": [
+    {
+      "id": 26605,
+      "channel": "feedinco",
+      "time": "2026-12-27 23:05",
+      "code": "周一003",
+      "key": "20261229_周一003",
+      "league": "葡超",
+      "category": "赛前军情",
+      "is_tip": false,
+      "match": "吉维森特 VS 阿罗卡",
+      "chinese": "周一003葡超吉维森特对阿罗卡，外电报的推荐是主队不败，也就是主胜平局双选。这条只是推单，没提伤停和首发，也没见盘口异动和资金流向。老客要跟就轻仓，别当铁胆。",
+      "original": "FEEDINCO.com Tips for Monday, 28 December 1X - Al Ahly - El-Ittihad 1X - Al-Mokawloon al-Arab - Abu Qair Semad 1X - FC Porto - Nacional da Madeira 1X - Gil Vice",
+      "translated": true,
+      "channel_weight": 0.7931
+    },
     {
       "id": 26439,
       "channel": "victorspredict",
@@ -3127,9 +3142,9 @@
   ],
   "health": {
     "stale": false,
-    "last_updated": "2026-12-28 00:53:27",
-    "last_nonempty_at": "2026-12-28 00:53:27",
-    "live_count": 8,
+    "last_updated": "2026-12-28 03:05:48",
+    "last_nonempty_at": "2026-12-28 03:05:48",
+    "live_count": 9,
     "archived_count": 200,
     "active_matches": 10,
     "llm_providers": [
@@ -3137,6 +3152,6 @@
       "openrouter"
     ],
     "fuzzy_index": true,
-    "checked_at": "2026-12-28 00:53:27"
+    "checked_at": "2026-12-28 03:05:48"
   }
 }
