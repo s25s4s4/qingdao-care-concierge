@@ -1,7 +1,37 @@
 {
-  "updated_at": "2026-12-27 16:28:33",
-  "total_tips": 3,
+  "updated_at": "2026-12-27 21:01:07",
+  "total_tips": 6,
   "live_feed": [
+    {
+      "id": 26286,
+      "channel": "feedinco",
+      "time": "2026-12-26 23:05",
+      "code": "周日003",
+      "key": "20261227_周日003",
+      "league": "英超",
+      "category": "赛前军情",
+      "is_tip": false,
+      "match": "考文垂 VS 切尔西",
+      "chinese": "周日003，考文垂对切尔西。外盘只开大小球，大球一点五，两边得开火，进球别少于两个。伤停盘口原文没提，我不瞎编。就看大球方向，稳着下。",
+      "original": "FEEDINCO.com Tips for Sunday, 27 December 1X - Hearts - Hibernian 1X - Mantova 1911 - Calcio Padova O1.5 - Coventry - Chelsea X2 - Crystal Palace - Arsenal",
+      "translated": true,
+      "channel_weight": 0.7931
+    },
+    {
+      "id": 26524,
+      "channel": "forepitch_tips",
+      "time": "2026-12-27 19:32",
+      "code": "周日003",
+      "key": "20261227_周日003",
+      "league": "英超",
+      "category": "推单",
+      "is_tip": true,
+      "match": "考文垂 VS 切尔西",
+      "chinese": "本场英超 (考文垂) 对 (切尔西) 主推切尔西 两球半以下，盘口显示客",
+      "original": "⚽ Premier League · 27 December, 14:00 UTC Coventry City — Chelsea An edge, but no guarantee. 🎯 Main pick: Chelsea under 2.5 goals · 68% Home 19% · Draw 25% · Aw",
+      "translated": true,
+      "channel_weight": 0.5
+    },
     {
       "id": 26439,
       "channel": "victorspredict",
@@ -16,6 +46,21 @@
       "original": "⭐ SUPER SINGLE TIP - 27-12-2026 Manchester United vs Nottingham Forest England: Premier League Prediction: Over 2.5 (1.66) 🔗 View Details ⚠️ All predictions are",
       "translated": true,
       "channel_weight": 1.0
+    },
+    {
+      "id": 26482,
+      "channel": "matchplug",
+      "time": "2026-12-27 17:40",
+      "code": "周日005",
+      "key": "20261228_周日005",
+      "league": "英超",
+      "category": "赛前军情",
+      "is_tip": false,
+      "match": "曼联 VS 诺丁汉",
+      "chinese": "本场曼联（曼联）对阵诺丁汉森林（诺丁汉森林），盘口显示1.35，倾向主胜或平局，机构暂未出现大幅异动，资金暂未明显倾向客队。",
+      "original": "Jackpot Acca · 6 legs 1. Heart Of Midlothian vs Hibernian 1 @ 1.62 · Premiership · 12:00 UTC 2. Club Africain vs CS Hammam-Lif 1 @ 1.43 · Ligue 1 · 13:00 UTC 3.",
+      "translated": true,
+      "channel_weight": 0.5
     },
     {
       "id": 26279,
@@ -33,19 +78,19 @@
       "channel_weight": 0.5
     },
     {
-      "id": 26286,
-      "channel": "feedinco",
-      "time": "2026-12-26 23:05",
-      "code": "周日003",
-      "key": "20261227_周日003",
+      "id": 26440,
+      "channel": "victorspredict",
+      "time": "2026-12-27 16:00",
+      "code": "周日006",
+      "key": "20261228_周日006",
       "league": "英超",
-      "category": "赛前军情",
-      "is_tip": false,
-      "match": "考文垂 VS 切尔西",
-      "chinese": "周日003，考文垂对切尔西。外盘只开大小球，大球一点五，两边得开火，进球别少于两个。伤停盘口原文没提，我不瞎编。就看大球方向，稳着下。",
-      "original": "FEEDINCO.com Tips for Sunday, 27 December 1X - Hearts - Hibernian 1X - Mantova 1911 - Calcio Padova O1.5 - Coventry - Chelsea X2 - Crystal Palace - Arsenal",
+      "category": "推单",
+      "is_tip": true,
+      "match": "水晶宫 VS 阿森纳",
+      "chinese": "本场英超水晶宫（水晶宫）对阵阿森纳（阿森纳），机构给出客胜赔率1.44，盘口明显倾向阿森纳取胜，暂无伤情与阵容变动，外盘资金也向客队靠拢。",
+      "original": "🏆 BANKER TIPS - 27-12-2026 CS Sfaxien vs ES Metlaoui Tunisia: Ligue 1 Prediction: Home (1.24) 🔗 View Details Crystal Palace vs Arsenal England: Premier League P",
       "translated": true,
-      "channel_weight": 0.7931
+      "channel_weight": 1.0
     }
   ],
   "archived": [
@@ -3052,9 +3097,9 @@
   ],
   "health": {
     "stale": false,
-    "last_updated": "2026-12-27 16:28:33",
-    "last_nonempty_at": "2026-12-27 16:28:33",
-    "live_count": 3,
+    "last_updated": "2026-12-27 21:01:07",
+    "last_nonempty_at": "2026-12-27 21:01:07",
+    "live_count": 6,
     "archived_count": 200,
     "active_matches": 10,
     "llm_providers": [
@@ -3062,6 +3107,6 @@
       "openrouter"
     ],
     "fuzzy_index": true,
-    "checked_at": "2026-12-27 16:28:33"
+    "checked_at": "2026-12-27 21:01:07"
   }
 }
