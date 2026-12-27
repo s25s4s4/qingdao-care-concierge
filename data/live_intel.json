@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-27 08:03:46",
-  "total_tips": 14,
+  "updated_at": "2026-12-27 10:07:28",
+  "total_tips": 2,
   "live_feed": [
     {
       "id": 26286,
@@ -17,6 +17,23 @@
       "translated": true,
       "channel_weight": 0.7931
     },
+    {
+      "id": 26279,
+      "channel": "football_injuries",
+      "time": "2026-12-26 22:52",
+      "code": "周日005",
+      "key": "20261228_周日005",
+      "league": "英超",
+      "category": "赛前军情",
+      "is_tip": false,
+      "match": "曼联 VS 诺丁汉",
+      "chinese": "周日005英超（曼联）主场迎战（诺丁汉森林），防线重创：马丁内斯与德利格确定缺阵，巴雷巴、施罗克长期缺阵，乌加尔康复，中卫空缺加深危机。",
+      "original": "🔴 ⚪️ Кадровая сводка «Манчестер Юнайтед» от Mauricio Pochettino перед матчем против «Ноттингем Форест»: ✅ Bryan Mbeumo вернулся к тренировкам в общей группе, ра",
+      "translated": true,
+      "channel_weight": 0.5
+    }
+  ],
+  "archived": [
     {
       "id": 26345,
       "channel": "KTipsFootball",
@@ -74,21 +91,6 @@
       "match": "赫尔城 VS 利物浦",
       "chinese": "周六赫尔城对利物浦，外盘开客胜1.41，机构看好红军客胜。未见伤停情报，只能看资金流向。利物浦客场信心在，主攻客胜，防平局偷袭。",
       "original": "🏆 WEEKEND PREVIEW 🏴󠁧󠁢󠁥󠁮󠁧󠁿 Premier League 📊 Season Trends (160 matches) ⚽ Avg goals/match: 2.83 · Over 2.5 in 52% 🏠 Home win 43% · Draw 29% · Away win 28% 🎯 BTTS",
-      "translated": true,
-      "channel_weight": 0.5
-    },
-    {
-      "id": 26279,
-      "channel": "football_injuries",
-      "time": "2026-12-26 22:52",
-      "code": "周日005",
-      "key": "20261228_周日005",
-      "league": "英超",
-      "category": "赛前军情",
-      "is_tip": false,
-      "match": "曼联 VS 诺丁汉",
-      "chinese": "周日005英超（曼联）主场迎战（诺丁汉森林），防线重创：马丁内斯与德利格确定缺阵，巴雷巴、施罗克长期缺阵，乌加尔康复，中卫空缺加深危机。",
-      "original": "🔴 ⚪️ Кадровая сводка «Манчестер Юнайтед» от Mauricio Pochettino перед матчем против «Ноттингем Форест»: ✅ Bryan Mbeumo вернулся к тренировкам в общей группе, ра",
       "translated": true,
       "channel_weight": 0.5
     },
@@ -211,9 +213,7 @@
       "original": "📋 Round preview · 26–27 December 🏟 Match of the round: Newcastle United — Manchester City · Manchester City 50% 🔒 Surest call: Crystal Palace — Arsenal · Arsena",
       "translated": true,
       "channel_weight": 0.5
-    }
-  ],
-  "archived": [
+    },
     {
       "id": 25572,
       "channel": "betminesfootballpredictions",
@@ -3033,200 +3033,20 @@
       "original": "📊 Betiper Elite Picks — Recent Results: 🔹 ADO Den Haag vs Excelsior (Excelsior) — ➖ Void @ 2.88 🔹 SV Elversberg vs VfB Stuttgart (VfB Stuttgart) — ❌ Lost @ 1.89",
       "translated": true,
       "channel_weight": 0.5
-    },
-    {
-      "id": 20410,
-      "channel": "pensadordeapuestas",
-      "time": "2026-12-08 16:17",
-      "code": "周二005",
-      "key": "20261209_周二005",
-      "league": "欧冠",
-      "category": "赛前军情",
-      "is_tip": false,
-      "match": "拜仁 VS 斯拉维亚",
-      "chinese": "周二005欧冠，拜仁(拜仁)客场应战斯拉维亚(斯拉维亚)，当前盘口维持平手，无伤停与轮换，机构保持中立，谨投注请审慎。",
-      "original": "‌ 💡 ¡Nueva Apuesta! 💡 Champions League: Villarreal – Sabah / Bayern Munich – Slavia Praga Tipster: Pensador de Apuestas",
-      "translated": true,
-      "channel_weight": 0.5
-    },
-    {
-      "id": 20441,
-      "channel": "forepitch_tips",
-      "time": "2026-12-08 17:04",
-      "code": "周二006",
-      "key": "20261209_周二006",
-      "league": "欧冠",
-      "category": "赛前军情",
-      "is_tip": false,
-      "match": "巴萨 VS 曼城",
-      "chinese": "本周二欧冠，巴萨主场对曼城。模型给主胜46%，首选3:1，预期进球巴萨占优。巴萨近五场全胜，曼城起伏不定。方向看主胜，防平，防大球。进球数看2-3个。",
-      "original": "⭐ Match of the day Barcelona — Manchester City Champions League, 20:00 UTC Model: 1 46% · X 26% · 2 28% Most likely score: 3:1 Expected goals: 1.6–1.2 Form (las",
-      "translated": true,
-      "channel_weight": 0.5
-    },
-    {
-      "id": 20098,
-      "channel": "freakbets",
-      "time": "2026-12-07 16:42",
-      "code": "周二006",
-      "key": "20261209_周二006",
-      "league": "欧冠",
-      "category": "赛前军情",
-      "is_tip": false,
-      "match": "巴萨 VS 曼城",
-      "chinese": "周二欧冠，(巴萨)主场迎战(曼城)，目前盘口未显主胜优势，伤情暂无关键缺阵，机构态度保持中立，外盘暂无明显倾向，投注需谨慎",
-      "original": "MONDAY WARM-UP 🔥 New week, Freaks. What's the plan? Same as every week: cash in, repeat. 💸 Tonight's warm-up card 👇 🇮🇹 Venezia 🆚 Sassuolo 🇮🇹 Fiorentina 🆚 Caglia",
-      "translated": true,
-      "channel_weight": 0.5
-    },
-    {
-      "id": 20212,
-      "channel": "feedinco",
-      "time": "2026-12-07 23:05",
-      "code": "周二004",
-      "key": "20261209_周二004",
-      "league": "欧冠",
-      "category": "赛前军情",
-      "is_tip": false,
-      "match": "罗马 VS 里斯本",
-      "chinese": "周二欧冠，罗马主场迎战里斯本。外盘开出大小球1.5，看好全场进球超过两个，方向偏大球。至于伤停首发和盘口资金流向，这条消息没写，我不瞎编。",
-      "original": "FEEDINCO.com Tips for Tuesday, 08 December 1X - Birmingham City - Watford 1X - West Bromwich Albion - Cardiff City O1.5 - AS Roma - Sporting CP O1.5 - Aston Vil",
-      "translated": true,
-      "channel_weight": 0.7931
-    },
-    {
-      "id": 20351,
-      "channel": "matchplug",
-      "time": "2026-12-08 13:27",
-      "code": "周二004",
-      "key": "20261209_周二004",
-      "league": "欧冠",
-      "category": "赛前军情",
-      "is_tip": false,
-      "match": "罗马 VS 里斯本",
-      "chinese": "罗马主场对阵斯波尔廷，双方均得（双赛有分）赔率1.55，机构给出1.55，机构倾向进攻，两队近期状态火热，预计全场进球数偏高，上半场即有多球爆发。",
-      "original": "AS Roma vs Sporting CP UEFA Champions League · 20:00 UTC Market: BTTS/GG Pick: GG Odds: 1.55",
-      "translated": true,
-      "channel_weight": 0.5
-    },
-    {
-      "id": 20456,
-      "channel": "letalbets",
-      "time": "2026-12-08 18:32",
-      "code": "周二001",
-      "key": "20261209_周二001",
-      "league": "欧冠",
-      "category": "赛前军情",
-      "is_tip": false,
-      "match": "比利亚雷 VS 萨巴赫",
-      "chinese": "老客听好，周二欧冠比利亚雷对萨巴赫，不看胜负看小牌。小于三点五张牌，机构水位二点二零，最低二点零五，外盘最高二点四零，资金压小方向明确，稳的跟小，一注别贪。",
-      "original": "UEFA Champions League Villarreal - Sabah Menos de 3.5 tarjetas Cuota: 2.20 Stake: 1 Casa: Kirolbet Cuota mínima: 2.05 Alternativas: .20 Luckia, Bet365 y Codere,",
-      "translated": true,
-      "channel_weight": 0.5
-    },
-    {
-      "id": 20457,
-      "channel": "letalbets",
-      "time": "2026-12-08 18:33",
-      "code": "周二001",
-      "key": "20261209_周二001",
-      "league": "欧冠",
-      "category": "赛前军情",
-      "is_tip": false,
-      "match": "比利亚雷 VS 萨巴赫",
-      "chinese": "周二欧冠，比利亚雷亚尔对萨巴赫。重点看黄牌小于3.5张，Kirolbet开2.20，底线2.05，外盘多家跟盘，机构偏小牌。没伤停料，单看牌数走势，这口子值得防。",
-      "original": "UEFA Champions League Villarreal - Sabah Menos de 3.5 tarjetas Cuota: 2.20 Stake: 1 Casa: Kirolbet Cuota mínima: 2.05 Alternativas: .20 Luckia, Bet365 y Codere,",
-      "translated": true,
-      "channel_weight": 0.5
-    },
-    {
-      "id": 20422,
-      "channel": "football_predictions_ai",
-      "time": "2026-12-08 17:00",
-      "code": "周二001",
-      "key": "20261209_周二001",
-      "league": "欧冠",
-      "category": "赛前军情",
-      "is_tip": false,
-      "match": "比利亚雷 VS 萨巴赫",
-      "chinese": "周二001欧冠，比利亚雷对萨巴赫。方向半全场主/主，赔率1.48，信心68%。比利亚雷8场中5场未进球63%，场均失2.30球；伤停阵容没提，资金暗流没明说。主队攻不稳防漏，轻跟。",
-      "original": "🔥 HOT PICK 🌍 UEFA Champions League 🆚 Villarreal vs Sabah FA 🕐 Tue, 8 Dec · 17:45 UTC 💡 Half Time / Full Time: Home/Home 📊 Odds: 1.48 ✅ Confidence: 68% 📌 Match F",
-      "translated": true,
-      "channel_weight": 0.5
-    },
-    {
-      "id": 20420,
-      "channel": "matchplug",
-      "time": "2026-12-08 16:57",
-      "code": "周二001",
-      "key": "20261209_周二001",
-      "league": "欧冠",
-      "category": "赛前军情",
-      "is_tip": false,
-      "match": "比利亚雷 VS 萨巴赫",
-      "chinese": "本场欧冠 (比利亚雷) 对阵 (萨巴赫) 盘口倾向不超3.5球，赔率1.65，机构坚持低分，暂无伤停与首发变动，外盘未出现大幅波动。",
-      "original": "Villarreal vs Sabah FA UEFA Champions League · 17:45 UTC Market: Accumulator Bet Pick: 1 under 3.5 gls Odds: 1.65",
-      "translated": true,
-      "channel_weight": 0.5
-    },
-    {
-      "id": 20419,
-      "channel": "matchplug",
-      "time": "2026-12-08 16:54",
-      "code": "周二002",
-      "key": "20261209_周二002",
-      "league": "欧冠",
-      "category": "赛前军情",
-      "is_tip": false,
-      "match": "维京 VS 费耶诺德",
-      "chinese": "维京对费耶诺德，盯角球大小。数据开大4.5角球，水1.83，机构倾向大。两队欧冠场面较开放，角球数可期。资金未见异动，伤停原文未提。老规矩，小注试水，别重仓。",
-      "original": "Viking vs Feyenoord UEFA Champions League · 17:45 UTC Market: Accumulator Bet Pick: 2 over 4.5 corners Odds: 1.83",
-      "translated": true,
-      "channel_weight": 0.5
-    },
-    {
-      "id": 20442,
-      "channel": "betminesfootballpredictions",
-      "time": "2026-12-08 17:55",
-      "code": "周二010",
-      "key": "20261209_周二010",
-      "league": "欧冠",
-      "category": "赛前军情",
-      "is_tip": false,
-      "match": "曼联 VS 莱红牛",
-      "chinese": "周二010欧冠，曼联对莱红牛，原文只给主胜方向，附带双方进球；库尼亚看进球或助攻，点球要防。伤停、阵容和资金暗流没料，别瞎补，临场盯盘。",
-      "original": "🏆 CHAMPIONS LEAGUE – OUR PICKS ⚽ 🔥 Another exciting night of European football ahead! Here are our selections for tonight’s Champions League matches, including ",
-      "translated": true,
-      "channel_weight": 0.5
-    },
-    {
-      "id": 20257,
-      "channel": "forepitch_tips",
-      "time": "2026-12-08 01:31",
-      "code": "周一004",
-      "key": "20261208_周一004",
-      "league": "西甲",
-      "category": "赛前军情",
-      "is_tip": false,
-      "match": "塞维利亚 VS 马拉加",
-      "chinese": "周一西甲塞维利亚对阵马拉加，主推小球（进球少于3.5），主场胜率65%客场12%，至少进球88%概率。阵容暂无核心伤停，模型预测小球但可能提前变动。盘口可能波动，机构偏稳，外盘略向小球。",
-      "original": "⚽ LaLiga · 7 December, 20:00 UTC Sevilla — Málaga A confident lean, not a certainty. 🎯 Main pick: Under 3.5 goals · 69% Home 65% · Draw 23% · Away 12% · 1X 88% ",
-      "translated": true,
-      "channel_weight": 0.5
     }
   ],
   "health": {
     "stale": false,
-    "last_updated": "2026-12-27 08:03:46",
-    "last_nonempty_at": "2026-12-27 08:03:46",
-    "live_count": 14,
+    "last_updated": "2026-12-27 10:07:28",
+    "last_nonempty_at": "2026-12-27 10:07:28",
+    "live_count": 2,
     "archived_count": 200,
-    "active_matches": 27,
+    "active_matches": 10,
     "llm_providers": [
       "local",
       "openrouter"
     ],
     "fuzzy_index": true,
-    "checked_at": "2026-12-27 08:03:46"
+    "checked_at": "2026-12-27 10:07:28"
   }
 }
