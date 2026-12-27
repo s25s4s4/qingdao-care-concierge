@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27 09:59:10",
+  "updated_at": "2026-12-27 10:00:09",
   "total": 30,
   "matches": [
     {
@@ -338,7 +338,7 @@
         "result": "HIT",
         "score": "3-2",
         "source": "stored_score",
-        "settled_at": "2026-12-27T09:59:09",
+        "settled_at": "2026-12-27T10:00:08",
         "outcome": "主胜",
         "tip": "主胜",
         "market": "had"
@@ -692,7 +692,7 @@
         "result": "MISS",
         "score": "1-2",
         "source": "stored_score",
-        "settled_at": "2026-12-27T09:59:09",
+        "settled_at": "2026-12-27T10:00:08",
         "outcome": "客胜",
         "tip": "主胜",
         "market": "had"
@@ -1024,7 +1024,7 @@
         "result": "HIT",
         "score": "3-1",
         "source": "stored_score",
-        "settled_at": "2026-12-27T09:59:09",
+        "settled_at": "2026-12-27T10:00:08",
         "outcome": "让平",
         "tip": "让胜/防让平",
         "market": "hhad"
@@ -1039,7 +1039,7 @@
       "away": "纽喷气机",
       "home_rank": "-",
       "away_rank": "-",
-      "status": "完赛待核验",
+      "status": "已完赛",
       "form_home": [],
       "form_away": [],
       "odds": [
@@ -1063,8 +1063,8 @@
         "3-1",
         "2-0"
       ],
-      "score": "--",
-      "result": "PENDING",
+      "score": "4-2",
+      "result": "HIT",
       "analysis": "去水胜平负 57.7%/19.7%/22.6%，泊松期望进球 2.28:1.39，单挑【主胜】稳胆（去水胜率 57.7%）。",
       "dossier": {
         "fundamental": "暂无可核验近期战绩；不据此编写伤停、战意或战术结论。",
@@ -1258,7 +1258,17 @@
         "traceable": true,
         "note": "停售时刻冻结（含临开赛早场），此后不随盘口变动"
       },
-      "locked": true
+      "locked": true,
+      "result_text": "研判命中",
+      "settlement": {
+        "result": "HIT",
+        "score": "4-2",
+        "source": "stored_score",
+        "settled_at": "2026-12-27T10:00:08",
+        "outcome": "主胜",
+        "tip": "主胜",
+        "market": "had"
+      }
     },
     {
       "code": "周六002",
@@ -1269,7 +1279,7 @@
       "away": "利兹联",
       "home_rank": "-",
       "away_rank": "-",
-      "status": "完赛待核验",
+      "status": "已完赛",
       "form_home": [
         "W",
         "W",
@@ -1305,8 +1315,8 @@
         "2-0",
         "1-1"
       ],
-      "score": "--",
-      "result": "PENDING",
+      "score": "2-0",
+      "result": "HIT",
       "analysis": "去水胜平负 46.7%/27.4%/25.8%，泊松期望进球 1.37:0.95，首选【主胜】+次选【防平】（覆盖率 74.2%）。",
       "dossier": {
         "fundamental": "维拉近10场 3胜5平2负，场均进2.00失1.50（截至2026-12-22）；利兹联近10场 5胜3平2负，场均进1.40失0.70（截至2026-12-19）。",
@@ -1548,7 +1558,7 @@
         "smart_type": "DOUBLE",
         "quant_detail_note": "历史赔率邻域频率仅作独立参考；非相同赔率、非本场命中率，不替代本场玩法研判。"
       },
-      "stats_ts": "2026-12-27 09:59:10",
+      "stats_ts": "2026-12-27 10:00:09",
       "odds_conflict": {
         "local": [
           "1.91",
@@ -1599,7 +1609,17 @@
         "traceable": true,
         "note": "停售时刻冻结（含临开赛早场），此后不随盘口变动"
       },
-      "locked": true
+      "locked": true,
+      "result_text": "研判命中",
+      "settlement": {
+        "result": "HIT",
+        "score": "2-0",
+        "source": "stored_score",
+        "settled_at": "2026-12-27T10:00:08",
+        "outcome": "主胜",
+        "tip": "主胜/防平",
+        "market": "had"
+      }
     },
     {
       "code": "周六003",
@@ -1610,7 +1630,7 @@
       "away": "米堡",
       "home_rank": "-",
       "away_rank": "-",
-      "status": "完赛待核验",
+      "status": "已完赛",
       "form_home": [
         "L",
         "W",
@@ -1646,8 +1666,8 @@
         "0-2",
         "1-1"
       ],
-      "score": "--",
-      "result": "PENDING",
+      "score": "1-0",
+      "result": "MISS",
       "analysis": "去水胜平负 25.5%/26.2%/48.3%，泊松期望进球 1.0:1.48，首选【客胜】+次选【防平】（覆盖率 74.5%）。",
       "dossier": {
         "fundamental": "谢菲联近10场 4胜4平2负，场均进1.70失1.10（截至2026-12-19）；米堡近10场 6胜2平2负，场均进1.40失0.70（截至2026-12-19）。",
@@ -1941,7 +1961,17 @@
         "traceable": true,
         "note": "停售时刻冻结（含临开赛早场），此后不随盘口变动"
       },
-      "locked": true
+      "locked": true,
+      "result_text": "研判未中",
+      "settlement": {
+        "result": "MISS",
+        "score": "1-0",
+        "source": "stored_score",
+        "settled_at": "2026-12-27T10:00:08",
+        "outcome": "主胜",
+        "tip": "客胜/防平",
+        "market": "had"
+      }
     },
     {
       "code": "周六004",
@@ -1952,7 +1982,7 @@
       "away": "伯恩利",
       "home_rank": "-",
       "away_rank": "-",
-      "status": "完赛待核验",
+      "status": "已完赛",
       "form_home": [
         "W",
         "L",
@@ -1988,8 +2018,8 @@
         "2-1",
         "1-1"
       ],
-      "score": "--",
-      "result": "PENDING",
+      "score": "2-1",
+      "result": "HIT",
       "analysis": "去水胜平负 40.1%/26.2%/33.7%，泊松期望进球 1.37:1.24，首选【主胜】+次选【防平】（覆盖率 66.3%）。",
       "dossier": {
         "fundamental": "伯恩利近10场 1胜6平3负，场均进1.30失1.80（截至2026-12-19）。",
@@ -2229,7 +2259,17 @@
         "traceable": true,
         "note": "停售时刻冻结（含临开赛早场），此后不随盘口变动"
       },
-      "locked": true
+      "locked": true,
+      "result_text": "研判命中",
+      "settlement": {
+        "result": "HIT",
+        "score": "2-1",
+        "source": "stored_score",
+        "settled_at": "2026-12-27T10:00:08",
+        "outcome": "主胜",
+        "tip": "主胜/防平",
+        "market": "had"
+      }
     },
     {
       "code": "周六005",
@@ -2240,7 +2280,7 @@
       "away": "桑德兰",
       "home_rank": "-",
       "away_rank": "-",
-      "status": "完赛待核验",
+      "status": "已完赛",
       "form_home": [
         "L",
         "W",
@@ -2276,8 +2316,8 @@
         "2-0",
         "2-1"
       ],
-      "score": "--",
-      "result": "PENDING",
+      "score": "0-2",
+      "result": "MISS",
       "analysis": "去水胜平负 56.6%/25.8%/17.6%，泊松期望进球 1.52:0.72，单挑【主胜】稳胆（去水胜率 56.6%）。",
       "dossier": {
         "fundamental": "埃弗顿近10场 4胜2平4负，场均进1.70失1.50（截至2026-12-20）；桑德兰近10场 2胜4平4负，场均进0.80失1.30（截至2026-12-20）。",
@@ -2533,7 +2573,7 @@
         "smart_type": "SINGLE",
         "quant_detail_note": "历史赔率邻域频率仅作独立参考；非相同赔率、非本场命中率，不替代本场玩法研判。"
       },
-      "stats_ts": "2026-12-27 09:59:10",
+      "stats_ts": "2026-12-27 10:00:09",
       "prediction_snapshot": {
         "tip": "主胜",
         "predicted_scores": [
@@ -2572,7 +2612,17 @@
         "traceable": true,
         "note": "停售时刻冻结（含临开赛早场），此后不随盘口变动"
       },
-      "locked": true
+      "locked": true,
+      "result_text": "研判未中",
+      "settlement": {
+        "result": "MISS",
+        "score": "0-2",
+        "source": "stored_score",
+        "settled_at": "2026-12-27T10:00:08",
+        "outcome": "客胜",
+        "tip": "主胜",
+        "market": "had"
+      }
     },
     {
       "code": "周六006",
@@ -2583,7 +2633,7 @@
       "away": "伯恩茅斯",
       "home_rank": "-",
       "away_rank": "-",
-      "status": "完赛待核验",
+      "status": "已完赛",
       "form_home": [
         "L",
         "L",
@@ -2619,8 +2669,8 @@
         "2-1",
         "1-1"
       ],
-      "score": "--",
-      "result": "PENDING",
+      "score": "1-0",
+      "result": "HIT",
       "analysis": "去水胜平负 42.4%/27.9%/29.7%，泊松期望进球 1.28:1.03，首选【主胜】+次选【防平】（覆盖率 70.3%）。",
       "dossier": {
         "fundamental": "热刺近10场 5胜2平3负，场均进1.40失0.80（截至2026-12-20）；伯恩茅斯近10场 4胜2平4负，场均进1.40失1.70（截至2026-12-19）。",
@@ -2877,7 +2927,7 @@
         "smart_type": "DOUBLE",
         "quant_detail_note": "历史赔率邻域频率仅作独立参考；非相同赔率、非本场命中率，不替代本场玩法研判。"
       },
-      "stats_ts": "2026-12-27 09:59:10",
+      "stats_ts": "2026-12-27 10:00:09",
       "prediction_snapshot": {
         "tip": "主胜/防平",
         "predicted_scores": [
@@ -2916,7 +2966,17 @@
         "traceable": true,
         "note": "停售时刻冻结（含临开赛早场），此后不随盘口变动"
       },
-      "locked": true
+      "locked": true,
+      "result_text": "研判命中",
+      "settlement": {
+        "result": "HIT",
+        "score": "1-0",
+        "source": "stored_score",
+        "settled_at": "2026-12-27T10:00:08",
+        "outcome": "主胜",
+        "tip": "主胜/防平",
+        "market": "had"
+      }
     },
     {
       "code": "周六007",
@@ -2927,7 +2987,7 @@
       "away": "布伦特",
       "home_rank": "-",
       "away_rank": "-",
-      "status": "完赛待核验",
+      "status": "已完赛",
       "form_home": [
         "L",
         "L",
@@ -2963,8 +3023,8 @@
         "0-2",
         "1-2"
       ],
-      "score": "--",
-      "result": "PENDING",
+      "score": "0-0",
+      "result": "MISS",
       "analysis": "去水胜平负 18.9%/21.4%/59.7%，泊松期望进球 1.0:1.95，单挑【客胜】稳胆（去水胜率 59.7%）。",
       "dossier": {
         "fundamental": "伊普斯近10场 0胜3平7负，场均进0.90失2.30（截至2026-12-20）；布伦特近10场 4胜3平3负，场均进1.80失1.20（截至2026-12-19）。",
@@ -3220,7 +3280,7 @@
         "smart_type": "SINGLE",
         "quant_detail_note": "历史赔率邻域频率仅作独立参考；非相同赔率、非本场命中率，不替代本场玩法研判。"
       },
-      "stats_ts": "2026-12-27 09:59:10",
+      "stats_ts": "2026-12-27 10:00:09",
       "prediction_snapshot": {
         "tip": "客胜",
         "predicted_scores": [
@@ -3259,7 +3319,17 @@
         "traceable": true,
         "note": "停售时刻冻结（含临开赛早场），此后不随盘口变动"
       },
-      "locked": true
+      "locked": true,
+      "result_text": "研判未中",
+      "settlement": {
+        "result": "MISS",
+        "score": "0-0",
+        "source": "stored_score",
+        "settled_at": "2026-12-27T10:00:08",
+        "outcome": "平局",
+        "tip": "客胜",
+        "market": "had"
+      }
     },
     {
       "code": "周六008",
@@ -3270,7 +3340,7 @@
       "away": "德比郡",
       "home_rank": "-",
       "away_rank": "-",
-      "status": "完赛待核验",
+      "status": "已完赛",
       "form_home": [
         "D",
         "L",
@@ -3306,8 +3376,8 @@
         "2-0",
         "0-0"
       ],
-      "score": "--",
-      "result": "PENDING",
+      "score": "1-1",
+      "result": "HIT",
       "analysis": "去水胜平负 40.8%/31.3%/27.9%，泊松期望进球 1.07:0.82，首选【主胜】+次选【防平】（覆盖率 72.1%）。",
       "dossier": {
         "fundamental": "普雷斯顿近10场 2胜4平4负，场均进1.20失1.30（截至2026-12-19）；德比郡近10场 3胜3平4负，场均进1.00失1.60（截至2026-12-19）。",
@@ -3603,7 +3673,17 @@
         "traceable": true,
         "note": "停售时刻冻结（含临开赛早场），此后不随盘口变动"
       },
-      "locked": true
+      "locked": true,
+      "result_text": "研判命中",
+      "settlement": {
+        "result": "HIT",
+        "score": "1-1",
+        "source": "stored_score",
+        "settled_at": "2026-12-27T10:00:08",
+        "outcome": "平局",
+        "tip": "主胜/防平",
+        "market": "had"
+      }
     },
     {
       "code": "周六009",
@@ -3614,7 +3694,7 @@
       "away": "雷克斯",
       "home_rank": "-",
       "away_rank": "-",
-      "status": "完赛待核验",
+      "status": "已完赛",
       "form_home": [
         "D",
         "W",
@@ -3650,8 +3730,8 @@
         "2-0",
         "0-0"
       ],
-      "score": "--",
-      "result": "PENDING",
+      "score": "1-2",
+      "result": "MISS",
       "analysis": "去水胜平负 46.2%/30.1%/23.7%，泊松期望进球 1.2:0.78，首选【主胜】+次选【防平】（覆盖率 76.3%）。",
       "dossier": {
         "fundamental": "斯托克城近10场 7胜1平2负，场均进1.40失0.90（截至2026-12-19）；雷克斯近10场 5胜3平2负，场均进1.10失0.60（截至2026-12-19）。",
@@ -3923,7 +4003,17 @@
         "traceable": true,
         "note": "停售时刻冻结（含临开赛早场），此后不随盘口变动"
       },
-      "locked": true
+      "locked": true,
+      "result_text": "研判未中",
+      "settlement": {
+        "result": "MISS",
+        "score": "1-2",
+        "source": "stored_score",
+        "settled_at": "2026-12-27T10:00:08",
+        "outcome": "客胜",
+        "tip": "主胜/防平",
+        "market": "had"
+      }
     },
     {
       "code": "周六010",
@@ -3934,7 +4024,7 @@
       "away": "诺维奇",
       "home_rank": "-",
       "away_rank": "-",
-      "status": "完赛待核验",
+      "status": "已完赛",
       "form_home": [
         "W",
         "W",
@@ -3970,8 +4060,8 @@
         "2-0",
         "2-1"
       ],
-      "score": "--",
-      "result": "PENDING",
+      "score": "1-1",
+      "result": "MISS",
       "analysis": "去水胜平负 56.2%/24.0%/19.7%，泊松期望进球 1.68:0.88，单挑【主胜】稳胆（去水胜率 56.2%）。",
       "dossier": {
         "fundamental": "西汉姆联近10场 3胜3平4负，场均进1.20失1.30（截至2026-12-19）；诺维奇近10场 5胜5平0负，场均进2.40失1.10（截至2026-12-19）。",
@@ -4267,7 +4357,17 @@
         "traceable": true,
         "note": "停售时刻冻结（含临开赛早场），此后不随盘口变动"
       },
-      "locked": true
+      "locked": true,
+      "result_text": "研判未中",
+      "settlement": {
+        "result": "MISS",
+        "score": "1-1",
+        "source": "stored_score",
+        "settled_at": "2026-12-27T10:00:08",
+        "outcome": "平局",
+        "tip": "主胜",
+        "market": "had"
+      }
     },
     {
       "code": "周六011",
@@ -4278,7 +4378,7 @@
       "away": "斯旺西",
       "home_rank": "-",
       "away_rank": "-",
-      "status": "完赛待核验",
+      "status": "已完赛",
       "form_home": [
         "L",
         "D",
@@ -4314,8 +4414,8 @@
         "2-0",
         "2-1"
       ],
-      "score": "--",
-      "result": "PENDING",
+      "score": "2-2",
+      "result": "MISS",
       "analysis": "去水胜平负 62.7%/21.4%/15.8%，泊松期望进球 1.93:0.85，单挑【主胜】稳胆（去水胜率 62.7%）。",
       "dossier": {
         "fundamental": "伍尔弗汉普顿近10场 6胜3平1负，场均进1.80失0.80（截至2026-12-19）；斯旺西近10场 3胜3平4负，场均进1.90失1.50（截至2026-12-19）。",
@@ -4567,7 +4667,17 @@
         "traceable": true,
         "note": "停售时刻冻结（含临开赛早场），此后不随盘口变动"
       },
-      "locked": true
+      "locked": true,
+      "result_text": "研判未中",
+      "settlement": {
+        "result": "MISS",
+        "score": "2-2",
+        "source": "stored_score",
+        "settled_at": "2026-12-27T10:00:08",
+        "outcome": "平局",
+        "tip": "主胜",
+        "market": "had"
+      }
     },
     {
       "code": "周六012",
@@ -4578,7 +4688,7 @@
       "away": "米尔沃尔",
       "home_rank": "-",
       "away_rank": "-",
-      "status": "完赛待核验",
+      "status": "已完赛",
       "form_home": [
         "W",
         "W",
@@ -4614,8 +4724,8 @@
         "1-0",
         "1-1"
       ],
-      "score": "--",
-      "result": "PENDING",
+      "score": "0-1",
+      "result": "MISS",
       "analysis": "去水胜平负 51.4%/22.6%/26.0%，泊松期望进球 1.87:1.27，首选【主胜】+次选【防平】（覆盖率 74.0%）。",
       "dossier": {
         "fundamental": "加的夫城近10场 4胜2平4负，场均进2.10失2.40（截至2026-12-19）；米尔沃尔近10场 2胜3平5负，场均进1.10失1.60（截至2026-12-19）。",
@@ -4911,7 +5021,17 @@
         "traceable": true,
         "note": "停售时刻冻结（含临开赛早场），此后不随盘口变动"
       },
-      "locked": true
+      "locked": true,
+      "result_text": "研判未中",
+      "settlement": {
+        "result": "MISS",
+        "score": "0-1",
+        "source": "stored_score",
+        "settled_at": "2026-12-27T10:00:08",
+        "outcome": "客胜",
+        "tip": "主胜/防平",
+        "market": "had"
+      }
     },
     {
       "code": "周六013",
@@ -4922,7 +5042,7 @@
       "away": "伯明翰",
       "home_rank": "-",
       "away_rank": "-",
-      "status": "完赛待核验",
+      "status": "已完赛",
       "form_home": [
         "L",
         "L",
@@ -4958,8 +5078,8 @@
         "0-2",
         "1-1"
       ],
-      "score": "--",
-      "result": "PENDING",
+      "score": "0-2",
+      "result": "HIT",
       "analysis": "去水胜平负 26.1%/27.9%/45.9%，泊松期望进球 0.92:1.31，首选【客胜】+次选【防平】（覆盖率 73.9%）。",
       "dossier": {
         "fundamental": "布莱克本近10场 3胜2平5负，场均进1.20失1.80（截至2026-12-19）；伯明翰近10场 5胜1平4负，场均进1.70失1.40（截至2026-12-19）。",
@@ -5253,7 +5373,17 @@
         "traceable": true,
         "note": "停售时刻冻结（含临开赛早场），此后不随盘口变动"
       },
-      "locked": true
+      "locked": true,
+      "result_text": "研判命中",
+      "settlement": {
+        "result": "HIT",
+        "score": "0-2",
+        "source": "stored_score",
+        "settled_at": "2026-12-27T10:00:08",
+        "outcome": "客胜",
+        "tip": "客胜/防平",
+        "market": "had"
+      }
     },
     {
       "code": "周六014",
@@ -5264,7 +5394,7 @@
       "away": "西布罗姆",
       "home_rank": "-",
       "away_rank": "-",
-      "status": "完赛待核验",
+      "status": "已完赛",
       "form_home": [
         "D",
         "D",
@@ -5300,8 +5430,8 @@
         "0-2",
         "1-1"
       ],
-      "score": "--",
-      "result": "PENDING",
+      "score": "0-0",
+      "result": "HIT",
       "analysis": "去水胜平负 22.5%/28.8%/48.7%，泊松期望进球 0.78:1.3，首选【客胜】+次选【防平】（覆盖率 77.5%）。",
       "dossier": {
         "fundamental": "林肯城近10场 1胜3平6负，场均进0.90失1.70（截至2026-12-19）；西布罗姆近10场 6胜3平1负，场均进1.80失0.70（截至2026-12-19）。",
@@ -5571,7 +5701,17 @@
         "traceable": true,
         "note": "停售时刻冻结（含临开赛早场），此后不随盘口变动"
       },
-      "locked": true
+      "locked": true,
+      "result_text": "研判命中",
+      "settlement": {
+        "result": "HIT",
+        "score": "0-0",
+        "source": "stored_score",
+        "settled_at": "2026-12-27T10:00:08",
+        "outcome": "平局",
+        "tip": "客胜/防平",
+        "market": "had"
+      }
     },
     {
       "code": "周六015",
@@ -5582,7 +5722,7 @@
       "away": "南安普敦",
       "home_rank": "-",
       "away_rank": "-",
-      "status": "完赛待核验",
+      "status": "已完赛",
       "form_home": [
         "D",
         "D",
@@ -5618,8 +5758,8 @@
         "1-2",
         "0-2"
       ],
-      "score": "--",
-      "result": "PENDING",
+      "score": "2-1",
+      "result": "MISS",
       "analysis": "去水胜平负 23.1%/24.4%/52.5%，泊松期望进球 1.03:1.69，单挑【客胜】稳胆（去水胜率 52.5%）。",
       "dossier": {
         "fundamental": "查尔顿近10场 3胜2平5负，场均进1.10失1.30（截至2026-12-19）；南安普敦近10场 4胜3平3负，场均进1.60失1.50（截至2026-12-19）。",
@@ -5905,7 +6045,17 @@
         "traceable": true,
         "note": "停售时刻冻结（含临开赛早场），此后不随盘口变动"
       },
-      "locked": true
+      "locked": true,
+      "result_text": "研判未中",
+      "settlement": {
+        "result": "MISS",
+        "score": "2-1",
+        "source": "stored_score",
+        "settled_at": "2026-12-27T10:00:08",
+        "outcome": "主胜",
+        "tip": "客胜",
+        "market": "had"
+      }
     },
     {
       "code": "周六016",
@@ -5916,7 +6066,7 @@
       "away": "利物浦",
       "home_rank": "-",
       "away_rank": "-",
-      "status": "完赛待核验",
+      "status": "已完赛",
       "form_home": [
         "L",
         "W",
@@ -5952,8 +6102,8 @@
         "0-1",
         "1-2"
       ],
-      "score": "--",
-      "result": "PENDING",
+      "score": "1-1",
+      "result": "MISS",
       "analysis": "去水胜平负 14.5%/19.5%/66.0%，泊松期望进球 0.87:2.11，单挑【客胜】稳胆（去水胜率 66.0%）。",
       "dossier": {
         "fundamental": "赫尔城近10场 4胜3平3负，场均进1.40失1.00（截至2026-12-19）；利物浦近10场 6胜2平2负，场均进2.00失1.10（截至2026-12-20）。",
@@ -6209,7 +6359,7 @@
         "smart_type": "SINGLE",
         "quant_detail_note": "历史赔率邻域频率仅作独立参考；非相同赔率、非本场命中率，不替代本场玩法研判。"
       },
-      "stats_ts": "2026-12-27 09:59:10",
+      "stats_ts": "2026-12-27 10:00:09",
       "locked": true,
       "prediction_snapshot": {
         "tip": "客胜",
@@ -6248,6 +6398,16 @@
         "evidence": "停售冻结，含赔率与生成方式哈希",
         "traceable": true,
         "note": "停售时刻冻结（含临开赛早场），此后不随盘口变动"
+      },
+      "result_text": "研判未中",
+      "settlement": {
+        "result": "MISS",
+        "score": "1-1",
+        "source": "stored_score",
+        "settled_at": "2026-12-27T10:00:08",
+        "outcome": "平局",
+        "tip": "客胜",
+        "market": "had"
       }
     },
     {
@@ -6259,7 +6419,7 @@
       "away": "曼城",
       "home_rank": "-",
       "away_rank": "-",
-      "status": "完赛待核验",
+      "status": "已完赛",
       "form_home": [
         "W",
         "W",
@@ -6295,8 +6455,8 @@
         "0-1",
         "1-1"
       ],
-      "score": "--",
-      "result": "PENDING",
+      "score": "1-2",
+      "result": "HIT",
       "analysis": "去水胜平负 24.9%/23.4%/51.6%，泊松期望进球 1.17:1.77，首选【客胜】+次选【防平】（覆盖率 75.1%）。",
       "dossier": {
         "fundamental": "纽卡斯尔近10场 5胜2平3负，场均进1.60失1.00（截至2026-12-19）；曼城近10场 3胜5平2负，场均进2.00失1.50（截至2026-12-19）。",
@@ -6551,7 +6711,7 @@
         "smart_type": "DOUBLE",
         "quant_detail_note": "历史赔率邻域频率仅作独立参考；非相同赔率、非本场命中率，不替代本场玩法研判。"
       },
-      "stats_ts": "2026-12-27 09:59:10",
+      "stats_ts": "2026-12-27 10:00:09",
       "locked": true,
       "prediction_snapshot": {
         "tip": "客胜/防平",
@@ -6590,6 +6750,16 @@
         "evidence": "停售冻结，含赔率与生成方式哈希",
         "traceable": true,
         "note": "停售时刻冻结（含临开赛早场），此后不随盘口变动"
+      },
+      "result_text": "研判命中",
+      "settlement": {
+        "result": "HIT",
+        "score": "1-2",
+        "source": "stored_score",
+        "settled_at": "2026-12-27T10:00:08",
+        "outcome": "客胜",
+        "tip": "客胜/防平",
+        "market": "had"
       }
     },
     {
@@ -6893,7 +7063,7 @@
         "smart_type": "DOUBLE",
         "quant_detail_note": "历史赔率邻域频率仅作独立参考；非相同赔率、非本场命中率，不替代本场玩法研判。"
       },
-      "stats_ts": "2026-12-27 09:59:12"
+      "stats_ts": "2026-12-27 10:00:10"
     },
     {
       "code": "周日002",
@@ -7198,7 +7368,7 @@
         "smart_type": "SINGLE",
         "quant_detail_note": "历史赔率邻域频率仅作独立参考；非相同赔率、非本场命中率，不替代本场玩法研判。"
       },
-      "stats_ts": "2026-12-27 09:59:12"
+      "stats_ts": "2026-12-27 10:00:10"
     },
     {
       "code": "周日003",
@@ -7478,7 +7648,7 @@
         "smart_type": "DOUBLE",
         "quant_detail_note": "历史赔率邻域频率仅作独立参考；非相同赔率、非本场命中率，不替代本场玩法研判。"
       },
-      "stats_ts": "2026-12-27 09:59:12"
+      "stats_ts": "2026-12-27 10:00:10"
     },
     {
       "code": "周日004",
@@ -7757,7 +7927,7 @@
         "smart_type": "DOUBLE",
         "quant_detail_note": "历史赔率邻域频率仅作独立参考；非相同赔率、非本场命中率，不替代本场玩法研判。"
       },
-      "stats_ts": "2026-12-27 09:59:12"
+      "stats_ts": "2026-12-27 10:00:10"
     },
     {
       "code": "周日005",
@@ -8062,7 +8232,7 @@
         "smart_type": "DOUBLE",
         "quant_detail_note": "历史赔率邻域频率仅作独立参考；非相同赔率、非本场命中率，不替代本场玩法研判。"
       },
-      "stats_ts": "2026-12-27 09:59:12"
+      "stats_ts": "2026-12-27 10:00:10"
     },
     {
       "code": "周日006",
@@ -8366,7 +8536,7 @@
         "smart_type": "SINGLE",
         "quant_detail_note": "历史赔率邻域频率仅作独立参考；非相同赔率、非本场命中率，不替代本场玩法研判。"
       },
-      "stats_ts": "2026-12-27 09:59:12"
+      "stats_ts": "2026-12-27 10:00:10"
     },
     {
       "code": "周一001",
@@ -8645,7 +8815,7 @@
         "smart_type": "SINGLE",
         "quant_detail_note": "历史赔率邻域频率仅作独立参考；非相同赔率、非本场命中率，不替代本场玩法研判。"
       },
-      "stats_ts": "2026-12-27 09:59:12"
+      "stats_ts": "2026-12-27 10:00:10"
     },
     {
       "code": "周一002",
@@ -8949,7 +9119,7 @@
         "smart_type": "SINGLE",
         "quant_detail_note": "历史赔率邻域频率仅作独立参考；非相同赔率、非本场命中率，不替代本场玩法研判。"
       },
-      "stats_ts": "2026-12-27 09:59:12"
+      "stats_ts": "2026-12-27 10:00:10"
     },
     {
       "code": "周一003",
@@ -9252,7 +9422,7 @@
         "smart_type": "DOUBLE",
         "quant_detail_note": "历史赔率邻域频率仅作独立参考；非相同赔率、非本场命中率，不替代本场玩法研判。"
       },
-      "stats_ts": "2026-12-27 09:59:12"
+      "stats_ts": "2026-12-27 10:00:10"
     },
     {
       "code": "周一004",
@@ -9513,7 +9683,7 @@
       },
       "detail_schema": 2,
       "quant_factors": null,
-      "stats_ts": "2026-12-27 09:59:12",
+      "stats_ts": "2026-12-27 10:00:10",
       "odds_official": [
         "1.82",
         "4.15",
@@ -9524,5 +9694,5 @@
       "odds_source": "sporttery_official"
     }
   ],
-  "version": 1798336750
+  "version": 1798336809
 }
