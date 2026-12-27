@@ -1,21 +1,21 @@
 {
-  "updated_at": "2026-12-27 10:07:28",
-  "total_tips": 2,
+  "updated_at": "2026-12-27 16:28:33",
+  "total_tips": 3,
   "live_feed": [
     {
-      "id": 26286,
-      "channel": "feedinco",
-      "time": "2026-12-26 23:05",
-      "code": "周日003",
-      "key": "20261227_周日003",
+      "id": 26439,
+      "channel": "victorspredict",
+      "time": "2026-12-27 16:00",
+      "code": "周日005",
+      "key": "20261228_周日005",
       "league": "英超",
-      "category": "赛前军情",
-      "is_tip": false,
-      "match": "考文垂 VS 切尔西",
-      "chinese": "周日003，考文垂对切尔西。外盘只开大小球，大球一点五，两边得开火，进球别少于两个。伤停盘口原文没提，我不瞎编。就看大球方向，稳着下。",
-      "original": "FEEDINCO.com Tips for Sunday, 27 December 1X - Hearts - Hibernian 1X - Mantova 1911 - Calcio Padova O1.5 - Coventry - Chelsea X2 - Crystal Palace - Arsenal",
+      "category": "推单",
+      "is_tip": true,
+      "match": "曼联 VS 诺丁汉",
+      "chinese": "本场英超（曼联）对（诺丁汉森林），12-28 00:30开赛，盘口大2.5（1.66），无伤停阵容变动，机构偏好多球，外盘看好大。",
+      "original": "⭐ SUPER SINGLE TIP - 27-12-2026 Manchester United vs Nottingham Forest England: Premier League Prediction: Over 2.5 (1.66) 🔗 View Details ⚠️ All predictions are",
       "translated": true,
-      "channel_weight": 0.7931
+      "channel_weight": 1.0
     },
     {
       "id": 26279,
@@ -31,6 +31,21 @@
       "original": "🔴 ⚪️ Кадровая сводка «Манчестер Юнайтед» от Mauricio Pochettino перед матчем против «Ноттингем Форест»: ✅ Bryan Mbeumo вернулся к тренировкам в общей группе, ра",
       "translated": true,
       "channel_weight": 0.5
+    },
+    {
+      "id": 26286,
+      "channel": "feedinco",
+      "time": "2026-12-26 23:05",
+      "code": "周日003",
+      "key": "20261227_周日003",
+      "league": "英超",
+      "category": "赛前军情",
+      "is_tip": false,
+      "match": "考文垂 VS 切尔西",
+      "chinese": "周日003，考文垂对切尔西。外盘只开大小球，大球一点五，两边得开火，进球别少于两个。伤停盘口原文没提，我不瞎编。就看大球方向，稳着下。",
+      "original": "FEEDINCO.com Tips for Sunday, 27 December 1X - Hearts - Hibernian 1X - Mantova 1911 - Calcio Padova O1.5 - Coventry - Chelsea X2 - Crystal Palace - Arsenal",
+      "translated": true,
+      "channel_weight": 0.7931
     }
   ],
   "archived": [
@@ -3037,9 +3052,9 @@
   ],
   "health": {
     "stale": false,
-    "last_updated": "2026-12-27 10:07:28",
-    "last_nonempty_at": "2026-12-27 10:07:28",
-    "live_count": 2,
+    "last_updated": "2026-12-27 16:28:33",
+    "last_nonempty_at": "2026-12-27 16:28:33",
+    "live_count": 3,
     "archived_count": 200,
     "active_matches": 10,
     "llm_providers": [
@@ -3047,6 +3062,6 @@
       "openrouter"
     ],
     "fuzzy_index": true,
-    "checked_at": "2026-12-27 10:07:28"
+    "checked_at": "2026-12-27 16:28:33"
   }
 }
