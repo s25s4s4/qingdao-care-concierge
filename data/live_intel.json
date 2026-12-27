@@ -1,7 +1,22 @@
 {
-  "updated_at": "2026-12-27 02:53:57",
-  "total_tips": 13,
+  "updated_at": "2026-12-27 08:03:46",
+  "total_tips": 14,
   "live_feed": [
+    {
+      "id": 26286,
+      "channel": "feedinco",
+      "time": "2026-12-26 23:05",
+      "code": "周日003",
+      "key": "20261227_周日003",
+      "league": "英超",
+      "category": "赛前军情",
+      "is_tip": false,
+      "match": "考文垂 VS 切尔西",
+      "chinese": "周日003，考文垂对切尔西。外盘只开大小球，大球一点五，两边得开火，进球别少于两个。伤停盘口原文没提，我不瞎编。就看大球方向，稳着下。",
+      "original": "FEEDINCO.com Tips for Sunday, 27 December 1X - Hearts - Hibernian 1X - Mantova 1911 - Calcio Padova O1.5 - Coventry - Chelsea X2 - Crystal Palace - Arsenal",
+      "translated": true,
+      "channel_weight": 0.7931
+    },
     {
       "id": 26345,
       "channel": "KTipsFootball",
@@ -3202,9 +3217,9 @@
   ],
   "health": {
     "stale": false,
-    "last_updated": "2026-12-27 02:53:57",
-    "last_nonempty_at": "2026-12-27 02:53:57",
-    "live_count": 13,
+    "last_updated": "2026-12-27 08:03:46",
+    "last_nonempty_at": "2026-12-27 08:03:46",
+    "live_count": 14,
     "archived_count": 200,
     "active_matches": 27,
     "llm_providers": [
@@ -3212,6 +3227,6 @@
       "openrouter"
     ],
     "fuzzy_index": true,
-    "checked_at": "2026-12-27 02:53:57"
+    "checked_at": "2026-12-27 08:03:46"
   }
 }
