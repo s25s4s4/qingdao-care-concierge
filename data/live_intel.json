@@ -1,7 +1,24 @@
 {
-  "updated_at": "2026-12-28 04:37:35",
-  "total_tips": 11,
+  "updated_at": "2026-12-28 10:11:42",
+  "total_tips": 1,
   "live_feed": [
+    {
+      "id": 26605,
+      "channel": "feedinco",
+      "time": "2026-12-27 23:05",
+      "code": "周一003",
+      "key": "20261229_周一003",
+      "league": "葡超",
+      "category": "赛前军情",
+      "is_tip": false,
+      "match": "吉维森特 VS 阿罗卡",
+      "chinese": "周一003葡超吉维森特对阿罗卡，外电报的推荐是主队不败，也就是主胜平局双选。这条只是推单，没提伤停和首发，也没见盘口异动和资金流向。老客要跟就轻仓，别当铁胆。",
+      "original": "FEEDINCO.com Tips for Monday, 28 December 1X - Al Ahly - El-Ittihad 1X - Al-Mokawloon al-Arab - Abu Qair Semad 1X - FC Porto - Nacional da Madeira 1X - Gil Vice",
+      "translated": true,
+      "channel_weight": 0.7931
+    }
+  ],
+  "archived": [
     {
       "id": 26440,
       "channel": "victorspredict",
@@ -61,21 +78,6 @@
       "original": "⭐ Match of the day Crystal Palace — Arsenal Premier League, 19:00 UTC Model: 1 15% · X 22% · 2 63% Most likely score: 1:2 Expected goals: 0.9–1.8 Form (last 5):",
       "translated": true,
       "channel_weight": 0.5
-    },
-    {
-      "id": 26605,
-      "channel": "feedinco",
-      "time": "2026-12-27 23:05",
-      "code": "周一003",
-      "key": "20261229_周一003",
-      "league": "葡超",
-      "category": "赛前军情",
-      "is_tip": false,
-      "match": "吉维森特 VS 阿罗卡",
-      "chinese": "周一003葡超吉维森特对阿罗卡，外电报的推荐是主队不败，也就是主胜平局双选。这条只是推单，没提伤停和首发，也没见盘口异动和资金流向。老客要跟就轻仓，别当铁胆。",
-      "original": "FEEDINCO.com Tips for Monday, 28 December 1X - Al Ahly - El-Ittihad 1X - Al-Mokawloon al-Arab - Abu Qair Semad 1X - FC Porto - Nacional da Madeira 1X - Gil Vice",
-      "translated": true,
-      "channel_weight": 0.7931
     },
     {
       "id": 26439,
@@ -166,9 +168,7 @@
       "original": "⚽ Premier League · 27 December, 14:00 UTC Coventry City — Chelsea An edge, but no guarantee. 🎯 Main pick: Chelsea under 2.5 goals · 68% Home 19% · Draw 25% · Aw",
       "translated": true,
       "channel_weight": 0.5
-    }
-  ],
-  "archived": [
+    },
     {
       "id": 26279,
       "channel": "football_injuries",
@@ -3018,170 +3018,20 @@
       "original": "🔥 HOT PICK 🌍 UEFA Champions League 🆚 Liverpool vs FC Porto 🕐 Wed, 9 Dec · 20:00 UTC 💡 Match Result: Home Win 📊 Odds: 1.38 ✅ Confidence: 64% 📌 Match Facts • UEFA",
       "translated": true,
       "channel_weight": 0.5
-    },
-    {
-      "id": 20808,
-      "channel": "football_predictions_ai",
-      "time": "2026-12-09 17:00",
-      "code": "周三006",
-      "key": "20261210_周三006",
-      "league": "欧冠",
-      "category": "推单·已开赛",
-      "is_tip": true,
-      "match": "朗斯 VS 博德闪耀",
-      "chinese": "朗斯主场迎博德闪耀，首选大球。欧冠大2.5本季六成命中，客队场均两球，朗斯八连胜却吃五红，防守漏。大小球盘口大2.5，水1.39，机构看好开火。进球数看大，重点大2.5。",
-      "original": "🔥 HOT PICK 🌍 UEFA Champions League 🆚 Lens vs Bodo/Glimt 🕐 Wed, 9 Dec · 20:00 UTC 💡 Over/Under: Over 2.5 📊 Odds: 1.39 ✅ Confidence: 68% 📌 Match Facts • UEFA Cham",
-      "translated": true,
-      "channel_weight": 0.5
-    },
-    {
-      "id": 20765,
-      "channel": "TipstrrTips",
-      "time": "2026-12-09 20:53",
-      "code": "周三003",
-      "key": "20261210_周三003",
-      "league": "英冠",
-      "category": "推单·已开赛",
-      "is_tip": true,
-      "match": "林肯城 VS 斯托克城",
-      "chinese": "周三英冠，林肯城主场对斯托克城。外盘机构力挺客队，斯托克城胜赔2.25。主队近九个主场仅一胜五负，状态低迷。看好斯托克城客胜，首选2.25。",
-      "original": "Wednesday's free football tip comes from the EFL Championship, where EV Data Picks recommends the value offered by high-flying Stoke City to win at struggling L",
-      "translated": true,
-      "channel_weight": 0.5
-    },
-    {
-      "id": 20533,
-      "channel": "feedinco",
-      "time": "2026-12-08 23:05",
-      "code": "周三007",
-      "key": "20261210_周三007",
-      "league": "欧冠",
-      "category": "赛前军情",
-      "is_tip": false,
-      "match": "斯图加特 VS 里尔",
-      "chinese": "本场欧冠斯图加特（斯图加特）对里尔（里尔）盘口倾向下3.5球让球/大小球，外盘偏向下，机构态度坚定，无伤停与阵容变动报告",
-      "original": "FEEDINCO.com Tips for Wednesday, 09 December 1X - Palermo - Cremonese O1.5 - Stuttgart - Lille U3.5 - Modern Sport FC - El Qanah FC X2 - Petrojet - Pyramids FC ",
-      "translated": true,
-      "channel_weight": 0.7931
-    },
-    {
-      "id": 20394,
-      "channel": "focuspredict",
-      "time": "2026-12-08 16:00",
-      "code": "周二010",
-      "key": "20261209_周二010",
-      "league": "欧冠",
-      "category": "推单",
-      "is_tip": true,
-      "match": "曼联 VS 莱红牛",
-      "chinese": "来，老伙计们听好了！周二凌晨曼联打莱比锡，这场我看好大球，方向直接锁定在三个球以上。目前外盘水位较低，机构对进球数信心很足，两边进攻端状态都稳，大概率是一场对攻战，稳稳地走大球！",
-      "original": "🎯 ACCA TIPS - 08-12-2026 Oxford United vs Brentford U21 England: EFL Trophy Prediction: Home (1.28) 🔗 View Details Manchester United vs RB Leipzig World: UEFA C",
-      "translated": true,
-      "channel_weight": 1.0
-    },
-    {
-      "id": 20578,
-      "channel": "forepitch_tips",
-      "time": "2026-12-09 01:34",
-      "code": "周二010",
-      "key": "20261209_周二010",
-      "league": "欧冠",
-      "category": "赛前军情",
-      "is_tip": false,
-      "match": "曼联 VS 莱红牛",
-      "chinese": "老客听好，欧冠曼联对莱红牛，模型主推小于四点五球，概率百分之六十七。主胜百分之五十二，主队不败百分之七十六，双方进球百分之五十六，比分二比一，预期进球一点八比一点一。",
-      "original": "⚽ Champions League · 8 December, 20:00 UTC Manchester United — RB Leipzig The model sees a clear edge. 🎯 Main pick: Under 4.5 goals · 67% Home 52% · Draw 25% · ",
-      "translated": true,
-      "channel_weight": 0.5
-    },
-    {
-      "id": 20495,
-      "channel": "football_predictions_ai",
-      "time": "2026-12-08 21:00",
-      "code": "周二010",
-      "key": "20261209_周二010",
-      "league": "欧冠",
-      "category": "推单",
-      "is_tip": true,
-      "match": "曼联 VS 莱红牛",
-      "chinese": "欧冠曼联(曼联)主场战莱比锡(莱红牛)，机构大2.5高水1.31封顶，本季欧冠大球率六成，红牛五连胜客场乏力，曼联后防伤停轮换，外盘资金死守大球，单博大2.5防三。",
-      "original": "🔥 HOT PICK 🌍 UEFA Champions League 🆚 Manchester United vs RB Leipzig 🕐 Tue, 8 Dec · 20:00 UTC 💡 Over/Under: Over 2.5 📊 Odds: 1.31 ✅ Confidence: 72% 📌 Match Fact",
-      "translated": true,
-      "channel_weight": 0.5
-    },
-    {
-      "id": 20407,
-      "channel": "matchplug",
-      "time": "2026-12-08 16:14",
-      "code": "周二010",
-      "key": "20261209_周二010",
-      "league": "欧冠",
-      "category": "赛前军情",
-      "is_tip": false,
-      "match": "曼联 VS 莱红牛",
-      "chinese": "周二凌晨，欧冠老大哥主场迎战红牛，这胜平负盘我得细说。盘口主胜，水位九五，这可是老红魔的主场作战。胜平负走向主胜为主，机构没放水，基本看好红魔开门红。红魔近期主场不败，红牛客场受考，老规矩，看盘选主，剩下的看你们的本金怎么走。",
-      "original": "Manchester United vs RB Leipzig UEFA Champions League · 20:00 UTC Market: 1X2 - Win Draw Win Pick: 1 Odds: 1.95",
-      "translated": true,
-      "channel_weight": 0.5
-    },
-    {
-      "id": 20567,
-      "channel": "forepitch_tips",
-      "time": "2026-12-09 01:18",
-      "code": "周二003",
-      "key": "20261209_周二003",
-      "league": "英冠",
-      "category": "推单·已开赛",
-      "is_tip": true,
-      "match": "女王巡游 VS 伍尔弗汉普顿",
-      "chinese": "老客听好，周二零零三女王巡游对伍尔弗汉普顿，模型主推女王巡游全场少于一点五球，六成八把握。客胜四成三，平局两成九，主胜两成八，客队不败七成二，比分看零比一，临场或有变，谨慎跟。",
-      "original": "⚽ Championship · 8 December, 19:45 UTC Queens Park Rangers — Wolverhampton Wanderers A confident lean, not a certainty. 🎯 Main pick: Queens Park Rangers under 1",
-      "translated": true,
-      "channel_weight": 0.5
-    },
-    {
-      "id": 20438,
-      "channel": "FabrizioRomano",
-      "time": "2026-12-08 17:23",
-      "code": "周二008",
-      "key": "20261209_周二008",
-      "league": "欧冠",
-      "category": "赛前军情",
-      "is_tip": false,
-      "match": "维拉 VS 巴黎圣曼",
-      "chinese": "周二欧冠维拉主场战巴黎，门德斯赛前放话“输球不可接受”，客队统一思想誓拿分。巴黎主力齐整，主队贝利停赛中场受损。盘口客让半一高水坚挺不退，机构护航明显，外盘单边向客。阵容心态双优，首选客胜防平，博胆稳胆巴黎带走胜利，进球数看2-3球。",
-      "original": "🔴 🔵 Nuno Mendes when asked if a defeat vs Villa could be acceptable: “You can never think losing is acceptable when you’re at PSG”.",
-      "translated": true,
-      "channel_weight": 0.5
-    },
-    {
-      "id": 20399,
-      "channel": "football_predictions_ai",
-      "time": "2026-12-08 16:00",
-      "code": "周二008",
-      "key": "20261209_周二008",
-      "league": "欧冠",
-      "category": "推单",
-      "is_tip": true,
-      "match": "维拉 VS 巴黎圣曼",
-      "chinese": "机构开出巴黎客让0.25高水1.33，信心度75%，外盘资金挺客胜。维拉主场虽猛但欧冠经验差，大巴黎阵容厚度碾压，首选客胜防平。",
-      "original": "⚽ BET OF THE DAY 🌍 UEFA Champions League 🆚 Aston Villa vs Paris Saint Germain 🕐 Tue, 8 Dec · 20:00 UTC 💡 Asian Handicap: Away -0.25 📊 Odds: 1.33 ✅ Confidence: 7",
-      "translated": true,
-      "channel_weight": 0.5
     }
   ],
   "health": {
     "stale": false,
-    "last_updated": "2026-12-28 04:37:35",
-    "last_nonempty_at": "2026-12-28 04:37:35",
-    "live_count": 11,
+    "last_updated": "2026-12-28 10:11:42",
+    "last_nonempty_at": "2026-12-28 10:11:42",
+    "live_count": 1,
     "archived_count": 200,
-    "active_matches": 10,
+    "active_matches": 4,
     "llm_providers": [
       "local",
       "openrouter"
     ],
     "fuzzy_index": true,
-    "checked_at": "2026-12-28 04:37:35"
+    "checked_at": "2026-12-28 10:11:42"
   }
 }
