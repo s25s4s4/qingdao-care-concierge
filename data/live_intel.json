@@ -1,7 +1,22 @@
 {
-  "updated_at": "2026-12-28 18:12:51",
-  "total_tips": 3,
+  "updated_at": "2026-12-29 01:44:51",
+  "total_tips": 4,
   "live_feed": [
+    {
+      "id": 26790,
+      "channel": "sure2scoreprediction",
+      "time": "2026-12-28 15:54",
+      "code": "周一002",
+      "key": "20261229_周一002",
+      "league": "葡超",
+      "category": "推单·已开赛",
+      "is_tip": true,
+      "match": "马里迪莫 VS 布拉加",
+      "chinese": "葡超马里迪莫对布拉加，看大球，进球数1.5，偏大。没伤停，也没盘口异动，我不瞎编。两队攻防不稳，进球大概率超过两个。自己看着办。",
+      "original": "🚀 🚀 🚀 FREE FOOTBALL TIPS 🚀 🚀 🚀 📅 28/12/2026 ⚽ Liga Portugal 🏳️ CS Maritimo vs SC Braga ✅ Prediction: Over 1.5 Goals ⚽ Egyptian Premier League 🏳️ Al Ahly vs Itti",
+      "translated": true,
+      "channel_weight": 0.5
+    },
     {
       "id": 26817,
       "channel": "forepitch_tips",
@@ -3052,9 +3067,9 @@
   ],
   "health": {
     "stale": false,
-    "last_updated": "2026-12-28 18:12:51",
-    "last_nonempty_at": "2026-12-28 18:12:51",
-    "live_count": 3,
+    "last_updated": "2026-12-29 01:44:51",
+    "last_nonempty_at": "2026-12-29 01:44:51",
+    "live_count": 4,
     "archived_count": 200,
     "active_matches": 5,
     "llm_providers": [
@@ -3062,6 +3077,6 @@
       "openrouter"
     ],
     "fuzzy_index": true,
-    "checked_at": "2026-12-28 18:12:51"
+    "checked_at": "2026-12-29 01:44:51"
   }
 }
