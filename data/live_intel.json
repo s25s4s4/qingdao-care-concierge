@@ -1,7 +1,37 @@
 {
-  "updated_at": "2026-12-29 01:44:51",
-  "total_tips": 4,
+  "updated_at": "2026-12-29 04:42:09",
+  "total_tips": 5,
   "live_feed": [
+    {
+      "id": 26605,
+      "channel": "feedinco",
+      "time": "2026-12-27 23:05",
+      "code": "周一003",
+      "key": "20261229_周一003",
+      "league": "葡超",
+      "category": "赛前军情",
+      "is_tip": false,
+      "match": "吉维森特 VS 阿罗卡",
+      "chinese": "周一003葡超吉维森特对阿罗卡，外电报的推荐是主队不败，也就是主胜平局双选。这条只是推单，没提伤停和首发，也没见盘口异动和资金流向。老客要跟就轻仓，别当铁胆。",
+      "original": "FEEDINCO.com Tips for Monday, 28 December 1X - Al Ahly - El-Ittihad 1X - Al-Mokawloon al-Arab - Abu Qair Semad 1X - FC Porto - Nacional da Madeira 1X - Gil Vice",
+      "translated": true,
+      "channel_weight": 0.7931
+    },
+    {
+      "id": 26987,
+      "channel": "ibettingxx",
+      "time": "2026-12-29 04:08",
+      "code": "周一003",
+      "key": "20261229_周一003",
+      "league": "葡超",
+      "category": "赛前军情",
+      "is_tip": false,
+      "match": "吉维森特 VS 阿罗卡",
+      "chinese": "吉维森特（吉维森特）主场与阿罗卡（阿罗卡）战平，压力66%，盘口未大幅波动，尊贵会员已锁定实时盘口，无明确伤病与阵容变动，盘口保持稳定。",
+      "original": "🔴 LIVE WINDOW · 🔒 VIP ONLY 🏆 Liga Portugal ▰▰▰▰▰▰▰▰▰▰▰▰▰▰ 🆚 Gil Vicente FC vs Arouca ⏱ 61' · ⚽ 1-1 · 📶 Pressure 66% 🔒 A live value window just opened. VIP membe",
+      "translated": true,
+      "channel_weight": 0.5
+    },
     {
       "id": 26790,
       "channel": "sure2scoreprediction",
@@ -46,21 +76,6 @@
       "original": "⚽ BET OF THE DAY 🇵🇹 Primeira Liga 🆚 FC Porto vs Nacional 🕐 Mon, 28 Dec · 20:45 UTC 💡 Half Time / Full Time: Home/Home 📊 Odds: 1.39 ✅ Confidence: 72% 📌 Match Fac",
       "translated": true,
       "channel_weight": 0.5
-    },
-    {
-      "id": 26605,
-      "channel": "feedinco",
-      "time": "2026-12-27 23:05",
-      "code": "周一003",
-      "key": "20261229_周一003",
-      "league": "葡超",
-      "category": "赛前军情",
-      "is_tip": false,
-      "match": "吉维森特 VS 阿罗卡",
-      "chinese": "周一003葡超吉维森特对阿罗卡，外电报的推荐是主队不败，也就是主胜平局双选。这条只是推单，没提伤停和首发，也没见盘口异动和资金流向。老客要跟就轻仓，别当铁胆。",
-      "original": "FEEDINCO.com Tips for Monday, 28 December 1X - Al Ahly - El-Ittihad 1X - Al-Mokawloon al-Arab - Abu Qair Semad 1X - FC Porto - Nacional da Madeira 1X - Gil Vice",
-      "translated": true,
-      "channel_weight": 0.7931
     }
   ],
   "archived": [
@@ -3067,9 +3082,9 @@
   ],
   "health": {
     "stale": false,
-    "last_updated": "2026-12-29 01:44:51",
-    "last_nonempty_at": "2026-12-29 01:44:51",
-    "live_count": 4,
+    "last_updated": "2026-12-29 04:42:09",
+    "last_nonempty_at": "2026-12-29 04:42:09",
+    "live_count": 5,
     "archived_count": 200,
     "active_matches": 5,
     "llm_providers": [
@@ -3077,6 +3092,6 @@
       "openrouter"
     ],
     "fuzzy_index": true,
-    "checked_at": "2026-12-29 01:44:51"
+    "checked_at": "2026-12-29 04:42:09"
   }
 }
