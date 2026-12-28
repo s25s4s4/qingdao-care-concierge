@@ -1,7 +1,37 @@
 {
-  "updated_at": "2026-12-28 10:11:42",
-  "total_tips": 1,
+  "updated_at": "2026-12-28 18:12:51",
+  "total_tips": 3,
   "live_feed": [
+    {
+      "id": 26817,
+      "channel": "forepitch_tips",
+      "time": "2026-12-28 17:03",
+      "code": "周一004",
+      "key": "20261229_周一004",
+      "league": "葡超",
+      "category": "赛前军情",
+      "is_tip": false,
+      "match": "波尔图 VS 葡国民",
+      "chinese": "本场葡超，波尔图（波尔图）状态火热，八成四概率取胜，预测四比零大胜，客队（国民）近五场波折，防守薄弱，机构坚定看好主胜，盘口水位维持不变，建议稳坐主胜。",
+      "original": "⭐ Match of the day FC Porto — Nacional Primeira Liga, 20:45 UTC Model: 1 84% · X 12% · 2 4% Most likely score: 4:0 Expected goals: 2.4–0.5 Form (last 5): FC Por",
+      "translated": true,
+      "channel_weight": 0.5
+    },
+    {
+      "id": 26781,
+      "channel": "football_predictions_ai",
+      "time": "2026-12-28 16:00",
+      "code": "周一004",
+      "key": "20261229_周一004",
+      "league": "葡超",
+      "category": "赛前军情",
+      "is_tip": false,
+      "match": "波尔图 VS 葡国民",
+      "chinese": "周一004葡超（波尔图）主场应战（葡国民），机构盘口1.39偏向主胜，信心72%，主队近11连胜且全部罚进8粒点球，客队6罚全中，红牌频繁，预计主胜难阻。",
+      "original": "⚽ BET OF THE DAY 🇵🇹 Primeira Liga 🆚 FC Porto vs Nacional 🕐 Mon, 28 Dec · 20:45 UTC 💡 Half Time / Full Time: Home/Home 📊 Odds: 1.39 ✅ Confidence: 72% 📌 Match Fac",
+      "translated": true,
+      "channel_weight": 0.5
+    },
     {
       "id": 26605,
       "channel": "feedinco",
@@ -3022,16 +3052,16 @@
   ],
   "health": {
     "stale": false,
-    "last_updated": "2026-12-28 10:11:42",
-    "last_nonempty_at": "2026-12-28 10:11:42",
-    "live_count": 1,
+    "last_updated": "2026-12-28 18:12:51",
+    "last_nonempty_at": "2026-12-28 18:12:51",
+    "live_count": 3,
     "archived_count": 200,
-    "active_matches": 4,
+    "active_matches": 5,
     "llm_providers": [
       "local",
       "openrouter"
     ],
     "fuzzy_index": true,
-    "checked_at": "2026-12-28 10:11:42"
+    "checked_at": "2026-12-28 18:12:51"
   }
 }
