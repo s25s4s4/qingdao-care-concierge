@@ -1,7 +1,37 @@
 {
-  "updated_at": "2026-12-29 22:45:03",
-  "total_tips": 10,
+  "updated_at": "2026-12-30 02:49:30",
+  "total_tips": 11,
   "live_feed": [
+    {
+      "id": 27107,
+      "channel": "forepitch_tips",
+      "time": "2026-12-29 17:05",
+      "code": "周二014",
+      "key": "20261230_周二014",
+      "league": "英超",
+      "category": "赛前军情",
+      "is_tip": false,
+      "match": "埃弗顿 VS 曼城",
+      "chinese": "埃弗顿对曼城，模型给客胜五七开，主胜不足两成，首选曼城客胜。曼城近四场不败，埃弗顿近五场只赢一场。预计进球偏少，防小球。没伤停和盘口异动消息，仅供参考。",
+      "original": "⭐ Match of the day Everton — Manchester City Premier League, 20:15 UTC Model: 1 18% · X 25% · 2 57% Most likely score: 1:3 Expected goals: 1.0–1.8 Form (last 5)",
+      "translated": true,
+      "channel_weight": 0.5
+    },
+    {
+      "id": 26860,
+      "channel": "freakbets",
+      "time": "2026-12-28 22:07",
+      "code": "周二014",
+      "key": "20261230_周二014",
+      "league": "英超",
+      "category": "赛前军情",
+      "is_tip": false,
+      "match": "埃弗顿 VS 曼城",
+      "chinese": "本场英超焦点埃弗顿（主）对阵曼城（客），目前没有给出明确胜负方向，也没有公布伤停或阵容变动，盘口未出现明显异动，资金动向不明。",
+      "original": "⚽️ Quiet today, but the Premier League 🏴󠁧󠁢󠁥󠁮󠁧󠁿 is back tomorrow: 10 games in 2 days. 🏴󠁧󠁢󠁥󠁮󠁧󠁿 Everton v Man City 🏴󠁧󠁢󠁥󠁮󠁧󠁿 : City are 4 points behind Arsenal 🏴󠁧󠁢󠁥󠁮",
+      "translated": true,
+      "channel_weight": 0.5
+    },
     {
       "id": 27132,
       "channel": "TipstrrTips",
@@ -134,21 +164,6 @@
       "match": "卡萨皮亚 VS 法马利康",
       "chinese": "葡超卡萨皮亚对法马利康，外盘开主队让1.5球，机构看好主队。我看主队让球方向，重点防主胜。无伤停情报，单看盘口走势，主队信心足。",
       "original": "👋 Welcome Sarah! 🎯 Here are today's sure picks for you 👇 ⚽ Al Ain FC vs Ajman Club 🕒 15:45:00 💡 Pick: 2-5 Multi Goals ⚽ Casa Pia Lisbon vs FC Famalicao 🕒 18:45:",
-      "translated": true,
-      "channel_weight": 0.5
-    },
-    {
-      "id": 26860,
-      "channel": "freakbets",
-      "time": "2026-12-28 22:07",
-      "code": "周二014",
-      "key": "20261230_周二014",
-      "league": "英超",
-      "category": "赛前军情",
-      "is_tip": false,
-      "match": "埃弗顿 VS 曼城",
-      "chinese": "本场英超焦点埃弗顿（主）对阵曼城（客），目前没有给出明确胜负方向，也没有公布伤停或阵容变动，盘口未出现明显异动，资金动向不明。",
-      "original": "⚽️ Quiet today, but the Premier League 🏴󠁧󠁢󠁥󠁮󠁧󠁿 is back tomorrow: 10 games in 2 days. 🏴󠁧󠁢󠁥󠁮󠁧󠁿 Everton v Man City 🏴󠁧󠁢󠁥󠁮󠁧󠁿 : City are 4 points behind Arsenal 🏴󠁧󠁢󠁥󠁮",
       "translated": true,
       "channel_weight": 0.5
     }
@@ -3157,9 +3172,9 @@
   ],
   "health": {
     "stale": false,
-    "last_updated": "2026-12-29 22:45:03",
-    "last_nonempty_at": "2026-12-29 22:45:03",
-    "live_count": 10,
+    "last_updated": "2026-12-30 02:49:30",
+    "last_nonempty_at": "2026-12-30 02:49:30",
+    "live_count": 11,
     "archived_count": 200,
     "active_matches": 24,
     "llm_providers": [
@@ -3167,6 +3182,6 @@
       "openrouter"
     ],
     "fuzzy_index": true,
-    "checked_at": "2026-12-29 22:45:03"
+    "checked_at": "2026-12-30 02:49:30"
   }
 }
