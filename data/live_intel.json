@@ -1,7 +1,37 @@
 {
-  "updated_at": "2026-12-29 12:17:33",
-  "total_tips": 1,
+  "updated_at": "2026-12-29 15:56:37",
+  "total_tips": 3,
   "live_feed": [
+    {
+      "id": 27054,
+      "channel": "olimpbet",
+      "time": "2026-12-29 15:04",
+      "code": "周二004",
+      "key": "20261230_周二004",
+      "league": "英超",
+      "category": "赛前军情",
+      "is_tip": false,
+      "match": "赫尔城 VS 利兹联",
+      "chinese": "周二英超，赫尔城主场对利兹联。主队近十五个主场不败，根基扎实。机构开主胜平赔1.96，水位偏低，看好主队不败。暂无核心伤停，建议主胜平防平，小心对手反击偷分。",
+      "original": "🔥 OLIMPBET-ДЕРБИ + АПЛ ВО ВТОРНИК. ЧТО МОЖЕТ БЫТЬ ЛУЧШЕ? 👉 3,6 — среднее количество шайб в играх «Спартака» и ЦСКА в 2026-м. Веришь в ТМ (4) за 2.53? 👉 «Халл» н",
+      "translated": true,
+      "channel_weight": 0.5
+    },
+    {
+      "id": 26860,
+      "channel": "freakbets",
+      "time": "2026-12-28 22:07",
+      "code": "周二014",
+      "key": "20261230_周二014",
+      "league": "英超",
+      "category": "赛前军情",
+      "is_tip": false,
+      "match": "埃弗顿 VS 曼城",
+      "chinese": "本场英超焦点埃弗顿（主）对阵曼城（客），目前没有给出明确胜负方向，也没有公布伤停或阵容变动，盘口未出现明显异动，资金动向不明。",
+      "original": "⚽️ Quiet today, but the Premier League 🏴󠁧󠁢󠁥󠁮󠁧󠁿 is back tomorrow: 10 games in 2 days. 🏴󠁧󠁢󠁥󠁮󠁧󠁿 Everton v Man City 🏴󠁧󠁢󠁥󠁮󠁧󠁿 : City are 4 points behind Arsenal 🏴󠁧󠁢󠁥󠁮",
+      "translated": true,
+      "channel_weight": 0.5
+    },
     {
       "id": 26869,
       "channel": "feedinco",
@@ -3022,9 +3052,9 @@
   ],
   "health": {
     "stale": false,
-    "last_updated": "2026-12-29 12:17:33",
-    "last_nonempty_at": "2026-12-29 12:17:33",
-    "live_count": 1,
+    "last_updated": "2026-12-29 15:56:37",
+    "last_nonempty_at": "2026-12-29 15:56:37",
+    "live_count": 3,
     "archived_count": 200,
     "active_matches": 24,
     "llm_providers": [
@@ -3032,6 +3062,6 @@
       "openrouter"
     ],
     "fuzzy_index": true,
-    "checked_at": "2026-12-29 12:17:33"
+    "checked_at": "2026-12-29 15:56:37"
   }
 }
