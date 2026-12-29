@@ -1,7 +1,37 @@
 {
-  "updated_at": "2026-12-29 15:56:37",
-  "total_tips": 3,
+  "updated_at": "2026-12-29 16:28:56",
+  "total_tips": 5,
   "live_feed": [
+    {
+      "id": 27057,
+      "channel": "football_predictions_ai",
+      "time": "2026-12-29 16:00",
+      "code": "周二009",
+      "key": "20261230_周二009",
+      "league": "英冠",
+      "category": "推单",
+      "is_tip": true,
+      "match": "德比郡 VS 谢菲联",
+      "chinese": "周二009英冠德比郡对谢菲联，机构开客让平半，水位1.36，信心七成四，方向偏谢菲联。德比郡本季点球五罚全中、曾五连胜；谢菲联吃过六连败、四十六场六红牌，让平半可小注跟客。",
+      "original": "⚽ BET OF THE DAY 🏴󠁧󠁢󠁥󠁮󠁧󠁿 Championship 🆚 Derby vs Sheffield Utd 🕐 Tue, 29 Dec · 19:45 UTC 💡 Asian Handicap: Away -0.25 📊 Odds: 1.36 ✅ Confidence: 74% 📌 Match Fac",
+      "translated": true,
+      "channel_weight": 0.5
+    },
+    {
+      "id": 27046,
+      "channel": "betopickglobal",
+      "time": "2026-12-29 14:32",
+      "code": "周二003",
+      "key": "20261230_周二003",
+      "league": "葡超",
+      "category": "推单",
+      "is_tip": true,
+      "match": "卡萨皮亚 VS 法马利康",
+      "chinese": "葡超卡萨皮亚对法马利康，外盘开主队让1.5球，机构看好主队。我看主队让球方向，重点防主胜。无伤停情报，单看盘口走势，主队信心足。",
+      "original": "👋 Welcome Sarah! 🎯 Here are today's sure picks for you 👇 ⚽ Al Ain FC vs Ajman Club 🕒 15:45:00 💡 Pick: 2-5 Multi Goals ⚽ Casa Pia Lisbon vs FC Famalicao 🕒 18:45:",
+      "translated": true,
+      "channel_weight": 0.5
+    },
     {
       "id": 27054,
       "channel": "olimpbet",
@@ -3052,9 +3082,9 @@
   ],
   "health": {
     "stale": false,
-    "last_updated": "2026-12-29 15:56:37",
-    "last_nonempty_at": "2026-12-29 15:56:37",
-    "live_count": 3,
+    "last_updated": "2026-12-29 16:28:56",
+    "last_nonempty_at": "2026-12-29 16:28:56",
+    "live_count": 5,
     "archived_count": 200,
     "active_matches": 24,
     "llm_providers": [
@@ -3062,6 +3092,6 @@
       "openrouter"
     ],
     "fuzzy_index": true,
-    "checked_at": "2026-12-29 15:56:37"
+    "checked_at": "2026-12-29 16:28:56"
   }
 }
