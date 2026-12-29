@@ -1,7 +1,37 @@
 {
-  "updated_at": "2026-12-29 16:28:56",
-  "total_tips": 5,
+  "updated_at": "2026-12-29 16:54:34",
+  "total_tips": 6,
   "live_feed": [
+    {
+      "id": 27067,
+      "channel": "victorspredict",
+      "time": "2026-12-29 16:00",
+      "code": "周二006",
+      "key": "20261230_周二006",
+      "league": "英冠",
+      "category": "推单",
+      "is_tip": true,
+      "match": "米堡 VS 博尔顿",
+      "chinese": "周二006英冠，米堡主场对博尔顿。外盘看好米堡主胜，水位1.38，机构给得挺硬。可这条消息只给了个方向，伤停和盘口异动没提，大家自己掂量，别死磕。",
+      "original": "🏆 BANKER TIPS - 29-12-2026 Portadown vs Larne Northern-Ireland: Premiership Prediction: Away (1.30) 🔗 View Details Middlesbrough vs Bolton England: Championship",
+      "translated": true,
+      "channel_weight": 1.0
+    },
+    {
+      "id": 26869,
+      "channel": "feedinco",
+      "time": "2026-12-28 23:05",
+      "code": "周二006",
+      "key": "20261230_周二006",
+      "league": "英冠",
+      "category": "赛前军情",
+      "is_tip": false,
+      "match": "米堡 VS 博尔顿",
+      "chinese": "周二006英冠米堡(米德尔斯堡)主场对阵博尔顿(博尔顿)，盘口主胜或平局倾向，暂无伤停与阵容变动，资金暗流显示机构偏向主胜或平局。",
+      "original": "FEEDINCO.com Tips for Tuesday, 29 December 1X - Middlesbrough - Bolton Wanderers 1X - Reading - Peterborough United O1.5 - Leyton Orient - Leicester City U3.5 -",
+      "translated": true,
+      "channel_weight": 0.7931
+    },
     {
       "id": 27057,
       "channel": "football_predictions_ai",
@@ -61,21 +91,6 @@
       "original": "⚽️ Quiet today, but the Premier League 🏴󠁧󠁢󠁥󠁮󠁧󠁿 is back tomorrow: 10 games in 2 days. 🏴󠁧󠁢󠁥󠁮󠁧󠁿 Everton v Man City 🏴󠁧󠁢󠁥󠁮󠁧󠁿 : City are 4 points behind Arsenal 🏴󠁧󠁢󠁥󠁮",
       "translated": true,
       "channel_weight": 0.5
-    },
-    {
-      "id": 26869,
-      "channel": "feedinco",
-      "time": "2026-12-28 23:05",
-      "code": "周二006",
-      "key": "20261230_周二006",
-      "league": "英冠",
-      "category": "赛前军情",
-      "is_tip": false,
-      "match": "米堡 VS 博尔顿",
-      "chinese": "周二006英冠米堡(米德尔斯堡)主场对阵博尔顿(博尔顿)，盘口主胜或平局倾向，暂无伤停与阵容变动，资金暗流显示机构偏向主胜或平局。",
-      "original": "FEEDINCO.com Tips for Tuesday, 29 December 1X - Middlesbrough - Bolton Wanderers 1X - Reading - Peterborough United O1.5 - Leyton Orient - Leicester City U3.5 -",
-      "translated": true,
-      "channel_weight": 0.7931
     }
   ],
   "archived": [
@@ -3082,9 +3097,9 @@
   ],
   "health": {
     "stale": false,
-    "last_updated": "2026-12-29 16:28:56",
-    "last_nonempty_at": "2026-12-29 16:28:56",
-    "live_count": 5,
+    "last_updated": "2026-12-29 16:54:34",
+    "last_nonempty_at": "2026-12-29 16:54:34",
+    "live_count": 6,
     "archived_count": 200,
     "active_matches": 24,
     "llm_providers": [
@@ -3092,6 +3107,6 @@
       "openrouter"
     ],
     "fuzzy_index": true,
-    "checked_at": "2026-12-29 16:28:56"
+    "checked_at": "2026-12-29 16:54:34"
   }
 }
