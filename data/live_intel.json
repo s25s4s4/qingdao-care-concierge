@@ -1,7 +1,52 @@
 {
-  "updated_at": "2026-12-29 21:34:18",
-  "total_tips": 8,
+  "updated_at": "2026-12-29 22:45:03",
+  "total_tips": 10,
   "live_feed": [
+    {
+      "id": 27132,
+      "channel": "TipstrrTips",
+      "time": "2026-12-29 20:56",
+      "code": "周二004",
+      "key": "20261230_周二004",
+      "league": "英超",
+      "category": "推单·已开赛",
+      "is_tip": true,
+      "match": "赫尔城 VS 利兹联",
+      "chinese": "周二004英超赫尔城主场战利兹联，方向主队不败，赔率2.00，价值偏高。赫尔城近期持续打出超预期表现，盘口被低估，外盘倾向主队至少拿一分。伤停暂无消息。",
+      "original": "While Hull City keep outperforming their odds they continue to carry overpriced value, which has led Chicken Dinner to back them at around even money to get at ",
+      "translated": true,
+      "channel_weight": 0.5
+    },
+    {
+      "id": 27112,
+      "channel": "todaysoccertips",
+      "time": "2026-12-29 18:26",
+      "code": "周二004",
+      "key": "20261230_周二004",
+      "league": "英超",
+      "category": "推单·已开赛",
+      "is_tip": true,
+      "match": "赫尔城 VS 利兹联",
+      "chinese": "周二004英超(赫尔城)主场对阵(利兹联)，开赛时间12时30分，盘口显示客胜倾向明显，球队伤停暂无核心缺阵，预计客队全取三分。",
+      "original": "⚽ Today FREE ✅ Soccer predictions: Wealdstone - Eastleigh ⚽ prediction: 1 MC Alger - Saoura ⚽ prediction: 1 Al Arabi Irbid - Al Hussein ⚽ prediction: 2 Leek - A",
+      "translated": true,
+      "channel_weight": 0.5
+    },
+    {
+      "id": 27054,
+      "channel": "olimpbet",
+      "time": "2026-12-29 15:04",
+      "code": "周二004",
+      "key": "20261230_周二004",
+      "league": "英超",
+      "category": "赛前军情",
+      "is_tip": false,
+      "match": "赫尔城 VS 利兹联",
+      "chinese": "周二英超，赫尔城主场对利兹联。主队近十五个主场不败，根基扎实。机构开主胜平赔1.96，水位偏低，看好主队不败。暂无核心伤停，建议主胜平防平，小心对手反击偷分。",
+      "original": "🔥 OLIMPBET-ДЕРБИ + АПЛ ВО ВТОРНИК. ЧТО МОЖЕТ БЫТЬ ЛУЧШЕ? 👉 3,6 — среднее количество шайб в играх «Спартака» и ЦСКА в 2026-м. Веришь в ТМ (4) за 2.53? 👉 «Халл» н",
+      "translated": true,
+      "channel_weight": 0.5
+    },
     {
       "id": 27067,
       "channel": "victorspredict",
@@ -89,21 +134,6 @@
       "match": "卡萨皮亚 VS 法马利康",
       "chinese": "葡超卡萨皮亚对法马利康，外盘开主队让1.5球，机构看好主队。我看主队让球方向，重点防主胜。无伤停情报，单看盘口走势，主队信心足。",
       "original": "👋 Welcome Sarah! 🎯 Here are today's sure picks for you 👇 ⚽ Al Ain FC vs Ajman Club 🕒 15:45:00 💡 Pick: 2-5 Multi Goals ⚽ Casa Pia Lisbon vs FC Famalicao 🕒 18:45:",
-      "translated": true,
-      "channel_weight": 0.5
-    },
-    {
-      "id": 27054,
-      "channel": "olimpbet",
-      "time": "2026-12-29 15:04",
-      "code": "周二004",
-      "key": "20261230_周二004",
-      "league": "英超",
-      "category": "赛前军情",
-      "is_tip": false,
-      "match": "赫尔城 VS 利兹联",
-      "chinese": "周二英超，赫尔城主场对利兹联。主队近十五个主场不败，根基扎实。机构开主胜平赔1.96，水位偏低，看好主队不败。暂无核心伤停，建议主胜平防平，小心对手反击偷分。",
-      "original": "🔥 OLIMPBET-ДЕРБИ + АПЛ ВО ВТОРНИК. ЧТО МОЖЕТ БЫТЬ ЛУЧШЕ? 👉 3,6 — среднее количество шайб в играх «Спартака» и ЦСКА в 2026-м. Веришь в ТМ (4) за 2.53? 👉 «Халл» н",
       "translated": true,
       "channel_weight": 0.5
     },
@@ -3127,9 +3157,9 @@
   ],
   "health": {
     "stale": false,
-    "last_updated": "2026-12-29 21:34:18",
-    "last_nonempty_at": "2026-12-29 21:34:18",
-    "live_count": 8,
+    "last_updated": "2026-12-29 22:45:03",
+    "last_nonempty_at": "2026-12-29 22:45:03",
+    "live_count": 10,
     "archived_count": 200,
     "active_matches": 24,
     "llm_providers": [
@@ -3137,6 +3167,6 @@
       "openrouter"
     ],
     "fuzzy_index": true,
-    "checked_at": "2026-12-29 21:34:18"
+    "checked_at": "2026-12-29 22:45:03"
   }
 }
