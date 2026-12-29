@@ -1,19 +1,19 @@
 {
-  "updated_at": "2026-12-30 04:55:48",
-  "total_tips": 12,
+  "updated_at": "2026-12-30 05:46:50",
+  "total_tips": 13,
   "live_feed": [
     {
-      "id": 27079,
-      "channel": "football_predictions_ai",
-      "time": "2026-12-29 17:00",
-      "code": "周二013",
-      "key": "20261230_周二013",
-      "league": "英冠",
+      "id": 27260,
+      "channel": "freakbets",
+      "time": "2026-12-30 04:58",
+      "code": "周二014",
+      "key": "20261230_周二014",
+      "league": "英超",
       "category": "赛前军情",
       "is_tip": false,
-      "match": "伯明翰 VS 加的夫城",
-      "chinese": "周二伯明翰(英冠)主场对阵卡迪夫城，机构盘口两队均有得分 1.37，外盘偏高，两队均有得分命中率60%，68%信心，红牌5次，暂无伤停与阵容变动。",
-      "original": "🔥 HOT PICK 🏴󠁧󠁢󠁥󠁮󠁧󠁿 Championship 🆚 Birmingham vs Cardiff 🕐 Tue, 29 Dec · 20:00 UTC 💡 Both Teams To Score: Yes 📊 Odds: 1.37 ✅ Confidence: 68% 📌 Match Facts • Cham",
+      "match": "埃弗顿 VS 曼城",
+      "chinese": "周二014 托菲斯(埃弗顿)主战蓝月亮(曼城)。外盘聪明钱重砸托菲斯队进球大0.5，直指主队破蛋。盘口主流水位稳健，伤停暂无变数，蓝月亮后防存隐患，博主队进球防平局。",
+      "original": "🚨 🚨 🚨 🚨 🚨 🚨 Everton Over 0.5 Goals 🏴󠁧󠁢󠁥󠁮󠁧󠁿",
       "translated": true,
       "channel_weight": 0.5
     },
@@ -44,6 +44,21 @@
       "match": "埃弗顿 VS 曼城",
       "chinese": "本场英超焦点埃弗顿（主）对阵曼城（客），目前没有给出明确胜负方向，也没有公布伤停或阵容变动，盘口未出现明显异动，资金动向不明。",
       "original": "⚽️ Quiet today, but the Premier League 🏴󠁧󠁢󠁥󠁮󠁧󠁿 is back tomorrow: 10 games in 2 days. 🏴󠁧󠁢󠁥󠁮󠁧󠁿 Everton v Man City 🏴󠁧󠁢󠁥󠁮󠁧󠁿 : City are 4 points behind Arsenal 🏴󠁧󠁢󠁥󠁮",
+      "translated": true,
+      "channel_weight": 0.5
+    },
+    {
+      "id": 27079,
+      "channel": "football_predictions_ai",
+      "time": "2026-12-29 17:00",
+      "code": "周二013",
+      "key": "20261230_周二013",
+      "league": "英冠",
+      "category": "赛前军情",
+      "is_tip": false,
+      "match": "伯明翰 VS 加的夫城",
+      "chinese": "周二伯明翰(英冠)主场对阵卡迪夫城，机构盘口两队均有得分 1.37，外盘偏高，两队均有得分命中率60%，68%信心，红牌5次，暂无伤停与阵容变动。",
+      "original": "🔥 HOT PICK 🏴󠁧󠁢󠁥󠁮󠁧󠁿 Championship 🆚 Birmingham vs Cardiff 🕐 Tue, 29 Dec · 20:00 UTC 💡 Both Teams To Score: Yes 📊 Odds: 1.37 ✅ Confidence: 68% 📌 Match Facts • Cham",
       "translated": true,
       "channel_weight": 0.5
     },
@@ -3187,9 +3202,9 @@
   ],
   "health": {
     "stale": false,
-    "last_updated": "2026-12-30 04:55:48",
-    "last_nonempty_at": "2026-12-30 04:55:48",
-    "live_count": 12,
+    "last_updated": "2026-12-30 05:46:50",
+    "last_nonempty_at": "2026-12-30 05:46:50",
+    "live_count": 13,
     "archived_count": 200,
     "active_matches": 24,
     "llm_providers": [
@@ -3197,6 +3212,6 @@
       "openrouter"
     ],
     "fuzzy_index": true,
-    "checked_at": "2026-12-30 04:55:48"
+    "checked_at": "2026-12-30 05:46:50"
   }
 }
