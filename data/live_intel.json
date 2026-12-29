@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-29 16:54:34",
-  "total_tips": 6,
+  "updated_at": "2026-12-29 21:34:18",
+  "total_tips": 8,
   "live_feed": [
     {
       "id": 27067,
@@ -31,6 +31,36 @@
       "original": "FEEDINCO.com Tips for Tuesday, 29 December 1X - Middlesbrough - Bolton Wanderers 1X - Reading - Peterborough United O1.5 - Leyton Orient - Leicester City U3.5 -",
       "translated": true,
       "channel_weight": 0.7931
+    },
+    {
+      "id": 27134,
+      "channel": "football_predictions_ai",
+      "time": "2026-12-29 21:00",
+      "code": "周二006",
+      "key": "20261230_周二006",
+      "league": "英冠",
+      "category": "推单",
+      "is_tip": true,
+      "match": "米堡 VS 博尔顿",
+      "chinese": "周二英冠，米堡主场迎博尔顿。外盘开大小2.5，水1.44低，机构看好大球。米堡近六连胜，主场气势足。原文未提伤停与盘口变动，仅供参考，谨慎跟。",
+      "original": "🔥 HOT PICK 🏴󠁧󠁢󠁥󠁮󠁧󠁿 Championship 🆚 Middlesbrough vs Bolton 🕐 Tue, 29 Dec · 19:45 UTC 💡 Over/Under: Over 2.5 📊 Odds: 1.44 ✅ Confidence: 65% 📌 Match Facts • Champi",
+      "translated": true,
+      "channel_weight": 0.5
+    },
+    {
+      "id": 27045,
+      "channel": "betopickglobal",
+      "time": "2026-12-29 14:32",
+      "code": "周二011",
+      "key": "20261230_周二011",
+      "league": "英冠",
+      "category": "推单",
+      "is_tip": true,
+      "match": "米尔沃尔 VS 朴次茅斯",
+      "chinese": "米尔沃尔主场应战朴次茅斯，亚洲让球两球半暗示米尔沃尔稳守，只要不输两球即可获胜，目前盘口未出现大幅波动，伤势暂无影响，投注请审慎。",
+      "original": "Tuesday, December 29 — 2 Sure Odds ⚽ 🎾 🏀 ⚽ England. Championship (England) 19:45 1. Millwall FC vs Portsmouth FC - Asian Handicap 2(+1.5) ¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯",
+      "translated": true,
+      "channel_weight": 0.5
     },
     {
       "id": 27057,
@@ -3097,9 +3127,9 @@
   ],
   "health": {
     "stale": false,
-    "last_updated": "2026-12-29 16:54:34",
-    "last_nonempty_at": "2026-12-29 16:54:34",
-    "live_count": 6,
+    "last_updated": "2026-12-29 21:34:18",
+    "last_nonempty_at": "2026-12-29 21:34:18",
+    "live_count": 8,
     "archived_count": 200,
     "active_matches": 24,
     "llm_providers": [
@@ -3107,6 +3137,6 @@
       "openrouter"
     ],
     "fuzzy_index": true,
-    "checked_at": "2026-12-29 16:54:34"
+    "checked_at": "2026-12-29 21:34:18"
   }
 }
