@@ -1,7 +1,8 @@
 {
-  "updated_at": "2026-12-29 04:42:09",
-  "total_tips": 5,
-  "live_feed": [
+  "updated_at": "2026-12-29 10:01:14",
+  "total_tips": 0,
+  "live_feed": [],
+  "archived": [
     {
       "id": 26605,
       "channel": "feedinco",
@@ -76,9 +77,7 @@
       "original": "⚽ BET OF THE DAY 🇵🇹 Primeira Liga 🆚 FC Porto vs Nacional 🕐 Mon, 28 Dec · 20:45 UTC 💡 Half Time / Full Time: Home/Home 📊 Odds: 1.39 ✅ Confidence: 72% 📌 Match Fac",
       "translated": true,
       "channel_weight": 0.5
-    }
-  ],
-  "archived": [
+    },
     {
       "id": 26440,
       "channel": "victorspredict",
@@ -3003,95 +3002,20 @@
       "original": "Southampton vs Burnley Championship · 20:00 UTC Market: 1X2 - Win Draw Win Pick: 1 Odds: 1.63",
       "translated": true,
       "channel_weight": 0.5
-    },
-    {
-      "id": 20468,
-      "channel": "football_injuries",
-      "time": "2026-12-08 19:06",
-      "code": "周三009",
-      "key": "20261210_周三009",
-      "league": "欧冠",
-      "category": "赛前军情",
-      "is_tip": false,
-      "match": "多特蒙德 VS 国际米兰",
-      "chinese": "多特蒙德赛前人员告急！欧冠战国际米兰前最后一练，主帅科瓦奇少了四人：斯文森大腿挫伤恢复中，安东生病缺席，卡雷察斯脚踝韧带受伤，拜尔缺席原因不明，全队仅十六名外场球员可用。",
-      "original": "🚑 У Borussia Dortmund кадровые проблемы перед матчем с Inter! На заключительной тренировке перед игрой Лиги чемпионов Нико Ковач не досчитался сразу четырёх фут",
-      "translated": true,
-      "channel_weight": 0.5
-    },
-    {
-      "id": 20951,
-      "channel": "forepitch_tips",
-      "time": "2026-12-10 01:32",
-      "code": "周三005",
-      "key": "20261210_周三005",
-      "league": "欧冠",
-      "category": "推单·已开赛",
-      "is_tip": true,
-      "match": "LASK林茨 VS 费内巴切",
-      "chinese": "模型给费内巴切（客）不败73%胜率，客胜48%领跑，主胜仅27%。大球56%、双响58%，模拟比分1:2，预期进球1.2-1.7。机构看好客队不败，盘口或向客让倾斜，首选客胜博胆，防平守大球，参考1:2、0:2。",
-      "original": "⚽ Champions League · 9 December, 20:00 UTC LASK — Fenerbahçe An edge, but no guarantee. 🎯 Main pick: Fenerbahçe win or draw · 67% Home 27% · Draw 25% · Away 48%",
-      "translated": true,
-      "channel_weight": 0.5
-    },
-    {
-      "id": 20950,
-      "channel": "forepitch_tips",
-      "time": "2026-12-10 01:32",
-      "code": "周三004",
-      "key": "20261210_周三004",
-      "league": "欧冠",
-      "category": "推单·已开赛",
-      "is_tip": true,
-      "match": "埃因霍温 VS 马竞",
-      "chinese": "模型看好埃因霍温(PSV)受让一球，主胜平概率六五，大两球半五五开，双方都进球六成。模型预测两比一，预期进球一五比一四。伤停暂无，盘口未见异动，参考为主。",
-      "original": "⚽ Champions League · 9 December, 20:00 UTC PSV Eindhoven — Atlético Madrid The model sees a clear edge. 🎯 Main pick: PSV Eindhoven +1 handicap · 65% Home 38% · ",
-      "translated": true,
-      "channel_weight": 0.5
-    },
-    {
-      "id": 20807,
-      "channel": "football_predictions_ai",
-      "time": "2026-12-09 16:00",
-      "code": "周三004",
-      "key": "20261210_周三004",
-      "league": "欧冠",
-      "category": "推单·已开赛",
-      "is_tip": true,
-      "match": "埃因霍温 VS 马竞",
-      "chinese": "欧冠情报：埃因霍温(埃因霍温)主场攻防失衡场均丢两球，马竞(马德里竞技)客让0.25高水1.35锁定，外盘支持度七成四。双方近期均场均两球进账，大球防平，首选客胜博胆。",
-      "original": "⚽ BET OF THE DAY 🌍 UEFA Champions League 🆚 PSV Eindhoven vs Atletico Madrid 🕐 Wed, 9 Dec · 20:00 UTC 💡 Asian Handicap: Away -0.25 📊 Odds: 1.35 ✅ Confidence: 74%",
-      "translated": true,
-      "channel_weight": 0.5
-    },
-    {
-      "id": 20810,
-      "channel": "football_predictions_ai",
-      "time": "2026-12-10 01:00",
-      "code": "周三008",
-      "key": "20261210_周三008",
-      "league": "欧冠",
-      "category": "赛前军情",
-      "is_tip": false,
-      "match": "利物浦 VS 波尔图",
-      "chinese": "周三欧冠利物浦主场对波尔图，盘口主胜1.38，信心64",
-      "original": "🔥 HOT PICK 🌍 UEFA Champions League 🆚 Liverpool vs FC Porto 🕐 Wed, 9 Dec · 20:00 UTC 💡 Match Result: Home Win 📊 Odds: 1.38 ✅ Confidence: 64% 📌 Match Facts • UEFA",
-      "translated": true,
-      "channel_weight": 0.5
     }
   ],
   "health": {
     "stale": false,
-    "last_updated": "2026-12-29 04:42:09",
-    "last_nonempty_at": "2026-12-29 04:42:09",
-    "live_count": 5,
+    "last_updated": "2026-12-29 10:01:14",
+    "last_nonempty_at": "2026-12-29 09:31:07",
+    "live_count": 0,
     "archived_count": 200,
-    "active_matches": 5,
+    "active_matches": 1,
     "llm_providers": [
       "local",
       "openrouter"
     ],
     "fuzzy_index": true,
-    "checked_at": "2026-12-29 04:42:09"
+    "checked_at": "2026-12-29 10:01:14"
   }
 }
