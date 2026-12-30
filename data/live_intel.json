@@ -1,7 +1,22 @@
 {
-  "updated_at": "2026-12-30 15:43:23",
-  "total_tips": 1,
+  "updated_at": "2026-12-30 18:36:49",
+  "total_tips": 2,
   "live_feed": [
+    {
+      "id": 27369,
+      "channel": "forepitch_tips",
+      "time": "2026-12-30 17:00",
+      "code": "周三007",
+      "key": "20261231_周三007",
+      "league": "英超",
+      "category": "赛前军情",
+      "is_tip": false,
+      "match": "维拉 VS 利物浦",
+      "chinese": "模型主胜37%微优，首看2:1次防平，预期进球1.6:1.5指向大球。维拉近3胜1平1负状态稍占优，红军上轮折戟。盘口水位平稳无诱导，胆码主胜博冷平。",
+      "original": "⭐ Match of the day Aston Villa — Liverpool Premier League, 20:15 UTC Model: 1 37% · X 29% · 2 34% Most likely score: 2:1 Expected goals: 1.6–1.5 Form (last 5): ",
+      "translated": true,
+      "channel_weight": 0.5
+    },
     {
       "id": 27342,
       "channel": "olimpbet",
@@ -3022,9 +3037,9 @@
   ],
   "health": {
     "stale": false,
-    "last_updated": "2026-12-30 15:43:23",
-    "last_nonempty_at": "2026-12-30 15:43:23",
-    "live_count": 1,
+    "last_updated": "2026-12-30 18:36:49",
+    "last_nonempty_at": "2026-12-30 18:36:49",
+    "live_count": 2,
     "archived_count": 200,
     "active_matches": 10,
     "llm_providers": [
@@ -3032,6 +3047,6 @@
       "openrouter"
     ],
     "fuzzy_index": true,
-    "checked_at": "2026-12-30 15:43:23"
+    "checked_at": "2026-12-30 18:36:49"
   }
 }
