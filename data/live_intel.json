@@ -1,19 +1,19 @@
 {
-  "updated_at": "2026-12-30 18:36:49",
-  "total_tips": 2,
+  "updated_at": "2026-12-30 20:31:11",
+  "total_tips": 4,
   "live_feed": [
     {
-      "id": 27369,
-      "channel": "forepitch_tips",
-      "time": "2026-12-30 17:00",
-      "code": "周三007",
-      "key": "20261231_周三007",
+      "id": 27384,
+      "channel": "todaysoccertips",
+      "time": "2026-12-30 18:26",
+      "code": "周三002",
+      "key": "20261231_周三002",
       "league": "英超",
-      "category": "赛前军情",
-      "is_tip": false,
-      "match": "维拉 VS 利物浦",
-      "chinese": "模型主胜37%微优，首看2:1次防平，预期进球1.6:1.5指向大球。维拉近3胜1平1负状态稍占优，红军上轮折戟。盘口水位平稳无诱导，胆码主胜博冷平。",
-      "original": "⭐ Match of the day Aston Villa — Liverpool Premier League, 20:15 UTC Model: 1 37% · X 29% · 2 34% Most likely score: 2:1 Expected goals: 1.6–1.5 Form (last 5): ",
+      "category": "推单",
+      "is_tip": true,
+      "match": "曼联 VS 桑德兰",
+      "chinese": "周三曼联对阵桑德兰，主场作战，预测曼联胜。首发阵容暂无核心伤停，双方可能轮换。盘口目前未见明显异动，机构偏好主胜，外盘略微看好客队进攻。",
+      "original": "⚽ Today FREE ✅ Soccer predictions: Delta United - Al Nasr ⚽ prediction: 1X ASA - Guarany SE ⚽ prediction: X2 Al Minaa - Al Shorta ⚽ prediction: Under 2.25 Pharc",
       "translated": true,
       "channel_weight": 0.5
     },
@@ -29,6 +29,36 @@
       "match": "曼联 VS 桑德兰",
       "chinese": "周三002英超，红魔（曼联）主场战黑猫（桑德兰），近两个主场全取三分，外盘1.59浅水挺主队，机构意图明显看好主胜延续连胜，胆材首选主胜，防平。",
       "original": "🔥 ВПЕРЕДИ ГОРЯЧИЙ ВЕЧЕР СРЕДЫ — ФИНАЛ SIX KING SLAM И МНОГО ФУТБОЛА 👉 Джокович уничтожает Музетти в личках — 10:1. Отдаём победу серба за 1.69 👉 «МЮ» выиграл дв",
+      "translated": true,
+      "channel_weight": 0.5
+    },
+    {
+      "id": 27372,
+      "channel": "Upper90TipsFree",
+      "time": "2026-12-30 17:41",
+      "code": "周三004",
+      "key": "20261231_周三004",
+      "league": "英超",
+      "category": "赛前军情",
+      "is_tip": false,
+      "match": "水晶宫 VS 伯恩茅斯",
+      "chinese": "情报：伯恩茅斯客场角球超4个，串邓迪联半场大角，双关赔2.08。宫主场定位球防守松，樱桃边路传中多，单关参考客队角球大，机构防上。",
+      "original": "⛳️ CORNER DOUBLE —————————————— [Double] - - - - - - - 🏟 Crystal Palace v Bournemouth 📝 BOURNEMOUTH OVER 4 TEAM CORNERS* 🏴󠁧󠁢󠁥󠁮󠁧󠁿 England Premier League ➕ 🏟 Dund",
+      "translated": true,
+      "channel_weight": 0.5
+    },
+    {
+      "id": 27369,
+      "channel": "forepitch_tips",
+      "time": "2026-12-30 17:00",
+      "code": "周三007",
+      "key": "20261231_周三007",
+      "league": "英超",
+      "category": "赛前军情",
+      "is_tip": false,
+      "match": "维拉 VS 利物浦",
+      "chinese": "模型主胜37%微优，首看2:1次防平，预期进球1.6:1.5指向大球。维拉近3胜1平1负状态稍占优，红军上轮折戟。盘口水位平稳无诱导，胆码主胜博冷平。",
+      "original": "⭐ Match of the day Aston Villa — Liverpool Premier League, 20:15 UTC Model: 1 37% · X 29% · 2 34% Most likely score: 2:1 Expected goals: 1.6–1.5 Form (last 5): ",
       "translated": true,
       "channel_weight": 0.5
     }
@@ -3037,9 +3067,9 @@
   ],
   "health": {
     "stale": false,
-    "last_updated": "2026-12-30 18:36:49",
-    "last_nonempty_at": "2026-12-30 18:36:49",
-    "live_count": 2,
+    "last_updated": "2026-12-30 20:31:11",
+    "last_nonempty_at": "2026-12-30 20:31:11",
+    "live_count": 4,
     "archived_count": 200,
     "active_matches": 10,
     "llm_providers": [
@@ -3047,6 +3077,6 @@
       "openrouter"
     ],
     "fuzzy_index": true,
-    "checked_at": "2026-12-30 18:36:49"
+    "checked_at": "2026-12-30 20:31:11"
   }
 }
