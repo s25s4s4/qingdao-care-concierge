@@ -1,7 +1,22 @@
 {
-  "updated_at": "2026-12-30 20:31:11",
-  "total_tips": 4,
+  "updated_at": "2026-12-30 21:35:59",
+  "total_tips": 5,
   "live_feed": [
+    {
+      "id": 27348,
+      "channel": "sure2scoreprediction",
+      "time": "2026-12-30 15:34",
+      "code": "周三006",
+      "key": "20261231_周三006",
+      "league": "英超",
+      "category": "推单",
+      "is_tip": true,
+      "match": "富勒姆 VS 阿森纳",
+      "chinese": "周三006英超（富勒姆）对（阿森纳）比赛，盘口已升至1.5球大球，机构倾向高分，预计进球数约2球，暂无伤病与轮换信息，投注请关注。",
+      "original": "🚀 🚀 🚀 FREE FOOTBALL TIPS 🚀 🚀 🚀 📅 30/12/2026 ⚽ England: Premier League 🏳️ Ipswich Town vs Chelsea ✅ Prediction: Chelsea or Draw ⚽ England: Premier League 🏳️ Fulh",
+      "translated": true,
+      "channel_weight": 0.5
+    },
     {
       "id": 27384,
       "channel": "todaysoccertips",
@@ -3067,9 +3082,9 @@
   ],
   "health": {
     "stale": false,
-    "last_updated": "2026-12-30 20:31:11",
-    "last_nonempty_at": "2026-12-30 20:31:11",
-    "live_count": 4,
+    "last_updated": "2026-12-30 21:35:59",
+    "last_nonempty_at": "2026-12-30 21:35:59",
+    "live_count": 5,
     "archived_count": 200,
     "active_matches": 10,
     "llm_providers": [
@@ -3077,6 +3092,6 @@
       "openrouter"
     ],
     "fuzzy_index": true,
-    "checked_at": "2026-12-30 20:31:11"
+    "checked_at": "2026-12-30 21:35:59"
   }
 }
