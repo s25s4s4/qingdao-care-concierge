@@ -1,7 +1,22 @@
 {
-  "updated_at": "2026-12-31 00:47:29",
-  "total_tips": 14,
+  "updated_at": "2026-12-31 03:12:49",
+  "total_tips": 16,
   "live_feed": [
+    {
+      "id": 27476,
+      "channel": "forepitch_tips",
+      "time": "2026-12-31 01:03",
+      "code": "周三006",
+      "key": "20261231_周三006",
+      "league": "英超",
+      "category": "赛前军情",
+      "is_tip": false,
+      "match": "富勒姆 VS 阿森纳",
+      "chinese": "模型数据：枪手（阿森纳）客胜概率63%，主胜仅14%，首选小3.5球，波胆防0:3。无核心伤停变阵信息，纯算法推演，心水自斟。",
+      "original": "⚽ Premier League · 30 December, 19:30 UTC Fulham — Arsenal An edge, but no guarantee. 🎯 Main pick: Under 3.5 goals · 69% Home 14% · Draw 23% · Away 63% · X2 86%",
+      "translated": true,
+      "channel_weight": 0.5
+    },
     {
       "id": 27389,
       "channel": "freakbets",
@@ -48,17 +63,32 @@
       "channel_weight": 0.5
     },
     {
-      "id": 27348,
-      "channel": "sure2scoreprediction",
-      "time": "2026-12-30 15:34",
-      "code": "周三006",
-      "key": "20261231_周三006",
+      "id": 27465,
+      "channel": "TipstrrTips",
+      "time": "2026-12-31 01:05",
+      "code": "周三007",
+      "key": "20261231_周三007",
       "league": "英超",
-      "category": "推单",
+      "category": "推单·已开赛",
       "is_tip": true,
-      "match": "富勒姆 VS 阿森纳",
-      "chinese": "周三006英超（富勒姆）对（阿森纳）比赛，盘口已升至1.5球大球，机构倾向高分，预计进球数约2球，暂无伤病与轮换信息，投注请关注。",
-      "original": "🚀 🚀 🚀 FREE FOOTBALL TIPS 🚀 🚀 🚀 📅 30/12/2026 ⚽ England: Premier League 🏳️ Ipswich Town vs Chelsea ✅ Prediction: Chelsea or Draw ⚽ England: Premier League 🏳️ Fulh",
+      "match": "维拉 VS 利物浦",
+      "chinese": "周三007英超（阿斯顿维拉）主场对阵（利物浦），机构给出2.5倍盘口，显示对主队信心十足，伤势暂无核心缺阵，首发保持稳定，建议押主胜。",
+      "original": "Our last free football tip of 2026 comes from The Low Service , who is backing in-from Aston Villa to extend their unbeaten run by getting the better of inconsi",
+      "translated": true,
+      "channel_weight": 0.5
+    },
+    {
+      "id": 27416,
+      "channel": "daily_football_tips",
+      "time": "2026-12-30 21:29",
+      "code": "周三007",
+      "key": "20261231_周三007",
+      "league": "英超",
+      "category": "推单·已开赛",
+      "is_tip": true,
+      "match": "维拉 VS 利物浦",
+      "chinese": "周三英超（维拉）主场迎战（利物浦），两队争夺三分，主胜或客胜均有可能，盘口暂无明显倾向，机构暂未公布，轮换无变动，伤停无缺阵。",
+      "original": "👋 2026 IS ALMOST OVER, BUT THE PREMIER LEAGUE HAS ONE MORE BIG CLASH Aston Villa welcome Liverpool to Villa Park for their final match of 2026! The hosts will b",
       "translated": true,
       "channel_weight": 0.5
     },
@@ -214,6 +244,21 @@
     }
   ],
   "archived": [
+    {
+      "id": 27348,
+      "channel": "sure2scoreprediction",
+      "time": "2026-12-30 15:34",
+      "code": "周三006",
+      "key": "20261231_周三006",
+      "league": "英超",
+      "category": "推单",
+      "is_tip": true,
+      "match": "富勒姆 VS 阿森纳",
+      "chinese": "周三006英超（富勒姆）对（阿森纳）比赛，盘口已升至1.5球大球，机构倾向高分，预计进球数约2球，暂无伤病与轮换信息，投注请关注。",
+      "original": "🚀 🚀 🚀 FREE FOOTBALL TIPS 🚀 🚀 🚀 📅 30/12/2026 ⚽ England: Premier League 🏳️ Ipswich Town vs Chelsea ✅ Prediction: Chelsea or Draw ⚽ England: Premier League 🏳️ Fulh",
+      "translated": true,
+      "channel_weight": 0.5
+    },
     {
       "id": 27260,
       "channel": "freakbets",
@@ -3198,28 +3243,13 @@
       "original": "Udinese vs Frosinone Serie A · 19:45 UTC Market: BTTS/GG Pick: GG Odds: 1.5",
       "translated": true,
       "channel_weight": 0.5
-    },
-    {
-      "id": 21484,
-      "channel": "forepitch_tips",
-      "time": "2026-12-11 16:02",
-      "code": "周五005",
-      "key": "20261212_周五005",
-      "league": "意甲",
-      "category": "赛前军情",
-      "is_tip": false,
-      "match": "乌迪内斯 VS 弗洛西诺",
-      "chinese": "周五005意甲乌迪内斯（主）对弗洛西诺（客），客胜概率四六领跑，机构态度强烈偏向客胜，盘口水位中上，暂无伤停与阵容变动。",
-      "original": "📋 Round preview 1 · X · 2 Premier League Fulham — Brentford: 34% · 29% · 37% Ipswich Town — Newcastle United: 22% · 26% · 52% Liverpool — Leeds United: 58% · 24",
-      "translated": true,
-      "channel_weight": 0.5
     }
   ],
   "health": {
     "stale": false,
-    "last_updated": "2026-12-31 00:47:29",
-    "last_nonempty_at": "2026-12-31 00:47:29",
-    "live_count": 14,
+    "last_updated": "2026-12-31 03:12:49",
+    "last_nonempty_at": "2026-12-31 03:12:49",
+    "live_count": 16,
     "archived_count": 200,
     "active_matches": 10,
     "llm_providers": [
@@ -3227,6 +3257,6 @@
       "openrouter"
     ],
     "fuzzy_index": true,
-    "checked_at": "2026-12-31 00:47:29"
+    "checked_at": "2026-12-31 03:12:49"
   }
 }
