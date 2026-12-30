@@ -1,49 +1,19 @@
 {
-  "updated_at": "2026-12-30 22:42:31",
-  "total_tips": 10,
+  "updated_at": "2026-12-30 23:41:48",
+  "total_tips": 13,
   "live_feed": [
     {
-      "id": 27434,
-      "channel": "stavki",
-      "time": "2026-12-30 21:56",
-      "code": "周三008",
-      "key": "20261231_周三008",
+      "id": 27436,
+      "channel": "freakbets",
+      "time": "2026-12-30 22:16",
+      "code": "周三006",
+      "key": "20261231_周三006",
       "league": "英超",
       "category": "赛前军情",
       "is_tip": false,
-      "match": "伊普斯 VS 切尔西",
-      "chinese": "老铁们，伊普斯维奇近11轮不胜仅进1球场均丢俩，蓝军近5场4场破门日均俩，班底碾压。机构护航客队攻势，直接跟客胜带客队大1.5，稳！",
-      "original": "⚡️ ПРОГНОЗ ПО ЛИНИИ #1 ⚽️ Ипсвич Таун - Челси 🏴󠁧󠁢󠁥󠁮󠁧󠁿 «Ипсвич Таун» подходит к матчу в крайне плохой форме: в последних пяти встречах команда не одержала ни одн",
-      "translated": true,
-      "channel_weight": 0.5
-    },
-    {
-      "id": 27429,
-      "channel": "prognozy",
-      "time": "2026-12-30 21:56",
-      "code": "周三008",
-      "key": "20261231_周三008",
-      "league": "英超",
-      "category": "赛前军情",
-      "is_tip": false,
-      "match": "伊普斯 VS 切尔西",
-      "chinese": "周三008 英超 伊普斯维奇(主) VS 切尔西(客)。蓝军近5场4次进球场均2球，主队11轮不胜场均丢2球，攻防差距明显。情报倾向：客胜、切尔西队总1.5大。盘口持续利好客队攻坚，防平局收割。无核心伤停变动。",
-      "original": "⚡️ ПРОГНОЗ ПО ЛИНИИ #1 ⚽️ Ипсвич Таун - Челси 🏴󠁧󠁢󠁥󠁮󠁧󠁿 «Ипсвич Таун» подходит к матчу в крайне плохой форме: в последних пяти встречах команда не одержала ни одн",
-      "translated": true,
-      "channel_weight": 0.5
-    },
-    {
-      "id": 27414,
-      "channel": "matchplug",
-      "time": "2026-12-30 21:27",
-      "code": "周三005",
-      "key": "20261231_周三005",
-      "league": "英超",
-      "category": "赛前军情",
-      "is_tip": false,
-      "match": "纽卡斯尔 VS 诺丁汉",
-      "chinese": "外盘串关胆材：纽卡（主）让平半低水1.35防平，主场龙本期不败稳胆。无核心伤停变动，机构看好主场不败，跟上。",
-      "original": "Jackpot Acca · 9 legs 1. Kahraba Ismailia vs El Seka El Hadid 1 @ 1.55 · Second League · 12:30 UTC 2. Al Hilal Omdurman vs Amagaju 1 @ 1.21 · National Soccer Le",
+      "match": "富勒姆 VS 阿森纳",
+      "chinese": "周三006英超，富勒姆对阿森纳。方向客胜，阿森纳胜赔1.50，机构给得松。富勒姆三轮零进球丢九球，主场0比4惨败布莱顿；阿森纳领跑积分榜，客场1比0拿下利物浦。外盘压客胜，可跟。",
+      "original": "🚨 SECOND BET FOR CHANNEL 🏴󠁧󠁢󠁥󠁮󠁧󠁿 The bookies are still giving Arsenal 1.50 even though they're top of the league with 38 points and won 1-0 at Anfield this seas",
       "translated": true,
       "channel_weight": 0.5
     },
@@ -76,6 +46,51 @@
       "original": "🚀 🚀 🚀 FREE FOOTBALL TIPS 🚀 🚀 🚀 📅 30/12/2026 ⚽ England: Premier League 🏳️ Ipswich Town vs Chelsea ✅ Prediction: Chelsea or Draw ⚽ England: Premier League 🏳️ Fulh",
       "translated": true,
       "channel_weight": 0.5
+    },
+    {
+      "id": 27401,
+      "channel": "football_predictions_ai",
+      "time": "2026-12-30 21:00",
+      "code": "周三007",
+      "key": "20261231_周三007",
+      "league": "英超",
+      "category": "赛前军情",
+      "is_tip": false,
+      "match": "维拉 VS 利物浦",
+      "chinese": "周三007英超（阿斯顿维拉）主场迎（利物浦），两队均有进球盘口1.34，机构信心七成，两队本季连胜，利物浦近四负，盘口偏高分，宜下注。",
+      "original": "🔥 HOT PICK 🏴󠁧󠁢󠁥󠁮󠁧󠁿 Premier League 🆚 Aston Villa vs Liverpool 🕐 Wed, 30 Dec · 20:15 UTC 💡 Both Teams To Score: Yes 📊 Odds: 1.34 ✅ Confidence: 70% 📌 Match Facts •",
+      "translated": true,
+      "channel_weight": 0.5
+    },
+    {
+      "id": 27369,
+      "channel": "forepitch_tips",
+      "time": "2026-12-30 17:00",
+      "code": "周三007",
+      "key": "20261231_周三007",
+      "league": "英超",
+      "category": "赛前军情",
+      "is_tip": false,
+      "match": "维拉 VS 利物浦",
+      "chinese": "模型主胜37%微优，首看2:1次防平，预期进球1.6:1.5指向大球。维拉近3胜1平1负状态稍占优，红军上轮折戟。盘口水位平稳无诱导，胆码主胜博冷平。",
+      "original": "⭐ Match of the day Aston Villa — Liverpool Premier League, 20:15 UTC Model: 1 37% · X 29% · 2 34% Most likely score: 2:1 Expected goals: 1.6–1.5 Form (last 5): ",
+      "translated": true,
+      "channel_weight": 0.5
+    },
+    {
+      "id": 27345,
+      "channel": "focuspredict",
+      "time": "2026-12-30 16:00",
+      "code": "周三002",
+      "key": "20261231_周三002",
+      "league": "英超",
+      "category": "推单·已开赛",
+      "is_tip": true,
+      "match": "曼联 VS 桑德兰",
+      "chinese": "机器推大球，曼联主场战桑德兰，指数1.22锁定大球过1.5，红魔火力全开稳打穿，伤停无新鲜事，盘口浅水防上，跟着算法买大球准没错。",
+      "original": "🎯 ACCA TIPS - 30-12-2026 Damac vs Al Jabalain Saudi-Arabia: Division 1 Prediction: Away Win or Draw (1.36) 🔗 View Details Manchester United vs Sunderland Englan",
+      "translated": true,
+      "channel_weight": 1.0
     },
     {
       "id": 27278,
@@ -123,6 +138,51 @@
       "channel_weight": 0.5
     },
     {
+      "id": 27434,
+      "channel": "stavki",
+      "time": "2026-12-30 21:56",
+      "code": "周三008",
+      "key": "20261231_周三008",
+      "league": "英超",
+      "category": "赛前军情",
+      "is_tip": false,
+      "match": "伊普斯 VS 切尔西",
+      "chinese": "老铁们，伊普斯维奇近11轮不胜仅进1球场均丢俩，蓝军近5场4场破门日均俩，班底碾压。机构护航客队攻势，直接跟客胜带客队大1.5，稳！",
+      "original": "⚡️ ПРОГНОЗ ПО ЛИНИИ #1 ⚽️ Ипсвич Таун - Челси 🏴󠁧󠁢󠁥󠁮󠁧󠁿 «Ипсвич Таун» подходит к матчу в крайне плохой форме: в последних пяти встречах команда не одержала ни одн",
+      "translated": true,
+      "channel_weight": 0.5
+    },
+    {
+      "id": 27429,
+      "channel": "prognozy",
+      "time": "2026-12-30 21:56",
+      "code": "周三008",
+      "key": "20261231_周三008",
+      "league": "英超",
+      "category": "赛前军情",
+      "is_tip": false,
+      "match": "伊普斯 VS 切尔西",
+      "chinese": "周三008 英超 伊普斯维奇(主) VS 切尔西(客)。蓝军近5场4次进球场均2球，主队11轮不胜场均丢2球，攻防差距明显。情报倾向：客胜、切尔西队总1.5大。盘口持续利好客队攻坚，防平局收割。无核心伤停变动。",
+      "original": "⚡️ ПРОГНОЗ ПО ЛИНИИ #1 ⚽️ Ипсвич Таун - Челси 🏴󠁧󠁢󠁥󠁮󠁧󠁿 «Ипсвич Таун» подходит к матчу в крайне плохой форме: в последних пяти встречах команда не одержала ни одн",
+      "translated": true,
+      "channel_weight": 0.5
+    },
+    {
+      "id": 27414,
+      "channel": "matchplug",
+      "time": "2026-12-30 21:27",
+      "code": "周三005",
+      "key": "20261231_周三005",
+      "league": "英超",
+      "category": "赛前军情",
+      "is_tip": false,
+      "match": "纽卡斯尔 VS 诺丁汉",
+      "chinese": "外盘串关胆材：纽卡（主）让平半低水1.35防平，主场龙本期不败稳胆。无核心伤停变动，机构看好主场不败，跟上。",
+      "original": "Jackpot Acca · 9 legs 1. Kahraba Ismailia vs El Seka El Hadid 1 @ 1.55 · Second League · 12:30 UTC 2. Al Hilal Omdurman vs Amagaju 1 @ 1.21 · National Soccer Le",
+      "translated": true,
+      "channel_weight": 0.5
+    },
+    {
       "id": 27372,
       "channel": "Upper90TipsFree",
       "time": "2026-12-30 17:41",
@@ -134,21 +194,6 @@
       "match": "水晶宫 VS 伯恩茅斯",
       "chinese": "情报：伯恩茅斯客场角球超4个，串邓迪联半场大角，双关赔2.08。宫主场定位球防守松，樱桃边路传中多，单关参考客队角球大，机构防上。",
       "original": "⛳️ CORNER DOUBLE —————————————— [Double] - - - - - - - 🏟 Crystal Palace v Bournemouth 📝 BOURNEMOUTH OVER 4 TEAM CORNERS* 🏴󠁧󠁢󠁥󠁮󠁧󠁿 England Premier League ➕ 🏟 Dund",
-      "translated": true,
-      "channel_weight": 0.5
-    },
-    {
-      "id": 27369,
-      "channel": "forepitch_tips",
-      "time": "2026-12-30 17:00",
-      "code": "周三007",
-      "key": "20261231_周三007",
-      "league": "英超",
-      "category": "赛前军情",
-      "is_tip": false,
-      "match": "维拉 VS 利物浦",
-      "chinese": "模型主胜37%微优，首看2:1次防平，预期进球1.6:1.5指向大球。维拉近3胜1平1负状态稍占优，红军上轮折戟。盘口水位平稳无诱导，胆码主胜博冷平。",
-      "original": "⭐ Match of the day Aston Villa — Liverpool Premier League, 20:15 UTC Model: 1 37% · X 29% · 2 34% Most likely score: 2:1 Expected goals: 1.6–1.5 Form (last 5): ",
       "translated": true,
       "channel_weight": 0.5
     }
@@ -3157,9 +3202,9 @@
   ],
   "health": {
     "stale": false,
-    "last_updated": "2026-12-30 22:42:31",
-    "last_nonempty_at": "2026-12-30 22:42:31",
-    "live_count": 10,
+    "last_updated": "2026-12-30 23:41:48",
+    "last_nonempty_at": "2026-12-30 23:41:48",
+    "live_count": 13,
     "archived_count": 200,
     "active_matches": 10,
     "llm_providers": [
@@ -3167,6 +3212,6 @@
       "openrouter"
     ],
     "fuzzy_index": true,
-    "checked_at": "2026-12-30 22:42:31"
+    "checked_at": "2026-12-30 23:41:48"
   }
 }
