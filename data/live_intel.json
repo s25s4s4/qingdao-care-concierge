@@ -1,21 +1,21 @@
 {
-  "updated_at": "2027-01-01 16:18:09",
-  "total_tips": 4,
+  "updated_at": "2027-01-01 17:17:03",
+  "total_tips": 5,
   "live_feed": [
     {
-      "id": 27876,
-      "channel": "football_predictions_ai",
-      "time": "2027-01-01 16:00",
-      "code": "周五002",
-      "key": "20270101_周五002",
-      "league": "英冠",
-      "category": "推单",
-      "is_tip": true,
-      "match": "米尔沃尔 VS 伍尔弗汉普顿",
-      "chinese": "周五002英冠米尔沃尔(米尔沃尔)主场对阵伍尔汉普顿(伍尔汉普顿)，亚洲让球客让0.25，赔率1.33，信心75%。盘口偏向客胜，资金流向外围。",
-      "original": "⚽ BET OF THE DAY 🏴󠁧󠁢󠁥󠁮󠁧󠁿 Championship 🆚 Millwall vs Wolves 🕐 Fri, 1 Jan · 12:30 UTC 💡 Asian Handicap: Away -0.25 📊 Odds: 1.33 ✅ Confidence: 75% 📌 Match Facts • ",
+      "id": 27869,
+      "channel": "feedinco",
+      "time": "2027-01-01 15:05",
+      "code": "周五009",
+      "key": "20270102_周五009",
+      "league": "英超",
+      "category": "赛前军情",
+      "is_tip": false,
+      "match": "利兹联 VS 埃弗顿",
+      "chinese": "英超（利兹联）主场迎战（埃弗顿），目前没有公开的盘口倾向，没有伤停或阵容变动通报，机构态度保持中立，比赛定于04:00开踢。",
+      "original": "🔥 Hot Football Picks for Today 🇬🇧 England. Premier League Leeds United vs Everton 🇬🇧 England. Championship Watford vs Queens Park Rangers 🇬🇧 England. Championsh",
       "translated": true,
-      "channel_weight": 0.5
+      "channel_weight": 0.7931
     },
     {
       "id": 27872,
@@ -44,6 +44,21 @@
       "match": "利兹联 VS 埃弗顿",
       "chinese": "周五009，利兹联主场迎战埃弗顿。外盘名嘴lionbets力挺主队，欧指1.80，方向很坚决。利兹联主场作战，建议首选主胜，小防平局。",
       "original": "📊 Betiper Elite Picks — Recent Results: 🔹 Casa Pia vs Famalicao (Casa Pia) — ❌ Lost @ 3.12 🔹 Middlesbrough vs Bolton (Yellow Cards Over 3.5) — ❌ Lost @ 1.95 🔹 A",
+      "translated": true,
+      "channel_weight": 0.5
+    },
+    {
+      "id": 27876,
+      "channel": "football_predictions_ai",
+      "time": "2027-01-01 16:00",
+      "code": "周五002",
+      "key": "20270101_周五002",
+      "league": "英冠",
+      "category": "推单",
+      "is_tip": true,
+      "match": "米尔沃尔 VS 伍尔弗汉普顿",
+      "chinese": "周五002英冠米尔沃尔(米尔沃尔)主场对阵伍尔汉普顿(伍尔汉普顿)，亚洲让球客让0.25，赔率1.33，信心75%。盘口偏向客胜，资金流向外围。",
+      "original": "⚽ BET OF THE DAY 🏴󠁧󠁢󠁥󠁮󠁧󠁿 Championship 🆚 Millwall vs Wolves 🕐 Fri, 1 Jan · 12:30 UTC 💡 Asian Handicap: Away -0.25 📊 Odds: 1.33 ✅ Confidence: 75% 📌 Match Facts • ",
       "translated": true,
       "channel_weight": 0.5
     },
@@ -3067,9 +3082,9 @@
   ],
   "health": {
     "stale": false,
-    "last_updated": "2027-01-01 16:18:09",
-    "last_nonempty_at": "2027-01-01 16:18:09",
-    "live_count": 4,
+    "last_updated": "2027-01-01 17:17:03",
+    "last_nonempty_at": "2027-01-01 17:17:03",
+    "live_count": 5,
     "archived_count": 200,
     "active_matches": 41,
     "llm_providers": [
@@ -3077,6 +3092,6 @@
       "openrouter"
     ],
     "fuzzy_index": true,
-    "checked_at": "2027-01-01 16:18:09"
+    "checked_at": "2027-01-01 17:17:03"
   }
 }
