@@ -1,7 +1,52 @@
 {
-  "updated_at": "2027-01-01 19:54:17",
-  "total_tips": 7,
+  "updated_at": "2027-01-01 21:59:07",
+  "total_tips": 9,
   "live_feed": [
+    {
+      "id": 27953,
+      "channel": "forepitch_tips",
+      "time": "2027-01-01 20:35",
+      "code": "周五007",
+      "key": "20270101_周五007",
+      "league": "英冠",
+      "category": "推单",
+      "is_tip": true,
+      "match": "德比郡 VS 布莱克本",
+      "chinese": "德比郡坐镇迎战布莱克本，模型主推客队小球，主胜四五成，平两八，客胜两七，大小球偏小。无伤停，无真实盘口，仅供参考，谨慎跟。",
+      "original": "⚽ Championship · 1 January, 15:00 UTC Derby County — Blackburn Rovers The model sees a clear edge. 🎯 Main pick: Blackburn Rovers under 1.5 goals · 66% Home 45% ",
+      "translated": true,
+      "channel_weight": 0.5
+    },
+    {
+      "id": 27947,
+      "channel": "ibettingxx",
+      "time": "2027-01-01 20:54",
+      "code": "周五002",
+      "key": "20270101_周五002",
+      "league": "英冠",
+      "category": "赛前军情",
+      "is_tip": false,
+      "match": "米尔沃尔 VS 伍尔弗汉普顿",
+      "chinese": "周五英冠米尔沃尔（米尔沃尔）主场迎战伍尔弗汉普顿（伍尔弗汉普顿），开盘即出现尊贵会员实时窗口，盘口暂无明确胜负倾向，暂无伤病与阵容变动报告，机构资金似向主队靠拢，建议观望。",
+      "original": "🔴 LIVE WINDOW · 🔒 VIP ONLY 🏆 England - Championship ▰▰▰▰▰▰▰▰▰▰▰▰▰▰ 🆚 Millwall vs Wolves ⏱ 24' · ⚽ 2-0 · 📶 Pressure 20% 🔒 A live value window just opened. VIP me",
+      "translated": true,
+      "channel_weight": 0.5
+    },
+    {
+      "id": 27876,
+      "channel": "football_predictions_ai",
+      "time": "2027-01-01 16:00",
+      "code": "周五002",
+      "key": "20270101_周五002",
+      "league": "英冠",
+      "category": "推单",
+      "is_tip": true,
+      "match": "米尔沃尔 VS 伍尔弗汉普顿",
+      "chinese": "周五002英冠米尔沃尔(米尔沃尔)主场对阵伍尔汉普顿(伍尔汉普顿)，亚洲让球客让0.25，赔率1.33，信心75%。盘口偏向客胜，资金流向外围。",
+      "original": "⚽ BET OF THE DAY 🏴󠁧󠁢󠁥󠁮󠁧󠁿 Championship 🆚 Millwall vs Wolves 🕐 Fri, 1 Jan · 12:30 UTC 💡 Asian Handicap: Away -0.25 📊 Odds: 1.33 ✅ Confidence: 75% 📌 Match Facts • ",
+      "translated": true,
+      "channel_weight": 0.5
+    },
     {
       "id": 27869,
       "channel": "feedinco",
@@ -89,21 +134,6 @@
       "match": "罗马 VS 弗洛西诺",
       "chinese": "周六013罗马主场打弗洛西诺，情报方向是双方都进球，赔率1.32，命中率七成一。意甲本季场均3.11球，大球六成一。伤停、资金面暂无消息，这场按对攻思路走，别死磕让球。",
       "original": "🏆 WEEKEND PREVIEW 🇮🇹 Serie A 📊 Season Trends (160 matches) ⚽ Avg goals/match: 3.11 · Over 2.5 in 61% 🏠 Home win 46% · Draw 19% · Away win 34% 🎯 BTTS Yes in 55% ",
-      "translated": true,
-      "channel_weight": 0.5
-    },
-    {
-      "id": 27876,
-      "channel": "football_predictions_ai",
-      "time": "2027-01-01 16:00",
-      "code": "周五002",
-      "key": "20270101_周五002",
-      "league": "英冠",
-      "category": "推单",
-      "is_tip": true,
-      "match": "米尔沃尔 VS 伍尔弗汉普顿",
-      "chinese": "周五002英冠米尔沃尔(米尔沃尔)主场对阵伍尔汉普顿(伍尔汉普顿)，亚洲让球客让0.25，赔率1.33，信心75%。盘口偏向客胜，资金流向外围。",
-      "original": "⚽ BET OF THE DAY 🏴󠁧󠁢󠁥󠁮󠁧󠁿 Championship 🆚 Millwall vs Wolves 🕐 Fri, 1 Jan · 12:30 UTC 💡 Asian Handicap: Away -0.25 📊 Odds: 1.33 ✅ Confidence: 75% 📌 Match Facts • ",
       "translated": true,
       "channel_weight": 0.5
     }
@@ -3112,9 +3142,9 @@
   ],
   "health": {
     "stale": false,
-    "last_updated": "2027-01-01 19:54:17",
-    "last_nonempty_at": "2027-01-01 19:54:17",
-    "live_count": 7,
+    "last_updated": "2027-01-01 21:59:07",
+    "last_nonempty_at": "2027-01-01 21:59:07",
+    "live_count": 9,
     "archived_count": 200,
     "active_matches": 41,
     "llm_providers": [
@@ -3122,6 +3152,6 @@
       "openrouter"
     ],
     "fuzzy_index": true,
-    "checked_at": "2027-01-01 19:54:17"
+    "checked_at": "2027-01-01 21:59:07"
   }
 }
