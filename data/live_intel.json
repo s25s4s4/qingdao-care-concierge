@@ -1,7 +1,37 @@
 {
-  "updated_at": "2027-01-01 21:59:07",
-  "total_tips": 9,
+  "updated_at": "2027-01-02 00:35:14",
+  "total_tips": 11,
   "live_feed": [
+    {
+      "id": 28008,
+      "channel": "feedinco",
+      "time": "2027-01-01 23:05",
+      "code": "周六004",
+      "key": "20270102_周六004",
+      "league": "意甲",
+      "category": "赛前军情",
+      "is_tip": false,
+      "match": "佛罗伦萨 VS 拉齐奥",
+      "chinese": "外盘给X2防平挺拉齐奥，紫百合伤停未明，蓝鹰客场盘口无波澜，单一指数参考性弱，老规矩：临场看水位定胆。",
+      "original": "FEEDINCO.com Tips for Saturday, 02 January 1X - Brentford - Crystal Palace 1X - Brighton - Manchester United O1.5 - Liverpool - Coventry City X2 - Fiorentina - ",
+      "translated": true,
+      "channel_weight": 0.7931
+    },
+    {
+      "id": 27982,
+      "channel": "matchplug",
+      "time": "2027-01-01 22:03",
+      "code": "周五003",
+      "key": "20270101_周五003",
+      "league": "英冠",
+      "category": "赛前军情",
+      "is_tip": false,
+      "match": "伯明翰 VS 朴次茅斯",
+      "chinese": "周五英冠伯明翰主场对朴次茅斯，外盘1.19低赔，机构力挺主队不败，方向很明确。伤停没见大动静，就按主队不败去，防平局偷分，别重注，小心走水。",
+      "original": "Jackpot Acca · 8 legs 1. Hapoel Ironi Karmiel vs Hapoel Ironi Arraba 1 @ 1.32 · Liga Alef · 11:00 UTC 2. Horriya vs Jaish 1 @ 1.56 · Premier League · 12:00 UTC ",
+      "translated": true,
+      "channel_weight": 0.5
+    },
     {
       "id": 27953,
       "channel": "forepitch_tips",
@@ -3142,9 +3172,9 @@
   ],
   "health": {
     "stale": false,
-    "last_updated": "2027-01-01 21:59:07",
-    "last_nonempty_at": "2027-01-01 21:59:07",
-    "live_count": 9,
+    "last_updated": "2027-01-02 00:35:14",
+    "last_nonempty_at": "2027-01-02 00:35:14",
+    "live_count": 11,
     "archived_count": 200,
     "active_matches": 41,
     "llm_providers": [
@@ -3152,6 +3182,6 @@
       "openrouter"
     ],
     "fuzzy_index": true,
-    "checked_at": "2027-01-01 21:59:07"
+    "checked_at": "2027-01-02 00:35:14"
   }
 }
