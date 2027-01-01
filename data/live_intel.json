@@ -1,7 +1,22 @@
 {
-  "updated_at": "2027-01-01 05:36:44",
-  "total_tips": 1,
+  "updated_at": "2027-01-01 11:40:32",
+  "total_tips": 2,
   "live_feed": [
+    {
+      "id": 27795,
+      "channel": "football_predictions_ai",
+      "time": "2027-01-01 01:00",
+      "code": "周六013",
+      "key": "20270103_周六013",
+      "league": "意甲",
+      "category": "推单",
+      "is_tip": true,
+      "match": "罗马 VS 弗洛西诺",
+      "chinese": "周六013罗马主场打弗洛西诺，情报方向是双方都进球，赔率1.32，命中率七成一。意甲本季场均3.11球，大球六成一。伤停、资金面暂无消息，这场按对攻思路走，别死磕让球。",
+      "original": "🏆 WEEKEND PREVIEW 🇮🇹 Serie A 📊 Season Trends (160 matches) ⚽ Avg goals/match: 3.11 · Over 2.5 in 61% 🏠 Home win 46% · Draw 19% · Away win 34% 🎯 BTTS Yes in 55% ",
+      "translated": true,
+      "channel_weight": 0.5
+    },
     {
       "id": 27832,
       "channel": "betiper_official",
@@ -3022,16 +3037,16 @@
   ],
   "health": {
     "stale": false,
-    "last_updated": "2027-01-01 05:36:44",
-    "last_nonempty_at": "2027-01-01 05:36:44",
-    "live_count": 1,
+    "last_updated": "2027-01-01 11:40:32",
+    "last_nonempty_at": "2027-01-01 11:40:32",
+    "live_count": 2,
     "archived_count": 200,
-    "active_matches": 10,
+    "active_matches": 41,
     "llm_providers": [
       "local",
       "openrouter"
     ],
     "fuzzy_index": true,
-    "checked_at": "2027-01-01 05:36:44"
+    "checked_at": "2027-01-01 11:40:32"
   }
 }
