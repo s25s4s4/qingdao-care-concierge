@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01 18:23:40",
+  "updated_at": "2027-01-01 19:54:17",
   "total_tips": 7,
   "live_feed": [
     {
@@ -16,6 +16,21 @@
       "original": "🔥 Hot Football Picks for Today 🇬🇧 England. Premier League Leeds United vs Everton 🇬🇧 England. Championship Watford vs Queens Park Rangers 🇬🇧 England. Championsh",
       "translated": true,
       "channel_weight": 0.7931
+    },
+    {
+      "id": 27898,
+      "channel": "freakbets",
+      "time": "2027-01-01 17:25",
+      "code": "周五009",
+      "key": "20270102_周五009",
+      "league": "英超",
+      "category": "赛前军情",
+      "is_tip": false,
+      "match": "利兹联 VS 埃弗顿",
+      "chinese": "本场为2027年英超首场，利兹联（利兹联）对阵埃弗顿（埃弗顿），目前未透露盘口、伤情与阵容变动，资金动向不明，请关注建议观望及时",
+      "original": "DAY 1 OF 2027 🍾 Good morning Freaks! Or good afternoon, depending on how last night went. 😅 New year, clean sheet, same hunger. First slips of the year 👇 🏴󠁧󠁢󠁥󠁮󠁧",
+      "translated": true,
+      "channel_weight": 0.5
     },
     {
       "id": 27905,
@@ -44,21 +59,6 @@
       "match": "利兹联 VS 埃弗顿",
       "chinese": "情报：利兹联近4场全走小球（2.5），今晚主战埃弗顿延续低进球趋势，外盘1.78高挂小球防上，资金单向流入方向坚决。无核心伤停消息，盘口稳守小球，单挑2.5小！",
       "original": "💯 1 ЯНВАРЯ НЕ ТОЛЬКО ОТКИСАЕМ, НО И ГРУЗИМ 👉 Схватка двух лидеров — «Аль-Наср» зарубится с «Аль-Хилялем». Берёшь ОЗ за 3.07? 👉 У «Флориды» 3 победы подряд. Обыг",
-      "translated": true,
-      "channel_weight": 0.5
-    },
-    {
-      "id": 27832,
-      "channel": "betiper_official",
-      "time": "2027-01-01 05:09",
-      "code": "周五009",
-      "key": "20270102_周五009",
-      "league": "英超",
-      "category": "推单",
-      "is_tip": true,
-      "match": "利兹联 VS 埃弗顿",
-      "chinese": "周五009，利兹联主场迎战埃弗顿。外盘名嘴lionbets力挺主队，欧指1.80，方向很坚决。利兹联主场作战，建议首选主胜，小防平局。",
-      "original": "📊 Betiper Elite Picks — Recent Results: 🔹 Casa Pia vs Famalicao (Casa Pia) — ❌ Lost @ 3.12 🔹 Middlesbrough vs Bolton (Yellow Cards Over 3.5) — ❌ Lost @ 1.95 🔹 A",
       "translated": true,
       "channel_weight": 0.5
     },
@@ -109,6 +109,21 @@
     }
   ],
   "archived": [
+    {
+      "id": 27832,
+      "channel": "betiper_official",
+      "time": "2027-01-01 05:09",
+      "code": "周五009",
+      "key": "20270102_周五009",
+      "league": "英超",
+      "category": "推单",
+      "is_tip": true,
+      "match": "利兹联 VS 埃弗顿",
+      "chinese": "周五009，利兹联主场迎战埃弗顿。外盘名嘴lionbets力挺主队，欧指1.80，方向很坚决。利兹联主场作战，建议首选主胜，小防平局。",
+      "original": "📊 Betiper Elite Picks — Recent Results: 🔹 Casa Pia vs Famalicao (Casa Pia) — ❌ Lost @ 3.12 🔹 Middlesbrough vs Bolton (Yellow Cards Over 3.5) — ❌ Lost @ 1.95 🔹 A",
+      "translated": true,
+      "channel_weight": 0.5
+    },
     {
       "id": 27438,
       "channel": "bad_man_betting_tips",
@@ -3093,27 +3108,12 @@
       "original": "⚽ Soccer #Tipsters selections for #today : 💲 ✅ Tipster: Andrew Johnson - EPL tips Kick-off: 12 12 2026, 13:30, England , Championship GAME: Preston - Middlesbro",
       "translated": true,
       "channel_weight": 0.5
-    },
-    {
-      "id": 21785,
-      "channel": "victorspredict",
-      "time": "2026-12-12 16:00",
-      "code": "周六012",
-      "key": "20261212_周六012",
-      "league": "英超",
-      "category": "推单",
-      "is_tip": true,
-      "match": "利物浦 VS 利兹联",
-      "chinese": "利物浦(利兹联)大球倾向：1.25（大于1.5），盘口稳，无伤停、首发不变。",
-      "original": "🏆 BANKER TIPS - 12-12-2026 Rapid Vienna vs Ried Austria: Bundesliga Prediction: Home (1.29) 🔗 View Details Liverpool vs Leeds England: Premier League Prediction",
-      "translated": true,
-      "channel_weight": 1.0
     }
   ],
   "health": {
     "stale": false,
-    "last_updated": "2027-01-01 18:23:40",
-    "last_nonempty_at": "2027-01-01 18:23:40",
+    "last_updated": "2027-01-01 19:54:17",
+    "last_nonempty_at": "2027-01-01 19:54:17",
     "live_count": 7,
     "archived_count": 200,
     "active_matches": 41,
@@ -3122,6 +3122,6 @@
       "openrouter"
     ],
     "fuzzy_index": true,
-    "checked_at": "2027-01-01 18:23:40"
+    "checked_at": "2027-01-01 19:54:17"
   }
 }
