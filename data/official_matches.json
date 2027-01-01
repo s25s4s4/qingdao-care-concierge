@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01 12:39:12",
+  "updated_at": "2027-01-01 12:40:11",
   "total": 79,
   "matches": [
     {
@@ -138,7 +138,7 @@
         "source": "500网即时战绩直连"
       },
       "detail_schema": 2,
-      "stats_ts": "2027-01-01 12:39:36"
+      "stats_ts": "2027-01-01 12:40:38"
     },
     {
       "code": "周五002",
@@ -261,7 +261,7 @@
         "source": "500网即时战绩直连"
       },
       "detail_schema": 2,
-      "stats_ts": "2027-01-01 12:39:36"
+      "stats_ts": "2027-01-01 12:40:38"
     },
     {
       "code": "周五003",
@@ -384,7 +384,7 @@
         "source": "500网即时战绩直连"
       },
       "detail_schema": 2,
-      "stats_ts": "2027-01-01 12:39:36"
+      "stats_ts": "2027-01-01 12:40:38"
     },
     {
       "code": "周五004",
@@ -531,7 +531,7 @@
         "source": "500网即时战绩直连"
       },
       "detail_schema": 2,
-      "stats_ts": "2027-01-01 12:39:36"
+      "stats_ts": "2027-01-01 12:40:38"
     },
     {
       "code": "周五005",
@@ -678,7 +678,7 @@
         "source": "500网即时战绩直连"
       },
       "detail_schema": 2,
-      "stats_ts": "2027-01-01 12:39:36"
+      "stats_ts": "2027-01-01 12:40:38"
     },
     {
       "code": "周五006",
@@ -815,7 +815,7 @@
         "source": "500网即时战绩直连"
       },
       "detail_schema": 2,
-      "stats_ts": "2027-01-01 12:39:36"
+      "stats_ts": "2027-01-01 12:40:38"
     },
     {
       "code": "周五007",
@@ -962,7 +962,7 @@
         "source": "500网即时战绩直连"
       },
       "detail_schema": 2,
-      "stats_ts": "2027-01-01 12:39:36"
+      "stats_ts": "2027-01-01 12:40:38"
     },
     {
       "code": "周五008",
@@ -1109,7 +1109,7 @@
         "source": "500网即时战绩直连"
       },
       "detail_schema": 2,
-      "stats_ts": "2027-01-01 12:39:36"
+      "stats_ts": "2027-01-01 12:40:38"
     },
     {
       "code": "周五009",
@@ -1257,7 +1257,7 @@
         "source": "500网即时战绩直连"
       },
       "detail_schema": 2,
-      "stats_ts": "2027-01-01 12:39:36"
+      "stats_ts": "2027-01-01 12:40:38"
     },
     {
       "code": "周六001",
@@ -1546,7 +1546,7 @@
         "smart_type": "SINGLE",
         "quant_detail_note": "历史赔率邻域频率仅作独立参考；非相同赔率、非本场命中率，不替代本场玩法研判。"
       },
-      "stats_ts": "2027-01-01 12:39:36",
+      "stats_ts": "2027-01-01 12:40:38",
       "odds_conflict": {
         "local": [
           "1.61",
@@ -1850,7 +1850,7 @@
         "smart_type": "DOUBLE",
         "quant_detail_note": "历史赔率邻域频率仅作独立参考；非相同赔率、非本场命中率，不替代本场玩法研判。"
       },
-      "stats_ts": "2027-01-01 12:39:36"
+      "stats_ts": "2027-01-01 12:40:11"
     },
     {
       "code": "周六003",
@@ -2141,7 +2141,7 @@
         "smart_type": "SINGLE",
         "quant_detail_note": "历史赔率邻域频率仅作独立参考；非相同赔率、非本场命中率，不替代本场玩法研判。"
       },
-      "stats_ts": "2027-01-01 12:39:36"
+      "stats_ts": "2027-01-01 12:40:11"
     },
     {
       "code": "周六004",
@@ -2168,19 +2168,19 @@
         "W"
       ],
       "odds": [
-        "3.02",
+        "3.15",
         "3.55",
-        "1.90"
+        "1.85"
       ],
       "is_only_rq": false,
       "rang": "+1",
       "odds_rq": [
-        "1.68",
+        "1.71",
         "3.80",
-        "3.57"
+        "3.43"
       ],
       "consensus": "客胜/防平",
-      "consensus_ratio": 70.9,
+      "consensus_ratio": 72.1,
       "consensus_breakdown": null,
       "tip": "客胜/防平",
       "predicted_scores": [
@@ -2190,13 +2190,13 @@
       ],
       "score": "--",
       "result": "PENDING",
-      "analysis": "去水胜平负 29.1%/24.7%/46.2%，泊松期望进球 1.2:1.58，首选【客胜】+次选【防平】（覆盖率 70.9%）。",
+      "analysis": "去水胜平负 27.9%/24.7%/47.4%，泊松期望进球 1.17:1.59，首选【客胜】+次选【防平】（覆盖率 72.1%）。",
       "dossier": {
         "fundamental": "佛罗伦萨近10场 2胜3平5负，场均进1.40失1.80（截至2026-12-20）；拉齐奥近10场 8胜2平0负，场均进2.80失1.20（截至2026-12-23）。",
-        "tactical_conflict": "泊松进攻期望参数：主队 λ=1.2、客队 λ=1.58（按本场胜平负官方SP反推拟合，拟合残差 0.14 个百分点）。结合主客攻防效率，本场总进球核心落点集中于 1、2、3 球区间。",
-        "market_attitude": "体彩官方胜平负 SP 开出 3.02 / 3.55 / 1.90，去水后真实隐含概率分别为 主胜 29.1% / 平局 24.7% / 客胜 46.2%。盘面赔付结构清晰，去水优势项指向明确。",
-        "decision_guide": "实战方案指引：【首选客胜】（去水概率最高主力项），次选【防平】（防冷对冲保护）。所选方案去水隐含覆盖率合计 70.9%。矩阵精算比分依次参考 0-1、1-2、1-1（对应总进球 1、2、3 球）。",
-        "summary": "去水胜平负 29.1%/24.7%/46.2%，泊松期望进球 1.2:1.58，首选【客胜】+次选【防平】（覆盖率 70.9%）。"
+        "tactical_conflict": "泊松进攻期望参数：主队 λ=1.17、客队 λ=1.59（按本场胜平负官方SP反推拟合，拟合残差 0.34 个百分点）。结合主客攻防效率，本场总进球核心落点集中于 1、2、3 球区间。",
+        "market_attitude": "体彩官方胜平负 SP 开出 3.15 / 3.55 / 1.85，去水后真实隐含概率分别为 主胜 27.9% / 平局 24.7% / 客胜 47.4%。盘面赔付结构清晰，去水优势项指向明确。",
+        "decision_guide": "实战方案指引：【首选客胜】（去水概率最高主力项），次选【防平】（防冷对冲保护）。所选方案去水隐含覆盖率合计 72.1%。矩阵精算比分依次参考 0-1、1-2、1-1（对应总进球 1、2、3 球）。",
+        "summary": "去水胜平负 27.9%/24.7%/47.4%，泊松期望进球 1.17:1.59，首选【客胜】+次选【防平】（覆盖率 72.1%）。"
       },
       "sale_closed": false,
       "detail_original": {
@@ -2225,21 +2225,21 @@
       },
       "prediction_market": "had",
       "detail_market_odds": [
-        "3.02",
+        "3.15",
         "3.55",
-        "1.90"
+        "1.85"
       ],
       "detail_model": {
-        "lambda_h": 1.2,
-        "lambda_a": 1.58,
-        "fit_error_pp": 0.14,
+        "lambda_h": 1.17,
+        "lambda_a": 1.59,
+        "fit_error_pp": 0.34,
         "method": "independent_poisson_odds_fit",
         "rang": 0
       },
       "detail_pure": [
-        29.0683,
-        24.7285,
-        46.2032
+        27.8549,
+        24.7164,
+        47.4287
       ],
       "predicted_goals": [
         "1",
@@ -2402,23 +2402,23 @@
       },
       "detail_schema": 2,
       "odds_official": [
-        "3.02",
+        "3.15",
         "3.55",
-        "1.90"
+        "1.85"
       ],
       "official_market": "had",
       "odds_source": "sporttery_official",
       "quant_factors": {
         "market": "had",
-        "samples": 1707,
-        "win_rate": 28.6,
-        "draw_rate": 26.5,
-        "loss_rate": 44.9,
-        "ev_home": -0.137,
-        "ev_draw": -0.058,
-        "ev_away": -0.147,
-        "lambda_h": 1.2,
-        "lambda_a": 1.58,
+        "samples": 1721,
+        "win_rate": 26.6,
+        "draw_rate": 26.1,
+        "loss_rate": 47.3,
+        "ev_home": -0.164,
+        "ev_draw": -0.072,
+        "ev_away": -0.125,
+        "lambda_h": 1.17,
+        "lambda_a": 1.59,
         "golden_scores": [
           "0-1",
           "1-2",
@@ -2432,7 +2432,20 @@
         "smart_type": "DOUBLE",
         "quant_detail_note": "历史赔率邻域频率仅作独立参考；非相同赔率、非本场命中率，不替代本场玩法研判。"
       },
-      "stats_ts": "2027-01-01 12:39:36"
+      "stats_ts": "2027-01-01 12:40:11",
+      "odds_conflict": {
+        "local": [
+          "3.02",
+          "3.55",
+          "1.90"
+        ],
+        "official": [
+          "3.15",
+          "3.55",
+          "1.85"
+        ],
+        "at": "2027-01-01 12:37:04"
+      }
     },
     {
       "code": "周六005",
@@ -2722,7 +2735,7 @@
         "smart_type": "DOUBLE",
         "quant_detail_note": "历史赔率邻域频率仅作独立参考；非相同赔率、非本场命中率，不替代本场玩法研判。"
       },
-      "stats_ts": "2027-01-01 12:39:36"
+      "stats_ts": "2027-01-01 12:40:38"
     },
     {
       "code": "周六011",
@@ -3011,7 +3024,7 @@
         "smart_type": "DOUBLE",
         "quant_detail_note": "历史赔率邻域频率仅作独立参考；非相同赔率、非本场命中率，不替代本场玩法研判。"
       },
-      "stats_ts": "2027-01-01 12:39:36"
+      "stats_ts": "2027-01-01 12:40:11"
     },
     {
       "code": "周六012",
@@ -3303,7 +3316,7 @@
         "smart_type": "DOUBLE",
         "quant_detail_note": "历史赔率邻域频率仅作独立参考；非相同赔率、非本场命中率，不替代本场玩法研判。"
       },
-      "stats_ts": "2027-01-01 12:39:36"
+      "stats_ts": "2027-01-01 12:40:11"
     },
     {
       "code": "周六013",
@@ -3593,7 +3606,7 @@
         "smart_type": "DOUBLE",
         "quant_detail_note": "历史赔率邻域频率仅作独立参考；非相同赔率、非本场命中率，不替代本场玩法研判。"
       },
-      "stats_ts": "2027-01-01 12:39:12"
+      "stats_ts": "2027-01-01 12:40:38"
     },
     {
       "code": "周六015",
@@ -3884,7 +3897,7 @@
         "smart_type": "SINGLE",
         "quant_detail_note": "历史赔率邻域频率仅作独立参考；非相同赔率、非本场命中率，不替代本场玩法研判。"
       },
-      "stats_ts": "2027-01-01 12:39:36"
+      "stats_ts": "2027-01-01 12:40:38"
     },
     {
       "code": "周六016",
@@ -4175,7 +4188,7 @@
         "smart_type": "SINGLE",
         "quant_detail_note": "历史赔率邻域频率仅作独立参考；非相同赔率、非本场命中率，不替代本场玩法研判。"
       },
-      "stats_ts": "2027-01-01 12:39:36"
+      "stats_ts": "2027-01-01 12:40:38"
     },
     {
       "code": "周六017",
@@ -4444,7 +4457,7 @@
       "official_market": "hhad",
       "official_goal_line": "+2",
       "odds_source": "sporttery_official",
-      "stats_ts": "2027-01-01 12:39:36"
+      "stats_ts": "2027-01-01 12:40:11"
     },
     {
       "code": "周六018",
@@ -4735,7 +4748,7 @@
         "smart_type": "SINGLE",
         "quant_detail_note": "历史赔率邻域频率仅作独立参考；非相同赔率、非本场命中率，不替代本场玩法研判。"
       },
-      "stats_ts": "2027-01-01 12:39:12"
+      "stats_ts": "2027-01-01 12:40:11"
     },
     {
       "code": "周六019",
@@ -5027,7 +5040,7 @@
         "smart_type": "DOUBLE",
         "quant_detail_note": "历史赔率邻域频率仅作独立参考；非相同赔率、非本场命中率，不替代本场玩法研判。"
       },
-      "stats_ts": "2027-01-01 12:39:12"
+      "stats_ts": "2027-01-01 12:40:38"
     },
     {
       "code": "周六020",
@@ -5318,7 +5331,7 @@
         "smart_type": "SINGLE",
         "quant_detail_note": "历史赔率邻域频率仅作独立参考；非相同赔率、非本场命中率，不替代本场玩法研判。"
       },
-      "stats_ts": "2027-01-01 12:39:12"
+      "stats_ts": "2027-01-01 12:40:11"
     },
     {
       "code": "周六021",
@@ -5608,7 +5621,7 @@
         "smart_type": "SINGLE",
         "quant_detail_note": "历史赔率邻域频率仅作独立参考；非相同赔率、非本场命中率，不替代本场玩法研判。"
       },
-      "stats_ts": "2027-01-01 12:39:12"
+      "stats_ts": "2027-01-01 12:40:11"
     },
     {
       "code": "周六022",
@@ -5899,7 +5912,7 @@
         "smart_type": "SINGLE",
         "quant_detail_note": "历史赔率邻域频率仅作独立参考；非相同赔率、非本场命中率，不替代本场玩法研判。"
       },
-      "stats_ts": "2027-01-01 12:39:36"
+      "stats_ts": "2027-01-01 12:40:38"
     },
     {
       "code": "周日001",
@@ -6190,7 +6203,7 @@
         "smart_type": "SINGLE",
         "quant_detail_note": "历史赔率邻域频率仅作独立参考；非相同赔率、非本场命中率，不替代本场玩法研判。"
       },
-      "stats_ts": "2027-01-01 12:39:36"
+      "stats_ts": "2027-01-01 12:40:38"
     },
     {
       "code": "周日002",
@@ -6459,7 +6472,7 @@
       "official_market": "hhad",
       "official_goal_line": "-2",
       "odds_source": "sporttery_official",
-      "stats_ts": "2027-01-01 12:39:12"
+      "stats_ts": "2027-01-01 12:40:11"
     },
     {
       "code": "周日003",
@@ -6749,7 +6762,7 @@
         "smart_type": "DOUBLE",
         "quant_detail_note": "历史赔率邻域频率仅作独立参考；非相同赔率、非本场命中率，不替代本场玩法研判。"
       },
-      "stats_ts": "2027-01-01 12:39:12"
+      "stats_ts": "2027-01-01 12:40:11"
     },
     {
       "code": "周日005",
@@ -7041,7 +7054,7 @@
         "smart_type": "DOUBLE",
         "quant_detail_note": "历史赔率邻域频率仅作独立参考；非相同赔率、非本场命中率，不替代本场玩法研判。"
       },
-      "stats_ts": "2027-01-01 12:39:12"
+      "stats_ts": "2027-01-01 12:40:11"
     },
     {
       "code": "周日006",
@@ -7332,7 +7345,7 @@
         "smart_type": "SINGLE",
         "quant_detail_note": "历史赔率邻域频率仅作独立参考；非相同赔率、非本场命中率，不替代本场玩法研判。"
       },
-      "stats_ts": "2027-01-01 12:39:12"
+      "stats_ts": "2027-01-01 12:40:11"
     },
     {
       "code": "周日007",
@@ -7596,7 +7609,7 @@
         "smart_type": "SINGLE",
         "quant_detail_note": "历史赔率邻域频率仅作独立参考；非相同赔率、非本场命中率，不替代本场玩法研判。"
       },
-      "stats_ts": "2027-01-01 12:39:12"
+      "stats_ts": "2027-01-01 12:40:11"
     },
     {
       "code": "周日008",
@@ -8154,7 +8167,7 @@
         "smart_type": "SINGLE",
         "quant_detail_note": "历史赔率邻域频率仅作独立参考；非相同赔率、非本场命中率，不替代本场玩法研判。"
       },
-      "stats_ts": "2027-01-01 12:39:12"
+      "stats_ts": "2027-01-01 12:40:11"
     },
     {
       "code": "周日010",
@@ -8444,7 +8457,7 @@
         "smart_type": "SINGLE",
         "quant_detail_note": "历史赔率邻域频率仅作独立参考；非相同赔率、非本场命中率，不替代本场玩法研判。"
       },
-      "stats_ts": "2027-01-01 12:39:12"
+      "stats_ts": "2027-01-01 12:40:11"
     },
     {
       "code": "周日012",
@@ -8735,7 +8748,7 @@
         "smart_type": "SINGLE",
         "quant_detail_note": "历史赔率邻域频率仅作独立参考；非相同赔率、非本场命中率，不替代本场玩法研判。"
       },
-      "stats_ts": "2027-01-01 12:39:12"
+      "stats_ts": "2027-01-01 12:40:11"
     },
     {
       "code": "周日013",
@@ -9020,7 +9033,7 @@
         "smart_type": "SINGLE",
         "quant_detail_note": "历史赔率邻域频率仅作独立参考；非相同赔率、非本场命中率，不替代本场玩法研判。"
       },
-      "stats_ts": "2027-01-01 12:39:12"
+      "stats_ts": "2027-01-01 12:40:11"
     },
     {
       "code": "周日014",
@@ -9304,7 +9317,7 @@
         "smart_type": "DOUBLE",
         "quant_detail_note": "历史赔率邻域频率仅作独立参考；非相同赔率、非本场命中率，不替代本场玩法研判。"
       },
-      "stats_ts": "2027-01-01 12:39:12"
+      "stats_ts": "2027-01-01 12:40:38"
     },
     {
       "code": "周日015",
@@ -9594,7 +9607,7 @@
         "smart_type": "DOUBLE",
         "quant_detail_note": "历史赔率邻域频率仅作独立参考；非相同赔率、非本场命中率，不替代本场玩法研判。"
       },
-      "stats_ts": "2027-01-01 12:39:12"
+      "stats_ts": "2027-01-01 12:40:11"
     },
     {
       "code": "周日016",
@@ -9885,7 +9898,7 @@
         "smart_type": "SINGLE",
         "quant_detail_note": "历史赔率邻域频率仅作独立参考；非相同赔率、非本场命中率，不替代本场玩法研判。"
       },
-      "stats_ts": "2027-01-01 12:39:36"
+      "stats_ts": "2027-01-01 12:40:38"
     },
     {
       "code": "周日017",
@@ -10174,7 +10187,7 @@
         "smart_type": "SINGLE",
         "quant_detail_note": "历史赔率邻域频率仅作独立参考；非相同赔率、非本场命中率，不替代本场玩法研判。"
       },
-      "stats_ts": "2027-01-01 12:39:12"
+      "stats_ts": "2027-01-01 12:40:11"
     },
     {
       "code": "周日018",
@@ -10657,7 +10670,7 @@
         "smart_type": "SINGLE",
         "quant_detail_note": "历史赔率邻域频率仅作独立参考；非相同赔率、非本场命中率，不替代本场玩法研判。"
       },
-      "stats_ts": "2027-01-01 12:39:12",
+      "stats_ts": "2027-01-01 12:40:11",
       "locked": true,
       "prediction_snapshot": {
         "tip": "客胜",
@@ -10702,7 +10715,7 @@
         "result": "MISS",
         "score": "1-1",
         "source": "stored_score",
-        "settled_at": "2027-01-01T12:39:11",
+        "settled_at": "2027-01-01T12:40:10",
         "outcome": "平局",
         "tip": "客胜",
         "market": "had"
@@ -10897,7 +10910,7 @@
         "smart_type": "DOUBLE",
         "quant_detail_note": "历史赔率邻域频率仅作独立参考；非相同赔率、非本场命中率，不替代本场玩法研判。"
       },
-      "stats_ts": "2027-01-01 12:39:12",
+      "stats_ts": "2027-01-01 12:40:11",
       "locked": true,
       "prediction_snapshot": {
         "tip": "客胜/防平",
@@ -10942,7 +10955,7 @@
         "result": "HIT",
         "score": "1-2",
         "source": "stored_score",
-        "settled_at": "2027-01-01T12:39:11",
+        "settled_at": "2027-01-01T12:40:10",
         "outcome": "客胜",
         "tip": "客胜/防平",
         "market": "had"
@@ -11182,7 +11195,7 @@
         "result": "HIT",
         "score": "3-0",
         "source": "stored_score",
-        "settled_at": "2027-01-01T12:39:11",
+        "settled_at": "2027-01-01T12:40:10",
         "outcome": "主胜",
         "tip": "主胜",
         "market": "had"
@@ -11422,7 +11435,7 @@
         "result": "HIT",
         "score": "3-0",
         "source": "stored_score",
-        "settled_at": "2027-01-01T12:39:11",
+        "settled_at": "2027-01-01T12:40:10",
         "outcome": "主胜",
         "tip": "主胜/防平",
         "market": "had"
@@ -11607,7 +11620,7 @@
         "smart_type": "SINGLE",
         "quant_detail_note": "历史赔率邻域频率仅作独立参考；非相同赔率、非本场命中率，不替代本场玩法研判。"
       },
-      "stats_ts": "2027-01-01 12:39:12",
+      "stats_ts": "2027-01-01 12:40:11",
       "prediction_snapshot": {
         "tip": "客胜",
         "predicted_scores": [
@@ -11652,7 +11665,7 @@
         "result": "HIT",
         "score": "1-3",
         "source": "stored_score",
-        "settled_at": "2027-01-01T12:39:11",
+        "settled_at": "2027-01-01T12:40:10",
         "outcome": "客胜",
         "tip": "客胜",
         "market": "had"
@@ -11882,7 +11895,7 @@
         "result": "HIT",
         "score": "4-0",
         "source": "stored_score",
-        "settled_at": "2027-01-01T12:39:11",
+        "settled_at": "2027-01-01T12:40:10",
         "outcome": "主胜",
         "tip": "主胜/防平",
         "market": "had"
@@ -12077,7 +12090,7 @@
         "smart_type": "DOUBLE",
         "quant_detail_note": "历史赔率邻域频率仅作独立参考；非相同赔率、非本场命中率，不替代本场玩法研判。"
       },
-      "stats_ts": "2027-01-01 12:39:12",
+      "stats_ts": "2027-01-01 12:40:11",
       "locked": true,
       "prediction_snapshot": {
         "tip": "主胜/防平",
@@ -12122,7 +12135,7 @@
         "result": "HIT",
         "score": "2-0",
         "source": "stored_score",
-        "settled_at": "2027-01-01T12:39:11",
+        "settled_at": "2027-01-01T12:40:10",
         "outcome": "主胜",
         "tip": "主胜/防平",
         "market": "had"
@@ -12317,7 +12330,7 @@
         "smart_type": "SINGLE",
         "quant_detail_note": "历史赔率邻域频率仅作独立参考；非相同赔率、非本场命中率，不替代本场玩法研判。"
       },
-      "stats_ts": "2027-01-01 12:39:12",
+      "stats_ts": "2027-01-01 12:40:11",
       "locked": true,
       "prediction_snapshot": {
         "tip": "客胜",
@@ -12362,7 +12375,7 @@
         "result": "MISS",
         "score": "1-1",
         "source": "stored_score",
-        "settled_at": "2027-01-01T12:39:11",
+        "settled_at": "2027-01-01T12:40:10",
         "outcome": "平局",
         "tip": "客胜",
         "market": "had"
@@ -12575,7 +12588,7 @@
         "result": "HIT",
         "score": "1-1",
         "source": "stored_score",
-        "settled_at": "2027-01-01T12:39:11",
+        "settled_at": "2027-01-01T12:40:10",
         "outcome": "平局",
         "tip": "主胜/防平",
         "market": "had"
@@ -12815,7 +12828,7 @@
         "result": "HIT",
         "score": "0-2",
         "source": "stored_score",
-        "settled_at": "2027-01-01T12:39:11",
+        "settled_at": "2027-01-01T12:40:10",
         "outcome": "客胜",
         "tip": "客胜",
         "market": "had"
@@ -13055,7 +13068,7 @@
         "result": "HIT",
         "score": "1-1",
         "source": "stored_score",
-        "settled_at": "2027-01-01T12:39:11",
+        "settled_at": "2027-01-01T12:40:10",
         "outcome": "平局",
         "tip": "主胜/防平",
         "market": "had"
@@ -13273,7 +13286,7 @@
         "result": "HIT",
         "score": "3-1",
         "source": "stored_score",
-        "settled_at": "2027-01-01T12:39:11",
+        "settled_at": "2027-01-01T12:40:10",
         "outcome": "让平",
         "tip": "让胜/防让平",
         "market": "hhad"
@@ -13513,7 +13526,7 @@
         "result": "MISS",
         "score": "1-2",
         "source": "stored_score",
-        "settled_at": "2027-01-01T12:39:11",
+        "settled_at": "2027-01-01T12:40:10",
         "outcome": "客胜",
         "tip": "主胜/防平",
         "market": "had"
@@ -13743,7 +13756,7 @@
         "result": "MISS",
         "score": "0-1",
         "source": "stored_score",
-        "settled_at": "2027-01-01T12:39:11",
+        "settled_at": "2027-01-01T12:40:10",
         "outcome": "客胜",
         "tip": "主胜",
         "market": "had"
@@ -13976,7 +13989,7 @@
         "result": "HIT",
         "score": "2-2",
         "source": "stored_score",
-        "settled_at": "2027-01-01T12:39:11",
+        "settled_at": "2027-01-01T12:40:10",
         "outcome": "平局",
         "tip": "客胜/防平",
         "market": "had"
@@ -14221,7 +14234,7 @@
         "smart_type": "SINGLE",
         "quant_detail_note": "历史赔率邻域频率仅作独立参考；非相同赔率、非本场命中率，不替代本场玩法研判。"
       },
-      "stats_ts": "2027-01-01 12:39:12",
+      "stats_ts": "2027-01-01 12:40:11",
       "odds_conflict": {
         "local": [
           "4.35",
@@ -14279,7 +14292,7 @@
         "result": "HIT",
         "score": "0-5",
         "source": "stored_score",
-        "settled_at": "2027-01-01T12:39:11",
+        "settled_at": "2027-01-01T12:40:10",
         "outcome": "客胜",
         "tip": "客胜/防平",
         "market": "had"
@@ -14507,7 +14520,7 @@
         "result": "HIT",
         "score": "1-0",
         "source": "stored_score",
-        "settled_at": "2027-01-01T12:39:11",
+        "settled_at": "2027-01-01T12:40:10",
         "outcome": "主胜",
         "tip": "主胜/防平",
         "market": "had"
@@ -14734,7 +14747,7 @@
         "result": "HIT",
         "score": "3-2",
         "source": "stored_score",
-        "settled_at": "2027-01-01T12:39:11",
+        "settled_at": "2027-01-01T12:40:10",
         "outcome": "主胜",
         "tip": "主胜",
         "market": "had"
@@ -14974,7 +14987,7 @@
         "result": "HIT",
         "score": "1-0",
         "source": "stored_score",
-        "settled_at": "2027-01-01T12:39:11",
+        "settled_at": "2027-01-01T12:40:10",
         "outcome": "主胜",
         "tip": "主胜",
         "market": "had"
@@ -15212,7 +15225,7 @@
         "result": "HIT",
         "score": "2-2",
         "source": "stored_score",
-        "settled_at": "2027-01-01T12:39:11",
+        "settled_at": "2027-01-01T12:40:10",
         "outcome": "平局",
         "tip": "主胜/防平",
         "market": "had"
@@ -15450,7 +15463,7 @@
         "result": "HIT",
         "score": "2-2",
         "source": "stored_score",
-        "settled_at": "2027-01-01T12:39:11",
+        "settled_at": "2027-01-01T12:40:10",
         "outcome": "平局",
         "tip": "客胜/防平",
         "market": "had"
@@ -15688,7 +15701,7 @@
         "result": "HIT",
         "score": "0-3",
         "source": "stored_score",
-        "settled_at": "2027-01-01T12:39:11",
+        "settled_at": "2027-01-01T12:40:10",
         "outcome": "客胜",
         "tip": "客胜/防平",
         "market": "had"
@@ -15916,7 +15929,7 @@
         "result": "HIT",
         "score": "4-2",
         "source": "stored_score",
-        "settled_at": "2027-01-01T12:39:11",
+        "settled_at": "2027-01-01T12:40:10",
         "outcome": "主胜",
         "tip": "主胜/防平",
         "market": "had"
@@ -16126,7 +16139,7 @@
         "result": "MISS",
         "score": "0-0",
         "source": "stored_score",
-        "settled_at": "2027-01-01T12:39:11",
+        "settled_at": "2027-01-01T12:40:10",
         "outcome": "平局",
         "tip": "客胜",
         "market": "had"
@@ -16366,7 +16379,7 @@
         "result": "MISS",
         "score": "3-4",
         "source": "stored_score",
-        "settled_at": "2027-01-01T12:39:11",
+        "settled_at": "2027-01-01T12:40:10",
         "outcome": "客胜",
         "tip": "主胜",
         "market": "had"
@@ -16611,7 +16624,7 @@
         "smart_type": "SINGLE",
         "quant_detail_note": "历史赔率邻域频率仅作独立参考；非相同赔率、非本场命中率，不替代本场玩法研判。"
       },
-      "stats_ts": "2027-01-01 12:39:12",
+      "stats_ts": "2027-01-01 12:40:11",
       "odds_conflict": {
         "local": [
           "5.25",
@@ -16669,7 +16682,7 @@
         "result": "MISS",
         "score": "0-0",
         "source": "stored_score",
-        "settled_at": "2027-01-01T12:39:11",
+        "settled_at": "2027-01-01T12:40:10",
         "outcome": "平局",
         "tip": "客胜",
         "market": "had"
@@ -16909,7 +16922,7 @@
         "result": "HIT",
         "score": "0-3",
         "source": "stored_score",
-        "settled_at": "2027-01-01T12:39:11",
+        "settled_at": "2027-01-01T12:40:10",
         "outcome": "客胜",
         "tip": "客胜/防平",
         "market": "had"
@@ -17149,7 +17162,7 @@
         "result": "HIT",
         "score": "3-1",
         "source": "stored_score",
-        "settled_at": "2027-01-01T12:39:11",
+        "settled_at": "2027-01-01T12:40:10",
         "outcome": "主胜",
         "tip": "主胜",
         "market": "had"
@@ -17387,7 +17400,7 @@
         "result": "MISS",
         "score": "1-3",
         "source": "stored_score",
-        "settled_at": "2027-01-01T12:39:11",
+        "settled_at": "2027-01-01T12:40:10",
         "outcome": "客胜",
         "tip": "主胜/防平",
         "market": "had"
@@ -17632,7 +17645,7 @@
         "smart_type": "SINGLE",
         "quant_detail_note": "历史赔率邻域频率仅作独立参考；非相同赔率、非本场命中率，不替代本场玩法研判。"
       },
-      "stats_ts": "2027-01-01 12:39:12",
+      "stats_ts": "2027-01-01 12:40:11",
       "odds_conflict": {
         "local": [
           "1.39",
@@ -17690,7 +17703,7 @@
         "result": "HIT",
         "score": "2-0",
         "source": "stored_score",
-        "settled_at": "2027-01-01T12:39:11",
+        "settled_at": "2027-01-01T12:40:10",
         "outcome": "主胜",
         "tip": "主胜",
         "market": "had"
@@ -17930,7 +17943,7 @@
         "smart_type": "SINGLE",
         "quant_detail_note": "历史赔率邻域频率仅作独立参考；非相同赔率、非本场命中率，不替代本场玩法研判。"
       },
-      "stats_ts": "2027-01-01 12:39:12",
+      "stats_ts": "2027-01-01 12:40:11",
       "odds_conflict": {
         "local": [
           "4.40",
@@ -17988,7 +18001,7 @@
         "result": "HIT",
         "score": "1-3",
         "source": "stored_score",
-        "settled_at": "2027-01-01T12:39:11",
+        "settled_at": "2027-01-01T12:40:10",
         "outcome": "客胜",
         "tip": "客胜",
         "market": "had"
@@ -18232,7 +18245,7 @@
         "smart_type": "DOUBLE",
         "quant_detail_note": "历史赔率邻域频率仅作独立参考；非相同赔率、非本场命中率，不替代本场玩法研判。"
       },
-      "stats_ts": "2027-01-01 12:39:12",
+      "stats_ts": "2027-01-01 12:40:11",
       "odds_conflict": {
         "local": [
           "3.35",
@@ -18289,7 +18302,7 @@
         "result": "HIT",
         "score": "0-2",
         "source": "stored_score",
-        "settled_at": "2027-01-01T12:39:11",
+        "settled_at": "2027-01-01T12:40:10",
         "outcome": "客胜",
         "tip": "客胜/防平",
         "market": "had"
@@ -18584,7 +18597,7 @@
         "smart_type": "SINGLE",
         "quant_detail_note": "历史赔率邻域频率仅作独立参考；非相同赔率、非本场命中率，不替代本场玩法研判。"
       },
-      "stats_ts": "2027-01-01 12:39:12",
+      "stats_ts": "2027-01-01 12:40:11",
       "odds_conflict": {
         "local": [
           "1.72",
@@ -18641,7 +18654,7 @@
         "result": "HIT",
         "score": "2-2",
         "source": "stored_score",
-        "settled_at": "2027-01-01T12:39:11",
+        "settled_at": "2027-01-01T12:40:10",
         "outcome": "平局",
         "tip": "主胜/防平",
         "market": "had"
@@ -18886,7 +18899,7 @@
         "smart_type": "SINGLE",
         "quant_detail_note": "历史赔率邻域频率仅作独立参考；非相同赔率、非本场命中率，不替代本场玩法研判。"
       },
-      "stats_ts": "2027-01-01 12:39:12",
+      "stats_ts": "2027-01-01 12:40:11",
       "odds_conflict": {
         "local": [
           "6.75",
@@ -18944,7 +18957,7 @@
         "result": "HIT",
         "score": "1-2",
         "source": "stored_score",
-        "settled_at": "2027-01-01T12:39:11",
+        "settled_at": "2027-01-01T12:40:10",
         "outcome": "客胜",
         "tip": "客胜",
         "market": "had"
@@ -19189,7 +19202,7 @@
         "smart_type": "DOUBLE",
         "quant_detail_note": "历史赔率邻域频率仅作独立参考；非相同赔率、非本场命中率，不替代本场玩法研判。"
       },
-      "stats_ts": "2027-01-01 12:39:12",
+      "stats_ts": "2027-01-01 12:40:11",
       "odds_conflict": {
         "local": [
           "2.38",
@@ -19247,7 +19260,7 @@
         "result": "MISS",
         "score": "2-5",
         "source": "stored_score",
-        "settled_at": "2027-01-01T12:39:11",
+        "settled_at": "2027-01-01T12:40:10",
         "outcome": "客胜",
         "tip": "主胜/防平",
         "market": "had"
@@ -19482,7 +19495,7 @@
         "smart_type": "SINGLE",
         "quant_detail_note": "历史赔率邻域频率仅作独立参考；非相同赔率、非本场命中率，不替代本场玩法研判。"
       },
-      "stats_ts": "2027-01-01 12:39:12",
+      "stats_ts": "2027-01-01 12:40:11",
       "odds_conflict": {
         "local": [
           "4.97",
@@ -19540,7 +19553,7 @@
         "result": "HIT",
         "score": "0-4",
         "source": "stored_score",
-        "settled_at": "2027-01-01T12:39:11",
+        "settled_at": "2027-01-01T12:40:10",
         "outcome": "客胜",
         "tip": "客胜",
         "market": "had"
@@ -19770,7 +19783,7 @@
         "result": "HIT",
         "score": "1-1",
         "source": "stored_score",
-        "settled_at": "2027-01-01T12:39:11",
+        "settled_at": "2027-01-01T12:40:10",
         "outcome": "平局",
         "tip": "客胜/防平",
         "market": "had"
@@ -20010,12 +20023,12 @@
         "result": "HIT",
         "score": "2-5",
         "source": "stored_score",
-        "settled_at": "2027-01-01T12:39:11",
+        "settled_at": "2027-01-01T12:40:10",
         "outcome": "客胜",
         "tip": "客胜",
         "market": "had"
       }
     }
   ],
-  "version": 1798778352
+  "version": 1798778411
 }
