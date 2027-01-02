@@ -1,7 +1,22 @@
 {
-  "updated_at": "2027-01-02 15:53:30",
-  "total_tips": 7,
+  "updated_at": "2027-01-02 16:25:03",
+  "total_tips": 8,
   "live_feed": [
+    {
+      "id": 28147,
+      "channel": "victorspredict",
+      "time": "2027-01-02 16:00",
+      "code": "周六009",
+      "key": "20270102_周六009",
+      "league": "英超",
+      "category": "推单",
+      "is_tip": true,
+      "match": "利物浦 VS 考文垂",
+      "chinese": "周六英超，本场利物浦（红军）主场应战考文垂（铁锤军），盘口水位1.27预计偏向主胜，机构坚定看好红军，暂无伤病与轮换影响。",
+      "original": "🏆 BANKER TIPS - 02-01-2027 Liverpool vs Coventry England: Premier League Prediction: Home (1.27) 🔗 View Details Coleraine FC vs Carrick Rangers Northern-Ireland",
+      "translated": true,
+      "channel_weight": 1.0
+    },
     {
       "id": 28140,
       "channel": "feedinco",
@@ -3112,9 +3127,9 @@
   ],
   "health": {
     "stale": false,
-    "last_updated": "2027-01-02 15:53:30",
-    "last_nonempty_at": "2027-01-02 15:53:30",
-    "live_count": 7,
+    "last_updated": "2027-01-02 16:25:03",
+    "last_nonempty_at": "2027-01-02 16:25:03",
+    "live_count": 8,
     "archived_count": 200,
     "active_matches": 45,
     "llm_providers": [
@@ -3122,6 +3137,6 @@
       "openrouter"
     ],
     "fuzzy_index": true,
-    "checked_at": "2027-01-02 15:53:30"
+    "checked_at": "2027-01-02 16:25:03"
   }
 }
