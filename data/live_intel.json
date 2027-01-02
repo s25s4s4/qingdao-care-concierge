@@ -1,19 +1,34 @@
 {
-  "updated_at": "2027-01-02 22:03:42",
-  "total_tips": 14,
+  "updated_at": "2027-01-02 23:29:07",
+  "total_tips": 19,
   "live_feed": [
     {
-      "id": 28256,
+      "id": 28314,
+      "channel": "calciomercato",
+      "time": "2027-01-02 22:32",
+      "code": "周六005",
+      "key": "20270102_周六005",
+      "league": "意甲",
+      "category": "赛前军情",
+      "is_tip": false,
+      "match": "都灵 VS 威尼斯",
+      "chinese": "本场(都灵)主场迎战(威尼斯)，上半场第二十九分钟，佩雷斯与叶博阿各进一球，盘口显示平局，机构未大幅波动，外盘资金保持稳健。",
+      "original": "🏆 SERIE A 🏆 17ª Giornata GOAL 🟤 Torino 1-1 Venezia 🟠 ⚽️ K. Perez 👟 J. Yeboah ⏱️ 29’ ⚽️",
+      "translated": true,
+      "channel_weight": 0.5
+    },
+    {
+      "id": 28239,
       "channel": "forepitch_tips",
-      "time": "2027-01-02 20:43",
-      "code": "周六008",
-      "key": "20270102_周六008",
-      "league": "英超",
-      "category": "推单",
+      "time": "2027-01-02 19:31",
+      "code": "周六005",
+      "key": "20270102_周六005",
+      "league": "意甲",
+      "category": "推单·已开赛",
       "is_tip": true,
-      "match": "桑德兰 VS 赫尔城",
-      "chinese": "桑德兰主场打赫尔城，模型偏主队：主胜44%、平29%、客27%，主队不败七成三，方向主胜。进球看大，1.5球以上六成八，比分看1比0。伤停暂无消息，临场水位有变，盯紧盘口。",
-      "original": "⚽ Premier League · 2 January, 15:00 UTC Sunderland — Hull City The odds lean one way. 🎯 Main pick: Over 1.5 goals · 68% Home 44% · Draw 29% · Away 27% · 1X 73% ",
+      "match": "都灵 VS 威尼斯",
+      "chinese": "都灵碰威尼斯，我看主队不败。模型给主胜平七成四，首选小球，一比零最可能。威尼斯进攻弱，都灵主场能守住。没伤停，盘口没动，就按这个下。",
+      "original": "⚽ Serie A · 2 January, 14:00 UTC Torino — Venezia An edge, but no guarantee. 🎯 Main pick: Venezia under 1.5 goals · 68% Home 42% · Draw 32% · Away 26% · 1X 74% ",
       "translated": true,
       "channel_weight": 0.5
     },
@@ -33,17 +48,92 @@
       "channel_weight": 0.7931
     },
     {
-      "id": 28208,
-      "channel": "matchplug",
-      "time": "2027-01-02 19:45",
+      "id": 28302,
+      "channel": "FabrizioRomano",
+      "time": "2027-01-02 21:53",
       "code": "周六006",
       "key": "20270102_周六006",
       "league": "英超",
       "category": "赛前军情",
       "is_tip": false,
       "match": "阿森纳 VS 伊普斯",
-      "chinese": "周六006 英超 阿森纳（主）vs 伊普斯（客），外盘串关单挂主胜 1.21，机构铁定防主胜。枪手主场魔鬼主场，升班马客战乏力，伤停暂无变数，盘口稳开深盘无退让。方向：主胜/让球胜，防平博胆。",
-      "original": "Jackpot Acca · 13 legs 1. Maccabi Haifa vs Ironi Kiryat Shmona 1x @ 1.22 · Ligat Ha'al · 13:00 UTC 2. Liverpool vs Coventry 1 @ 1.27 · Premier League · 15:00 UT",
+      "chinese": "阿森纳主场对伊普斯，那个边缘小将连续第四场外名单，阵容不整。主胜方向自行斟酌，盘口异动和资金流向本条未提，仅作参考。",
+      "original": "🚨 ⛔️ Myles Lewis-Skelly, left out of the Arsenal squad for the fourth game in a row.",
+      "translated": true,
+      "channel_weight": 0.5
+    },
+    {
+      "id": 28242,
+      "channel": "football_predictions_ai",
+      "time": "2027-01-02 21:00",
+      "code": "周六006",
+      "key": "20270102_周六006",
+      "league": "英超",
+      "category": "赛前军情",
+      "is_tip": false,
+      "match": "阿森纳 VS 伊普斯",
+      "chinese": "本场（阿森纳）主场面对（伊普斯），机构给出1.49让主胜，信心67%，暗示主队强势作战，伤痕无缺，首发稳定，外盘偏向主胜。",
+      "original": "🔥 HOT PICK 🏴󠁧󠁢󠁥󠁮󠁧󠁿 Premier League 🆚 Arsenal vs Ipswich 🕐 Sat, 2 Jan · 15:00 UTC 💡 Half Time / Full Time: Home/Home 📊 Odds: 1.49 ✅ Confidence: 67% 📌 Match Facts ",
+      "translated": true,
+      "channel_weight": 0.5
+    },
+    {
+      "id": 28165,
+      "channel": "sure2scoreprediction",
+      "time": "2027-01-02 16:07",
+      "code": "周六006",
+      "key": "20270102_周六006",
+      "league": "英超",
+      "category": "推单·已开赛",
+      "is_tip": true,
+      "match": "阿森纳 VS 伊普斯",
+      "chinese": "本场英超阿森纳（阿森纳）对阵伊普斯（伊普斯），机构盘口显示阿森纳主胜态势稳固，暂无主要伤停与阵容变动，外盘资金倾向主胜，建议把握主胜机会。",
+      "original": "🚀 🚀 🚀 FREE FOOTBALL TIPS 🚀 🚀 🚀 📅 02/01/2027 ⚽ Spain: La Liga League 🏳️ Espanyol vs Barcelona ✅ Prediction: Barcelona win ⚽ English Premier League 🏳️ Arsenal vs ",
+      "translated": true,
+      "channel_weight": 0.5
+    },
+    {
+      "id": 28147,
+      "channel": "victorspredict",
+      "time": "2027-01-02 16:00",
+      "code": "周六009",
+      "key": "20270102_周六009",
+      "league": "英超",
+      "category": "推单",
+      "is_tip": true,
+      "match": "利物浦 VS 考文垂",
+      "chinese": "周六英超，本场利物浦（红军）主场应战考文垂（铁锤军），盘口水位1.27预计偏向主胜，机构坚定看好红军，暂无伤病与轮换影响。",
+      "original": "🏆 BANKER TIPS - 02-01-2027 Liverpool vs Coventry England: Premier League Prediction: Home (1.27) 🔗 View Details Coleraine FC vs Carrick Rangers Northern-Ireland",
+      "translated": true,
+      "channel_weight": 1.0
+    },
+    {
+      "id": 28255,
+      "channel": "forepitch_tips",
+      "time": "2027-01-02 20:36",
+      "code": "周六009",
+      "key": "20270102_周六009",
+      "league": "英超",
+      "category": "赛前军情",
+      "is_tip": false,
+      "match": "利物浦 VS 考文垂",
+      "chinese": "利物浦主场迎考文垂，模型主胜七成五，不败九成一，方向很明——主胜。进球数看小，四点五球以下优先。没传出核心伤停，盘口也没异动，就按主队让球配小球去打。",
+      "original": "⚽ Premier League · 2 January, 15:00 UTC Liverpool — Coventry City A confident lean, not a certainty. 🎯 Main pick: Under 4.5 goals · 70% Home 75% · Draw 16% · Aw",
+      "translated": true,
+      "channel_weight": 0.5
+    },
+    {
+      "id": 28256,
+      "channel": "forepitch_tips",
+      "time": "2027-01-02 20:43",
+      "code": "周六008",
+      "key": "20270102_周六008",
+      "league": "英超",
+      "category": "推单",
+      "is_tip": true,
+      "match": "桑德兰 VS 赫尔城",
+      "chinese": "桑德兰主场打赫尔城，模型偏主队：主胜44%、平29%、客27%，主队不败七成三，方向主胜。进球看大，1.5球以上六成八，比分看1比0。伤停暂无消息，临场水位有变，盯紧盘口。",
+      "original": "⚽ Premier League · 2 January, 15:00 UTC Sunderland — Hull City The odds lean one way. 🎯 Main pick: Over 1.5 goals · 68% Home 44% · Draw 29% · Away 27% · 1X 73% ",
       "translated": true,
       "channel_weight": 0.5
     },
@@ -168,21 +258,6 @@
       "channel_weight": 0.5
     },
     {
-      "id": 28147,
-      "channel": "victorspredict",
-      "time": "2027-01-02 16:00",
-      "code": "周六009",
-      "key": "20270102_周六009",
-      "league": "英超",
-      "category": "推单",
-      "is_tip": true,
-      "match": "利物浦 VS 考文垂",
-      "chinese": "周六英超，本场利物浦（红军）主场应战考文垂（铁锤军），盘口水位1.27预计偏向主胜，机构坚定看好红军，暂无伤病与轮换影响。",
-      "original": "🏆 BANKER TIPS - 02-01-2027 Liverpool vs Coventry England: Premier League Prediction: Home (1.27) 🔗 View Details Coleraine FC vs Carrick Rangers Northern-Ireland",
-      "translated": true,
-      "channel_weight": 1.0
-    },
-    {
       "id": 27889,
       "channel": "forepitch_tips",
       "time": "2027-01-01 16:03",
@@ -214,6 +289,21 @@
     }
   ],
   "archived": [
+    {
+      "id": 28208,
+      "channel": "matchplug",
+      "time": "2027-01-02 19:45",
+      "code": "周六006",
+      "key": "20270102_周六006",
+      "league": "英超",
+      "category": "赛前军情",
+      "is_tip": false,
+      "match": "阿森纳 VS 伊普斯",
+      "chinese": "周六006 英超 阿森纳（主）vs 伊普斯（客），外盘串关单挂主胜 1.21，机构铁定防主胜。枪手主场魔鬼主场，升班马客战乏力，伤停暂无变数，盘口稳开深盘无退让。方向：主胜/让球胜，防平博胆。",
+      "original": "Jackpot Acca · 13 legs 1. Maccabi Haifa vs Ironi Kiryat Shmona 1x @ 1.22 · Ligat Ha'al · 13:00 UTC 2. Liverpool vs Coventry 1 @ 1.27 · Premier League · 15:00 UT",
+      "translated": true,
+      "channel_weight": 0.5
+    },
     {
       "id": 27982,
       "channel": "matchplug",
@@ -3198,28 +3288,13 @@
       "original": "⭐ Match of the day Manchester City — Chelsea Premier League, 17:30 UTC Model: 1 62% · X 23% · 2 15% Most likely score: 2:1 Expected goals: 2.2–1.1 Form (last 5)",
       "translated": true,
       "channel_weight": 0.5
-    },
-    {
-      "id": 21775,
-      "channel": "olimpbet",
-      "time": "2026-12-12 14:59",
-      "code": "周六015",
-      "key": "20261213_周六015",
-      "league": "英超",
-      "category": "赛前军情",
-      "is_tip": false,
-      "match": "曼城 VS 切尔西",
-      "chinese": "曼城近7场仅1胜，主场作战状态低迷；切尔西 2.35 赔率显示不败倾向，客胜或平局较为可取。盘口水位偏客，暂无伤情与轮换信息。",
-      "original": "😎 ДНЁМ — МАЖОР, ВЕЧЕРОМ — ФУТБОЛ 👉 Осенью NaVi дважды обыгрывал G2. 1.47 на очередную победу 👉 FURIA разнесла THE ONE на групповом этапе — 2:0. 1.83 на повторен",
-      "translated": true,
-      "channel_weight": 0.5
     }
   ],
   "health": {
     "stale": false,
-    "last_updated": "2027-01-02 22:03:42",
-    "last_nonempty_at": "2027-01-02 22:03:42",
-    "live_count": 14,
+    "last_updated": "2027-01-02 23:29:07",
+    "last_nonempty_at": "2027-01-02 23:29:07",
+    "live_count": 19,
     "archived_count": 200,
     "active_matches": 45,
     "llm_providers": [
@@ -3227,6 +3302,6 @@
       "openrouter"
     ],
     "fuzzy_index": true,
-    "checked_at": "2027-01-02 22:03:42"
+    "checked_at": "2027-01-02 23:29:07"
   }
 }
