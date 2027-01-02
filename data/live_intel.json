@@ -1,7 +1,22 @@
 {
-  "updated_at": "2027-01-02 10:37:59",
-  "total_tips": 6,
+  "updated_at": "2027-01-02 15:53:30",
+  "total_tips": 7,
   "live_feed": [
+    {
+      "id": 28140,
+      "channel": "feedinco",
+      "time": "2027-01-02 15:05",
+      "code": "周六006",
+      "key": "20270102_周六006",
+      "league": "英超",
+      "category": "赛前军情",
+      "is_tip": false,
+      "match": "阿森纳 VS 伊普斯",
+      "chinese": "周六006英超阿森纳（阿森纳）主场迎战伊普斯（伊普斯），开赛23:00，暂无伤情与盘口信息，请审慎把握本场焦点对决。！",
+      "original": "🔥 Hot Football Picks for Today 🇬🇧 England. Premier League Liverpool vs Coventry City 🇬🇧 England. Premier League Arsenal vs Ipswich Town 🇪🇸 Spain. La Liga Espany",
+      "translated": true,
+      "channel_weight": 0.7931
+    },
     {
       "id": 28008,
       "channel": "feedinco",
@@ -3097,16 +3112,16 @@
   ],
   "health": {
     "stale": false,
-    "last_updated": "2027-01-02 10:37:59",
-    "last_nonempty_at": "2027-01-02 10:37:59",
-    "live_count": 6,
+    "last_updated": "2027-01-02 15:53:30",
+    "last_nonempty_at": "2027-01-02 15:53:30",
+    "live_count": 7,
     "archived_count": 200,
-    "active_matches": 32,
+    "active_matches": 45,
     "llm_providers": [
       "local",
       "openrouter"
     ],
     "fuzzy_index": true,
-    "checked_at": "2027-01-02 10:37:59"
+    "checked_at": "2027-01-02 15:53:30"
   }
 }
