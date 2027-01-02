@@ -1,7 +1,52 @@
 {
-  "updated_at": "2027-01-02 18:27:54",
-  "total_tips": 11,
+  "updated_at": "2027-01-02 20:00:06",
+  "total_tips": 12,
   "live_feed": [
+    {
+      "id": 27918,
+      "channel": "betminesfootballpredictions",
+      "time": "2027-01-01 19:18",
+      "code": "周六013",
+      "key": "20270103_周六013",
+      "league": "意甲",
+      "category": "推单",
+      "is_tip": true,
+      "match": "罗马 VS 弗洛西诺",
+      "chinese": "罗马对弗洛西诺，这条情报的方向是双方都进球，大球可以跟；马伦有进球机会，场上可能出点球，埃尔莫索吃牌风险高。伤停和资金面这条没提，别乱加码，小注跟大球就行。",
+      "original": "🇬🇧 HAPPY NEW YEAR! LET’S START THE YEAR IN STYLE! 🎉 🔥 Happy 2027 everyone! 🥂 After the holiday break, we’re ready to get back into action with a new year full o",
+      "translated": true,
+      "channel_weight": 0.5
+    },
+    {
+      "id": 27866,
+      "channel": "football_predictions_ai",
+      "time": "2027-01-01 15:00",
+      "code": "周六013",
+      "key": "20270103_周六013",
+      "league": "意甲",
+      "category": "推单",
+      "is_tip": true,
+      "match": "罗马 VS 弗洛西诺",
+      "chinese": "周六013 罗马主场迎战弗洛西诺，外盘串关重点看双方进球（BTTS）开1.32，机构防俩队都破门。罗马欧联杯硬仗后轮换大概率，后防注意力易走神；弗洛西诺保级急需分，客场敢拼反击。盘口未见异常震荡，主流机构维持大球倾向，防平局收米。单选进球数2-3球，胆码看好主胜打穿。",
+      "original": "🎰 WEEKEND ACCUMULATOR 1. 🇹🇳 Ligue Professionnelle 1 ES Metlaoui vs Progrès Sakiet Eddaïer · Sat 13:00 UTC 💡 Over/Under: Under 2.5 @ 1.33 2. 🏴󠁧󠁢󠁳󠁣󠁴󠁿 Scottish Pre",
+      "translated": true,
+      "channel_weight": 0.5
+    },
+    {
+      "id": 27795,
+      "channel": "football_predictions_ai",
+      "time": "2027-01-01 01:00",
+      "code": "周六013",
+      "key": "20270103_周六013",
+      "league": "意甲",
+      "category": "推单",
+      "is_tip": true,
+      "match": "罗马 VS 弗洛西诺",
+      "chinese": "周六013罗马主场打弗洛西诺，情报方向是双方都进球，赔率1.32，命中率七成一。意甲本季场均3.11球，大球六成一。伤停、资金面暂无消息，这场按对攻思路走，别死磕让球。",
+      "original": "🏆 WEEKEND PREVIEW 🇮🇹 Serie A 📊 Season Trends (160 matches) ⚽ Avg goals/match: 3.11 · Over 2.5 in 61% 🏠 Home win 46% · Draw 19% · Away win 34% 🎯 BTTS Yes in 55% ",
+      "translated": true,
+      "channel_weight": 0.5
+    },
     {
       "id": 28149,
       "channel": "football_predictions_ai",
@@ -134,36 +179,6 @@
       "match": "莱万特 VS 巴伦西亚",
       "chinese": "周六011莱万特主场对巴伦西亚，外盘有长期盈利的老手把票压在莱万特主胜，赔率2.91，属于高赔冷门方向。伤停和资金面暂无消息，想跟就小注博冷，别重仓。",
       "original": "🌟 Betiper Elite Picks — Tomorrow's Top Tips (January 2, 2027) Handpicked from top tipsters by profit and recent form — up to 3 tips, one tipster each, quality o",
-      "translated": true,
-      "channel_weight": 0.5
-    },
-    {
-      "id": 27866,
-      "channel": "football_predictions_ai",
-      "time": "2027-01-01 15:00",
-      "code": "周六013",
-      "key": "20270103_周六013",
-      "league": "意甲",
-      "category": "推单",
-      "is_tip": true,
-      "match": "罗马 VS 弗洛西诺",
-      "chinese": "周六013 罗马主场迎战弗洛西诺，外盘串关重点看双方进球（BTTS）开1.32，机构防俩队都破门。罗马欧联杯硬仗后轮换大概率，后防注意力易走神；弗洛西诺保级急需分，客场敢拼反击。盘口未见异常震荡，主流机构维持大球倾向，防平局收米。单选进球数2-3球，胆码看好主胜打穿。",
-      "original": "🎰 WEEKEND ACCUMULATOR 1. 🇹🇳 Ligue Professionnelle 1 ES Metlaoui vs Progrès Sakiet Eddaïer · Sat 13:00 UTC 💡 Over/Under: Under 2.5 @ 1.33 2. 🏴󠁧󠁢󠁳󠁣󠁴󠁿 Scottish Pre",
-      "translated": true,
-      "channel_weight": 0.5
-    },
-    {
-      "id": 27795,
-      "channel": "football_predictions_ai",
-      "time": "2027-01-01 01:00",
-      "code": "周六013",
-      "key": "20270103_周六013",
-      "league": "意甲",
-      "category": "推单",
-      "is_tip": true,
-      "match": "罗马 VS 弗洛西诺",
-      "chinese": "周六013罗马主场打弗洛西诺，情报方向是双方都进球，赔率1.32，命中率七成一。意甲本季场均3.11球，大球六成一。伤停、资金面暂无消息，这场按对攻思路走，别死磕让球。",
-      "original": "🏆 WEEKEND PREVIEW 🇮🇹 Serie A 📊 Season Trends (160 matches) ⚽ Avg goals/match: 3.11 · Over 2.5 in 61% 🏠 Home win 46% · Draw 19% · Away win 34% 🎯 BTTS Yes in 55% ",
       "translated": true,
       "channel_weight": 0.5
     }
@@ -3172,9 +3187,9 @@
   ],
   "health": {
     "stale": false,
-    "last_updated": "2027-01-02 18:27:54",
-    "last_nonempty_at": "2027-01-02 18:27:54",
-    "live_count": 11,
+    "last_updated": "2027-01-02 20:00:06",
+    "last_nonempty_at": "2027-01-02 20:00:06",
+    "live_count": 12,
     "archived_count": 200,
     "active_matches": 45,
     "llm_providers": [
@@ -3182,6 +3197,6 @@
       "openrouter"
     ],
     "fuzzy_index": true,
-    "checked_at": "2027-01-02 18:27:54"
+    "checked_at": "2027-01-02 20:00:06"
   }
 }
