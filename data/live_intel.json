@@ -1,7 +1,22 @@
 {
-  "updated_at": "2027-01-02 00:35:14",
-  "total_tips": 11,
+  "updated_at": "2027-01-02 08:13:22",
+  "total_tips": 12,
   "live_feed": [
+    {
+      "id": 28077,
+      "channel": "betiper_official",
+      "time": "2027-01-02 05:10",
+      "code": "周六011",
+      "key": "20270102_周六011",
+      "league": "西甲",
+      "category": "推单",
+      "is_tip": true,
+      "match": "莱万特 VS 巴伦西亚",
+      "chinese": "周六011莱万特主场对巴伦西亚，外盘有长期盈利的老手把票压在莱万特主胜，赔率2.91，属于高赔冷门方向。伤停和资金面暂无消息，想跟就小注博冷，别重仓。",
+      "original": "🌟 Betiper Elite Picks — Tomorrow's Top Tips (January 2, 2027) Handpicked from top tipsters by profit and recent form — up to 3 tips, one tipster each, quality o",
+      "translated": true,
+      "channel_weight": 0.5
+    },
     {
       "id": 28008,
       "channel": "feedinco",
@@ -3172,9 +3187,9 @@
   ],
   "health": {
     "stale": false,
-    "last_updated": "2027-01-02 00:35:14",
-    "last_nonempty_at": "2027-01-02 00:35:14",
-    "live_count": 11,
+    "last_updated": "2027-01-02 08:13:22",
+    "last_nonempty_at": "2027-01-02 08:13:22",
+    "live_count": 12,
     "archived_count": 200,
     "active_matches": 41,
     "llm_providers": [
@@ -3182,6 +3197,6 @@
       "openrouter"
     ],
     "fuzzy_index": true,
-    "checked_at": "2027-01-02 00:35:14"
+    "checked_at": "2027-01-02 08:13:22"
   }
 }
