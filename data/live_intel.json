@@ -1,7 +1,52 @@
 {
-  "updated_at": "2027-01-02 20:00:06",
-  "total_tips": 12,
+  "updated_at": "2027-01-02 22:03:42",
+  "total_tips": 14,
   "live_feed": [
+    {
+      "id": 28256,
+      "channel": "forepitch_tips",
+      "time": "2027-01-02 20:43",
+      "code": "周六008",
+      "key": "20270102_周六008",
+      "league": "英超",
+      "category": "推单",
+      "is_tip": true,
+      "match": "桑德兰 VS 赫尔城",
+      "chinese": "桑德兰主场打赫尔城，模型偏主队：主胜44%、平29%、客27%，主队不败七成三，方向主胜。进球看大，1.5球以上六成八，比分看1比0。伤停暂无消息，临场水位有变，盯紧盘口。",
+      "original": "⚽ Premier League · 2 January, 15:00 UTC Sunderland — Hull City The odds lean one way. 🎯 Main pick: Over 1.5 goals · 68% Home 44% · Draw 29% · Away 27% · 1X 73% ",
+      "translated": true,
+      "channel_weight": 0.5
+    },
+    {
+      "id": 28140,
+      "channel": "feedinco",
+      "time": "2027-01-02 15:05",
+      "code": "周六006",
+      "key": "20270102_周六006",
+      "league": "英超",
+      "category": "赛前军情",
+      "is_tip": false,
+      "match": "阿森纳 VS 伊普斯",
+      "chinese": "周六006英超阿森纳（阿森纳）主场迎战伊普斯（伊普斯），开赛23:00，暂无伤情与盘口信息，请审慎把握本场焦点对决。！",
+      "original": "🔥 Hot Football Picks for Today 🇬🇧 England. Premier League Liverpool vs Coventry City 🇬🇧 England. Premier League Arsenal vs Ipswich Town 🇪🇸 Spain. La Liga Espany",
+      "translated": true,
+      "channel_weight": 0.7931
+    },
+    {
+      "id": 28208,
+      "channel": "matchplug",
+      "time": "2027-01-02 19:45",
+      "code": "周六006",
+      "key": "20270102_周六006",
+      "league": "英超",
+      "category": "赛前军情",
+      "is_tip": false,
+      "match": "阿森纳 VS 伊普斯",
+      "chinese": "周六006 英超 阿森纳（主）vs 伊普斯（客），外盘串关单挂主胜 1.21，机构铁定防主胜。枪手主场魔鬼主场，升班马客战乏力，伤停暂无变数，盘口稳开深盘无退让。方向：主胜/让球胜，防平博胆。",
+      "original": "Jackpot Acca · 13 legs 1. Maccabi Haifa vs Ironi Kiryat Shmona 1x @ 1.22 · Ligat Ha'al · 13:00 UTC 2. Liverpool vs Coventry 1 @ 1.27 · Premier League · 15:00 UT",
+      "translated": true,
+      "channel_weight": 0.5
+    },
     {
       "id": 27918,
       "channel": "betminesfootballpredictions",
@@ -136,21 +181,6 @@
       "original": "🏆 BANKER TIPS - 02-01-2027 Liverpool vs Coventry England: Premier League Prediction: Home (1.27) 🔗 View Details Coleraine FC vs Carrick Rangers Northern-Ireland",
       "translated": true,
       "channel_weight": 1.0
-    },
-    {
-      "id": 28140,
-      "channel": "feedinco",
-      "time": "2027-01-02 15:05",
-      "code": "周六006",
-      "key": "20270102_周六006",
-      "league": "英超",
-      "category": "赛前军情",
-      "is_tip": false,
-      "match": "阿森纳 VS 伊普斯",
-      "chinese": "周六006英超阿森纳（阿森纳）主场迎战伊普斯（伊普斯），开赛23:00，暂无伤情与盘口信息，请审慎把握本场焦点对决。！",
-      "original": "🔥 Hot Football Picks for Today 🇬🇧 England. Premier League Liverpool vs Coventry City 🇬🇧 England. Premier League Arsenal vs Ipswich Town 🇪🇸 Spain. La Liga Espany",
-      "translated": true,
-      "channel_weight": 0.7931
     },
     {
       "id": 27889,
@@ -3187,9 +3217,9 @@
   ],
   "health": {
     "stale": false,
-    "last_updated": "2027-01-02 20:00:06",
-    "last_nonempty_at": "2027-01-02 20:00:06",
-    "live_count": 12,
+    "last_updated": "2027-01-02 22:03:42",
+    "last_nonempty_at": "2027-01-02 22:03:42",
+    "live_count": 14,
     "archived_count": 200,
     "active_matches": 45,
     "llm_providers": [
@@ -3197,6 +3227,6 @@
       "openrouter"
     ],
     "fuzzy_index": true,
-    "checked_at": "2027-01-02 20:00:06"
+    "checked_at": "2027-01-02 22:03:42"
   }
 }
