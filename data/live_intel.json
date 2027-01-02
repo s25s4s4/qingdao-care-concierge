@@ -1,37 +1,7 @@
 {
-  "updated_at": "2027-01-02 23:29:07",
+  "updated_at": "2027-01-03 00:45:20",
   "total_tips": 19,
   "live_feed": [
-    {
-      "id": 28314,
-      "channel": "calciomercato",
-      "time": "2027-01-02 22:32",
-      "code": "周六005",
-      "key": "20270102_周六005",
-      "league": "意甲",
-      "category": "赛前军情",
-      "is_tip": false,
-      "match": "都灵 VS 威尼斯",
-      "chinese": "本场(都灵)主场迎战(威尼斯)，上半场第二十九分钟，佩雷斯与叶博阿各进一球，盘口显示平局，机构未大幅波动，外盘资金保持稳健。",
-      "original": "🏆 SERIE A 🏆 17ª Giornata GOAL 🟤 Torino 1-1 Venezia 🟠 ⚽️ K. Perez 👟 J. Yeboah ⏱️ 29’ ⚽️",
-      "translated": true,
-      "channel_weight": 0.5
-    },
-    {
-      "id": 28239,
-      "channel": "forepitch_tips",
-      "time": "2027-01-02 19:31",
-      "code": "周六005",
-      "key": "20270102_周六005",
-      "league": "意甲",
-      "category": "推单·已开赛",
-      "is_tip": true,
-      "match": "都灵 VS 威尼斯",
-      "chinese": "都灵碰威尼斯，我看主队不败。模型给主胜平七成四，首选小球，一比零最可能。威尼斯进攻弱，都灵主场能守住。没伤停，盘口没动，就按这个下。",
-      "original": "⚽ Serie A · 2 January, 14:00 UTC Torino — Venezia An edge, but no guarantee. 🎯 Main pick: Venezia under 1.5 goals · 68% Home 42% · Draw 32% · Away 26% · 1X 74% ",
-      "translated": true,
-      "channel_weight": 0.5
-    },
     {
       "id": 28140,
       "channel": "feedinco",
@@ -46,6 +16,21 @@
       "original": "🔥 Hot Football Picks for Today 🇬🇧 England. Premier League Liverpool vs Coventry City 🇬🇧 England. Premier League Arsenal vs Ipswich Town 🇪🇸 Spain. La Liga Espany",
       "translated": true,
       "channel_weight": 0.7931
+    },
+    {
+      "id": 28342,
+      "channel": "matchplug",
+      "time": "2027-01-02 23:47",
+      "code": "周六006",
+      "key": "20270102_周六006",
+      "league": "英超",
+      "category": "赛前军情",
+      "is_tip": false,
+      "match": "阿森纳 VS 伊普斯",
+      "chinese": "周六006英超（阿森纳）对阵（伊普斯），开赛23:00，首半场进球赔率1.5，让球大小盘倾向‘过0.5’，盘口瞬间波动，机构紧盯，外盘偏高，务必快速确认价格再下注。",
+      "original": "🔴 LIVE 18' 0-0 Arsenal vs Ipswich Premier League · 15:00 UTC Market: Goal First Half Pick: Over 0.5 Goals HT Odds: 1.5 at 18' Live odds move quickly, check the ",
+      "translated": true,
+      "channel_weight": 0.5
     },
     {
       "id": 28302,
@@ -78,17 +63,32 @@
       "channel_weight": 0.5
     },
     {
-      "id": 28165,
-      "channel": "sure2scoreprediction",
-      "time": "2027-01-02 16:07",
-      "code": "周六006",
-      "key": "20270102_周六006",
-      "league": "英超",
+      "id": 28314,
+      "channel": "calciomercato",
+      "time": "2027-01-02 22:32",
+      "code": "周六005",
+      "key": "20270102_周六005",
+      "league": "意甲",
+      "category": "赛前军情",
+      "is_tip": false,
+      "match": "都灵 VS 威尼斯",
+      "chinese": "本场(都灵)主场迎战(威尼斯)，上半场第二十九分钟，佩雷斯与叶博阿各进一球，盘口显示平局，机构未大幅波动，外盘资金保持稳健。",
+      "original": "🏆 SERIE A 🏆 17ª Giornata GOAL 🟤 Torino 1-1 Venezia 🟠 ⚽️ K. Perez 👟 J. Yeboah ⏱️ 29’ ⚽️",
+      "translated": true,
+      "channel_weight": 0.5
+    },
+    {
+      "id": 28239,
+      "channel": "forepitch_tips",
+      "time": "2027-01-02 19:31",
+      "code": "周六005",
+      "key": "20270102_周六005",
+      "league": "意甲",
       "category": "推单·已开赛",
       "is_tip": true,
-      "match": "阿森纳 VS 伊普斯",
-      "chinese": "本场英超阿森纳（阿森纳）对阵伊普斯（伊普斯），机构盘口显示阿森纳主胜态势稳固，暂无主要伤停与阵容变动，外盘资金倾向主胜，建议把握主胜机会。",
-      "original": "🚀 🚀 🚀 FREE FOOTBALL TIPS 🚀 🚀 🚀 📅 02/01/2027 ⚽ Spain: La Liga League 🏳️ Espanyol vs Barcelona ✅ Prediction: Barcelona win ⚽ English Premier League 🏳️ Arsenal vs ",
+      "match": "都灵 VS 威尼斯",
+      "chinese": "都灵碰威尼斯，我看主队不败。模型给主胜平七成四，首选小球，一比零最可能。威尼斯进攻弱，都灵主场能守住。没伤停，盘口没动，就按这个下。",
+      "original": "⚽ Serie A · 2 January, 14:00 UTC Torino — Venezia An edge, but no guarantee. 🎯 Main pick: Venezia under 1.5 goals · 68% Home 42% · Draw 32% · Away 26% · 1X 74% ",
       "translated": true,
       "channel_weight": 0.5
     },
@@ -289,6 +289,21 @@
     }
   ],
   "archived": [
+    {
+      "id": 28165,
+      "channel": "sure2scoreprediction",
+      "time": "2027-01-02 16:07",
+      "code": "周六006",
+      "key": "20270102_周六006",
+      "league": "英超",
+      "category": "推单·已开赛",
+      "is_tip": true,
+      "match": "阿森纳 VS 伊普斯",
+      "chinese": "本场英超阿森纳（阿森纳）对阵伊普斯（伊普斯），机构盘口显示阿森纳主胜态势稳固，暂无主要伤停与阵容变动，外盘资金倾向主胜，建议把握主胜机会。",
+      "original": "🚀 🚀 🚀 FREE FOOTBALL TIPS 🚀 🚀 🚀 📅 02/01/2027 ⚽ Spain: La Liga League 🏳️ Espanyol vs Barcelona ✅ Prediction: Barcelona win ⚽ English Premier League 🏳️ Arsenal vs ",
+      "translated": true,
+      "channel_weight": 0.5
+    },
     {
       "id": 28208,
       "channel": "matchplug",
@@ -3273,27 +3288,12 @@
       "original": "💰 UNDERDOG LONGSHOT (Sat) —————————————— [Double] - - - - - - - 🏟 Dortmund v Augsburg 📝 AUGSBURG DRAW NO BET 🇩🇪 Germany Bundesliga ➕ 🏟 Como v Bologna 📝 BOLOGNA ",
       "translated": true,
       "channel_weight": 0.5
-    },
-    {
-      "id": 21820,
-      "channel": "forepitch_tips",
-      "time": "2026-12-12 17:02",
-      "code": "周六015",
-      "key": "20261213_周六015",
-      "league": "英超",
-      "category": "赛前军情",
-      "is_tip": false,
-      "match": "曼城 VS 切尔西",
-      "chinese": "模型铁定曼城（主）胜62%，最像2:1，预期进球2.2:1.1完胜。蓝军近5场2胜3负崩盘，城近5场1败3平硬气。数据指向主胜不漏，盘口不异常直捣3，防平博冷。",
-      "original": "⭐ Match of the day Manchester City — Chelsea Premier League, 17:30 UTC Model: 1 62% · X 23% · 2 15% Most likely score: 2:1 Expected goals: 2.2–1.1 Form (last 5)",
-      "translated": true,
-      "channel_weight": 0.5
     }
   ],
   "health": {
     "stale": false,
-    "last_updated": "2027-01-02 23:29:07",
-    "last_nonempty_at": "2027-01-02 23:29:07",
+    "last_updated": "2027-01-03 00:45:20",
+    "last_nonempty_at": "2027-01-03 00:45:20",
     "live_count": 19,
     "archived_count": 200,
     "active_matches": 45,
@@ -3302,6 +3302,6 @@
       "openrouter"
     ],
     "fuzzy_index": true,
-    "checked_at": "2027-01-02 23:29:07"
+    "checked_at": "2027-01-03 00:45:20"
   }
 }
