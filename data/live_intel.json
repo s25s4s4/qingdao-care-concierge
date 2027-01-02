@@ -1,7 +1,22 @@
 {
-  "updated_at": "2027-01-02 16:25:03",
-  "total_tips": 8,
+  "updated_at": "2027-01-02 17:29:23",
+  "total_tips": 9,
   "live_feed": [
+    {
+      "id": 27941,
+      "channel": "calciomercato",
+      "time": "2027-01-01 20:15",
+      "code": "周日012",
+      "key": "20270104_周日012",
+      "league": "意甲",
+      "category": "赛前军情",
+      "is_tip": false,
+      "match": "帕尔马 VS 那不勒斯",
+      "chinese": "帕尔马官宣签下索菲亚中锋兹瓦茨补火力，新援今晚大概率未注册在列，主力阵容无惊喜。消息面利好长线，单场盘口无异动，按常规实力防客胜。",
+      "original": "✔️ ⚪ Il Parma ha chiuso per l’arrivo di Joël Zwarts , attaccante classe ‘99 del CSKA Sofia . ⚽️",
+      "translated": true,
+      "channel_weight": 0.5
+    },
     {
       "id": 28147,
       "channel": "victorspredict",
@@ -3127,9 +3142,9 @@
   ],
   "health": {
     "stale": false,
-    "last_updated": "2027-01-02 16:25:03",
-    "last_nonempty_at": "2027-01-02 16:25:03",
-    "live_count": 8,
+    "last_updated": "2027-01-02 17:29:23",
+    "last_nonempty_at": "2027-01-02 17:29:23",
+    "live_count": 9,
     "archived_count": 200,
     "active_matches": 45,
     "llm_providers": [
@@ -3137,6 +3152,6 @@
       "openrouter"
     ],
     "fuzzy_index": true,
-    "checked_at": "2027-01-02 16:25:03"
+    "checked_at": "2027-01-02 17:29:23"
   }
 }
