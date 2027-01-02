@@ -1,7 +1,67 @@
 {
-  "updated_at": "2027-01-02 17:29:23",
-  "total_tips": 9,
+  "updated_at": "2027-01-02 18:27:54",
+  "total_tips": 11,
   "live_feed": [
+    {
+      "id": 28149,
+      "channel": "football_predictions_ai",
+      "time": "2027-01-02 16:00",
+      "code": "周六019",
+      "key": "20270103_周六019",
+      "league": "法甲",
+      "category": "推单",
+      "is_tip": true,
+      "match": "特鲁瓦 VS 雷恩",
+      "chinese": "周六019法甲特鲁瓦对雷恩，外盘给客队雷恩让平半，水位一点三四，信心七成五，方向偏客。数据上雷恩本季五个点球全中，特鲁瓦三十四场吃五张红牌，六成一比赛分差不大。伤停暂无消息，可小注跟客让平半。",
+      "original": "⚽ BET OF THE DAY 🇫🇷 Ligue 1 🆚 Estac Troyes vs Rennes 🕐 Sat, 2 Jan · 20:00 UTC 💡 Asian Handicap: Away -0.25 📊 Odds: 1.34 ✅ Confidence: 75% 📌 Match Facts • Ligue ",
+      "translated": true,
+      "channel_weight": 0.5
+    },
+    {
+      "id": 28008,
+      "channel": "feedinco",
+      "time": "2027-01-01 23:05",
+      "code": "周六004",
+      "key": "20270102_周六004",
+      "league": "意甲",
+      "category": "赛前军情",
+      "is_tip": false,
+      "match": "佛罗伦萨 VS 拉齐奥",
+      "chinese": "外盘给X2防平挺拉齐奥，紫百合伤停未明，蓝鹰客场盘口无波澜，单一指数参考性弱，老规矩：临场看水位定胆。",
+      "original": "FEEDINCO.com Tips for Saturday, 02 January 1X - Brentford - Crystal Palace 1X - Brighton - Manchester United O1.5 - Liverpool - Coventry City X2 - Fiorentina - ",
+      "translated": true,
+      "channel_weight": 0.7931
+    },
+    {
+      "id": 28145,
+      "channel": "olimpbet",
+      "time": "2027-01-02 15:04",
+      "code": "周六004",
+      "key": "20270102_周六004",
+      "league": "意甲",
+      "category": "赛前军情",
+      "is_tip": false,
+      "match": "佛罗伦萨 VS 拉齐奥",
+      "chinese": "周六意甲，佛罗伦萨对拉齐奥。我看客胜，外盘2.06开在拉齐奥身上，加图索带队冲冠，正处上升期。佛罗伦萨没传大伤，盘口也没异动，这场按拉齐奥不败来。",
+      "original": "🔥 ТОП-ЛИГИ ВЕРНУЛИСЬ — ГРУЗИМ НА МОЩНЫЙ ИГРОВОЙ ДЕНЬ 👉 «МЮ» не побеждает в гостевых матчах АПЛ с мая. Даём 1.79 на викторию «Брайтона» 👉 «Лацио» Гаттузо мчит к ",
+      "translated": true,
+      "channel_weight": 0.5
+    },
+    {
+      "id": 28122,
+      "channel": "ibettingxx",
+      "time": "2027-01-02 09:19",
+      "code": "周六004",
+      "key": "20270102_周六004",
+      "league": "意甲",
+      "category": "推单",
+      "is_tip": true,
+      "match": "佛罗伦萨 VS 拉齐奥",
+      "chinese": "情报来了：周六004佛罗伦萨主场迎战拉齐奥。电报圈大神给双机会X/2（拉齐奥不败），信心度78%。盘口未见异常泄漏，客队近期硬气，防平主博客胜。伤停方面原文未提，自行留意临场首发。",
+      "original": "🎯 FREE CARD · Sat 02 Jan first kick-off 14:00 UTC ⭐ BANKER ======================= 🕒 Time - 20:00 UTC ⚽ 🇫🇷 France - Ligue 1 🎯 Monaco – OGC Nice 👉 DC 1/X .25 · C",
+      "translated": true,
+      "channel_weight": 0.5
+    },
     {
       "id": 27941,
       "channel": "calciomercato",
@@ -46,36 +106,6 @@
       "original": "🔥 Hot Football Picks for Today 🇬🇧 England. Premier League Liverpool vs Coventry City 🇬🇧 England. Premier League Arsenal vs Ipswich Town 🇪🇸 Spain. La Liga Espany",
       "translated": true,
       "channel_weight": 0.7931
-    },
-    {
-      "id": 28008,
-      "channel": "feedinco",
-      "time": "2027-01-01 23:05",
-      "code": "周六004",
-      "key": "20270102_周六004",
-      "league": "意甲",
-      "category": "赛前军情",
-      "is_tip": false,
-      "match": "佛罗伦萨 VS 拉齐奥",
-      "chinese": "外盘给X2防平挺拉齐奥，紫百合伤停未明，蓝鹰客场盘口无波澜，单一指数参考性弱，老规矩：临场看水位定胆。",
-      "original": "FEEDINCO.com Tips for Saturday, 02 January 1X - Brentford - Crystal Palace 1X - Brighton - Manchester United O1.5 - Liverpool - Coventry City X2 - Fiorentina - ",
-      "translated": true,
-      "channel_weight": 0.7931
-    },
-    {
-      "id": 28122,
-      "channel": "ibettingxx",
-      "time": "2027-01-02 09:19",
-      "code": "周六004",
-      "key": "20270102_周六004",
-      "league": "意甲",
-      "category": "推单",
-      "is_tip": true,
-      "match": "佛罗伦萨 VS 拉齐奥",
-      "chinese": "情报来了：周六004佛罗伦萨主场迎战拉齐奥。电报圈大神给双机会X/2（拉齐奥不败），信心度78%。盘口未见异常泄漏，客队近期硬气，防平主博客胜。伤停方面原文未提，自行留意临场首发。",
-      "original": "🎯 FREE CARD · Sat 02 Jan first kick-off 14:00 UTC ⭐ BANKER ======================= 🕒 Time - 20:00 UTC ⚽ 🇫🇷 France - Ligue 1 🎯 Monaco – OGC Nice 👉 DC 1/X .25 · C",
-      "translated": true,
-      "channel_weight": 0.5
     },
     {
       "id": 27889,
@@ -3142,9 +3172,9 @@
   ],
   "health": {
     "stale": false,
-    "last_updated": "2027-01-02 17:29:23",
-    "last_nonempty_at": "2027-01-02 17:29:23",
-    "live_count": 9,
+    "last_updated": "2027-01-02 18:27:54",
+    "last_nonempty_at": "2027-01-02 18:27:54",
+    "live_count": 11,
     "archived_count": 200,
     "active_matches": 45,
     "llm_providers": [
@@ -3152,6 +3182,6 @@
       "openrouter"
     ],
     "fuzzy_index": true,
-    "checked_at": "2027-01-02 17:29:23"
+    "checked_at": "2027-01-02 18:27:54"
   }
 }
