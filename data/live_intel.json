@@ -1,6 +1,6 @@
 {
-  "updated_at": "2027-01-02 09:37:53",
-  "total_tips": 14,
+  "updated_at": "2027-01-02 10:37:59",
+  "total_tips": 6,
   "live_feed": [
     {
       "id": 28008,
@@ -62,6 +62,38 @@
       "translated": true,
       "channel_weight": 0.5
     },
+    {
+      "id": 27866,
+      "channel": "football_predictions_ai",
+      "time": "2027-01-01 15:00",
+      "code": "周六013",
+      "key": "20270103_周六013",
+      "league": "意甲",
+      "category": "推单",
+      "is_tip": true,
+      "match": "罗马 VS 弗洛西诺",
+      "chinese": "周六013 罗马主场迎战弗洛西诺，外盘串关重点看双方进球（BTTS）开1.32，机构防俩队都破门。罗马欧联杯硬仗后轮换大概率，后防注意力易走神；弗洛西诺保级急需分，客场敢拼反击。盘口未见异常震荡，主流机构维持大球倾向，防平局收米。单选进球数2-3球，胆码看好主胜打穿。",
+      "original": "🎰 WEEKEND ACCUMULATOR 1. 🇹🇳 Ligue Professionnelle 1 ES Metlaoui vs Progrès Sakiet Eddaïer · Sat 13:00 UTC 💡 Over/Under: Under 2.5 @ 1.33 2. 🏴󠁧󠁢󠁳󠁣󠁴󠁿 Scottish Pre",
+      "translated": true,
+      "channel_weight": 0.5
+    },
+    {
+      "id": 27795,
+      "channel": "football_predictions_ai",
+      "time": "2027-01-01 01:00",
+      "code": "周六013",
+      "key": "20270103_周六013",
+      "league": "意甲",
+      "category": "推单",
+      "is_tip": true,
+      "match": "罗马 VS 弗洛西诺",
+      "chinese": "周六013罗马主场打弗洛西诺，情报方向是双方都进球，赔率1.32，命中率七成一。意甲本季场均3.11球，大球六成一。伤停、资金面暂无消息，这场按对攻思路走，别死磕让球。",
+      "original": "🏆 WEEKEND PREVIEW 🇮🇹 Serie A 📊 Season Trends (160 matches) ⚽ Avg goals/match: 3.11 · Over 2.5 in 61% 🏠 Home win 46% · Draw 19% · Away win 34% 🎯 BTTS Yes in 55% ",
+      "translated": true,
+      "channel_weight": 0.5
+    }
+  ],
+  "archived": [
     {
       "id": 27982,
       "channel": "matchplug",
@@ -182,38 +214,6 @@
       "translated": true,
       "channel_weight": 0.5
     },
-    {
-      "id": 27866,
-      "channel": "football_predictions_ai",
-      "time": "2027-01-01 15:00",
-      "code": "周六013",
-      "key": "20270103_周六013",
-      "league": "意甲",
-      "category": "推单",
-      "is_tip": true,
-      "match": "罗马 VS 弗洛西诺",
-      "chinese": "周六013 罗马主场迎战弗洛西诺，外盘串关重点看双方进球（BTTS）开1.32，机构防俩队都破门。罗马欧联杯硬仗后轮换大概率，后防注意力易走神；弗洛西诺保级急需分，客场敢拼反击。盘口未见异常震荡，主流机构维持大球倾向，防平局收米。单选进球数2-3球，胆码看好主胜打穿。",
-      "original": "🎰 WEEKEND ACCUMULATOR 1. 🇹🇳 Ligue Professionnelle 1 ES Metlaoui vs Progrès Sakiet Eddaïer · Sat 13:00 UTC 💡 Over/Under: Under 2.5 @ 1.33 2. 🏴󠁧󠁢󠁳󠁣󠁴󠁿 Scottish Pre",
-      "translated": true,
-      "channel_weight": 0.5
-    },
-    {
-      "id": 27795,
-      "channel": "football_predictions_ai",
-      "time": "2027-01-01 01:00",
-      "code": "周六013",
-      "key": "20270103_周六013",
-      "league": "意甲",
-      "category": "推单",
-      "is_tip": true,
-      "match": "罗马 VS 弗洛西诺",
-      "chinese": "周六013罗马主场打弗洛西诺，情报方向是双方都进球，赔率1.32，命中率七成一。意甲本季场均3.11球，大球六成一。伤停、资金面暂无消息，这场按对攻思路走，别死磕让球。",
-      "original": "🏆 WEEKEND PREVIEW 🇮🇹 Serie A 📊 Season Trends (160 matches) ⚽ Avg goals/match: 3.11 · Over 2.5 in 61% 🏠 Home win 46% · Draw 19% · Away win 34% 🎯 BTTS Yes in 55% ",
-      "translated": true,
-      "channel_weight": 0.5
-    }
-  ],
-  "archived": [
     {
       "id": 27832,
       "channel": "betiper_official",
@@ -3093,140 +3093,20 @@
       "original": "😎 ДНЁМ — МАЖОР, ВЕЧЕРОМ — ФУТБОЛ 👉 Осенью NaVi дважды обыгрывал G2. 1.47 на очередную победу 👉 FURIA разнесла THE ONE на групповом этапе — 2:0. 1.83 на повторен",
       "translated": true,
       "channel_weight": 0.5
-    },
-    {
-      "id": 21595,
-      "channel": "FabrizioRomano",
-      "time": "2026-12-11 21:39",
-      "code": "周六015",
-      "key": "20261213_周六015",
-      "league": "英超",
-      "category": "赛前军情",
-      "is_tip": false,
-      "match": "曼城 VS 切尔西",
-      "chinese": "周六015英超曼城（曼城）主场迎战切尔西（切尔西），切尔西（切尔西）中卫拉科尔复出，或能提升客队让球盘口，目前盘口变动不大，预计比赛激烈，双方争夺三分，拉科尔复出或影响让球盘口走向",
-      "original": "🚨 🔵 Good news for Chelsea as Maxence Lacroix returns in the squad for tomorrow, back available.",
-      "translated": true,
-      "channel_weight": 0.5
-    },
-    {
-      "id": 21524,
-      "channel": "FabrizioRomano",
-      "time": "2026-12-11 17:53",
-      "code": "周六015",
-      "key": "20261213_周六015",
-      "league": "英超",
-      "category": "赛前军情",
-      "is_tip": false,
-      "match": "曼城 VS 切尔西",
-      "chinese": "马帅赛前放话：曼城卫冕压力大非同一般，蓝军重建周期心态轻装上阵。客队主帅强调“挑战者”身份，暗示不死磕硬刚。盘口曼城让球退水防热，外盘客队受让方向资金涌入，防平局收割。核心伤停无新报，看客队不败博胆。",
-      "original": "🚨 Enzo Maresca when asked about the pressure at Man City compared to Chelsea: “Manchester City is a different pressure. This club achieved so many big things in",
-      "translated": true,
-      "channel_weight": 0.5
-    },
-    {
-      "id": 21617,
-      "channel": "feedinco",
-      "time": "2026-12-11 23:05",
-      "code": "周六017",
-      "key": "20261213_周六017",
-      "league": "荷甲",
-      "category": "赛前军情",
-      "is_tip": false,
-      "match": "海伦芬 VS 前进之鹰",
-      "chinese": "周六(荷甲海伦芬)主场迎战(前进之鹰)，盘口显示大球，机构倾向高分，两队近期状态火热，且机构资金持续流入，投注大球更具价值。",
-      "original": "FEEDINCO.com Tips for Saturday, 12 December 1X - Al-Nassr Riyadh - Al-Shabab Riyadh 2 - Málaga - FC Barcelona O1.5 - Heerenveen - Go Ahead Eagles X2 - Eyüpspor ",
-      "translated": true,
-      "channel_weight": 0.7931
-    },
-    {
-      "id": 21929,
-      "channel": "forepitch_tips",
-      "time": "2026-12-12 21:47",
-      "code": "周六013",
-      "key": "20261213_周六013",
-      "league": "法甲",
-      "category": "推单",
-      "is_tip": true,
-      "match": "巴黎圣曼 VS 巴黎FC",
-      "chinese": "本场法甲（12日）巴黎圣日耳曼（主）对阵巴黎足球俱乐部（客），主胜概率68%，机构倾向主胜，盘口维持主胜，无主要伤病，首发未变，投注主胜。",
-      "original": "⚽ Ligue 1 · 12 December, 16:15 UTC Paris Saint-Germain — Paris FC An edge, but no guarantee. 🎯 Main pick: Paris Saint-Germain to win · 68% Home 69% · Draw 19% ·",
-      "translated": true,
-      "channel_weight": 0.5
-    },
-    {
-      "id": 21786,
-      "channel": "focuspredict",
-      "time": "2026-12-12 16:00",
-      "code": "周六011",
-      "key": "20261212_周六011",
-      "league": "英超",
-      "category": "推单",
-      "is_tip": true,
-      "match": "富勒姆 VS 布伦特",
-      "chinese": "情报来了：外盘统一看好布伦特客胜平1.39，富勒姆主胜被唱衰。两队无核心伤停，盘口水位平稳无诱导，单博客胜防平。",
-      "original": "🎯 ACCA TIPS - 12-12-2026 Fulham vs Brentford England: Premier League Prediction: Away Win or Draw (1.39) 🔗 View Details Ayr Utd vs Livingston Scotland: Champion",
-      "translated": true,
-      "channel_weight": 1.0
-    },
-    {
-      "id": 21893,
-      "channel": "forepitch_tips",
-      "time": "2026-12-12 20:35",
-      "code": "周六011",
-      "key": "20261212_周六011",
-      "league": "英超",
-      "category": "赛前军情",
-      "is_tip": false,
-      "match": "富勒姆 VS 布伦特",
-      "chinese": "模型倾向客胜走1:2，主胜仅35%客胜37%，首推3.5大球仅68%概率，双方xG合计才2.9，防平半全场让客。无伤停内幕，纯数模参考。",
-      "original": "⚽ Premier League · 12 December, 15:00 UTC Fulham — Brentford A confident lean, not a certainty. 🎯 Main pick: Under 3.5 goals · 68% Home 35% · Draw 29% · Away 37",
-      "translated": true,
-      "channel_weight": 0.5
-    },
-    {
-      "id": 21838,
-      "channel": "TipstrrTips",
-      "time": "2026-12-12 18:52",
-      "code": "周六011",
-      "key": "20261212_周六011",
-      "league": "英超",
-      "category": "推单",
-      "is_tip": true,
-      "match": "富勒姆 VS 布伦特",
-      "chinese": "周六富勒姆坐镇主场迎战布伦特，外盘看好布伦特客胜，胜赔2.25。机构给客队支持，伦敦德比主队难占便宜。重点防客胜，平局做个防守。",
-      "original": "Our daily free football tip is provided by Alpheratz , who expects Brentford to get the better of hosts Fulham in Saturday afternoon's Premier League London der",
-      "translated": true,
-      "channel_weight": 0.5
-    },
-    {
-      "id": 21819,
-      "channel": "todaysoccertips",
-      "time": "2026-12-12 17:26",
-      "code": "周六008",
-      "key": "20261212_周六008",
-      "league": "德甲",
-      "category": "推单",
-      "is_tip": true,
-      "match": "多特蒙德 VS 奥格斯堡",
-      "chinese": "多特蒙德(多特蒙德)主场作战状态火热，奥格斯堡(奥格斯堡)近期客场失利，盘口暂未出现大幅变动，机构仍保持偏好主胜，预计最终比分两比一",
-      "original": "⚽ Soccer #Tipsters selections for #today : 💲 ✅ Tipster: Andrew Johnson - EPL tips Kick-off: 12 12 2026, 13:30, England , Championship GAME: Preston - Middlesbro",
-      "translated": true,
-      "channel_weight": 0.5
     }
   ],
   "health": {
     "stale": false,
-    "last_updated": "2027-01-02 09:37:53",
-    "last_nonempty_at": "2027-01-02 09:37:53",
-    "live_count": 14,
+    "last_updated": "2027-01-02 10:37:59",
+    "last_nonempty_at": "2027-01-02 10:37:59",
+    "live_count": 6,
     "archived_count": 200,
-    "active_matches": 41,
+    "active_matches": 32,
     "llm_providers": [
       "local",
       "openrouter"
     ],
     "fuzzy_index": true,
-    "checked_at": "2027-01-02 09:37:53"
+    "checked_at": "2027-01-02 10:37:59"
   }
 }
